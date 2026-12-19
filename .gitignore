@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Next.js
+.next/
+out/
+build/
+
+# Python ETL cache
+scripts/etl/__pycache__/
+*.pyc
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env*.local
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Local AI agent configs, planning/history docs & offline ETL scripts (source-only Git push)
+.agents/
+AGENTS.md
+docs/
+scripts/
+.vercel/

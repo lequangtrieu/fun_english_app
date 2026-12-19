@@ -1,0 +1,42 @@
+{
+  "name": "funenglish-app",
+  "version": "0.1.0",
+  "private": true,
+  "description": "FunEnglish — Webapp tự học Tiếng Anh Tiểu học Global Success (E5 -> E1-E5)",
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "validate:content": "tsx scripts/etl/06_validate_content.ts",
+    "verify": "npm run validate:content && npm run typecheck && npm run lint && npm run build"
+  },
+  "dependencies": {
+    "@fontsource/baloo-2": "^5.3.1",
+    "@fontsource/nunito": "^5.3.1",
+    "canvas-confetti": "^1.9.3",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.511.0",
+    "motion": "^12.12.1",
+    "next": "^15.3.2",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "tailwind-merge": "^3.3.0",
+    "zod": "^3.25.0",
+    "zustand": "^5.0.5"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.7",
+    "@types/canvas-confetti": "^1.9.0",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.4",
+    "@types/react-dom": "^19.1.4",
+    "eslint": "^9.27.0",
+    "eslint-config-next": "^15.3.2",
+    "ffmpeg-static": "^5.2.0",
+    "tailwindcss": "^4.1.7",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}

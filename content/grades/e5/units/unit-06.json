@@ -1,0 +1,797 @@
+{
+  "id": "unit-06",
+  "grade": "e5",
+  "semester": "hk1",
+  "number": 6,
+  "titleEn": "Our school rooms",
+  "titleVi": "Các phòng học ở trường",
+  "summaryVi": "Hỏi vị trí các phòng học theo tầng (ground/first/second/third floor) và hỏi/chỉ đường lịch sự trong trường (Could you tell me the way to...?).",
+  "icon": "🏫",
+  "themeColor": "#0EA5E9",
+  "posterUrl": "/media/e5/posters/unit-06.webp",
+  "vocab": [
+    {
+      "id": "e5-u06-ground-floor",
+      "word": "ground floor",
+      "partOfSpeech": "n",
+      "ipa": "/ˌɡraʊnd ˈflɔː(r)/",
+      "meaningVi": "tầng trệt",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-06/ground-floor.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-06/ground-floor.mp3",
+      "exampleEn": "It's on the ground floor.",
+      "exampleVi": "Nó ở tầng trệt.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-06/l1-p02.mp3",
+      "tags": [
+        "hk1",
+        "unit-06"
+      ]
+    },
+    {
+      "id": "e5-u06-first-floor",
+      "word": "first floor",
+      "partOfSpeech": "n",
+      "ipa": "/ˌfɜːst ˈflɔː(r)/",
+      "meaningVi": "tầng một",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-06/first-floor.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-06/first-floor.mp3",
+      "exampleEn": "It's on the first floor.",
+      "exampleVi": "Nó ở tầng một.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-06/l1-p04.mp3",
+      "tags": [
+        "hk1",
+        "unit-06"
+      ]
+    },
+    {
+      "id": "e5-u06-second-floor",
+      "word": "second floor",
+      "partOfSpeech": "n",
+      "ipa": "/ˌsekənd ˈflɔː(r)/",
+      "meaningVi": "tầng hai",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-06/second-floor.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-06/second-floor.mp3",
+      "exampleEn": "It's on the second floor.",
+      "exampleVi": "Nó ở tầng hai.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-06/l1-p06.mp3",
+      "tags": [
+        "hk1",
+        "unit-06"
+      ]
+    },
+    {
+      "id": "e5-u06-third-floor",
+      "word": "third floor",
+      "partOfSpeech": "n",
+      "ipa": "/ˌθɜːd ˈflɔː(r)/",
+      "meaningVi": "tầng ba",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-06/third-floor.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-06/third-floor.mp3",
+      "exampleEn": "It's on the third floor.",
+      "exampleVi": "Nó ở tầng ba.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-06/l1-p08.mp3",
+      "tags": [
+        "hk1",
+        "unit-06"
+      ]
+    },
+    {
+      "id": "e5-u06-go-upstairs",
+      "word": "go upstairs",
+      "partOfSpeech": "v",
+      "ipa": "/ɡəʊ ˌʌpˈsteəz/",
+      "meaningVi": "đi lên cầu thang / lên gác",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-06/go-upstairs.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-06/go-upstairs.mp3",
+      "exampleEn": "Go upstairs.",
+      "exampleVi": "Đi lên cầu thang.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-06/l2-p02.mp3",
+      "tags": [
+        "hk1",
+        "unit-06"
+      ]
+    },
+    {
+      "id": "e5-u06-go-downstairs",
+      "word": "go downstairs",
+      "partOfSpeech": "v",
+      "ipa": "/ɡəʊ ˌdaʊnˈsteəz/",
+      "meaningVi": "đi xuống cầu thang / xuống gác",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-06/go-downstairs.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-06/go-downstairs.mp3",
+      "exampleEn": "Go downstairs.",
+      "exampleVi": "Đi xuống cầu thang.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-06/l2-p04.mp3",
+      "tags": [
+        "hk1",
+        "unit-06"
+      ]
+    },
+    {
+      "id": "e5-u06-go-along-the-corridor-and-turn-left",
+      "word": "go along the corridor and turn left",
+      "partOfSpeech": "v",
+      "ipa": "/ɡəʊ əˈlɒŋ ðə ˈkɒrɪdɔː ænd tɜːn left/",
+      "meaningVi": "đi dọc hành lang và rẽ trái",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-06/go-along-the-corridor-and-turn-left.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-06/go-along-the-corridor-and-turn-left.mp3",
+      "exampleEn": "Go along the corridor and turn left.",
+      "exampleVi": "Đi dọc hành lang và rẽ trái.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-06/l2-p06.mp3",
+      "tags": [
+        "hk1",
+        "unit-06"
+      ]
+    },
+    {
+      "id": "e5-u06-go-past-the-library-and-turn-right",
+      "word": "go past the library and turn right",
+      "partOfSpeech": "v",
+      "ipa": "/ɡəʊ pɑːst ðə ˈlaɪbrəri ænd tɜːn raɪt/",
+      "meaningVi": "đi qua thư viện và rẽ phải",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-06/go-past-the-library-and-turn-right.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-06/go-past-the-library-and-turn-right.mp3",
+      "exampleEn": "Go past the library and turn right.",
+      "exampleVi": "Đi qua thư viện và rẽ phải.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-06/l2-p08.mp3",
+      "tags": [
+        "hk1",
+        "unit-06"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e5-u06-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi và trả lời vị trí các phòng trong trường",
+      "questionTemplate": "Where's the ___?",
+      "answerTemplate": "It's on the ___ floor.",
+      "grammarTipVi": "Trước số tầng luôn dùng giới từ \"on the\": on the ground / first / second / third floor!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Lựa chọn",
+          "options": [
+            {
+              "id": "ground-floor",
+              "en": "art room → ground floor",
+              "vi": "phòng mỹ thuật → tầng trệt",
+              "questionEn": "Where's the art room?",
+              "answerEn": "It's on the ground floor.",
+              "imageUrl": "/media/e5/vocab/unit-06/ground-floor.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-06/l1-p01.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-06/l1-p02.mp3"
+            },
+            {
+              "id": "first-floor",
+              "en": "library → first floor",
+              "vi": "thư viện → tầng một",
+              "questionEn": "Where's the library?",
+              "answerEn": "It's on the first floor.",
+              "imageUrl": "/media/e5/vocab/unit-06/first-floor.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-06/l1-p03.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-06/l1-p04.mp3"
+            },
+            {
+              "id": "second-floor",
+              "en": "computer room → second floor",
+              "vi": "phòng tin học → tầng hai",
+              "questionEn": "Where's the computer room?",
+              "answerEn": "It's on the second floor.",
+              "imageUrl": "/media/e5/vocab/unit-06/second-floor.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-06/l1-p05.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-06/l1-p06.mp3"
+            },
+            {
+              "id": "third-floor",
+              "en": "music room → third floor",
+              "vi": "phòng âm nhạc → tầng ba",
+              "questionEn": "Where's the music room?",
+              "answerEn": "It's on the third floor.",
+              "imageUrl": "/media/e5/vocab/unit-06/third-floor.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-06/l1-p07.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-06/l1-p08.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "Could you show us around your school?",
+          "vi": "Bạn có thể dẫn chúng mình đi thăm trường bạn không?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-06/l1-d02.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "Yes, of course. Let's go.",
+          "vi": "Vâng, tất nhiên rồi. Đi thôi.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-06/l1-d03.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "Where's the library?",
+          "vi": "Thư viện ở đâu thế?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-06/l1-d05.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "It's on the second floor.",
+          "vi": "Nó ở tầng hai.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-06/l1-d06.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e5-u06-l2-p1",
+      "lesson": 2,
+      "titleVi": "Hỏi và chỉ đường lịch sự tới phòng học",
+      "questionTemplate": "Could you tell me the way to the ___, please?",
+      "answerTemplate": "Go upstairs / downstairs / along ... / past ...",
+      "grammarTipVi": "Khi hỏi đường lịch sự, dùng \"Could you tell me the way to the ..., please?\" — nhớ chữ \"please\" ở cuối nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Lựa chọn",
+          "options": [
+            {
+              "id": "go-upstairs",
+              "en": "Go upstairs",
+              "vi": "Đi lên cầu thang",
+              "questionEn": "Could you tell me the way to the computer room, please?",
+              "answerEn": "Go upstairs.",
+              "imageUrl": "/media/e5/vocab/unit-06/go-upstairs.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-06/l2-p01.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-06/l2-p02.mp3"
+            },
+            {
+              "id": "go-downstairs",
+              "en": "Go downstairs",
+              "vi": "Đi xuống cầu thang",
+              "questionEn": "Could you tell me the way to the computer room, please?",
+              "answerEn": "Go downstairs.",
+              "imageUrl": "/media/e5/vocab/unit-06/go-downstairs.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-06/l2-p03.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-06/l2-p04.mp3"
+            },
+            {
+              "id": "go-along-the-corridor-and-turn-left",
+              "en": "Go along... & turn left",
+              "vi": "Đi dọc hành lang và rẽ trái",
+              "questionEn": "Could you tell me the way to the computer room, please?",
+              "answerEn": "Go along the corridor and turn left.",
+              "imageUrl": "/media/e5/vocab/unit-06/go-along-the-corridor-and-turn-left.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-06/l2-p05.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-06/l2-p06.mp3"
+            },
+            {
+              "id": "go-past-the-library-and-turn-right",
+              "en": "Go past... & turn right",
+              "vi": "Đi qua thư viện và rẽ phải",
+              "questionEn": "Could you tell me the way to the computer room, please?",
+              "answerEn": "Go past the library and turn right.",
+              "imageUrl": "/media/e5/vocab/unit-06/go-past-the-library-and-turn-right.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-06/l2-p07.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-06/l2-p08.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Man",
+          "gender": "man",
+          "en": "What are you looking for, Bill?",
+          "vi": "Con đang tìm gì thế, Bill?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-06/l2-d01.mp3"
+        },
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "I'm looking for the computer room.",
+          "vi": "Con đang tìm phòng tin học ạ.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-06/l2-d02.mp3"
+        },
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "Could you tell me the way to the computer room, please?",
+          "vi": "Thầy có thể chỉ cho con đường tới phòng tin học được không ạ?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-06/l2-d03.mp3"
+        },
+        {
+          "speaker": "Man",
+          "gender": "man",
+          "en": "Go upstairs. It's on the first floor.",
+          "vi": "Con đi lên cầu thang nhé. Phòng ở tầng một.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-06/l2-d04.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [
+    {
+      "id": "e5-u06-ph1",
+      "type": "word_stress",
+      "titleVi": "Trọng âm ở âm tiết thứ hai (up'stairs, down'stairs)",
+      "ruleVi": "Hai trạng từ chỉ hướng up'stairs và down'stairs đều nhấn mạnh ở âm tiết thứ hai (-'stairs)!",
+      "items": [
+        {
+          "text": "upstairs",
+          "highlight": "up-'STAIRS",
+          "audioUrl": "/media/e5/audio/phonics/unit-06/ph-01.mp3"
+        },
+        {
+          "text": "He's going upstairs.",
+          "highlight": "He's going up-'STAIRS.",
+          "audioUrl": "/media/e5/audio/phonics/unit-06/ph-02.mp3"
+        },
+        {
+          "text": "downstairs",
+          "highlight": "down-'STAIRS",
+          "audioUrl": "/media/e5/audio/phonics/unit-06/ph-03.mp3"
+        },
+        {
+          "text": "She's running downstairs.",
+          "highlight": "She's running down-'STAIRS.",
+          "audioUrl": "/media/e5/audio/phonics/unit-06/ph-04.mp3"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e5-u06-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-06",
+      "promptEn": "Listen and choose the right picture.",
+      "promptVi": "Nghe và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e5/audio/vocab/unit-06/second-floor.mp3",
+      "transcript": "second floor",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e5/vocab/unit-06/ground-floor.webp",
+          "label": "ground floor"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e5/vocab/unit-06/second-floor.webp",
+          "label": "second floor"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e5/vocab/unit-06/go-downstairs.webp",
+          "label": "go downstairs"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"second floor\" nghĩa là \"tầng hai\"."
+    },
+    {
+      "id": "e5-u06-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-06",
+      "promptEn": "Listen and choose the right picture.",
+      "promptVi": "Nghe thật kỹ và chọn bức tranh khớp nhé!",
+      "audioUrl": "/media/e5/audio/vocab/unit-06/go-along-the-corridor-and-turn-left.mp3",
+      "transcript": "go along the corridor and turn left",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e5/vocab/unit-06/go-along-the-corridor-and-turn-left.webp",
+          "label": "go along the corridor and turn left"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e5/vocab/unit-06/go-upstairs.webp",
+          "label": "go upstairs"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e5/vocab/unit-06/go-past-the-library-and-turn-right.webp",
+          "label": "go past the library and turn right"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"go along the corridor and turn left\" nghĩa là \"đi dọc hành lang và rẽ trái\"."
+    },
+    {
+      "id": "e5-u06-std-03",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-06",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e5/vocab/unit-06/third-floor.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-06/third-floor.mp3",
+      "options": [
+        "ground floor",
+        "first floor",
+        "third floor",
+        "go upstairs"
+      ],
+      "answer": "third floor",
+      "explanationVi": "Bức tranh minh họa cho \"third floor\" (tầng ba)."
+    },
+    {
+      "id": "e5-u06-std-04",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-06",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Bức tranh này nói về từ/cụm từ nào nhỉ?",
+      "imageUrl": "/media/e5/vocab/unit-06/go-past-the-library-and-turn-right.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-06/go-past-the-library-and-turn-right.mp3",
+      "options": [
+        "go downstairs",
+        "go past the library and turn right",
+        "second floor",
+        "go along the corridor and turn left"
+      ],
+      "answer": "go past the library and turn right",
+      "explanationVi": "Đáp án đúng là \"go past the library and turn right\" (đi qua thư viện và rẽ phải)."
+    },
+    {
+      "id": "e5-u06-std-05",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-06",
+      "promptEn": "Match the English words with their Vietnamese meanings.",
+      "promptVi": "Nối từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "ground floor",
+          "right": "tầng trệt",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-06/ground-floor.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "first floor",
+          "right": "tầng một",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-06/first-floor.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "go upstairs",
+          "right": "đi lên cầu thang / lên gác",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-06/go-upstairs.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "go downstairs",
+          "right": "đi xuống cầu thang / xuống gác",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-06/go-downstairs.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nhớ chính xác nghĩa của cả 4 từ vựng trọng tâm!"
+    },
+    {
+      "id": "e5-u06-std-06",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-06",
+      "promptEn": "Match each question with the best answer.",
+      "promptVi": "Nối câu hỏi với câu trả lời phù hợp nhất nhé!",
+      "pairs": [
+        {
+          "id": "qa1",
+          "left": "Where's the art room?",
+          "right": "It's on the ground floor.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-06/l1-p01.mp3"
+        },
+        {
+          "id": "qa2",
+          "left": "Where's the computer room?",
+          "right": "It's on the second floor.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-06/l1-p05.mp3"
+        },
+        {
+          "id": "qa3",
+          "left": "Could you tell me the way to the computer room, please?",
+          "right": "Go upstairs.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-06/l2-p01.mp3"
+        },
+        {
+          "id": "qa4",
+          "left": "(đi qua thư viện và rẽ phải) Could you tell me the way to the computer room, please?",
+          "right": "Go past the library and turn right.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-06/l2-p07.mp3"
+        }
+      ],
+      "explanationVi": "Chú ý từ để hỏi (What / Where / Why / Do / Did / Were / Whose) để chọn đúng câu trả lời nhé!"
+    },
+    {
+      "id": "e5-u06-std-07",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-06",
+      "promptEn": "Spell the direction word.",
+      "promptVi": "Ghép chữ cái tạo từ \"lên cầu thang\"!",
+      "imageUrl": "/media/e5/vocab/unit-06/go-upstairs.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-06/go-upstairs.mp3",
+      "meaningVi": "lên gác / lên cầu thang",
+      "answer": "upstairs",
+      "explanationVi": "Lên cầu thang viết là u-p-s-t-a-i-r-s."
+    },
+    {
+      "id": "e5-u06-std-08",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-06",
+      "promptEn": "Spell the ordinal number.",
+      "promptVi": "Ghép chữ cái tạo từ \"thứ hai\" (tầng hai)!",
+      "imageUrl": "/media/e5/vocab/unit-06/second-floor.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-06/second-floor.mp3",
+      "meaningVi": "thứ hai (second floor)",
+      "answer": "second",
+      "explanationVi": "Thứ hai viết là s-e-c-o-n-d."
+    },
+    {
+      "id": "e5-u06-std-09",
+      "kind": "fill_in_blank",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-06",
+      "promptEn": "Complete the sentence.",
+      "promptVi": "Chọn giới từ đúng đứng trước số tầng!",
+      "sentenceWithBlank": "Where's the music room? — It's _____ the third floor.",
+      "wordBank": [
+        "on",
+        "in",
+        "at",
+        "under"
+      ],
+      "acceptedAnswers": [
+        "on"
+      ],
+      "explanationVi": "Luôn dùng \"on the + [số tầng] floor\": on the third floor."
+    },
+    {
+      "id": "e5-u06-std-10",
+      "kind": "reorder_words",
+      "tier": "standard",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-06",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp thành câu chỉ vị trí phòng học!",
+      "hintVi": "Nó ở tầng một.",
+      "chunks": [
+        "the",
+        "first",
+        "on",
+        "It's",
+        "floor."
+      ],
+      "acceptedSentences": [
+        "It's on the first floor.",
+        "It is on the first floor."
+      ],
+      "explanationVi": "Cấu trúc: It's on the first floor."
+    },
+    {
+      "id": "e5-u06-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-06",
+      "promptEn": "Choose the word with stress on the SECOND syllable.",
+      "promptVi": "Chọn từ nhấn trọng âm ở âm tiết THỨ HAI!",
+      "questionText": "Từ nào nhấn âm tiết thứ hai giống \"up'stairs\"?",
+      "options": [
+        {
+          "id": "a",
+          "text": "downstairs"
+        },
+        {
+          "id": "b",
+          "text": "second"
+        },
+        {
+          "id": "c",
+          "text": "music"
+        },
+        {
+          "id": "d",
+          "text": "library"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "down'stairs nhấn âm tiết thứ hai giống up'stairs."
+    },
+    {
+      "id": "e5-u06-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-06",
+      "promptEn": "Choose the right direction.",
+      "promptVi": "Chọn từ chỉ hướng đúng!",
+      "questionText": "Go _____ the library and turn right.",
+      "options": [
+        {
+          "id": "a",
+          "text": "past"
+        },
+        {
+          "id": "b",
+          "text": "on"
+        },
+        {
+          "id": "c",
+          "text": "under"
+        },
+        {
+          "id": "d",
+          "text": "above"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "\"go past + [địa điểm]\" nghĩa là đi ngang qua."
+    },
+    {
+      "id": "e5-u06-adv-03",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-06",
+      "promptEn": "Choose the right word.",
+      "promptVi": "Chọn từ đúng điền vào câu hỏi đường!",
+      "questionText": "Could you tell me the _____ to the art room, please?",
+      "options": [
+        {
+          "id": "a",
+          "text": "way"
+        },
+        {
+          "id": "b",
+          "text": "floor"
+        },
+        {
+          "id": "c",
+          "text": "job"
+        },
+        {
+          "id": "d",
+          "text": "sport"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Mẫu câu hỏi đường: \"Could you tell me the way to..., please?\""
+    },
+    {
+      "id": "e5-u06-adv-04",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-06",
+      "promptEn": "Choose the right floor.",
+      "promptVi": "Phòng ở tầng dưới cùng gọi là gì?",
+      "questionText": "The art room is on the lowest floor. It's on the _____ floor.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ground"
+        },
+        {
+          "id": "b",
+          "text": "second"
+        },
+        {
+          "id": "c",
+          "text": "third"
+        },
+        {
+          "id": "d",
+          "text": "fourth"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Tầng trệt (dưới cùng) là \"ground floor\"."
+    },
+    {
+      "id": "e5-u06-adv-05",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-06",
+      "promptEn": "Choose the right word.",
+      "promptVi": "Chọn từ phù hợp nhất!",
+      "questionText": "Go _____ the corridor and turn left.",
+      "options": [
+        {
+          "id": "a",
+          "text": "along"
+        },
+        {
+          "id": "b",
+          "text": "at"
+        },
+        {
+          "id": "c",
+          "text": "in"
+        },
+        {
+          "id": "d",
+          "text": "of"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "\"go along the corridor\" nghĩa là đi dọc hành lang."
+    },
+    {
+      "id": "e5-u06-adv-06",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-06",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Tự gõ từ tiếng Anh còn thiếu (tầng ba)!",
+      "sentenceWithBlank": "The music room is on the _____ floor.",
+      "acceptedAnswers": [
+        "third"
+      ],
+      "explanationVi": "Tầng ba là \"third floor\"."
+    },
+    {
+      "id": "e5-u06-adv-07",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-06",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Tự gõ từ chỉ hướng (xuống cầu thang)!",
+      "sentenceWithBlank": "Go _____. The library is on the ground floor.",
+      "acceptedAnswers": [
+        "downstairs"
+      ],
+      "explanationVi": "Xuống cầu thang viết là \"downstairs\"."
+    },
+    {
+      "id": "e5-u06-adv-08",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-06",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp thành câu hỏi đường lịch sự!",
+      "hintVi": "Bạn có thể chỉ đường tới phòng tin học được không?",
+      "chunks": [
+        "me",
+        "Could",
+        "the way",
+        "you",
+        "tell",
+        "to the computer room,",
+        "please?"
+      ],
+      "acceptedSentences": [
+        "Could you tell me the way to the computer room, please?"
+      ],
+      "explanationVi": "Mẫu câu chuẩn: Could you tell me the way to the computer room, please?"
+    }
+  ]
+}

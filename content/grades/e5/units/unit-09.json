@@ -1,0 +1,795 @@
+{
+  "id": "unit-09",
+  "grade": "e5",
+  "semester": "hk1",
+  "number": 9,
+  "titleEn": "Our outdoor activities",
+  "titleVi": "Hoạt động ngoài trời",
+  "summaryVi": "Hỏi đáp về địa điểm hôm qua (Were you at the ... yesterday?) và hoạt động ngoài trời trong quá khứ đơn (What did you do yesterday? — We + V-ed).",
+  "icon": "🏕️",
+  "themeColor": "#F97316",
+  "posterUrl": "/media/e5/posters/unit-09.webp",
+  "vocab": [
+    {
+      "id": "e5-u09-theatre",
+      "word": "theatre",
+      "partOfSpeech": "n",
+      "ipa": "/ˈθɪətə(r)/",
+      "meaningVi": "nhà hát",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-09/theatre.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-09/theatre.mp3",
+      "exampleEn": "Were you at the theatre yesterday?",
+      "exampleVi": "Hôm qua các cậu có ở nhà hát không?",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-09/l1-p01.mp3",
+      "tags": [
+        "hk1",
+        "unit-09"
+      ]
+    },
+    {
+      "id": "e5-u09-aquarium",
+      "word": "aquarium",
+      "partOfSpeech": "n",
+      "ipa": "/əˈkweəriəm/",
+      "meaningVi": "thủy cung",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-09/aquarium.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-09/aquarium.mp3",
+      "exampleEn": "Were you at the aquarium yesterday?",
+      "exampleVi": "Hôm qua các cậu có ở thủy cung không?",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-09/l1-p03.mp3",
+      "tags": [
+        "hk1",
+        "unit-09"
+      ]
+    },
+    {
+      "id": "e5-u09-campsite",
+      "word": "campsite",
+      "partOfSpeech": "n",
+      "ipa": "/ˈkæmpsaɪt/",
+      "meaningVi": "khu cắm trại",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-09/campsite.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-09/campsite.mp3",
+      "exampleEn": "Were you at the campsite yesterday?",
+      "exampleVi": "Hôm qua các cậu có ở khu cắm trại không?",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-09/l1-p05.mp3",
+      "tags": [
+        "hk1",
+        "unit-09"
+      ]
+    },
+    {
+      "id": "e5-u09-funfair",
+      "word": "funfair",
+      "partOfSpeech": "n",
+      "ipa": "/ˈfʌnfeə(r)/",
+      "meaningVi": "hội chợ giải trí",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-09/funfair.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-09/funfair.mp3",
+      "exampleEn": "Were you at the funfair yesterday?",
+      "exampleVi": "Hôm qua các cậu có ở hội chợ không?",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-09/l1-p07.mp3",
+      "tags": [
+        "hk1",
+        "unit-09"
+      ]
+    },
+    {
+      "id": "e5-u09-listen-to-music",
+      "word": "listen to music",
+      "partOfSpeech": "v",
+      "ipa": "/ˈlɪsn tu ˈmjuːzɪk/",
+      "meaningVi": "nghe nhạc",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-09/listen-to-music.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-09/listen-to-music.mp3",
+      "exampleEn": "We listened to music.",
+      "exampleVi": "Chúng mình đã nghe nhạc.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-09/l2-p02.mp3",
+      "tags": [
+        "hk1",
+        "unit-09"
+      ]
+    },
+    {
+      "id": "e5-u09-watch-the-fish",
+      "word": "watch the fish",
+      "partOfSpeech": "v",
+      "ipa": "/wɒtʃ ðə fɪʃ/",
+      "meaningVi": "ngắm cá",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-09/watch-the-fish.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-09/watch-the-fish.mp3",
+      "exampleEn": "We watched the fish.",
+      "exampleVi": "Chúng mình đã ngắm cá.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-09/l2-p04.mp3",
+      "tags": [
+        "hk1",
+        "unit-09"
+      ]
+    },
+    {
+      "id": "e5-u09-dance-around-the-campfire",
+      "word": "dance around the campfire",
+      "partOfSpeech": "v",
+      "ipa": "/dɑːns əˈraʊnd ðə ˈkæmpfaɪə(r)/",
+      "meaningVi": "nhảy múa quanh lửa trại",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-09/dance-around-the-campfire.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-09/dance-around-the-campfire.mp3",
+      "exampleEn": "We danced around the campfire.",
+      "exampleVi": "Chúng mình đã nhảy múa quanh lửa trại.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-09/l2-p06.mp3",
+      "tags": [
+        "hk1",
+        "unit-09"
+      ]
+    },
+    {
+      "id": "e5-u09-play-chess",
+      "word": "play chess",
+      "partOfSpeech": "v",
+      "ipa": "/pleɪ tʃes/",
+      "meaningVi": "chơi cờ vua",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-09/play-chess.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-09/play-chess.mp3",
+      "exampleEn": "We played chess.",
+      "exampleVi": "Chúng mình đã chơi cờ vua.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-09/l2-p08.mp3",
+      "tags": [
+        "hk1",
+        "unit-09"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e5-u09-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi xem hôm qua các cậu có ở một địa điểm không",
+      "questionTemplate": "Were you at the ___ yesterday?",
+      "answerTemplate": "Yes, we were. / No, we weren't.",
+      "grammarTipVi": "Thì Quá khứ đơn với \"you\" dùng \"Were you at the...?\" — trả lời: \"Yes, we were.\" hoặc \"No, we weren't.\" (Chú ý Anh–Anh viết \"theatre\").",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Lựa chọn",
+          "options": [
+            {
+              "id": "theatre",
+              "en": "the theatre (Có)",
+              "vi": "nhà hát",
+              "questionEn": "Were you at the theatre yesterday?",
+              "answerEn": "Yes, we were.",
+              "imageUrl": "/media/e5/vocab/unit-09/theatre.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-09/l1-p01.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-09/l1-p02.mp3"
+            },
+            {
+              "id": "aquarium",
+              "en": "the aquarium (Có)",
+              "vi": "thủy cung",
+              "questionEn": "Were you at the aquarium yesterday?",
+              "answerEn": "Yes, we were.",
+              "imageUrl": "/media/e5/vocab/unit-09/aquarium.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-09/l1-p03.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-09/l1-p04.mp3"
+            },
+            {
+              "id": "campsite",
+              "en": "the campsite (Không)",
+              "vi": "khu cắm trại",
+              "questionEn": "Were you at the campsite yesterday?",
+              "answerEn": "No, we weren't.",
+              "imageUrl": "/media/e5/vocab/unit-09/campsite.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-09/l1-p05.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-09/l1-p06.mp3"
+            },
+            {
+              "id": "funfair",
+              "en": "the funfair (Không)",
+              "vi": "hội chợ",
+              "questionEn": "Were you at the funfair yesterday?",
+              "answerEn": "No, we weren't.",
+              "imageUrl": "/media/e5/vocab/unit-09/funfair.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-09/l1-p07.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-09/l1-p08.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "I didn't see you at the campsite yesterday. Where were you?",
+          "vi": "Hôm qua mình không thấy cậu ở khu cắm trại. Cậu đã ở đâu thế?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-09/l1-d02.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "I was at home. My cousins came to visit.",
+          "vi": "Mình ở nhà. Các anh chị em họ mình tới chơi.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-09/l1-d04.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "Were all your family at home?",
+          "vi": "Cả gia đình cậu đều ở nhà à?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-09/l1-d06.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "Yes, we were. We listened to music and cooked lunch together.",
+          "vi": "Đúng rồi. Chúng mình nghe nhạc và cùng nấu bữa trưa.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-09/l1-d08.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e5-u09-l2-p1",
+      "lesson": 2,
+      "titleVi": "Hỏi và kể lại hoạt động đã làm hôm qua (Quá khứ đơn)",
+      "questionTemplate": "What did you do yesterday?",
+      "answerTemplate": "We + V-ed.",
+      "grammarTipVi": "Kể chuyện hôm qua (yesterday), nhớ thêm \"-ed\" vào động từ có quy tắc: listened, watched, danced, played!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Lựa chọn",
+          "options": [
+            {
+              "id": "listen-to-music",
+              "en": "listened to music",
+              "vi": "đã nghe nhạc",
+              "questionEn": "What did you do yesterday?",
+              "answerEn": "We listened to music.",
+              "imageUrl": "/media/e5/vocab/unit-09/listen-to-music.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-09/l2-p01.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-09/l2-p02.mp3"
+            },
+            {
+              "id": "watch-the-fish",
+              "en": "watched the fish",
+              "vi": "đã ngắm cá",
+              "questionEn": "What did you do yesterday?",
+              "answerEn": "We watched the fish.",
+              "imageUrl": "/media/e5/vocab/unit-09/watch-the-fish.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-09/l2-p03.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-09/l2-p04.mp3"
+            },
+            {
+              "id": "dance-around-the-campfire",
+              "en": "danced around the campfire",
+              "vi": "đã nhảy quanh lửa trại",
+              "questionEn": "What did you do yesterday?",
+              "answerEn": "We danced around the campfire.",
+              "imageUrl": "/media/e5/vocab/unit-09/dance-around-the-campfire.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-09/l2-p05.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-09/l2-p06.mp3"
+            },
+            {
+              "id": "play-chess",
+              "en": "played chess",
+              "vi": "đã chơi cờ vua",
+              "questionEn": "What did you do yesterday?",
+              "answerEn": "We played chess.",
+              "imageUrl": "/media/e5/vocab/unit-09/play-chess.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-09/l2-p07.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-09/l2-p08.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "I didn't see you and Minh last Saturday. Where were you?",
+          "vi": "Thứ Bảy trước mình không thấy cậu và Minh. Các cậu ở đâu thế?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-09/l2-d01.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "We were at the sports centre.",
+          "vi": "Chúng mình ở trung tâm thể thao.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-09/l2-d03.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "What did you do there?",
+          "vi": "Các cậu đã làm gì ở đó?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-09/l2-d04.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "We played badminton.",
+          "vi": "Chúng mình đã chơi cầu lông.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-09/l2-d05.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [
+    {
+      "id": "e5-u09-ph1",
+      "type": "word_stress",
+      "titleVi": "Trọng âm ở âm tiết thứ nhất (Từ 3 âm tiết: 'cinema, 'bakery)",
+      "ruleVi": "Các danh từ địa điểm 3 âm tiết như 'cinema và 'bakery nhấn trọng âm ở âm tiết đầu tiên!",
+      "items": [
+        {
+          "text": "cinema",
+          "highlight": "'CI-ne-ma",
+          "audioUrl": "/media/e5/audio/phonics/unit-09/ph-01.mp3"
+        },
+        {
+          "text": "I was at the cinema yesterday.",
+          "highlight": "I was at the 'CI-ne-ma yesterday.",
+          "audioUrl": "/media/e5/audio/phonics/unit-09/ph-02.mp3"
+        },
+        {
+          "text": "bakery",
+          "highlight": "'BA-ke-ry",
+          "audioUrl": "/media/e5/audio/phonics/unit-09/ph-03.mp3"
+        },
+        {
+          "text": "We were at the bakery yesterday.",
+          "highlight": "We were at the 'BA-ke-ry yesterday.",
+          "audioUrl": "/media/e5/audio/phonics/unit-09/ph-04.mp3"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e5-u09-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-09",
+      "promptEn": "Listen and choose the right picture.",
+      "promptVi": "Nghe và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e5/audio/vocab/unit-09/campsite.mp3",
+      "transcript": "campsite",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e5/vocab/unit-09/theatre.webp",
+          "label": "theatre"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e5/vocab/unit-09/campsite.webp",
+          "label": "campsite"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e5/vocab/unit-09/watch-the-fish.webp",
+          "label": "watch the fish"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"campsite\" nghĩa là \"khu cắm trại\"."
+    },
+    {
+      "id": "e5-u09-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-09",
+      "promptEn": "Listen and choose the right picture.",
+      "promptVi": "Nghe thật kỹ và chọn bức tranh khớp nhé!",
+      "audioUrl": "/media/e5/audio/vocab/unit-09/dance-around-the-campfire.mp3",
+      "transcript": "dance around the campfire",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e5/vocab/unit-09/dance-around-the-campfire.webp",
+          "label": "dance around the campfire"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e5/vocab/unit-09/listen-to-music.webp",
+          "label": "listen to music"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e5/vocab/unit-09/play-chess.webp",
+          "label": "play chess"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"dance around the campfire\" nghĩa là \"nhảy múa quanh lửa trại\"."
+    },
+    {
+      "id": "e5-u09-std-03",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-09",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e5/vocab/unit-09/funfair.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-09/funfair.mp3",
+      "options": [
+        "theatre",
+        "aquarium",
+        "funfair",
+        "listen to music"
+      ],
+      "answer": "funfair",
+      "explanationVi": "Bức tranh minh họa cho \"funfair\" (hội chợ giải trí)."
+    },
+    {
+      "id": "e5-u09-std-04",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-09",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Bức tranh này nói về từ/cụm từ nào nhỉ?",
+      "imageUrl": "/media/e5/vocab/unit-09/play-chess.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-09/play-chess.mp3",
+      "options": [
+        "watch the fish",
+        "play chess",
+        "campsite",
+        "dance around the campfire"
+      ],
+      "answer": "play chess",
+      "explanationVi": "Đáp án đúng là \"play chess\" (chơi cờ vua)."
+    },
+    {
+      "id": "e5-u09-std-05",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-09",
+      "promptEn": "Match the English words with their Vietnamese meanings.",
+      "promptVi": "Nối từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "theatre",
+          "right": "nhà hát",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-09/theatre.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "aquarium",
+          "right": "thủy cung",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-09/aquarium.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "listen to music",
+          "right": "nghe nhạc",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-09/listen-to-music.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "watch the fish",
+          "right": "ngắm cá",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-09/watch-the-fish.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nhớ chính xác nghĩa của cả 4 từ vựng trọng tâm!"
+    },
+    {
+      "id": "e5-u09-std-06",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-09",
+      "promptEn": "Match each question with the best answer.",
+      "promptVi": "Nối câu hỏi với câu trả lời phù hợp nhất nhé!",
+      "pairs": [
+        {
+          "id": "qa1",
+          "left": "Were you at the theatre yesterday?",
+          "right": "Yes, we were.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-09/l1-p01.mp3"
+        },
+        {
+          "id": "qa2",
+          "left": "Were you at the campsite yesterday?",
+          "right": "No, we weren't.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-09/l1-p05.mp3"
+        },
+        {
+          "id": "qa3",
+          "left": "What did you do yesterday?",
+          "right": "We listened to music.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-09/l2-p01.mp3"
+        },
+        {
+          "id": "qa4",
+          "left": "(chơi cờ vua) What did you do yesterday?",
+          "right": "We played chess.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-09/l2-p07.mp3"
+        }
+      ],
+      "explanationVi": "Chú ý từ để hỏi (What / Where / Why / Do / Did / Were / Whose) để chọn đúng câu trả lời nhé!"
+    },
+    {
+      "id": "e5-u09-std-07",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-09",
+      "promptEn": "Spell the place.",
+      "promptVi": "Ghép chữ cái tạo từ \"khu cắm trại\"!",
+      "imageUrl": "/media/e5/vocab/unit-09/campsite.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-09/campsite.mp3",
+      "meaningVi": "khu cắm trại",
+      "answer": "campsite",
+      "explanationVi": "Khu cắm trại viết là c-a-m-p-s-i-t-e."
+    },
+    {
+      "id": "e5-u09-std-08",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-09",
+      "promptEn": "Spell the place (British English).",
+      "promptVi": "Ghép chữ cái tạo từ \"nhà hát\" (chú ý chính tả Anh–Anh)!",
+      "imageUrl": "/media/e5/vocab/unit-09/theatre.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-09/theatre.mp3",
+      "meaningVi": "nhà hát",
+      "answer": "theatre",
+      "explanationVi": "Trong Global Success (Anh–Anh), nhà hát viết là t-h-e-a-t-r-e."
+    },
+    {
+      "id": "e5-u09-std-09",
+      "kind": "fill_in_blank",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-09",
+      "promptEn": "Complete the past tense sentence.",
+      "promptVi": "Chọn động từ quá khứ đơn đúng cho \"yesterday\"!",
+      "sentenceWithBlank": "Yesterday, we _____ the fish at the aquarium.",
+      "wordBank": [
+        "watched",
+        "watch",
+        "watching",
+        "watches"
+      ],
+      "acceptedAnswers": [
+        "watched"
+      ],
+      "explanationVi": "Có \"Yesterday\" (hôm qua) nên dùng quá khứ đơn: watched."
+    },
+    {
+      "id": "e5-u09-std-10",
+      "kind": "reorder_words",
+      "tier": "standard",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-09",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp thành câu hỏi quá khứ hoàn chỉnh!",
+      "hintVi": "Hôm qua các cậu đã làm gì?",
+      "chunks": [
+        "you",
+        "did",
+        "yesterday?",
+        "What",
+        "do"
+      ],
+      "acceptedSentences": [
+        "What did you do yesterday?"
+      ],
+      "explanationVi": "Mẫu câu chuẩn: What did you do yesterday?"
+    },
+    {
+      "id": "e5-u09-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-09",
+      "promptEn": "Choose the word with stress on the FIRST syllable.",
+      "promptVi": "Chọn từ nhấn trọng âm ở âm tiết đầu tiên!",
+      "questionText": "Từ nào nhấn âm tiết 1 giống \"'cinema\"?",
+      "options": [
+        {
+          "id": "a",
+          "text": "bakery"
+        },
+        {
+          "id": "b",
+          "text": "aquarium"
+        },
+        {
+          "id": "c",
+          "text": "above"
+        },
+        {
+          "id": "d",
+          "text": "beside"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "'bakery và 'cinema đều nhấn ở âm tiết thứ nhất!"
+    },
+    {
+      "id": "e5-u09-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-09",
+      "promptEn": "Choose the right past-tense answer.",
+      "promptVi": "Chọn câu trả lời đúng cho \"Were you...?\"!",
+      "questionText": "Were you and Nam at the funfair yesterday?",
+      "options": [
+        {
+          "id": "a",
+          "text": "No, we weren't."
+        },
+        {
+          "id": "b",
+          "text": "No, we didn't."
+        },
+        {
+          "id": "c",
+          "text": "No, we don't."
+        },
+        {
+          "id": "d",
+          "text": "Yes, I am."
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Hỏi \"Were you...?\" (số nhiều) → trả lời \"Yes, we were.\" / \"No, we weren't.\""
+    },
+    {
+      "id": "e5-u09-adv-03",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-09",
+      "promptEn": "Choose the right place.",
+      "promptVi": "Chọn địa điểm phù hợp với hoạt động!",
+      "questionText": "We danced around the campfire at the _____ yesterday.",
+      "options": [
+        {
+          "id": "a",
+          "text": "campsite"
+        },
+        {
+          "id": "b",
+          "text": "aquarium"
+        },
+        {
+          "id": "c",
+          "text": "library"
+        },
+        {
+          "id": "d",
+          "text": "bakery"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Đốt lửa trại (campfire) diễn ra ở khu cắm trại (campsite)."
+    },
+    {
+      "id": "e5-u09-adv-04",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-09",
+      "promptEn": "Choose the right verb form.",
+      "promptVi": "Chọn dạng đúng của động từ trong quá khứ!",
+      "questionText": "What did you do yesterday? — We _____ to music.",
+      "options": [
+        {
+          "id": "a",
+          "text": "listened"
+        },
+        {
+          "id": "b",
+          "text": "listen"
+        },
+        {
+          "id": "c",
+          "text": "listening"
+        },
+        {
+          "id": "d",
+          "text": "listens"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Câu trả lời cho \"What did you do...?\" chia động từ ở quá khứ: listened."
+    },
+    {
+      "id": "e5-u09-adv-05",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-09",
+      "promptEn": "Choose the right to be (past tense).",
+      "promptVi": "Chọn \"was\" hay \"were\" cho chủ ngữ \"I\"!",
+      "questionText": "I _____ at the cinema yesterday.",
+      "options": [
+        {
+          "id": "a",
+          "text": "was"
+        },
+        {
+          "id": "b",
+          "text": "were"
+        },
+        {
+          "id": "c",
+          "text": "am"
+        },
+        {
+          "id": "d",
+          "text": "are"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Chủ ngữ \"I\" ở quá khứ dùng \"was\" (I was at the cinema yesterday)."
+    },
+    {
+      "id": "e5-u09-adv-06",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-09",
+      "promptEn": "Type the past tense verb.",
+      "promptVi": "Tự gõ dạng quá khứ đơn của \"dance\" (thêm d)!",
+      "sentenceWithBlank": "We _____ around the campfire yesterday.",
+      "acceptedAnswers": [
+        "danced"
+      ],
+      "explanationVi": "dance tận cùng bằng e nên chỉ cần thêm d → danced."
+    },
+    {
+      "id": "e5-u09-adv-07",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-09",
+      "promptEn": "Type the missing place.",
+      "promptVi": "Tự gõ từ tiếng Anh nghĩa là \"thủy cung\"!",
+      "sentenceWithBlank": "We watched the fish at the _____.",
+      "acceptedAnswers": [
+        "aquarium"
+      ],
+      "explanationVi": "Thủy cung viết là \"aquarium\"."
+    },
+    {
+      "id": "e5-u09-adv-08",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-09",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp thành câu hỏi hoàn chỉnh!",
+      "hintVi": "Hôm qua các cậu có ở nhà hát không?",
+      "chunks": [
+        "at",
+        "yesterday?",
+        "Were",
+        "theatre",
+        "you",
+        "the"
+      ],
+      "acceptedSentences": [
+        "Were you at the theatre yesterday?"
+      ],
+      "explanationVi": "Mẫu câu chuẩn: Were you at the theatre yesterday?"
+    }
+  ]
+}

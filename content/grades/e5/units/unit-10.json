@@ -1,0 +1,794 @@
+{
+  "id": "unit-10",
+  "grade": "e5",
+  "semester": "hk1",
+  "number": 10,
+  "titleEn": "Our school trip",
+  "titleVi": "Chuyến tham quan của trường",
+  "summaryVi": "Hỏi đáp về chuyến đi tham quan của trường (Did they go to...?) và các hoạt động họ đã làm tại địa danh Việt Nam (What did they do there?).",
+  "icon": "🚌",
+  "themeColor": "#6366F1",
+  "posterUrl": "/media/e5/posters/unit-10.webp",
+  "vocab": [
+    {
+      "id": "e5-u10-ba-na-hills",
+      "word": "Ba Na Hills",
+      "partOfSpeech": "n",
+      "ipa": "/bɑː nɑː hɪlz/",
+      "meaningVi": "Khu du lịch Bà Nà Hills",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-10/ba-na-hills.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-10/ba-na-hills.mp3",
+      "exampleEn": "Did they go to Ba Na Hills?",
+      "exampleVi": "Họ có đi Bà Nà Hills không?",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-10/l1-p01.mp3",
+      "tags": [
+        "hk1",
+        "unit-10"
+      ]
+    },
+    {
+      "id": "e5-u10-hoan-kiem-lake",
+      "word": "Hoan Kiem Lake",
+      "partOfSpeech": "n",
+      "ipa": "/hwɑːn kiəm leɪk/",
+      "meaningVi": "Hồ Hoàn Kiếm",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-10/hoan-kiem-lake.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-10/hoan-kiem-lake.mp3",
+      "exampleEn": "Did they go to Hoan Kiem Lake?",
+      "exampleVi": "Họ có đi Hồ Hoàn Kiếm không?",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-10/l1-p03.mp3",
+      "tags": [
+        "hk1",
+        "unit-10"
+      ]
+    },
+    {
+      "id": "e5-u10-suoi-tien-theme-park",
+      "word": "Suoi Tien Theme Park",
+      "partOfSpeech": "n",
+      "ipa": "/suɔɪ tiən θiːm pɑːk/",
+      "meaningVi": "Công viên văn hóa Suối Tiên",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-10/suoi-tien-theme-park.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-10/suoi-tien-theme-park.mp3",
+      "exampleEn": "Did they go to Suoi Tien Theme Park?",
+      "exampleVi": "Họ có đi Công viên Suối Tiên không?",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-10/l1-p05.mp3",
+      "tags": [
+        "hk1",
+        "unit-10"
+      ]
+    },
+    {
+      "id": "e5-u10-bai-dinh-pagoda",
+      "word": "Bai Dinh Pagoda",
+      "partOfSpeech": "n",
+      "ipa": "/baɪ dɪn pəˈɡəʊdə/",
+      "meaningVi": "Chùa Bái Đính",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-10/bai-dinh-pagoda.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-10/bai-dinh-pagoda.mp3",
+      "exampleEn": "Did they go to Bai Dinh Pagoda?",
+      "exampleVi": "Họ có đi Chùa Bái Đính không?",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-10/l1-p07.mp3",
+      "tags": [
+        "hk1",
+        "unit-10"
+      ]
+    },
+    {
+      "id": "e5-u10-visit-the-old-buildings",
+      "word": "visit the old buildings",
+      "partOfSpeech": "v",
+      "ipa": "/ˈvɪzɪt ði əʊld ˈbɪldɪŋz/",
+      "meaningVi": "thăm các tòa nhà cổ",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-10/visit-the-old-buildings.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-10/visit-the-old-buildings.mp3",
+      "exampleEn": "They visited the old buildings.",
+      "exampleVi": "Họ đã thăm các tòa nhà cổ.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-10/l2-p02.mp3",
+      "tags": [
+        "hk1",
+        "unit-10"
+      ]
+    },
+    {
+      "id": "e5-u10-plant-trees",
+      "word": "plant trees",
+      "partOfSpeech": "v",
+      "ipa": "/plɑːnt triːz/",
+      "meaningVi": "trồng cây",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-10/plant-trees.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-10/plant-trees.mp3",
+      "exampleEn": "They planted trees.",
+      "exampleVi": "Họ đã trồng cây.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-10/l2-p04.mp3",
+      "tags": [
+        "hk1",
+        "unit-10"
+      ]
+    },
+    {
+      "id": "e5-u10-play-games",
+      "word": "play games",
+      "partOfSpeech": "v",
+      "ipa": "/pleɪ ɡeɪmz/",
+      "meaningVi": "chơi trò chơi",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-10/play-games.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-10/play-games.mp3",
+      "exampleEn": "They played games.",
+      "exampleVi": "Họ đã chơi trò chơi.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-10/l2-p06.mp3",
+      "tags": [
+        "hk1",
+        "unit-10"
+      ]
+    },
+    {
+      "id": "e5-u10-walk-around-the-lake",
+      "word": "walk around the lake",
+      "partOfSpeech": "v",
+      "ipa": "/wɔːk əˈraʊnd ðə leɪk/",
+      "meaningVi": "đi bộ quanh hồ",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-10/walk-around-the-lake.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-10/walk-around-the-lake.mp3",
+      "exampleEn": "They walked around the lake.",
+      "exampleVi": "Họ đã đi bộ quanh hồ.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-10/l2-p08.mp3",
+      "tags": [
+        "hk1",
+        "unit-10"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e5-u10-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi xem họ có đi tới địa danh nào trong chuyến tham quan không",
+      "questionTemplate": "Did they go to ___?",
+      "answerTemplate": "Yes, they did. / No, they didn't.",
+      "grammarTipVi": "Trong câu hỏi \"Did they go to...?\", động từ \"go\" giữ nguyên mẫu (không dùng went)! Trả lời: Yes, they did. / No, they didn't.",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Lựa chọn",
+          "options": [
+            {
+              "id": "ba-na-hills",
+              "en": "Ba Na Hills (Có)",
+              "vi": "Bà Nà Hills",
+              "questionEn": "Did they go to Ba Na Hills?",
+              "answerEn": "Yes, they did.",
+              "imageUrl": "/media/e5/vocab/unit-10/ba-na-hills.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-10/l1-p01.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-10/l1-p02.mp3"
+            },
+            {
+              "id": "hoan-kiem-lake",
+              "en": "Hoan Kiem Lake (Có)",
+              "vi": "Hồ Hoàn Kiếm",
+              "questionEn": "Did they go to Hoan Kiem Lake?",
+              "answerEn": "Yes, they did.",
+              "imageUrl": "/media/e5/vocab/unit-10/hoan-kiem-lake.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-10/l1-p03.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-10/l1-p04.mp3"
+            },
+            {
+              "id": "suoi-tien-theme-park",
+              "en": "Suoi Tien Theme Park (Không)",
+              "vi": "Công viên Suối Tiên",
+              "questionEn": "Did they go to Suoi Tien Theme Park?",
+              "answerEn": "No, they didn't.",
+              "imageUrl": "/media/e5/vocab/unit-10/suoi-tien-theme-park.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-10/l1-p05.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-10/l1-p06.mp3"
+            },
+            {
+              "id": "bai-dinh-pagoda",
+              "en": "Bai Dinh Pagoda (Không)",
+              "vi": "Chùa Bái Đính",
+              "questionEn": "Did they go to Bai Dinh Pagoda?",
+              "answerEn": "No, they didn't.",
+              "imageUrl": "/media/e5/vocab/unit-10/bai-dinh-pagoda.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-10/l1-p07.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-10/l1-p08.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "How was your school trip last weekend?",
+          "vi": "Chuyến tham quan cuối tuần trước của cậu thế nào?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-10/l1-d02.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "gender": "girl",
+          "en": "It was great. We went to Da Nang.",
+          "vi": "Tuyệt lắm. Chúng mình đã đi Đà Nẵng.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-10/l1-d04.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "Did Nam and Mai go with you?",
+          "vi": "Nam và Mai có đi cùng cậu không?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-10/l1-d05.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "gender": "girl",
+          "en": "Yes, they did. We all enjoyed it very much.",
+          "vi": "Có chứ. Tất cả chúng mình đều rất thích.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-10/l1-d07.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e5-u10-l2-p1",
+      "lesson": 2,
+      "titleVi": "Hỏi và kể lại hoạt động họ đã làm ở nơi tham quan",
+      "questionTemplate": "What did they do there?",
+      "answerTemplate": "They + V-ed.",
+      "grammarTipVi": "Trả lời cho \"What did they do there?\" dùng quá khứ đơn: visited, planted, played, walked!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Lựa chọn",
+          "options": [
+            {
+              "id": "visit-the-old-buildings",
+              "en": "visited the old buildings",
+              "vi": "đã thăm các tòa nhà cổ",
+              "questionEn": "What did they do there?",
+              "answerEn": "They visited the old buildings.",
+              "imageUrl": "/media/e5/vocab/unit-10/visit-the-old-buildings.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-10/l2-p01.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-10/l2-p02.mp3"
+            },
+            {
+              "id": "plant-trees",
+              "en": "planted trees",
+              "vi": "đã trồng cây",
+              "questionEn": "What did they do there?",
+              "answerEn": "They planted trees.",
+              "imageUrl": "/media/e5/vocab/unit-10/plant-trees.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-10/l2-p03.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-10/l2-p04.mp3"
+            },
+            {
+              "id": "play-games",
+              "en": "played games",
+              "vi": "đã chơi trò chơi",
+              "questionEn": "What did they do there?",
+              "answerEn": "They played games.",
+              "imageUrl": "/media/e5/vocab/unit-10/play-games.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-10/l2-p05.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-10/l2-p06.mp3"
+            },
+            {
+              "id": "walk-around-the-lake",
+              "en": "walked around the lake",
+              "vi": "đã đi bộ quanh hồ",
+              "questionEn": "What did they do there?",
+              "answerEn": "They walked around the lake.",
+              "imageUrl": "/media/e5/vocab/unit-10/walk-around-the-lake.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-10/l2-p07.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-10/l2-p08.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "Where did Mary and Bill go on the school trip last weekend?",
+          "vi": "Mary và Bill đã đi đâu trong chuyến tham quan cuối tuần trước?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-10/l2-d01.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "They went to Ba Na Hills.",
+          "vi": "Họ đã đi Bà Nà Hills.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-10/l2-d02.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "What did they do there?",
+          "vi": "Họ đã làm gì ở đó?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-10/l2-d03.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "They visited the old buildings.",
+          "vi": "Họ đã thăm các tòa nhà cổ.",
+          "audioUrl": "/media/e5/audio/patterns/unit-10/l2-p02.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [
+    {
+      "id": "e5-u10-ph1",
+      "type": "word_stress",
+      "titleVi": "Trọng âm ở âm tiết thứ hai (No'vember, De'cember)",
+      "ruleVi": "Tên các tháng 3 âm tiết như No'vember và De'cember nhấn mạnh ở âm tiết thứ hai!",
+      "items": [
+        {
+          "text": "November",
+          "highlight": "No-'VEM-ber",
+          "audioUrl": "/media/e5/audio/phonics/unit-10/ph-01.mp3"
+        },
+        {
+          "text": "We went to Sa Pa last November.",
+          "highlight": "We went to Sa Pa last No-'VEM-ber.",
+          "audioUrl": "/media/e5/audio/phonics/unit-10/ph-02.mp3"
+        },
+        {
+          "text": "December",
+          "highlight": "De-'CEM-ber",
+          "audioUrl": "/media/e5/audio/phonics/unit-10/ph-03.mp3"
+        },
+        {
+          "text": "They visited Da Lat last December.",
+          "highlight": "They visited Da Lat last De-'CEM-ber.",
+          "audioUrl": "/media/e5/audio/phonics/unit-10/ph-04.mp3"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e5-u10-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-10",
+      "promptEn": "Listen and choose the right picture.",
+      "promptVi": "Nghe và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e5/audio/vocab/unit-10/suoi-tien-theme-park.mp3",
+      "transcript": "Suoi Tien Theme Park",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e5/vocab/unit-10/ba-na-hills.webp",
+          "label": "Ba Na Hills"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e5/vocab/unit-10/suoi-tien-theme-park.webp",
+          "label": "Suoi Tien Theme Park"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e5/vocab/unit-10/plant-trees.webp",
+          "label": "plant trees"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"Suoi Tien Theme Park\" nghĩa là \"Công viên văn hóa Suối Tiên\"."
+    },
+    {
+      "id": "e5-u10-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-10",
+      "promptEn": "Listen and choose the right picture.",
+      "promptVi": "Nghe thật kỹ và chọn bức tranh khớp nhé!",
+      "audioUrl": "/media/e5/audio/vocab/unit-10/play-games.mp3",
+      "transcript": "play games",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e5/vocab/unit-10/play-games.webp",
+          "label": "play games"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e5/vocab/unit-10/visit-the-old-buildings.webp",
+          "label": "visit the old buildings"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e5/vocab/unit-10/walk-around-the-lake.webp",
+          "label": "walk around the lake"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"play games\" nghĩa là \"chơi trò chơi\"."
+    },
+    {
+      "id": "e5-u10-std-03",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-10",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e5/vocab/unit-10/bai-dinh-pagoda.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-10/bai-dinh-pagoda.mp3",
+      "options": [
+        "Ba Na Hills",
+        "Hoan Kiem Lake",
+        "Bai Dinh Pagoda",
+        "visit the old buildings"
+      ],
+      "answer": "Bai Dinh Pagoda",
+      "explanationVi": "Bức tranh minh họa cho \"Bai Dinh Pagoda\" (Chùa Bái Đính)."
+    },
+    {
+      "id": "e5-u10-std-04",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-10",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Bức tranh này nói về từ/cụm từ nào nhỉ?",
+      "imageUrl": "/media/e5/vocab/unit-10/walk-around-the-lake.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-10/walk-around-the-lake.mp3",
+      "options": [
+        "plant trees",
+        "walk around the lake",
+        "Suoi Tien Theme Park",
+        "play games"
+      ],
+      "answer": "walk around the lake",
+      "explanationVi": "Đáp án đúng là \"walk around the lake\" (đi bộ quanh hồ)."
+    },
+    {
+      "id": "e5-u10-std-05",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-10",
+      "promptEn": "Match the English words with their Vietnamese meanings.",
+      "promptVi": "Nối từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Ba Na Hills",
+          "right": "Khu du lịch Bà Nà Hills",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-10/ba-na-hills.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "Hoan Kiem Lake",
+          "right": "Hồ Hoàn Kiếm",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-10/hoan-kiem-lake.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "visit the old buildings",
+          "right": "thăm các tòa nhà cổ",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-10/visit-the-old-buildings.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "plant trees",
+          "right": "trồng cây",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-10/plant-trees.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nhớ chính xác nghĩa của cả 4 từ vựng trọng tâm!"
+    },
+    {
+      "id": "e5-u10-std-06",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-10",
+      "promptEn": "Match each question with the best answer.",
+      "promptVi": "Nối câu hỏi với câu trả lời phù hợp nhất nhé!",
+      "pairs": [
+        {
+          "id": "qa1",
+          "left": "Did they go to Ba Na Hills?",
+          "right": "Yes, they did.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-10/l1-p01.mp3"
+        },
+        {
+          "id": "qa2",
+          "left": "Did they go to Suoi Tien Theme Park?",
+          "right": "No, they didn't.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-10/l1-p05.mp3"
+        },
+        {
+          "id": "qa3",
+          "left": "What did they do there?",
+          "right": "They visited the old buildings.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-10/l2-p01.mp3"
+        },
+        {
+          "id": "qa4",
+          "left": "(đi bộ quanh hồ) What did they do there?",
+          "right": "They walked around the lake.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-10/l2-p07.mp3"
+        }
+      ],
+      "explanationVi": "Chú ý từ để hỏi (What / Where / Why / Do / Did / Were / Whose) để chọn đúng câu trả lời nhé!"
+    },
+    {
+      "id": "e5-u10-std-07",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-10",
+      "promptEn": "Spell the verb.",
+      "promptVi": "Ghép chữ cái tạo từ \"trồng (cây)\"!",
+      "imageUrl": "/media/e5/vocab/unit-10/plant-trees.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-10/plant-trees.mp3",
+      "meaningVi": "trồng (cây)",
+      "answer": "plant",
+      "explanationVi": "Trồng cây là \"plant trees\" (p-l-a-n-t)."
+    },
+    {
+      "id": "e5-u10-std-08",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-10",
+      "promptEn": "Spell the word.",
+      "promptVi": "Ghép chữ cái tạo từ \"ngôi chùa\"!",
+      "imageUrl": "/media/e5/vocab/unit-10/bai-dinh-pagoda.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-10/bai-dinh-pagoda.mp3",
+      "meaningVi": "ngôi chùa (Bai Dinh Pagoda)",
+      "answer": "pagoda",
+      "explanationVi": "Ngôi chùa viết là p-a-g-o-d-a."
+    },
+    {
+      "id": "e5-u10-std-09",
+      "kind": "fill_in_blank",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-10",
+      "promptEn": "Complete the sentence.",
+      "promptVi": "Chọn động từ quá khứ đúng để kể về chuyến đi!",
+      "sentenceWithBlank": "Last weekend, they _____ trees on the farm.",
+      "wordBank": [
+        "planted",
+        "plant",
+        "planting",
+        "plants"
+      ],
+      "acceptedAnswers": [
+        "planted"
+      ],
+      "explanationVi": "Có \"Last weekend\" (cuối tuần trước) nên dùng quá khứ đơn: planted."
+    },
+    {
+      "id": "e5-u10-std-10",
+      "kind": "reorder_words",
+      "tier": "standard",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-10",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp thành câu hỏi hoàn chỉnh nhé!",
+      "hintVi": "Họ đã làm gì ở đó?",
+      "chunks": [
+        "they",
+        "do",
+        "What",
+        "there?",
+        "did"
+      ],
+      "acceptedSentences": [
+        "What did they do there?"
+      ],
+      "explanationVi": "Mẫu câu chuẩn: What did they do there?"
+    },
+    {
+      "id": "e5-u10-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-10",
+      "promptEn": "Choose the word with stress on the SECOND syllable.",
+      "promptVi": "Chọn từ nhấn trọng âm ở âm tiết THỨ HAI!",
+      "questionText": "Từ nào nhấn âm tiết 2 giống \"No'vember\"?",
+      "options": [
+        {
+          "id": "a",
+          "text": "December"
+        },
+        {
+          "id": "b",
+          "text": "cinema"
+        },
+        {
+          "id": "c",
+          "text": "bakery"
+        },
+        {
+          "id": "d",
+          "text": "countryside"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "No'vember và De'cember đều nhấn ở âm tiết thứ hai!"
+    },
+    {
+      "id": "e5-u10-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-10",
+      "promptEn": "Choose the right verb form.",
+      "promptVi": "Cẩn thận bẫy ngữ pháp sau \"Did\" nhé!",
+      "questionText": "Did they _____ to Hoan Kiem Lake yesterday?",
+      "options": [
+        {
+          "id": "a",
+          "text": "go"
+        },
+        {
+          "id": "b",
+          "text": "went"
+        },
+        {
+          "id": "c",
+          "text": "going"
+        },
+        {
+          "id": "d",
+          "text": "goes"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Đã có trợ động từ \"Did\" thì động từ \"go\" giữ nguyên mẫu!"
+    },
+    {
+      "id": "e5-u10-adv-03",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-10",
+      "promptEn": "Choose the right past-tense verb.",
+      "promptVi": "Chọn dạng quá khứ bất quy tắc của \"go\"!",
+      "questionText": "Last weekend, our class _____ to Ba Na Hills.",
+      "options": [
+        {
+          "id": "a",
+          "text": "went"
+        },
+        {
+          "id": "b",
+          "text": "go"
+        },
+        {
+          "id": "c",
+          "text": "goed"
+        },
+        {
+          "id": "d",
+          "text": "going"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "\"go\" là động từ bất quy tắc, quá khứ đơn là \"went\"."
+    },
+    {
+      "id": "e5-u10-adv-04",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-10",
+      "promptEn": "Choose the right answer.",
+      "promptVi": "Chọn câu trả lời khớp với câu hỏi!",
+      "questionText": "Did Nam and Mai go to Suoi Tien Theme Park?",
+      "options": [
+        {
+          "id": "a",
+          "text": "No, they didn't."
+        },
+        {
+          "id": "b",
+          "text": "No, they weren't."
+        },
+        {
+          "id": "c",
+          "text": "No, they don't."
+        },
+        {
+          "id": "d",
+          "text": "Yes, they were."
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Hỏi bằng \"Did they...?\" → trả lời \"Yes, they did.\" / \"No, they didn't.\""
+    },
+    {
+      "id": "e5-u10-adv-05",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-10",
+      "promptEn": "Match place with activity.",
+      "promptVi": "Hoạt động nào hợp nhất khi đi Hồ Hoàn Kiếm?",
+      "questionText": "At Hoan Kiem Lake, they _____.",
+      "options": [
+        {
+          "id": "a",
+          "text": "walked around the lake"
+        },
+        {
+          "id": "b",
+          "text": "danced around the campfire"
+        },
+        {
+          "id": "c",
+          "text": "grew flowers"
+        },
+        {
+          "id": "d",
+          "text": "reported the news"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Ở Hồ Hoàn Kiếm (Hoan Kiem Lake) → walked around the lake (đi bộ quanh hồ)."
+    },
+    {
+      "id": "e5-u10-adv-06",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-10",
+      "promptEn": "Type the past tense verb.",
+      "promptVi": "Tự gõ dạng quá khứ đơn của \"visit\"!",
+      "sentenceWithBlank": "They _____ the old buildings last Sunday.",
+      "acceptedAnswers": [
+        "visited"
+      ],
+      "explanationVi": "visit → visited."
+    },
+    {
+      "id": "e5-u10-adv-07",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-10",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Tự gõ dạng quá khứ đơn của \"go\"!",
+      "sentenceWithBlank": "We _____ to Sa Pa last November.",
+      "acceptedAnswers": [
+        "went"
+      ],
+      "explanationVi": "Quá khứ đơn của \"go\" là \"went\"."
+    },
+    {
+      "id": "e5-u10-adv-08",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-10",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp thành câu kể hoạt động hoàn chỉnh!",
+      "hintVi": "Họ đã đi bộ quanh hồ.",
+      "chunks": [
+        "lake.",
+        "around",
+        "walked",
+        "They",
+        "the"
+      ],
+      "acceptedSentences": [
+        "They walked around the lake."
+      ],
+      "explanationVi": "Cấu trúc: They walked around the lake."
+    }
+  ]
+}

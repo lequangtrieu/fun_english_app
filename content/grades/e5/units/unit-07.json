@@ -1,0 +1,794 @@
+{
+  "id": "unit-07",
+  "grade": "e5",
+  "semester": "hk1",
+  "number": 7,
+  "titleEn": "Our favourite school activities",
+  "titleVi": "Hoạt động yêu thích ở trường",
+  "summaryVi": "Hỏi đáp về hoạt động ở trường mà bạn ấy thích (likes + V-ing) và lý do (Because he/she thinks it's fun / interesting / useful / good for group work).",
+  "icon": "📚",
+  "themeColor": "#EC4899",
+  "posterUrl": "/media/e5/posters/unit-07.webp",
+  "vocab": [
+    {
+      "id": "e5-u07-do-projects",
+      "word": "do projects",
+      "partOfSpeech": "v",
+      "ipa": "/duː ˈprɒdʒekts/",
+      "meaningVi": "làm dự án học tập",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-07/do-projects.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-07/do-projects.mp3",
+      "exampleEn": "He likes doing projects.",
+      "exampleVi": "Cậu ấy thích làm dự án.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-07/l1-p02.mp3",
+      "tags": [
+        "hk1",
+        "unit-07"
+      ]
+    },
+    {
+      "id": "e5-u07-read-books",
+      "word": "read books",
+      "partOfSpeech": "v",
+      "ipa": "/riːd bʊks/",
+      "meaningVi": "đọc sách",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-07/read-books.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-07/read-books.mp3",
+      "exampleEn": "She likes reading books.",
+      "exampleVi": "Cô ấy thích đọc sách.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-07/l1-p04.mp3",
+      "tags": [
+        "hk1",
+        "unit-07"
+      ]
+    },
+    {
+      "id": "e5-u07-play-games",
+      "word": "play games",
+      "partOfSpeech": "v",
+      "ipa": "/pleɪ ɡeɪmz/",
+      "meaningVi": "chơi trò chơi",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-07/play-games.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-07/play-games.mp3",
+      "exampleEn": "She likes playing games.",
+      "exampleVi": "Cô ấy thích chơi trò chơi.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-07/l1-p06.mp3",
+      "tags": [
+        "hk1",
+        "unit-07"
+      ]
+    },
+    {
+      "id": "e5-u07-solve-maths-problems",
+      "word": "solve maths problems",
+      "partOfSpeech": "v",
+      "ipa": "/sɒlv mæθs ˈprɒbləmz/",
+      "meaningVi": "giải toán",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-07/solve-maths-problems.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-07/solve-maths-problems.mp3",
+      "exampleEn": "He likes solving maths problems.",
+      "exampleVi": "Cậu ấy thích giải toán.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-07/l1-p08.mp3",
+      "tags": [
+        "hk1",
+        "unit-07"
+      ]
+    },
+    {
+      "id": "e5-u07-fun",
+      "word": "fun",
+      "partOfSpeech": "adj",
+      "ipa": "/fʌn/",
+      "meaningVi": "vui nhộn, vui vẻ",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-07/fun.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-07/fun.mp3",
+      "exampleEn": "Because she thinks it's fun.",
+      "exampleVi": "Vì cô ấy nghĩ nó vui.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-07/l2-p02.mp3",
+      "tags": [
+        "hk1",
+        "unit-07"
+      ]
+    },
+    {
+      "id": "e5-u07-good-for-group-work",
+      "word": "good for group work",
+      "partOfSpeech": "phrase",
+      "ipa": "/ɡʊd fɔː ˈɡruːp wɜːk/",
+      "meaningVi": "tốt cho làm việc nhóm",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-07/good-for-group-work.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-07/good-for-group-work.mp3",
+      "exampleEn": "Because he thinks it's good for group work.",
+      "exampleVi": "Vì cậu ấy nghĩ nó tốt cho làm việc nhóm.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-07/l2-p04.mp3",
+      "tags": [
+        "hk1",
+        "unit-07"
+      ]
+    },
+    {
+      "id": "e5-u07-interesting",
+      "word": "interesting",
+      "partOfSpeech": "adj",
+      "ipa": "/ˈɪntrəstɪŋ/",
+      "meaningVi": "thú vị",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-07/interesting.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-07/interesting.mp3",
+      "exampleEn": "Because she thinks it's interesting.",
+      "exampleVi": "Vì cô ấy nghĩ nó thú vị.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-07/l2-p06.mp3",
+      "tags": [
+        "hk1",
+        "unit-07"
+      ]
+    },
+    {
+      "id": "e5-u07-useful",
+      "word": "useful",
+      "partOfSpeech": "adj",
+      "ipa": "/ˈjuːsfl/",
+      "meaningVi": "hữu ích, có ích",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-07/useful.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-07/useful.mp3",
+      "exampleEn": "Because he thinks it's useful.",
+      "exampleVi": "Vì cậu ấy nghĩ nó hữu ích.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-07/l2-p08.mp3",
+      "tags": [
+        "hk1",
+        "unit-07"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e5-u07-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi và nói về hoạt động ở trường bạn ấy thích",
+      "questionTemplate": "What school activity does he / she like?",
+      "answerTemplate": "He / She likes + V-ing.",
+      "grammarTipVi": "Chú ý: Chủ ngữ He / She thì \"likes\" phải thêm \"s\", và động từ theo sau thêm \"-ing\" (likes reading, likes solving)!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Lựa chọn",
+          "options": [
+            {
+              "id": "do-projects",
+              "en": "doing projects",
+              "vi": "làm dự án",
+              "questionEn": "What school activity does he like?",
+              "answerEn": "He likes doing projects.",
+              "imageUrl": "/media/e5/vocab/unit-07/do-projects.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-07/l1-p01.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-07/l1-p02.mp3"
+            },
+            {
+              "id": "read-books",
+              "en": "reading books",
+              "vi": "đọc sách",
+              "questionEn": "What school activity does she like?",
+              "answerEn": "She likes reading books.",
+              "imageUrl": "/media/e5/vocab/unit-07/read-books.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-07/l1-p03.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-07/l1-p04.mp3"
+            },
+            {
+              "id": "play-games",
+              "en": "playing games",
+              "vi": "chơi trò chơi",
+              "questionEn": "What school activity does she like?",
+              "answerEn": "She likes playing games.",
+              "imageUrl": "/media/e5/vocab/unit-07/play-games.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-07/l1-p05.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-07/l1-p06.mp3"
+            },
+            {
+              "id": "solve-maths-problems",
+              "en": "solving maths problems",
+              "vi": "giải toán",
+              "questionEn": "What school activity does he like?",
+              "answerEn": "He likes solving maths problems.",
+              "imageUrl": "/media/e5/vocab/unit-07/solve-maths-problems.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-07/l1-p07.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-07/l1-p08.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "Hi, Mai. What are you doing?",
+          "vi": "Chào Mai. Cậu đang làm gì thế?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-07/l1-d01.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "I'm helping my brother solve a maths problem.",
+          "vi": "Mình đang giúp em trai giải một bài toán.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-07/l1-d04.mp3"
+        },
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "What school activity does he like?",
+          "vi": "Em ấy thích hoạt động gì ở trường?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-07/l1-d06.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "He likes reading books.",
+          "vi": "Em ấy thích đọc sách.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-07/l1-d07.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e5-u07-l2-p1",
+      "lesson": 2,
+      "titleVi": "Hỏi và giải thích tại sao bạn ấy thích hoạt động đó",
+      "questionTemplate": "Why does he / she like + V-ing?",
+      "answerTemplate": "Because he / she thinks it's ___.",
+      "grammarTipVi": "Đừng quên thêm \"s\" vào \"thinks\" với chủ ngữ He / She: \"Because he thinks it's useful.\"!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Lựa chọn",
+          "options": [
+            {
+              "id": "fun",
+              "en": "playing games → fun",
+              "vi": "chơi trò chơi → vui",
+              "questionEn": "Why does she like playing games?",
+              "answerEn": "Because she thinks it's fun.",
+              "imageUrl": "/media/e5/vocab/unit-07/fun.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-07/l2-p01.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-07/l2-p02.mp3"
+            },
+            {
+              "id": "good-for-group-work",
+              "en": "doing projects → good for group work",
+              "vi": "làm dự án → tốt cho làm việc nhóm",
+              "questionEn": "Why does he like doing projects?",
+              "answerEn": "Because he thinks it's good for group work.",
+              "imageUrl": "/media/e5/vocab/unit-07/good-for-group-work.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-07/l2-p03.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-07/l2-p04.mp3"
+            },
+            {
+              "id": "interesting",
+              "en": "reading books → interesting",
+              "vi": "đọc sách → thú vị",
+              "questionEn": "Why does she like reading books?",
+              "answerEn": "Because she thinks it's interesting.",
+              "imageUrl": "/media/e5/vocab/unit-07/interesting.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-07/l2-p05.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-07/l2-p06.mp3"
+            },
+            {
+              "id": "useful",
+              "en": "solving maths problems → useful",
+              "vi": "giải toán → hữu ích",
+              "questionEn": "Why does he like solving maths problems?",
+              "answerEn": "Because he thinks it's useful.",
+              "imageUrl": "/media/e5/vocab/unit-07/useful.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-07/l2-p07.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-07/l2-p08.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "What's he doing?",
+          "vi": "Cậu ấy đang làm gì thế?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-07/l2-d03.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "He's solving maths problems in the library.",
+          "vi": "Cậu ấy đang giải toán trong thư viện.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-07/l2-d04.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "Why does he like solving maths problems?",
+          "vi": "Tại sao cậu ấy thích giải toán?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-07/l2-d06.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "Because he thinks it's useful.",
+          "vi": "Vì cậu ấy nghĩ việc đó rất hữu ích.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-07/l2-d07.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [
+    {
+      "id": "e5-u07-ph1",
+      "type": "word_stress",
+      "titleVi": "Trọng âm ở âm tiết thứ nhất (Động từ thêm -ing)",
+      "ruleVi": "Đuôi -ing không làm đổi trọng âm: 'solving, 'reading, 'playing, 'doing đều nhấn ở âm tiết đầu tiên!",
+      "items": [
+        {
+          "text": "solving",
+          "highlight": "'SOL-ving",
+          "audioUrl": "/media/e5/audio/phonics/unit-07/ph-01.mp3"
+        },
+        {
+          "text": "He likes solving maths problems.",
+          "highlight": "He likes 'SOL-ving maths problems.",
+          "audioUrl": "/media/e5/audio/phonics/unit-07/ph-02.mp3"
+        },
+        {
+          "text": "reading",
+          "highlight": "'READ-ing",
+          "audioUrl": "/media/e5/audio/phonics/unit-07/ph-03.mp3"
+        },
+        {
+          "text": "Her favourite school activity is reading books.",
+          "highlight": "Her favourite school activity is 'READ-ing books.",
+          "audioUrl": "/media/e5/audio/phonics/unit-07/ph-04.mp3"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e5-u07-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-07",
+      "promptEn": "Listen and choose the right picture.",
+      "promptVi": "Nghe và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e5/audio/vocab/unit-07/play-games.mp3",
+      "transcript": "play games",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e5/vocab/unit-07/do-projects.webp",
+          "label": "do projects"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e5/vocab/unit-07/play-games.webp",
+          "label": "play games"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e5/vocab/unit-07/good-for-group-work.webp",
+          "label": "good for group work"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"play games\" nghĩa là \"chơi trò chơi\"."
+    },
+    {
+      "id": "e5-u07-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-07",
+      "promptEn": "Listen and choose the right picture.",
+      "promptVi": "Nghe thật kỹ và chọn bức tranh khớp nhé!",
+      "audioUrl": "/media/e5/audio/vocab/unit-07/interesting.mp3",
+      "transcript": "interesting",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e5/vocab/unit-07/interesting.webp",
+          "label": "interesting"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e5/vocab/unit-07/fun.webp",
+          "label": "fun"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e5/vocab/unit-07/useful.webp",
+          "label": "useful"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"interesting\" nghĩa là \"thú vị\"."
+    },
+    {
+      "id": "e5-u07-std-03",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-07",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e5/vocab/unit-07/solve-maths-problems.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-07/solve-maths-problems.mp3",
+      "options": [
+        "do projects",
+        "read books",
+        "solve maths problems",
+        "fun"
+      ],
+      "answer": "solve maths problems",
+      "explanationVi": "Bức tranh minh họa cho \"solve maths problems\" (giải toán)."
+    },
+    {
+      "id": "e5-u07-std-04",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-07",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Bức tranh này nói về từ/cụm từ nào nhỉ?",
+      "imageUrl": "/media/e5/vocab/unit-07/useful.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-07/useful.mp3",
+      "options": [
+        "good for group work",
+        "useful",
+        "play games",
+        "interesting"
+      ],
+      "answer": "useful",
+      "explanationVi": "Đáp án đúng là \"useful\" (hữu ích, có ích)."
+    },
+    {
+      "id": "e5-u07-std-05",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-07",
+      "promptEn": "Match the English words with their Vietnamese meanings.",
+      "promptVi": "Nối từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "do projects",
+          "right": "làm dự án học tập",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-07/do-projects.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "read books",
+          "right": "đọc sách",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-07/read-books.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "fun",
+          "right": "vui nhộn, vui vẻ",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-07/fun.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "good for group work",
+          "right": "tốt cho làm việc nhóm",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-07/good-for-group-work.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nhớ chính xác nghĩa của cả 4 từ vựng trọng tâm!"
+    },
+    {
+      "id": "e5-u07-std-06",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-07",
+      "promptEn": "Match each question with the best answer.",
+      "promptVi": "Nối câu hỏi với câu trả lời phù hợp nhất nhé!",
+      "pairs": [
+        {
+          "id": "qa1",
+          "left": "What school activity does he like?",
+          "right": "He likes doing projects.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-07/l1-p01.mp3"
+        },
+        {
+          "id": "qa2",
+          "left": "What school activity does she like?",
+          "right": "She likes playing games.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-07/l1-p05.mp3"
+        },
+        {
+          "id": "qa3",
+          "left": "Why does she like playing games?",
+          "right": "Because she thinks it's fun.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-07/l2-p01.mp3"
+        },
+        {
+          "id": "qa4",
+          "left": "Why does he like solving maths problems?",
+          "right": "Because he thinks it's useful.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-07/l2-p07.mp3"
+        }
+      ],
+      "explanationVi": "Chú ý từ để hỏi (What / Where / Why / Do / Did / Were / Whose) để chọn đúng câu trả lời nhé!"
+    },
+    {
+      "id": "e5-u07-std-07",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-07",
+      "promptEn": "Spell the adjective.",
+      "promptVi": "Ghép chữ cái tạo từ có nghĩa \"hữu ích\"!",
+      "imageUrl": "/media/e5/vocab/unit-07/useful.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-07/useful.mp3",
+      "meaningVi": "hữu ích, có ích",
+      "answer": "useful",
+      "explanationVi": "Hữu ích viết là u-s-e-f-u-l."
+    },
+    {
+      "id": "e5-u07-std-08",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-07",
+      "promptEn": "Spell the adjective.",
+      "promptVi": "Ghép chữ cái tạo từ \"thú vị\"!",
+      "imageUrl": "/media/e5/vocab/unit-07/interesting.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-07/interesting.mp3",
+      "meaningVi": "thú vị",
+      "answer": "interesting",
+      "explanationVi": "Thú vị viết là i-n-t-e-r-e-s-t-i-n-g."
+    },
+    {
+      "id": "e5-u07-std-09",
+      "kind": "fill_in_blank",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-07",
+      "promptEn": "Complete the sentence.",
+      "promptVi": "Chọn từ đúng điền vào chỗ trống!",
+      "sentenceWithBlank": "Because he _____ it's useful.",
+      "wordBank": [
+        "thinks",
+        "think",
+        "thinking",
+        "thought"
+      ],
+      "acceptedAnswers": [
+        "thinks"
+      ],
+      "explanationVi": "Chủ ngữ \"he\" ở thì hiện tại đơn phải chia \"thinks\" (có s)."
+    },
+    {
+      "id": "e5-u07-std-10",
+      "kind": "reorder_words",
+      "tier": "standard",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-07",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp thành câu hoàn chỉnh nhé!",
+      "hintVi": "Cô ấy thích đọc sách.",
+      "chunks": [
+        "books.",
+        "reading",
+        "She",
+        "likes"
+      ],
+      "acceptedSentences": [
+        "She likes reading books."
+      ],
+      "explanationVi": "Cấu trúc: She likes reading books."
+    },
+    {
+      "id": "e5-u07-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-07",
+      "promptEn": "Choose the word with stress on the FIRST syllable.",
+      "promptVi": "Chọn từ nhấn trọng âm ở âm tiết đầu tiên!",
+      "questionText": "Từ nào nhấn âm tiết 1 giống \"'solving\"?",
+      "options": [
+        {
+          "id": "a",
+          "text": "reading"
+        },
+        {
+          "id": "b",
+          "text": "upstairs"
+        },
+        {
+          "id": "c",
+          "text": "downstairs"
+        },
+        {
+          "id": "d",
+          "text": "sixteen"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "'reading nhấn âm tiết thứ nhất ('READ-ing)."
+    },
+    {
+      "id": "e5-u07-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-07",
+      "promptEn": "Choose the right auxiliary verb.",
+      "promptVi": "Chọn trợ động từ đúng cho chủ ngữ \"she\"!",
+      "questionText": "What school activity _____ she like?",
+      "options": [
+        {
+          "id": "a",
+          "text": "does"
+        },
+        {
+          "id": "b",
+          "text": "do"
+        },
+        {
+          "id": "c",
+          "text": "is"
+        },
+        {
+          "id": "d",
+          "text": "are"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Với chủ ngữ \"he / she\" dùng trợ động từ \"does\"."
+    },
+    {
+      "id": "e5-u07-adv-03",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-07",
+      "promptEn": "Choose the correct spelling (British English).",
+      "promptVi": "Chọn cụm từ viết đúng chính tả Anh–Anh chuẩn SGK!",
+      "questionText": "Cụm từ \"giải toán\" viết đúng trong Global Success là:",
+      "options": [
+        {
+          "id": "a",
+          "text": "solving maths problems"
+        },
+        {
+          "id": "b",
+          "text": "solves math problem"
+        },
+        {
+          "id": "c",
+          "text": "solveing maths problems"
+        },
+        {
+          "id": "d",
+          "text": "solving mathes problems"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Tiếng Anh Anh dùng \"maths\" (có s), và \"solve\" bỏ \"e\" thêm \"-ing\" → \"solving\"."
+    },
+    {
+      "id": "e5-u07-adv-04",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-07",
+      "promptEn": "Choose the right phrase.",
+      "promptVi": "Chọn giới từ đúng trong cụm từ!",
+      "questionText": "Doing projects is good _____ group work.",
+      "options": [
+        {
+          "id": "a",
+          "text": "for"
+        },
+        {
+          "id": "b",
+          "text": "at"
+        },
+        {
+          "id": "c",
+          "text": "on"
+        },
+        {
+          "id": "d",
+          "text": "in"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Cụm chuẩn SGK: \"good for group work\" (tốt cho làm việc nhóm)."
+    },
+    {
+      "id": "e5-u07-adv-05",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-07",
+      "promptEn": "Choose the right verb form.",
+      "promptVi": "Chọn dạng đúng của động từ!",
+      "questionText": "Why does Minh like _____ projects?",
+      "options": [
+        {
+          "id": "a",
+          "text": "doing"
+        },
+        {
+          "id": "b",
+          "text": "do"
+        },
+        {
+          "id": "c",
+          "text": "does"
+        },
+        {
+          "id": "d",
+          "text": "did"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Sau \"like\" dùng V-ing → \"doing projects\"."
+    },
+    {
+      "id": "e5-u07-adv-06",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-07",
+      "promptEn": "Type the missing verb-ing.",
+      "promptVi": "Tự gõ dạng V-ing của \"solve\" (chú ý bỏ e)!",
+      "sentenceWithBlank": "He likes _____ maths problems.",
+      "acceptedAnswers": [
+        "solving"
+      ],
+      "explanationVi": "solve bỏ e thêm ing → solving."
+    },
+    {
+      "id": "e5-u07-adv-07",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-07",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Tự gõ từ tiếng Anh còn thiếu!",
+      "sentenceWithBlank": "_____ does she like reading books? — Because she thinks it's interesting.",
+      "acceptedAnswers": [
+        "Why"
+      ],
+      "explanationVi": "Câu hỏi lý do bắt đầu bằng \"Why\"."
+    },
+    {
+      "id": "e5-u07-adv-08",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-07",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp thành câu trả lời lý do hoàn chỉnh!",
+      "hintVi": "Vì cô ấy nghĩ nó vui.",
+      "chunks": [
+        "it's",
+        "she",
+        "Because",
+        "fun.",
+        "thinks"
+      ],
+      "acceptedSentences": [
+        "Because she thinks it's fun.",
+        "Because she thinks it is fun."
+      ],
+      "explanationVi": "Cấu trúc: Because she thinks it's fun."
+    }
+  ]
+}

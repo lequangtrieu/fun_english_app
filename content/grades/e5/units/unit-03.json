@@ -1,0 +1,799 @@
+{
+  "id": "unit-03",
+  "grade": "e5",
+  "semester": "hk1",
+  "number": 3,
+  "titleEn": "My foreign friends",
+  "titleVi": "Những người bạn nước ngoài",
+  "summaryVi": "Hỏi đáp về quốc tịch của bạn bè nước ngoài (Australian, Malaysian, American, Japanese) và miêu tả tính cách (friendly, helpful, clever, active).",
+  "icon": "🌍",
+  "themeColor": "#58CC02",
+  "posterUrl": "/media/e5/posters/unit-03.webp",
+  "vocab": [
+    {
+      "id": "e5-u03-australian",
+      "word": "Australian",
+      "partOfSpeech": "adj",
+      "ipa": "/ɒˈstreɪliən/",
+      "meaningVi": "người Úc, quốc tịch Úc",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-03/australian.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-03/australian.mp3",
+      "exampleEn": "He's Australian.",
+      "exampleVi": "Cậu ấy là người Úc.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-03/l1-p02.mp3",
+      "tags": [
+        "hk1",
+        "unit-03"
+      ]
+    },
+    {
+      "id": "e5-u03-malaysian",
+      "word": "Malaysian",
+      "partOfSpeech": "adj",
+      "ipa": "/məˈleɪʒn/",
+      "meaningVi": "người Ma-lai-xi-a",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-03/malaysian.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-03/malaysian.mp3",
+      "exampleEn": "She's Malaysian.",
+      "exampleVi": "Cô ấy là người Ma-lai-xi-a.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-03/l1-p04.mp3",
+      "tags": [
+        "hk1",
+        "unit-03"
+      ]
+    },
+    {
+      "id": "e5-u03-american",
+      "word": "American",
+      "partOfSpeech": "adj",
+      "ipa": "/əˈmerɪkən/",
+      "meaningVi": "người Mỹ, quốc tịch Mỹ",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-03/american.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-03/american.mp3",
+      "exampleEn": "She's American.",
+      "exampleVi": "Cô ấy là người Mỹ.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-03/l1-p06.mp3",
+      "tags": [
+        "hk1",
+        "unit-03"
+      ]
+    },
+    {
+      "id": "e5-u03-japanese",
+      "word": "Japanese",
+      "partOfSpeech": "adj",
+      "ipa": "/ˌdʒæpəˈniːz/",
+      "meaningVi": "người Nhật Bản",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-03/japanese.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-03/japanese.mp3",
+      "exampleEn": "She's Japanese.",
+      "exampleVi": "Cô ấy là người Nhật Bản.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-03/l1-p08.mp3",
+      "tags": [
+        "hk1",
+        "unit-03"
+      ]
+    },
+    {
+      "id": "e5-u03-friendly",
+      "word": "friendly",
+      "partOfSpeech": "adj",
+      "ipa": "/ˈfrendli/",
+      "meaningVi": "thân thiện",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-03/friendly.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-03/friendly.mp3",
+      "exampleEn": "She's friendly.",
+      "exampleVi": "Cô ấy rất thân thiện.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-03/l2-p02.mp3",
+      "tags": [
+        "hk1",
+        "unit-03"
+      ]
+    },
+    {
+      "id": "e5-u03-helpful",
+      "word": "helpful",
+      "partOfSpeech": "adj",
+      "ipa": "/ˈhelpfl/",
+      "meaningVi": "hay giúp đỡ, tốt bụng",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-03/helpful.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-03/helpful.mp3",
+      "exampleEn": "She's helpful.",
+      "exampleVi": "Cô ấy rất hay giúp đỡ mọi người.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-03/l2-p04.mp3",
+      "tags": [
+        "hk1",
+        "unit-03"
+      ]
+    },
+    {
+      "id": "e5-u03-clever",
+      "word": "clever",
+      "partOfSpeech": "adj",
+      "ipa": "/ˈklevə(r)/",
+      "meaningVi": "thông minh, lanh lợi",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-03/clever.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-03/clever.mp3",
+      "exampleEn": "He's clever.",
+      "exampleVi": "Cậu ấy rất thông minh.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-03/l2-p06.mp3",
+      "tags": [
+        "hk1",
+        "unit-03"
+      ]
+    },
+    {
+      "id": "e5-u03-active",
+      "word": "active",
+      "partOfSpeech": "adj",
+      "ipa": "/ˈæktɪv/",
+      "meaningVi": "năng động, nhanh nhẹn",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-03/active.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-03/active.mp3",
+      "exampleEn": "He's active.",
+      "exampleVi": "Cậu ấy rất năng động.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-03/l2-p08.mp3",
+      "tags": [
+        "hk1",
+        "unit-03"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e5-u03-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi và trả lời về quốc tịch của bạn ấy",
+      "questionTemplate": "What nationality is he / she?",
+      "answerTemplate": "He's / She's ___.",
+      "grammarTipVi": "Nhớ viết HOA chữ cái đầu của tất cả các từ chỉ quốc tịch (Australian, Malaysian, American, Japanese) nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Lựa chọn",
+          "options": [
+            {
+              "id": "australian",
+              "en": "Australian",
+              "vi": "người Úc",
+              "questionEn": "What nationality is he?",
+              "answerEn": "He's Australian.",
+              "imageUrl": "/media/e5/vocab/unit-03/australian.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-03/l1-p01.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-03/l1-p02.mp3"
+            },
+            {
+              "id": "malaysian",
+              "en": "Malaysian",
+              "vi": "người Ma-lai-xi-a",
+              "questionEn": "What nationality is she?",
+              "answerEn": "She's Malaysian.",
+              "imageUrl": "/media/e5/vocab/unit-03/malaysian.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-03/l1-p03.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-03/l1-p04.mp3"
+            },
+            {
+              "id": "american",
+              "en": "American",
+              "vi": "người Mỹ",
+              "questionEn": "What nationality is she?",
+              "answerEn": "She's American.",
+              "imageUrl": "/media/e5/vocab/unit-03/american.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-03/l1-p05.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-03/l1-p06.mp3"
+            },
+            {
+              "id": "japanese",
+              "en": "Japanese",
+              "vi": "người Nhật Bản",
+              "questionEn": "What nationality is she?",
+              "answerEn": "She's Japanese.",
+              "imageUrl": "/media/e5/vocab/unit-03/japanese.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-03/l1-p07.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-03/l1-p08.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "Mum, I have a new foreign friend.",
+          "vi": "Mẹ ơi, con có một người bạn nước ngoài mới.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-03/l1-d01.mp3"
+        },
+        {
+          "speaker": "Woman",
+          "gender": "woman",
+          "en": "Where's he from?",
+          "vi": "Cậu ấy đến từ đâu vậy con?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-03/l1-d03.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "He's from Australia.",
+          "vi": "Cậu ấy đến từ nước Úc ạ.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-03/l1-d04.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "He's Australian.",
+          "vi": "Cậu ấy là người Úc.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-03/l1-d06.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e5-u03-l2-p1",
+      "lesson": 2,
+      "titleVi": "Hỏi và miêu tả tính cách của bạn ấy",
+      "questionTemplate": "What's he / she like?",
+      "answerTemplate": "He's / She's ___.",
+      "grammarTipVi": "Câu \"What's he/she like?\" hỏi về TÍNH CÁCH (không phải thích gì!), trả lời bằng tính từ: friendly, helpful, clever, active.",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Lựa chọn",
+          "options": [
+            {
+              "id": "friendly",
+              "en": "friendly",
+              "vi": "thân thiện",
+              "questionEn": "What's she like?",
+              "answerEn": "She's friendly.",
+              "imageUrl": "/media/e5/vocab/unit-03/friendly.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-03/l2-p01.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-03/l2-p02.mp3"
+            },
+            {
+              "id": "helpful",
+              "en": "helpful",
+              "vi": "hay giúp đỡ",
+              "questionEn": "What's she like?",
+              "answerEn": "She's helpful.",
+              "imageUrl": "/media/e5/vocab/unit-03/helpful.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-03/l2-p03.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-03/l2-p04.mp3"
+            },
+            {
+              "id": "clever",
+              "en": "clever",
+              "vi": "thông minh",
+              "questionEn": "What's he like?",
+              "answerEn": "He's clever.",
+              "imageUrl": "/media/e5/vocab/unit-03/clever.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-03/l2-p05.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-03/l2-p06.mp3"
+            },
+            {
+              "id": "active",
+              "en": "active",
+              "vi": "năng động",
+              "questionEn": "What's he like?",
+              "answerEn": "He's active.",
+              "imageUrl": "/media/e5/vocab/unit-03/active.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-03/l2-p07.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-03/l2-p08.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "There's a new pupil in our class. Her name's Lily.",
+          "vi": "Có một bạn học sinh mới trong lớp mình. Tên bạn ấy là Lily.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-03/l2-d01.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "What nationality is she?",
+          "vi": "Bạn ấy quốc tịch gì?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-03/l2-d03.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "She's British.",
+          "vi": "Bạn ấy là người Anh.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-03/l2-d04.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "What's she like?",
+          "vi": "Bạn ấy tính cách thế nào?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-03/l2-d05.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "She's friendly.",
+          "vi": "Bạn ấy rất thân thiện.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-03/l2-d06.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [
+    {
+      "id": "e5-u03-ph1",
+      "type": "word_stress",
+      "titleVi": "Trọng âm ở âm tiết thứ nhất (Tính từ 2 âm tiết)",
+      "ruleVi": "Tính từ 2 âm tiết như 'active, 'friendly, 'clever, 'helpful đều nhấn trọng âm ở âm tiết đầu tiên!",
+      "items": [
+        {
+          "text": "active",
+          "highlight": "'AC-tive",
+          "audioUrl": "/media/e5/audio/phonics/unit-03/ph-01.mp3"
+        },
+        {
+          "text": "He's active.",
+          "highlight": "He's 'AC-tive.",
+          "audioUrl": "/media/e5/audio/phonics/unit-03/ph-02.mp3"
+        },
+        {
+          "text": "friendly",
+          "highlight": "'FRIEND-ly",
+          "audioUrl": "/media/e5/audio/phonics/unit-03/ph-03.mp3"
+        },
+        {
+          "text": "She's friendly.",
+          "highlight": "She's 'FRIEND-ly.",
+          "audioUrl": "/media/e5/audio/phonics/unit-03/ph-04.mp3"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e5-u03-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-03",
+      "promptEn": "Listen and choose the right picture.",
+      "promptVi": "Nghe và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e5/audio/vocab/unit-03/american.mp3",
+      "transcript": "American",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e5/vocab/unit-03/australian.webp",
+          "label": "Australian"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e5/vocab/unit-03/american.webp",
+          "label": "American"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e5/vocab/unit-03/helpful.webp",
+          "label": "helpful"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"American\" nghĩa là \"người Mỹ, quốc tịch Mỹ\"."
+    },
+    {
+      "id": "e5-u03-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-03",
+      "promptEn": "Listen and choose the right picture.",
+      "promptVi": "Nghe thật kỹ và chọn bức tranh khớp nhé!",
+      "audioUrl": "/media/e5/audio/vocab/unit-03/clever.mp3",
+      "transcript": "clever",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e5/vocab/unit-03/clever.webp",
+          "label": "clever"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e5/vocab/unit-03/friendly.webp",
+          "label": "friendly"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e5/vocab/unit-03/active.webp",
+          "label": "active"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"clever\" nghĩa là \"thông minh, lanh lợi\"."
+    },
+    {
+      "id": "e5-u03-std-03",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-03",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e5/vocab/unit-03/japanese.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-03/japanese.mp3",
+      "options": [
+        "Australian",
+        "Malaysian",
+        "Japanese",
+        "friendly"
+      ],
+      "answer": "Japanese",
+      "explanationVi": "Bức tranh minh họa cho \"Japanese\" (người Nhật Bản)."
+    },
+    {
+      "id": "e5-u03-std-04",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-03",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Bức tranh này nói về từ/cụm từ nào nhỉ?",
+      "imageUrl": "/media/e5/vocab/unit-03/active.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-03/active.mp3",
+      "options": [
+        "helpful",
+        "active",
+        "American",
+        "clever"
+      ],
+      "answer": "active",
+      "explanationVi": "Đáp án đúng là \"active\" (năng động, nhanh nhẹn)."
+    },
+    {
+      "id": "e5-u03-std-05",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-03",
+      "promptEn": "Match the English words with their Vietnamese meanings.",
+      "promptVi": "Nối từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Australian",
+          "right": "người Úc, quốc tịch Úc",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-03/australian.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "Malaysian",
+          "right": "người Ma-lai-xi-a",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-03/malaysian.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "friendly",
+          "right": "thân thiện",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-03/friendly.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "helpful",
+          "right": "hay giúp đỡ, tốt bụng",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-03/helpful.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nhớ chính xác nghĩa của cả 4 từ vựng trọng tâm!"
+    },
+    {
+      "id": "e5-u03-std-06",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-03",
+      "promptEn": "Match each question with the best answer.",
+      "promptVi": "Nối câu hỏi với câu trả lời phù hợp nhất nhé!",
+      "pairs": [
+        {
+          "id": "qa1",
+          "left": "What nationality is he?",
+          "right": "He's Australian.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-03/l1-p01.mp3"
+        },
+        {
+          "id": "qa2",
+          "left": "What nationality is she?",
+          "right": "She's American.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-03/l1-p05.mp3"
+        },
+        {
+          "id": "qa3",
+          "left": "What's she like?",
+          "right": "She's friendly.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-03/l2-p01.mp3"
+        },
+        {
+          "id": "qa4",
+          "left": "What's he like?",
+          "right": "He's active.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-03/l2-p07.mp3"
+        }
+      ],
+      "explanationVi": "Chú ý từ để hỏi (What / Where / Why / Do / Did / Were / Whose) để chọn đúng câu trả lời nhé!"
+    },
+    {
+      "id": "e5-u03-std-07",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-03",
+      "promptEn": "Spell the word.",
+      "promptVi": "Ghép chữ cái tạo từ chỉ tính cách đúng!",
+      "imageUrl": "/media/e5/vocab/unit-03/friendly.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-03/friendly.mp3",
+      "meaningVi": "thân thiện",
+      "answer": "friendly",
+      "explanationVi": "Thân thiện viết là f-r-i-e-n-d-l-y."
+    },
+    {
+      "id": "e5-u03-std-08",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-03",
+      "promptEn": "Spell the word.",
+      "promptVi": "Ghép chữ cái tạo từ chỉ tính cách đúng!",
+      "imageUrl": "/media/e5/vocab/unit-03/clever.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-03/clever.mp3",
+      "meaningVi": "thông minh, lanh lợi",
+      "answer": "clever",
+      "explanationVi": "Thông minh viết là c-l-e-v-e-r."
+    },
+    {
+      "id": "e5-u03-std-09",
+      "kind": "fill_in_blank",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-03",
+      "promptEn": "Complete the sentence.",
+      "promptVi": "Chọn từ thích hợp điền vào chỗ trống!",
+      "sentenceWithBlank": "What _____ is she? — She's Japanese.",
+      "wordBank": [
+        "nationality",
+        "like",
+        "address",
+        "sport"
+      ],
+      "acceptedAnswers": [
+        "nationality"
+      ],
+      "explanationVi": "Câu hỏi quốc tịch: What nationality is she?"
+    },
+    {
+      "id": "e5-u03-std-10",
+      "kind": "reorder_words",
+      "tier": "standard",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-03",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp thành câu hỏi tính cách hoàn chỉnh!",
+      "hintVi": "Cậu ấy là người như thế nào?",
+      "chunks": [
+        "like?",
+        "he",
+        "What's"
+      ],
+      "acceptedSentences": [
+        "What's he like?",
+        "What is he like?"
+      ],
+      "explanationVi": "Mẫu câu hỏi tính cách: What's he like?"
+    },
+    {
+      "id": "e5-u03-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-03",
+      "promptEn": "Choose the word with DIFFERENT stress.",
+      "promptVi": "Chọn từ có trọng âm KHÁC với các từ còn lại!",
+      "questionText": "Từ nào nhấn trọng âm khác nhóm?",
+      "options": [
+        {
+          "id": "a",
+          "text": "active"
+        },
+        {
+          "id": "b",
+          "text": "friendly"
+        },
+        {
+          "id": "c",
+          "text": "helpful"
+        },
+        {
+          "id": "d",
+          "text": "Japanese"
+        }
+      ],
+      "answerId": "d",
+      "explanationVi": "active, friendly, helpful đều nhấn âm 1, còn Japa'nese nhấn âm 3."
+    },
+    {
+      "id": "e5-u03-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-03",
+      "promptEn": "Choose the best adjective.",
+      "promptVi": "Đọc tình huống và chọn tính từ đúng!",
+      "questionText": "Linh always helps her friends and teachers. She is very _____.",
+      "options": [
+        {
+          "id": "a",
+          "text": "helpful"
+        },
+        {
+          "id": "b",
+          "text": "Japanese"
+        },
+        {
+          "id": "c",
+          "text": "American"
+        },
+        {
+          "id": "d",
+          "text": "flat"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Hay giúp đỡ người khác (helps her friends) là \"helpful\"."
+    },
+    {
+      "id": "e5-u03-adv-03",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-03",
+      "promptEn": "Choose the right nationality.",
+      "promptVi": "Chọn quốc tịch tương ứng với đất nước!",
+      "questionText": "My new friend is from Australia. He is _____.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Australian"
+        },
+        {
+          "id": "b",
+          "text": "American"
+        },
+        {
+          "id": "c",
+          "text": "Malaysian"
+        },
+        {
+          "id": "d",
+          "text": "Vietnamese"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Australia (nước Úc) → Australian (người Úc)."
+    },
+    {
+      "id": "e5-u03-adv-04",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-03",
+      "promptEn": "Choose the right response.",
+      "promptVi": "Chọn câu trả lời đúng cho câu hỏi!",
+      "questionText": "Mai: What's your new friend like?\nBen: ________________________",
+      "options": [
+        {
+          "id": "a",
+          "text": "He's clever and friendly."
+        },
+        {
+          "id": "b",
+          "text": "He likes dolphins."
+        },
+        {
+          "id": "c",
+          "text": "He's Malaysian."
+        },
+        {
+          "id": "d",
+          "text": "He lives in the city."
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "\"What's ... like?\" hỏi về tính cách → trả lời \"He's clever and friendly.\""
+    },
+    {
+      "id": "e5-u03-adv-05",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-03",
+      "promptEn": "Choose the right adjective.",
+      "promptVi": "Chọn tính từ miêu tả phù hợp!",
+      "questionText": "Nam plays many sports and joins lots of school clubs. He is very _____.",
+      "options": [
+        {
+          "id": "a",
+          "text": "active"
+        },
+        {
+          "id": "b",
+          "text": "pink"
+        },
+        {
+          "id": "c",
+          "text": "tower"
+        },
+        {
+          "id": "d",
+          "text": "city"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Tham gia nhiều thể thao và câu lạc bộ → \"active\" (năng động)."
+    },
+    {
+      "id": "e5-u03-adv-06",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-03",
+      "promptEn": "Type the missing nationality.",
+      "promptVi": "Tự gõ từ chỉ quốc tịch (nhớ viết hoa chữ đầu)!",
+      "sentenceWithBlank": "Akiko is from Japan. She is _____.",
+      "acceptedAnswers": [
+        "Japanese"
+      ],
+      "explanationVi": "Japan (Nhật Bản) → Japanese (người Nhật Bản)."
+    },
+    {
+      "id": "e5-u03-adv-07",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-03",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Tự gõ 1 từ tiếng Anh vào chỗ trống!",
+      "sentenceWithBlank": "What's she _____? — She's friendly.",
+      "acceptedAnswers": [
+        "like"
+      ],
+      "explanationVi": "Câu hỏi tính cách luôn có từ \"like\" ở cuối: What's she like?"
+    },
+    {
+      "id": "e5-u03-adv-08",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-03",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp thành câu hỏi quốc tịch hoàn chỉnh!",
+      "hintVi": "Cô ấy có quốc tịch gì?",
+      "chunks": [
+        "is",
+        "nationality",
+        "she?",
+        "What"
+      ],
+      "acceptedSentences": [
+        "What nationality is she?"
+      ],
+      "explanationVi": "Mẫu câu hỏi quốc tịch: What nationality is she?"
+    }
+  ]
+}

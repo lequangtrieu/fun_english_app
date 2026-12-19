@@ -1,0 +1,44 @@
+{
+  "grades": [
+    {
+      "id": "e5",
+      "nameVi": "Tiếng Anh Lớp 5",
+      "subtitleVi": "Global Success • 20 Unit (HK1 & HK2)",
+      "totalUnits": 20,
+      "status": "active",
+      "accentColor": "#1CB0F6"
+    },
+    {
+      "id": "e4",
+      "nameVi": "Tiếng Anh Lớp 4",
+      "subtitleVi": "Global Success • 20 Unit (Sắp ra mắt)",
+      "totalUnits": 20,
+      "status": "coming_soon",
+      "accentColor": "#58CC02"
+    },
+    {
+      "id": "e3",
+      "nameVi": "Tiếng Anh Lớp 3",
+      "subtitleVi": "Global Success • 20 Unit (Sắp ra mắt)",
+      "totalUnits": 20,
+      "status": "coming_soon",
+      "accentColor": "#FF8A3D"
+    },
+    {
+      "id": "e2",
+      "nameVi": "Tiếng Anh Lớp 2",
+      "subtitleVi": "Global Success • 16 Unit (Sắp ra mắt)",
+      "totalUnits": 16,
+      "status": "coming_soon",
+      "accentColor": "#FFC800"
+    },
+    {
+      "id": "e1",
+      "nameVi": "Tiếng Anh Lớp 1",
+      "subtitleVi": "Global Success • 16 Unit (Sắp ra mắt)",
+      "totalUnits": 16,
+      "status": "coming_soon",
+      "accentColor": "#FF5C6C"
+    }
+  ]
+}

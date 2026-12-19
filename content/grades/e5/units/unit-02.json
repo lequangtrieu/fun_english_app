@@ -1,0 +1,788 @@
+{
+  "id": "unit-02",
+  "grade": "e5",
+  "semester": "hk1",
+  "number": 2,
+  "titleEn": "Our homes",
+  "titleVi": "Ngôi nhà của chúng mình",
+  "summaryVi": "Hỏi đáp về loại nhà ở (house, flat, building, tower) và địa chỉ nhà (số nhà + tên đường).",
+  "icon": "🏠",
+  "themeColor": "#FF8A3D",
+  "posterUrl": "/media/e5/posters/unit-02.webp",
+  "vocab": [
+    {
+      "id": "e5-u02-house",
+      "word": "house",
+      "partOfSpeech": "n",
+      "ipa": "/haʊs/",
+      "meaningVi": "ngôi nhà",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-02/house.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-02/house.mp3",
+      "exampleEn": "Do you live in this house?",
+      "exampleVi": "Cậu có sống trong ngôi nhà này không?",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-02/l1-p01.mp3",
+      "tags": [
+        "hk1",
+        "unit-02"
+      ]
+    },
+    {
+      "id": "e5-u02-flat",
+      "word": "flat",
+      "partOfSpeech": "n",
+      "ipa": "/flæt/",
+      "meaningVi": "căn hộ",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-02/flat.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-02/flat.mp3",
+      "exampleEn": "Do you live in this flat?",
+      "exampleVi": "Cậu có sống trong căn hộ này không?",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-02/l1-p03.mp3",
+      "tags": [
+        "hk1",
+        "unit-02"
+      ]
+    },
+    {
+      "id": "e5-u02-building",
+      "word": "building",
+      "partOfSpeech": "n",
+      "ipa": "/ˈbɪldɪŋ/",
+      "meaningVi": "tòa nhà",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-02/building.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-02/building.mp3",
+      "exampleEn": "Do you live in that building?",
+      "exampleVi": "Cậu có sống ở tòa nhà kia không?",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-02/l1-p05.mp3",
+      "tags": [
+        "hk1",
+        "unit-02"
+      ]
+    },
+    {
+      "id": "e5-u02-tower",
+      "word": "tower",
+      "partOfSpeech": "n",
+      "ipa": "/ˈtaʊə(r)/",
+      "meaningVi": "tòa tháp",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-02/tower.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-02/tower.mp3",
+      "exampleEn": "Do you live in that tower?",
+      "exampleVi": "Cậu có sống ở tòa tháp kia không?",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-02/l1-p07.mp3",
+      "tags": [
+        "hk1",
+        "unit-02"
+      ]
+    },
+    {
+      "id": "e5-u02-116-hoa-binh-street",
+      "word": "116 Hoa Binh Street",
+      "partOfSpeech": "phrase",
+      "ipa": "/wʌn wʌn sɪks Hoa Binh striːt/",
+      "meaningVi": "số 116 đường Hòa Bình",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-02/116-hoa-binh-street.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-02/116-hoa-binh-street.mp3",
+      "exampleEn": "It's 116 Hoa Binh Street.",
+      "exampleVi": "Đó là số 116 đường Hòa Bình.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-02/l2-p02.mp3",
+      "tags": [
+        "hk1",
+        "unit-02"
+      ]
+    },
+    {
+      "id": "e5-u02-38-dien-bien-street",
+      "word": "38 Dien Bien Street",
+      "partOfSpeech": "phrase",
+      "ipa": "/ˌθɜːti ˈeɪt Dien Bien striːt/",
+      "meaningVi": "số 38 đường Điện Biên",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-02/38-dien-bien-street.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-02/38-dien-bien-street.mp3",
+      "exampleEn": "It's 38 Dien Bien Street.",
+      "exampleVi": "Đó là số 38 đường Điện Biên.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-02/l2-p04.mp3",
+      "tags": [
+        "hk1",
+        "unit-02"
+      ]
+    },
+    {
+      "id": "e5-u02-93-oxford-street",
+      "word": "93 Oxford Street",
+      "partOfSpeech": "phrase",
+      "ipa": "/ˌnaɪnti ˈθriː ˈɒksfəd striːt/",
+      "meaningVi": "số 93 đường Oxford",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-02/93-oxford-street.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-02/93-oxford-street.mp3",
+      "exampleEn": "It's 93 Oxford Street.",
+      "exampleVi": "Đó là số 93 đường Oxford.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-02/l2-p06.mp3",
+      "tags": [
+        "hk1",
+        "unit-02"
+      ]
+    },
+    {
+      "id": "e5-u02-23-queen-street",
+      "word": "23 Queen Street",
+      "partOfSpeech": "phrase",
+      "ipa": "/ˌtwenti ˈθriː kwiːn striːt/",
+      "meaningVi": "số 23 đường Queen",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-02/23-queen-street.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-02/23-queen-street.mp3",
+      "exampleEn": "It's 23 Queen Street.",
+      "exampleVi": "Đó là số 23 đường Queen.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-02/l2-p08.mp3",
+      "tags": [
+        "hk1",
+        "unit-02"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e5-u02-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi xem ai đó có sống ở ngôi nhà / tòa nhà nào không",
+      "questionTemplate": "Do you live in this / that ___?",
+      "answerTemplate": "Yes, I do. / No, I don't.",
+      "grammarTipVi": "Dùng \"this\" khi chỉ nhà ở gần và \"that\" khi chỉ nhà ở xa. Trả lời: Yes, I do. / No, I don't.",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Lựa chọn",
+          "options": [
+            {
+              "id": "house",
+              "en": "this house",
+              "vi": "ngôi nhà này (Có)",
+              "questionEn": "Do you live in this house?",
+              "answerEn": "Yes, I do.",
+              "imageUrl": "/media/e5/vocab/unit-02/house.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-02/l1-p01.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-02/l1-p02.mp3"
+            },
+            {
+              "id": "flat",
+              "en": "this flat",
+              "vi": "căn hộ này (Không)",
+              "questionEn": "Do you live in this flat?",
+              "answerEn": "No, I don't.",
+              "imageUrl": "/media/e5/vocab/unit-02/flat.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-02/l1-p03.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-02/l1-p04.mp3"
+            },
+            {
+              "id": "building",
+              "en": "that building",
+              "vi": "tòa nhà kia (Có)",
+              "questionEn": "Do you live in that building?",
+              "answerEn": "Yes, I do.",
+              "imageUrl": "/media/e5/vocab/unit-02/building.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-02/l1-p05.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-02/l1-p06.mp3"
+            },
+            {
+              "id": "tower",
+              "en": "that tower",
+              "vi": "tòa tháp kia (Không)",
+              "questionEn": "Do you live in that tower?",
+              "answerEn": "No, I don't.",
+              "imageUrl": "/media/e5/vocab/unit-02/tower.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-02/l1-p07.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-02/l1-p08.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "Do you live in this building?",
+          "vi": "Cậu có sống ở tòa nhà này không?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-02/l1-d05.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "Yes, I do.",
+          "vi": "Có, mình sống ở đây.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-02/l1-d06.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "I live in that flat.",
+          "vi": "Mình sống ở căn hộ kia.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-02/l1-d07.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e5-u02-l2-p1",
+      "lesson": 2,
+      "titleVi": "Hỏi và trả lời về địa chỉ nhà",
+      "questionTemplate": "What's your address?",
+      "answerTemplate": "It's ___.",
+      "grammarTipVi": "Địa chỉ viết Số nhà trước, Tên đường sau (vd: 116 Hoa Binh Street). Số 116 đọc là \"one one six\"!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Lựa chọn",
+          "options": [
+            {
+              "id": "116-hoa-binh-street",
+              "en": "116 Hoa Binh Street",
+              "vi": "số 116 đường Hòa Bình",
+              "questionEn": "What's your address?",
+              "answerEn": "It's 116 Hoa Binh Street.",
+              "imageUrl": "/media/e5/vocab/unit-02/116-hoa-binh-street.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-02/l2-p01.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-02/l2-p02.mp3"
+            },
+            {
+              "id": "38-dien-bien-street",
+              "en": "38 Dien Bien Street",
+              "vi": "số 38 đường Điện Biên",
+              "questionEn": "What's your address?",
+              "answerEn": "It's 38 Dien Bien Street.",
+              "imageUrl": "/media/e5/vocab/unit-02/38-dien-bien-street.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-02/l2-p03.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-02/l2-p04.mp3"
+            },
+            {
+              "id": "93-oxford-street",
+              "en": "93 Oxford Street",
+              "vi": "số 93 đường Oxford",
+              "questionEn": "What's your address?",
+              "answerEn": "It's 93 Oxford Street.",
+              "imageUrl": "/media/e5/vocab/unit-02/93-oxford-street.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-02/l2-p05.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-02/l2-p06.mp3"
+            },
+            {
+              "id": "23-queen-street",
+              "en": "23 Queen Street",
+              "vi": "số 23 đường Queen",
+              "questionEn": "What's your address?",
+              "answerEn": "It's 23 Queen Street.",
+              "imageUrl": "/media/e5/vocab/unit-02/23-queen-street.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-02/l2-p07.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-02/l2-p08.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "Do you live near the school?",
+          "vi": "Cậu có sống gần trường không?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-02/l2-d01.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "Yes, I do. I live about one kilometre from here.",
+          "vi": "Có. Mình sống cách đây khoảng 1 ki-lô-mét.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-02/l2-d03.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "What's your address?",
+          "vi": "Địa chỉ nhà cậu là gì?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-02/l2-d04.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "It's 45 Ba Trieu Street.",
+          "vi": "Là số 45 đường Bà Triệu.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-02/l2-d05.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [
+    {
+      "id": "e5-u02-ph1",
+      "type": "word_stress",
+      "titleVi": "Trọng âm ở âm tiết thứ hai (Số đếm -teen)",
+      "ruleVi": "Các số đếm kết thúc bằng -teen như fif'teen, six'teen nhấn mạnh vào âm tiết thứ hai!",
+      "items": [
+        {
+          "text": "fifteen",
+          "highlight": "fif-'TEEN",
+          "audioUrl": "/media/e5/audio/phonics/unit-02/ph-01.mp3"
+        },
+        {
+          "text": "I live at fifteen Ba Dinh Street.",
+          "highlight": "I live at fif-'TEEN Ba Dinh Street.",
+          "audioUrl": "/media/e5/audio/phonics/unit-02/ph-02.mp3"
+        },
+        {
+          "text": "sixteen",
+          "highlight": "six-'TEEN",
+          "audioUrl": "/media/e5/audio/phonics/unit-02/ph-03.mp3"
+        },
+        {
+          "text": "She lives at sixteen London Street.",
+          "highlight": "She lives at six-'TEEN London Street.",
+          "audioUrl": "/media/e5/audio/phonics/unit-02/ph-04.mp3"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e5-u02-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-02",
+      "promptEn": "Listen and choose the right picture.",
+      "promptVi": "Nghe và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e5/audio/vocab/unit-02/building.mp3",
+      "transcript": "building",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e5/vocab/unit-02/house.webp",
+          "label": "house"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e5/vocab/unit-02/building.webp",
+          "label": "building"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e5/vocab/unit-02/38-dien-bien-street.webp",
+          "label": "38 Dien Bien Street"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"building\" nghĩa là \"tòa nhà\"."
+    },
+    {
+      "id": "e5-u02-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-02",
+      "promptEn": "Listen and choose the right picture.",
+      "promptVi": "Nghe thật kỹ và chọn bức tranh khớp nhé!",
+      "audioUrl": "/media/e5/audio/vocab/unit-02/93-oxford-street.mp3",
+      "transcript": "93 Oxford Street",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e5/vocab/unit-02/93-oxford-street.webp",
+          "label": "93 Oxford Street"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e5/vocab/unit-02/116-hoa-binh-street.webp",
+          "label": "116 Hoa Binh Street"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e5/vocab/unit-02/23-queen-street.webp",
+          "label": "23 Queen Street"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"93 Oxford Street\" nghĩa là \"số 93 đường Oxford\"."
+    },
+    {
+      "id": "e5-u02-std-03",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-02",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e5/vocab/unit-02/tower.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-02/tower.mp3",
+      "options": [
+        "house",
+        "flat",
+        "tower",
+        "116 Hoa Binh Street"
+      ],
+      "answer": "tower",
+      "explanationVi": "Bức tranh minh họa cho \"tower\" (tòa tháp)."
+    },
+    {
+      "id": "e5-u02-std-04",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-02",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Bức tranh này nói về từ/cụm từ nào nhỉ?",
+      "imageUrl": "/media/e5/vocab/unit-02/23-queen-street.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-02/23-queen-street.mp3",
+      "options": [
+        "38 Dien Bien Street",
+        "23 Queen Street",
+        "building",
+        "93 Oxford Street"
+      ],
+      "answer": "23 Queen Street",
+      "explanationVi": "Đáp án đúng là \"23 Queen Street\" (số 23 đường Queen)."
+    },
+    {
+      "id": "e5-u02-std-05",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-02",
+      "promptEn": "Match the English words with their Vietnamese meanings.",
+      "promptVi": "Nối từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "house",
+          "right": "ngôi nhà",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-02/house.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "flat",
+          "right": "căn hộ",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-02/flat.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "116 Hoa Binh Street",
+          "right": "số 116 đường Hòa Bình",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-02/116-hoa-binh-street.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "38 Dien Bien Street",
+          "right": "số 38 đường Điện Biên",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-02/38-dien-bien-street.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nhớ chính xác nghĩa của cả 4 từ vựng trọng tâm!"
+    },
+    {
+      "id": "e5-u02-std-06",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-02",
+      "promptEn": "Match each question with the best answer.",
+      "promptVi": "Nối câu hỏi với câu trả lời phù hợp nhất nhé!",
+      "pairs": [
+        {
+          "id": "qa1",
+          "left": "Do you live in this house?",
+          "right": "Yes, I do.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-02/l1-p01.mp3"
+        },
+        {
+          "id": "qa2",
+          "left": "Do you live in that building?",
+          "right": "Yes, I do.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-02/l1-p05.mp3"
+        },
+        {
+          "id": "qa3",
+          "left": "What's your address?",
+          "right": "It's 116 Hoa Binh Street.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-02/l2-p01.mp3"
+        },
+        {
+          "id": "qa4",
+          "left": "(số 23 đường Queen) What's your address?",
+          "right": "It's 23 Queen Street.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-02/l2-p07.mp3"
+        }
+      ],
+      "explanationVi": "Chú ý từ để hỏi (What / Where / Why / Do / Did / Were / Whose) để chọn đúng câu trả lời nhé!"
+    },
+    {
+      "id": "e5-u02-std-07",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-02",
+      "promptEn": "Spell the word.",
+      "promptVi": "Ghép các chữ cái để tạo thành từ đúng!",
+      "imageUrl": "/media/e5/vocab/unit-02/building.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-02/building.mp3",
+      "meaningVi": "tòa nhà",
+      "answer": "building",
+      "explanationVi": "Tòa nhà viết là b-u-i-l-d-i-n-g."
+    },
+    {
+      "id": "e5-u02-std-08",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-02",
+      "promptEn": "Spell the word.",
+      "promptVi": "Ghép chữ cái tạo từ đúng với tranh!",
+      "imageUrl": "/media/e5/vocab/unit-02/tower.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-02/tower.mp3",
+      "meaningVi": "tòa tháp",
+      "answer": "tower",
+      "explanationVi": "Tòa tháp viết là t-o-w-e-r."
+    },
+    {
+      "id": "e5-u02-std-09",
+      "kind": "fill_in_blank",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-02",
+      "promptEn": "Complete the question.",
+      "promptVi": "Chọn từ điền vào câu hỏi địa chỉ nhé!",
+      "sentenceWithBlank": "What's your _____? — It's 116 Hoa Binh Street.",
+      "wordBank": [
+        "address",
+        "tower",
+        "house",
+        "flat"
+      ],
+      "acceptedAnswers": [
+        "address"
+      ],
+      "explanationVi": "Mẫu câu hỏi địa chỉ là \"What's your address?\""
+    },
+    {
+      "id": "e5-u02-std-10",
+      "kind": "reorder_words",
+      "tier": "standard",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-02",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp thành câu hỏi hoàn chỉnh nhé!",
+      "hintVi": "Cậu có sống trong ngôi nhà này không?",
+      "chunks": [
+        "live",
+        "Do",
+        "this",
+        "you",
+        "house?",
+        "in"
+      ],
+      "acceptedSentences": [
+        "Do you live in this house?"
+      ],
+      "explanationVi": "Câu hỏi Yes/No với động từ \"live\": Do you live in this house?"
+    },
+    {
+      "id": "e5-u02-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-02",
+      "promptEn": "Choose the word with stress on the SECOND syllable.",
+      "promptVi": "Chọn từ nhấn trọng âm ở âm tiết THỨ HAI!",
+      "questionText": "Từ nào nhấn âm tiết thứ hai giống \"fif'teen\"?",
+      "options": [
+        {
+          "id": "a",
+          "text": "sixteen"
+        },
+        {
+          "id": "b",
+          "text": "building"
+        },
+        {
+          "id": "c",
+          "text": "tower"
+        },
+        {
+          "id": "d",
+          "text": "thirty"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "six'teen kết thúc bằng -teen nên nhấn âm tiết thứ hai!"
+    },
+    {
+      "id": "e5-u02-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-02",
+      "promptEn": "Choose the odd one out.",
+      "promptVi": "Chọn từ khác nhóm với các từ còn lại!",
+      "questionText": "Tìm từ khác nhóm:",
+      "options": [
+        {
+          "id": "a",
+          "text": "house"
+        },
+        {
+          "id": "b",
+          "text": "flat"
+        },
+        {
+          "id": "c",
+          "text": "tower"
+        },
+        {
+          "id": "d",
+          "text": "sandwich"
+        }
+      ],
+      "answerId": "d",
+      "explanationVi": "\"sandwich\" là món ăn, còn house/flat/tower đều là nơi ở."
+    },
+    {
+      "id": "e5-u02-adv-03",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-02",
+      "promptEn": "Choose the correct answer.",
+      "promptVi": "Chọn câu trả lời đúng ngữ pháp!",
+      "questionText": "Ben: Do you live in that tower?\nMai: ________________________",
+      "options": [
+        {
+          "id": "a",
+          "text": "No, I don't."
+        },
+        {
+          "id": "b",
+          "text": "No, I'm not."
+        },
+        {
+          "id": "c",
+          "text": "Yes, I am."
+        },
+        {
+          "id": "d",
+          "text": "It's 23 Queen Street."
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Câu hỏi bắt đầu bằng \"Do you...?\" thì trả lời \"Yes, I do.\" hoặc \"No, I don't.\""
+    },
+    {
+      "id": "e5-u02-adv-04",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-02",
+      "promptEn": "Choose the right number.",
+      "promptVi": "Số nhà nào đọc là \"thirty-eight\"?",
+      "questionText": "\"It's thirty-eight Dien Bien Street.\" là số nhà nào?",
+      "options": [
+        {
+          "id": "a",
+          "text": "38"
+        },
+        {
+          "id": "b",
+          "text": "83"
+        },
+        {
+          "id": "c",
+          "text": "13"
+        },
+        {
+          "id": "d",
+          "text": "30"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "thirty-eight = 38."
+    },
+    {
+      "id": "e5-u02-adv-05",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-02",
+      "promptEn": "Choose the right preposition.",
+      "promptVi": "Chọn giới từ đúng đứng trước số nhà cụ thể!",
+      "questionText": "I live _____ 15 Ba Dinh Street.",
+      "options": [
+        {
+          "id": "a",
+          "text": "at"
+        },
+        {
+          "id": "b",
+          "text": "on"
+        },
+        {
+          "id": "c",
+          "text": "under"
+        },
+        {
+          "id": "d",
+          "text": "above"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trước địa chỉ có số nhà cụ thể ta dùng giới từ \"at\" (I live at 15 Ba Dinh Street)."
+    },
+    {
+      "id": "e5-u02-adv-06",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-02",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Tự gõ từ còn thiếu để hoàn thành câu hỏi!",
+      "sentenceWithBlank": "_____ you live in that building? — Yes, I do.",
+      "acceptedAnswers": [
+        "Do"
+      ],
+      "explanationVi": "Câu hỏi Yes/No thì hiện tại đơn với chủ ngữ \"you\" bắt đầu bằng \"Do\"."
+    },
+    {
+      "id": "e5-u02-adv-07",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-02",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Tự gõ từ tiếng Anh còn thiếu (căn hộ)!",
+      "sentenceWithBlank": "I live in a small _____ on the fifth floor.",
+      "acceptedAnswers": [
+        "flat"
+      ],
+      "explanationVi": "Trong Tiếng Anh Anh (Global Success), \"căn hộ\" là \"flat\"."
+    },
+    {
+      "id": "e5-u02-adv-08",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-02",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp thành câu trả lời địa chỉ hoàn chỉnh!",
+      "hintVi": "Đó là số 93 đường Oxford.",
+      "chunks": [
+        "Street.",
+        "93",
+        "It's",
+        "Oxford"
+      ],
+      "acceptedSentences": [
+        "It's 93 Oxford Street.",
+        "It is 93 Oxford Street."
+      ],
+      "explanationVi": "Địa chỉ: It's 93 Oxford Street."
+    }
+  ]
+}

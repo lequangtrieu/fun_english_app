@@ -1,0 +1,805 @@
+{
+  "id": "unit-05",
+  "grade": "e5",
+  "semester": "hk1",
+  "number": 5,
+  "titleEn": "My future job",
+  "titleVi": "Nghề nghiệp tương lai",
+  "summaryVi": "Hỏi đáp về ước mơ nghề nghiệp tương lai (What would you like to be?) và lý do chọn nghề đó (Why...? Because I'd like to...).",
+  "icon": "👩‍🚒",
+  "themeColor": "#F59E0B",
+  "posterUrl": "/media/e5/posters/unit-05.webp",
+  "vocab": [
+    {
+      "id": "e5-u05-firefighter",
+      "word": "firefighter",
+      "partOfSpeech": "n",
+      "ipa": "/ˈfaɪəfaɪtə(r)/",
+      "meaningVi": "lính cứu hỏa",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-05/firefighter.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-05/firefighter.mp3",
+      "exampleEn": "I'd like to be a firefighter.",
+      "exampleVi": "Mình muốn trở thành lính cứu hỏa.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-05/l1-p02.mp3",
+      "tags": [
+        "hk1",
+        "unit-05"
+      ]
+    },
+    {
+      "id": "e5-u05-reporter",
+      "word": "reporter",
+      "partOfSpeech": "n",
+      "ipa": "/rɪˈpɔːtə(r)/",
+      "meaningVi": "phóng viên",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-05/reporter.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-05/reporter.mp3",
+      "exampleEn": "I'd like to be a reporter.",
+      "exampleVi": "Mình muốn trở thành phóng viên.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-05/l1-p04.mp3",
+      "tags": [
+        "hk1",
+        "unit-05"
+      ]
+    },
+    {
+      "id": "e5-u05-gardener",
+      "word": "gardener",
+      "partOfSpeech": "n",
+      "ipa": "/ˈɡɑːdnə(r)/",
+      "meaningVi": "người làm vườn",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-05/gardener.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-05/gardener.mp3",
+      "exampleEn": "I'd like to be a gardener.",
+      "exampleVi": "Mình muốn trở thành người làm vườn.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-05/l1-p06.mp3",
+      "tags": [
+        "hk1",
+        "unit-05"
+      ]
+    },
+    {
+      "id": "e5-u05-writer",
+      "word": "writer",
+      "partOfSpeech": "n",
+      "ipa": "/ˈraɪtə(r)/",
+      "meaningVi": "nhà văn",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-05/writer.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-05/writer.mp3",
+      "exampleEn": "I'd like to be a writer.",
+      "exampleVi": "Mình muốn trở thành nhà văn.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-05/l1-p08.mp3",
+      "tags": [
+        "hk1",
+        "unit-05"
+      ]
+    },
+    {
+      "id": "e5-u05-teach-children",
+      "word": "teach children",
+      "partOfSpeech": "v",
+      "ipa": "/tiːtʃ ˈtʃɪldrən/",
+      "meaningVi": "dạy trẻ em",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-05/teach-children.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-05/teach-children.mp3",
+      "exampleEn": "Because I'd like to teach children.",
+      "exampleVi": "Vì mình muốn dạy trẻ em.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-05/l2-p02.mp3",
+      "tags": [
+        "hk1",
+        "unit-05"
+      ]
+    },
+    {
+      "id": "e5-u05-report-the-news",
+      "word": "report the news",
+      "partOfSpeech": "v",
+      "ipa": "/rɪˈpɔːt ðə njuːz/",
+      "meaningVi": "đưa tin tức",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-05/report-the-news.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-05/report-the-news.mp3",
+      "exampleEn": "Because I'd like to report the news.",
+      "exampleVi": "Vì mình muốn đưa tin tức.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-05/l2-p04.mp3",
+      "tags": [
+        "hk1",
+        "unit-05"
+      ]
+    },
+    {
+      "id": "e5-u05-grow-flowers",
+      "word": "grow flowers",
+      "partOfSpeech": "v",
+      "ipa": "/ɡrəʊ ˈflaʊəz/",
+      "meaningVi": "trồng hoa",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-05/grow-flowers.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-05/grow-flowers.mp3",
+      "exampleEn": "Because I'd like to grow flowers.",
+      "exampleVi": "Vì mình muốn trồng hoa.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-05/l2-p06.mp3",
+      "tags": [
+        "hk1",
+        "unit-05"
+      ]
+    },
+    {
+      "id": "e5-u05-write-stories",
+      "word": "write stories",
+      "partOfSpeech": "v",
+      "ipa": "/raɪt ˈstɔːriz/",
+      "meaningVi": "viết truyện",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-05/write-stories.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-05/write-stories.mp3",
+      "exampleEn": "Because I'd like to write stories.",
+      "exampleVi": "Vì mình muốn viết truyện.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-05/l2-p08.mp3",
+      "tags": [
+        "hk1",
+        "unit-05"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e5-u05-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi và trả lời về nghề nghiệp mơ ước trong tương lai",
+      "questionTemplate": "What would you like to be in the future?",
+      "answerTemplate": "I'd like to be a ___.",
+      "grammarTipVi": "Nhớ cấu trúc \"would like to be a/an + [nghề nghiệp]\" (I'd like = I would like) nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Lựa chọn",
+          "options": [
+            {
+              "id": "firefighter",
+              "en": "a firefighter",
+              "vi": "lính cứu hỏa",
+              "questionEn": "What would you like to be in the future?",
+              "answerEn": "I'd like to be a firefighter.",
+              "imageUrl": "/media/e5/vocab/unit-05/firefighter.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-05/l1-p01.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-05/l1-p02.mp3"
+            },
+            {
+              "id": "reporter",
+              "en": "a reporter",
+              "vi": "phóng viên",
+              "questionEn": "What would you like to be in the future?",
+              "answerEn": "I'd like to be a reporter.",
+              "imageUrl": "/media/e5/vocab/unit-05/reporter.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-05/l1-p03.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-05/l1-p04.mp3"
+            },
+            {
+              "id": "gardener",
+              "en": "a gardener",
+              "vi": "người làm vườn",
+              "questionEn": "What would you like to be in the future?",
+              "answerEn": "I'd like to be a gardener.",
+              "imageUrl": "/media/e5/vocab/unit-05/gardener.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-05/l1-p05.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-05/l1-p06.mp3"
+            },
+            {
+              "id": "writer",
+              "en": "a writer",
+              "vi": "nhà văn",
+              "questionEn": "What would you like to be in the future?",
+              "answerEn": "I'd like to be a writer.",
+              "imageUrl": "/media/e5/vocab/unit-05/writer.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-05/l1-p07.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-05/l1-p08.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "That's my father.",
+          "vi": "Đó là bố của mình.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-05/l1-d01.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "What's his job?",
+          "vi": "Bố cậu làm nghề gì?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-05/l1-d02.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "He's a doctor.",
+          "vi": "Bố mình là bác sĩ.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-05/l1-d03.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "What would you like to be in the future?",
+          "vi": "Cậu muốn làm nghề gì trong tương lai?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-05/l1-d05.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "I'd like to be a doctor, too.",
+          "vi": "Mình cũng muốn trở thành bác sĩ.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-05/l1-d06.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e5-u05-l2-p1",
+      "lesson": 2,
+      "titleVi": "Hỏi và giải thích lý do chọn nghề nghiệp tương lai",
+      "questionTemplate": "Why would you like to be a ___?",
+      "answerTemplate": "Because I'd like to ___.",
+      "grammarTipVi": "Hỏi bằng \"Why...?\" luôn trả lời bằng \"Because I'd like to + [động từ nguyên mẫu]\"!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Lựa chọn",
+          "options": [
+            {
+              "id": "teach-children",
+              "en": "teacher → teach children",
+              "vi": "giáo viên → dạy trẻ em",
+              "questionEn": "Why would you like to be a teacher?",
+              "answerEn": "Because I'd like to teach children.",
+              "imageUrl": "/media/e5/vocab/unit-05/teach-children.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-05/l2-p01.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-05/l2-p02.mp3"
+            },
+            {
+              "id": "report-the-news",
+              "en": "reporter → report the news",
+              "vi": "phóng viên → đưa tin",
+              "questionEn": "Why would you like to be a reporter?",
+              "answerEn": "Because I'd like to report the news.",
+              "imageUrl": "/media/e5/vocab/unit-05/report-the-news.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-05/l2-p03.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-05/l2-p04.mp3"
+            },
+            {
+              "id": "grow-flowers",
+              "en": "gardener → grow flowers",
+              "vi": "người làm vườn → trồng hoa",
+              "questionEn": "Why would you like to be a gardener?",
+              "answerEn": "Because I'd like to grow flowers.",
+              "imageUrl": "/media/e5/vocab/unit-05/grow-flowers.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-05/l2-p05.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-05/l2-p06.mp3"
+            },
+            {
+              "id": "write-stories",
+              "en": "writer → write stories",
+              "vi": "nhà văn → viết truyện",
+              "questionEn": "Why would you like to be a writer?",
+              "answerEn": "Because I'd like to write stories.",
+              "imageUrl": "/media/e5/vocab/unit-05/write-stories.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-05/l2-p07.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-05/l2-p08.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "What would you like to be in the future?",
+          "vi": "Cậu muốn làm nghề gì trong tương lai?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-05/l2-d01.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "I'd like to be a doctor.",
+          "vi": "Mình muốn trở thành bác sĩ.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-05/l2-d02.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "Why would you like to be a doctor?",
+          "vi": "Tại sao cậu lại muốn làm bác sĩ?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-05/l2-d04.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "Because I'd like to help people.",
+          "vi": "Vì mình muốn giúp đỡ mọi người.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-05/l2-d05.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [
+    {
+      "id": "e5-u05-ph1",
+      "type": "word_stress",
+      "titleVi": "Trọng âm ở âm tiết thứ nhất (Danh từ chỉ nghề nghiệp 2 âm tiết)",
+      "ruleVi": "Các danh từ nghề nghiệp 2 âm tiết như 'teacher, 'dentist, 'writer, 'doctor nhấn ở âm tiết đầu tiên!",
+      "items": [
+        {
+          "text": "teacher",
+          "highlight": "'TEACH-er",
+          "audioUrl": "/media/e5/audio/phonics/unit-05/ph-01.mp3"
+        },
+        {
+          "text": "My mother's a teacher.",
+          "highlight": "My mother's a 'TEACH-er.",
+          "audioUrl": "/media/e5/audio/phonics/unit-05/ph-02.mp3"
+        },
+        {
+          "text": "dentist",
+          "highlight": "'DEN-tist",
+          "audioUrl": "/media/e5/audio/phonics/unit-05/ph-03.mp3"
+        },
+        {
+          "text": "My father's a dentist.",
+          "highlight": "My father's a 'DEN-tist.",
+          "audioUrl": "/media/e5/audio/phonics/unit-05/ph-04.mp3"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e5-u05-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-05",
+      "promptEn": "Listen and choose the right picture.",
+      "promptVi": "Nghe và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e5/audio/vocab/unit-05/gardener.mp3",
+      "transcript": "gardener",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e5/vocab/unit-05/firefighter.webp",
+          "label": "firefighter"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e5/vocab/unit-05/gardener.webp",
+          "label": "gardener"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e5/vocab/unit-05/report-the-news.webp",
+          "label": "report the news"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"gardener\" nghĩa là \"người làm vườn\"."
+    },
+    {
+      "id": "e5-u05-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-05",
+      "promptEn": "Listen and choose the right picture.",
+      "promptVi": "Nghe thật kỹ và chọn bức tranh khớp nhé!",
+      "audioUrl": "/media/e5/audio/vocab/unit-05/grow-flowers.mp3",
+      "transcript": "grow flowers",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e5/vocab/unit-05/grow-flowers.webp",
+          "label": "grow flowers"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e5/vocab/unit-05/teach-children.webp",
+          "label": "teach children"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e5/vocab/unit-05/write-stories.webp",
+          "label": "write stories"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"grow flowers\" nghĩa là \"trồng hoa\"."
+    },
+    {
+      "id": "e5-u05-std-03",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-05",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e5/vocab/unit-05/writer.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-05/writer.mp3",
+      "options": [
+        "firefighter",
+        "reporter",
+        "writer",
+        "teach children"
+      ],
+      "answer": "writer",
+      "explanationVi": "Bức tranh minh họa cho \"writer\" (nhà văn)."
+    },
+    {
+      "id": "e5-u05-std-04",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-05",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Bức tranh này nói về từ/cụm từ nào nhỉ?",
+      "imageUrl": "/media/e5/vocab/unit-05/write-stories.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-05/write-stories.mp3",
+      "options": [
+        "report the news",
+        "write stories",
+        "gardener",
+        "grow flowers"
+      ],
+      "answer": "write stories",
+      "explanationVi": "Đáp án đúng là \"write stories\" (viết truyện)."
+    },
+    {
+      "id": "e5-u05-std-05",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-05",
+      "promptEn": "Match the English words with their Vietnamese meanings.",
+      "promptVi": "Nối từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "firefighter",
+          "right": "lính cứu hỏa",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-05/firefighter.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "reporter",
+          "right": "phóng viên",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-05/reporter.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "teach children",
+          "right": "dạy trẻ em",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-05/teach-children.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "report the news",
+          "right": "đưa tin tức",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-05/report-the-news.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nhớ chính xác nghĩa của cả 4 từ vựng trọng tâm!"
+    },
+    {
+      "id": "e5-u05-std-06",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-05",
+      "promptEn": "Match each question with the best answer.",
+      "promptVi": "Nối câu hỏi với câu trả lời phù hợp nhất nhé!",
+      "pairs": [
+        {
+          "id": "qa1",
+          "left": "What would you like to be in the future?",
+          "right": "I'd like to be a firefighter.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-05/l1-p01.mp3"
+        },
+        {
+          "id": "qa2",
+          "left": "(người làm vườn) What would you like to be in the future?",
+          "right": "I'd like to be a gardener.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-05/l1-p05.mp3"
+        },
+        {
+          "id": "qa3",
+          "left": "Why would you like to be a teacher?",
+          "right": "Because I'd like to teach children.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-05/l2-p01.mp3"
+        },
+        {
+          "id": "qa4",
+          "left": "Why would you like to be a writer?",
+          "right": "Because I'd like to write stories.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-05/l2-p07.mp3"
+        }
+      ],
+      "explanationVi": "Chú ý từ để hỏi (What / Where / Why / Do / Did / Were / Whose) để chọn đúng câu trả lời nhé!"
+    },
+    {
+      "id": "e5-u05-std-07",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-05",
+      "promptEn": "Spell the job.",
+      "promptVi": "Ghép chữ cái tạo tên nghề nghiệp đúng!",
+      "imageUrl": "/media/e5/vocab/unit-05/reporter.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-05/reporter.mp3",
+      "meaningVi": "phóng viên",
+      "answer": "reporter",
+      "explanationVi": "Phóng viên viết là r-e-p-o-r-t-e-r."
+    },
+    {
+      "id": "e5-u05-std-08",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-05",
+      "promptEn": "Spell the job.",
+      "promptVi": "Ghép chữ cái tạo từ \"nhà văn\"!",
+      "imageUrl": "/media/e5/vocab/unit-05/writer.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-05/writer.mp3",
+      "meaningVi": "nhà văn",
+      "answer": "writer",
+      "explanationVi": "Nhà văn viết là w-r-i-t-e-r (chữ w đứng đầu là âm câm)."
+    },
+    {
+      "id": "e5-u05-std-09",
+      "kind": "fill_in_blank",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-05",
+      "promptEn": "Complete the answer.",
+      "promptVi": "Chọn từ điền vào câu trả lời lý do!",
+      "sentenceWithBlank": "Why would you like to be a writer? — _____ I'd like to write stories.",
+      "wordBank": [
+        "Because",
+        "Where",
+        "What",
+        "Who"
+      ],
+      "acceptedAnswers": [
+        "Because"
+      ],
+      "explanationVi": "Trả lời cho câu hỏi \"Why\" luôn bắt đầu bằng \"Because\" (Bởi vì)."
+    },
+    {
+      "id": "e5-u05-std-10",
+      "kind": "reorder_words",
+      "tier": "standard",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-05",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp thành câu nói ước mơ nghề nghiệp!",
+      "hintVi": "Mình muốn trở thành lính cứu hỏa.",
+      "chunks": [
+        "be",
+        "a",
+        "like",
+        "I'd",
+        "firefighter.",
+        "to"
+      ],
+      "acceptedSentences": [
+        "I'd like to be a firefighter.",
+        "I would like to be a firefighter."
+      ],
+      "explanationVi": "Cấu trúc: I'd like to be a firefighter."
+    },
+    {
+      "id": "e5-u05-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-05",
+      "promptEn": "Choose the word with DIFFERENT stress.",
+      "promptVi": "Chọn từ có trọng âm KHÁC với 3 từ còn lại!",
+      "questionText": "Tìm từ có vị trí trọng âm khác:",
+      "options": [
+        {
+          "id": "a",
+          "text": "teacher"
+        },
+        {
+          "id": "b",
+          "text": "dentist"
+        },
+        {
+          "id": "c",
+          "text": "writer"
+        },
+        {
+          "id": "d",
+          "text": "reporter"
+        }
+      ],
+      "answerId": "d",
+      "explanationVi": "teacher, dentist, writer nhấn âm 1; còn re'porter nhấn âm 2!"
+    },
+    {
+      "id": "e5-u05-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-05",
+      "promptEn": "Match the job with the reason.",
+      "promptVi": "Chọn lý do phù hợp với nghề \"gardener\"!",
+      "questionText": "Why would you like to be a gardener?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Because I'd like to grow flowers."
+        },
+        {
+          "id": "b",
+          "text": "Because I'd like to report the news."
+        },
+        {
+          "id": "c",
+          "text": "Because I'd like to write stories."
+        },
+        {
+          "id": "d",
+          "text": "Because I'd like to teach children."
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Gardener (người làm vườn) → grow flowers (trồng hoa)."
+    },
+    {
+      "id": "e5-u05-adv-03",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-05",
+      "promptEn": "Choose the right word.",
+      "promptVi": "Chọn từ đúng điền vào câu hỏi!",
+      "questionText": "What would you like to _____ in the future?",
+      "options": [
+        {
+          "id": "a",
+          "text": "be"
+        },
+        {
+          "id": "b",
+          "text": "is"
+        },
+        {
+          "id": "c",
+          "text": "am"
+        },
+        {
+          "id": "d",
+          "text": "are"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Sau \"would like to\" dùng động từ nguyên mẫu \"be\"."
+    },
+    {
+      "id": "e5-u05-adv-04",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-05",
+      "promptEn": "Choose the right job.",
+      "promptVi": "Đọc gợi ý và đoán đúng nghề nghiệp!",
+      "questionText": "I'd like to report the news on TV. I'd like to be a _____.",
+      "options": [
+        {
+          "id": "a",
+          "text": "reporter"
+        },
+        {
+          "id": "b",
+          "text": "gardener"
+        },
+        {
+          "id": "c",
+          "text": "doctor"
+        },
+        {
+          "id": "d",
+          "text": "firefighter"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Người đưa tin (report the news) là \"reporter\" (phóng viên)."
+    },
+    {
+      "id": "e5-u05-adv-05",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-05",
+      "promptEn": "Choose the correct question.",
+      "promptVi": "Chọn câu hỏi phù hợp với câu trả lời!",
+      "questionText": "A: ________________________\nB: Because I'd like to help people.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Why would you like to be a doctor?"
+        },
+        {
+          "id": "b",
+          "text": "Where would you like to go?"
+        },
+        {
+          "id": "c",
+          "text": "What nationality is he?"
+        },
+        {
+          "id": "d",
+          "text": "What's your favourite sport?"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Câu trả lời có \"Because\" nên câu hỏi bắt đầu bằng \"Why\"."
+    },
+    {
+      "id": "e5-u05-adv-06",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-05",
+      "promptEn": "Type the missing job.",
+      "promptVi": "Tự gõ tên nghề nghiệp (người làm vườn)!",
+      "sentenceWithBlank": "I'd like to be a _____ because I love flowers.",
+      "acceptedAnswers": [
+        "gardener"
+      ],
+      "explanationVi": "Người làm vườn là \"gardener\"."
+    },
+    {
+      "id": "e5-u05-adv-07",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-05",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Tự gõ 1 từ tiếng Anh vào chỗ trống!",
+      "sentenceWithBlank": "What would you like to be in the _____?",
+      "acceptedAnswers": [
+        "future"
+      ],
+      "explanationVi": "Cụm từ: \"in the future\" (trong tương lai)."
+    },
+    {
+      "id": "e5-u05-adv-08",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-05",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp thành câu trả lời lý do hoàn chỉnh!",
+      "hintVi": "Vì mình muốn dạy trẻ em.",
+      "chunks": [
+        "teach",
+        "I'd",
+        "to",
+        "Because",
+        "children.",
+        "like"
+      ],
+      "acceptedSentences": [
+        "Because I'd like to teach children.",
+        "Because I would like to teach children."
+      ],
+      "explanationVi": "Cấu trúc: Because I'd like to teach children."
+    }
+  ]
+}

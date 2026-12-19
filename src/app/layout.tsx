@@ -1,0 +1,39 @@
+import type { Metadata } from 'next';
+import '@fontsource/baloo-2/600.css';
+import '@fontsource/baloo-2/700.css';
+import '@fontsource/baloo-2/800.css';
+import '@fontsource/nunito/500.css';
+import '@fontsource/nunito/600.css';
+import '@fontsource/nunito/700.css';
+import '@fontsource/nunito/800.css';
+import { AppProviders } from '@/components/layout/AppProviders';
+import { TopNav } from '@/components/layout/TopNav';
+import './globals.css';
+
+export const metadata: Metadata = {
+  title: 'FunEnglish — Tiếng Anh Tiểu học Global Success',
+  description:
+    'Webapp tự học từ vựng, mẫu câu, ôn tập học kỳ và luyện thi Tiếng Anh Tiểu học bám sát SGK Global Success & chuẩn Thông tư 27.',
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="vi">
+      <body className="min-h-screen flex flex-col bg-[#FFFDF7] text-[#1E293B]">
+        <AppProviders>
+          <TopNav />
+          <main className="flex-1 w-full max-w-5xl mx-auto px-4 py-6 sm:py-8">
+            {children}
+          </main>
+          <footer className="border-t-2 border-[#E6ECF5] bg-white/70 py-4 text-center text-sm font-semibold text-[#64748B]">
+            FunEnglish • Bám sát SGK Tiếng Anh Global Success & Thông tư 27
+          </footer>
+        </AppProviders>
+      </body>
+    </html>
+  );
+}

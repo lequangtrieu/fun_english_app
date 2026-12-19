@@ -1,0 +1,793 @@
+{
+  "id": "unit-08",
+  "grade": "e5",
+  "semester": "hk1",
+  "number": 8,
+  "titleEn": "In our classroom",
+  "titleVi": "Trong lớp học của chúng mình",
+  "summaryVi": "Hỏi đáp vị trí đồ dùng học tập (beside, under, above, in front of) và hỏi đồ vật thuộc về ai (Whose ... is this? — It's [Tên]'s).",
+  "icon": "🖍️",
+  "themeColor": "#10B981",
+  "posterUrl": "/media/e5/posters/unit-08.webp",
+  "vocab": [
+    {
+      "id": "e5-u08-beside",
+      "word": "beside",
+      "partOfSpeech": "prep",
+      "ipa": "/bɪˈsaɪd/",
+      "meaningVi": "ở bên cạnh",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-08/beside.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-08/beside.mp3",
+      "exampleEn": "They're beside the book.",
+      "exampleVi": "Chúng ở bên cạnh quyển sách.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-08/l1-p02.mp3",
+      "tags": [
+        "hk1",
+        "unit-08"
+      ]
+    },
+    {
+      "id": "e5-u08-under",
+      "word": "under",
+      "partOfSpeech": "prep",
+      "ipa": "/ˈʌndə(r)/",
+      "meaningVi": "ở phía dưới",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-08/under.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-08/under.mp3",
+      "exampleEn": "They're under the desk.",
+      "exampleVi": "Chúng ở phía dưới bàn học.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-08/l1-p04.mp3",
+      "tags": [
+        "hk1",
+        "unit-08"
+      ]
+    },
+    {
+      "id": "e5-u08-above",
+      "word": "above",
+      "partOfSpeech": "prep",
+      "ipa": "/əˈbʌv/",
+      "meaningVi": "ở phía trên (không chạm)",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-08/above.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-08/above.mp3",
+      "exampleEn": "They're above the window.",
+      "exampleVi": "Chúng ở phía trên cửa sổ.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-08/l1-p06.mp3",
+      "tags": [
+        "hk1",
+        "unit-08"
+      ]
+    },
+    {
+      "id": "e5-u08-in-front-of",
+      "word": "in front of",
+      "partOfSpeech": "prep",
+      "ipa": "/ɪn frʌnt əv/",
+      "meaningVi": "ở phía trước",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-08/in-front-of.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-08/in-front-of.mp3",
+      "exampleEn": "They're in front of the clock.",
+      "exampleVi": "Chúng ở phía trước đồng hồ.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-08/l1-p08.mp3",
+      "tags": [
+        "hk1",
+        "unit-08"
+      ]
+    },
+    {
+      "id": "e5-u08-glue-stick",
+      "word": "glue stick",
+      "partOfSpeech": "n",
+      "ipa": "/ˈɡluː stɪk/",
+      "meaningVi": "keo dán khô",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-08/glue-stick.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-08/glue-stick.mp3",
+      "exampleEn": "Whose glue stick is this?",
+      "exampleVi": "Thỏi keo dán này của ai?",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-08/l2-p01.mp3",
+      "tags": [
+        "hk1",
+        "unit-08"
+      ]
+    },
+    {
+      "id": "e5-u08-crayon",
+      "word": "crayon",
+      "partOfSpeech": "n",
+      "ipa": "/ˈkreɪən/",
+      "meaningVi": "bút sáp màu",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-08/crayon.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-08/crayon.mp3",
+      "exampleEn": "Whose crayon is this?",
+      "exampleVi": "Bút sáp màu này của ai?",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-08/l2-p03.mp3",
+      "tags": [
+        "hk1",
+        "unit-08"
+      ]
+    },
+    {
+      "id": "e5-u08-set-square",
+      "word": "set square",
+      "partOfSpeech": "n",
+      "ipa": "/ˈset skweə(r)/",
+      "meaningVi": "thước ê-ke",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-08/set-square.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-08/set-square.mp3",
+      "exampleEn": "Whose set square is this?",
+      "exampleVi": "Chiếc thước ê-ke này của ai?",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-08/l2-p05.mp3",
+      "tags": [
+        "hk1",
+        "unit-08"
+      ]
+    },
+    {
+      "id": "e5-u08-pencil-sharpener",
+      "word": "pencil sharpener",
+      "partOfSpeech": "n",
+      "ipa": "/ˈpensl ʃɑːpnə(r)/",
+      "meaningVi": "cái gọt bút chì",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-08/pencil-sharpener.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-08/pencil-sharpener.mp3",
+      "exampleEn": "Whose pencil sharpener is this?",
+      "exampleVi": "Cái gọt bút chì này của ai?",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-08/l2-p07.mp3",
+      "tags": [
+        "hk1",
+        "unit-08"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e5-u08-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi và trả lời vị trí của nhiều đồ vật",
+      "questionTemplate": "Where are the ___?",
+      "answerTemplate": "They're + [giới từ vị trí] + the ___.",
+      "grammarTipVi": "Đồ vật số nhiều (pencils, erasers, pictures, pens) hỏi bằng \"Where are the...?\" và trả lời \"They're...\"!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Lựa chọn",
+          "options": [
+            {
+              "id": "beside",
+              "en": "pencils → beside the book",
+              "vi": "bút chì → bên cạnh quyển sách",
+              "questionEn": "Where are the pencils?",
+              "answerEn": "They're beside the book.",
+              "imageUrl": "/media/e5/vocab/unit-08/beside.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-08/l1-p01.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-08/l1-p02.mp3"
+            },
+            {
+              "id": "under",
+              "en": "erasers → under the desk",
+              "vi": "cục tẩy → dưới bàn",
+              "questionEn": "Where are the erasers?",
+              "answerEn": "They're under the desk.",
+              "imageUrl": "/media/e5/vocab/unit-08/under.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-08/l1-p03.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-08/l1-p04.mp3"
+            },
+            {
+              "id": "above",
+              "en": "pictures → above the window",
+              "vi": "bức tranh → trên cửa sổ",
+              "questionEn": "Where are the pictures?",
+              "answerEn": "They're above the window.",
+              "imageUrl": "/media/e5/vocab/unit-08/above.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-08/l1-p05.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-08/l1-p06.mp3"
+            },
+            {
+              "id": "in-front-of",
+              "en": "pens → in front of the clock",
+              "vi": "bút mực → trước đồng hồ",
+              "questionEn": "Where are the pens?",
+              "answerEn": "They're in front of the clock.",
+              "imageUrl": "/media/e5/vocab/unit-08/in-front-of.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-08/l1-p07.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-08/l1-p08.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Woman",
+          "gender": "woman",
+          "en": "Class, what are these?",
+          "vi": "Cả lớp, đây là những cái gì?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-08/l1-d01.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "They are maps.",
+          "vi": "Chúng là những tấm bản đồ ạ.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-08/l1-d02.mp3"
+        },
+        {
+          "speaker": "Woman",
+          "gender": "woman",
+          "en": "Where are the maps?",
+          "vi": "Những tấm bản đồ ở đâu?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-08/l1-d04.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "They're beside the board.",
+          "vi": "Chúng ở bên cạnh tấm bảng ạ.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-08/l1-d05.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e5-u08-l2-p1",
+      "lesson": 2,
+      "titleVi": "Hỏi và trả lời đồ dùng học tập là của ai",
+      "questionTemplate": "Whose ___ is this?",
+      "answerTemplate": "It's [Tên]'s.",
+      "grammarTipVi": "Dùng \"Whose\" để hỏi \"của ai\", và thêm \"'s\" sau tên người để chỉ sở hữu (Mary's, Bill's, Nam's, Mai's)!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Lựa chọn",
+          "options": [
+            {
+              "id": "glue-stick",
+              "en": "glue stick → Mary's",
+              "vi": "keo dán → của Mary",
+              "questionEn": "Whose glue stick is this?",
+              "answerEn": "It's Mary's.",
+              "imageUrl": "/media/e5/vocab/unit-08/glue-stick.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-08/l2-p01.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-08/l2-p02.mp3"
+            },
+            {
+              "id": "crayon",
+              "en": "crayon → Bill's",
+              "vi": "bút sáp → của Bill",
+              "questionEn": "Whose crayon is this?",
+              "answerEn": "It's Bill's.",
+              "imageUrl": "/media/e5/vocab/unit-08/crayon.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-08/l2-p03.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-08/l2-p04.mp3"
+            },
+            {
+              "id": "set-square",
+              "en": "set square → Nam's",
+              "vi": "thước ê-ke → của Nam",
+              "questionEn": "Whose set square is this?",
+              "answerEn": "It's Nam's.",
+              "imageUrl": "/media/e5/vocab/unit-08/set-square.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-08/l2-p05.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-08/l2-p06.mp3"
+            },
+            {
+              "id": "pencil-sharpener",
+              "en": "pencil sharpener → Mai's",
+              "vi": "gọt bút chì → của Mai",
+              "questionEn": "Whose pencil sharpener is this?",
+              "answerEn": "It's Mai's.",
+              "imageUrl": "/media/e5/vocab/unit-08/pencil-sharpener.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-08/l2-p07.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-08/l2-p08.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "Excuse me, is this your crayon?",
+          "vi": "Xin lỗi, đây có phải bút sáp của cậu không?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-08/l2-d01.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "No, it isn't.",
+          "vi": "Không, không phải của mình.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-08/l2-d02.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "Whose crayon is this?",
+          "vi": "Bút sáp màu này là của ai vậy?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-08/l2-d03.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "It's Linh's.",
+          "vi": "Nó là của Linh đấy.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-08/l2-d04.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [
+    {
+      "id": "e5-u08-ph1",
+      "type": "word_stress",
+      "titleVi": "Trọng âm ở âm tiết thứ hai (a'bove, be'side)",
+      "ruleVi": "Hai giới từ 2 âm tiết a'bove và be'side nhấn mạnh ở âm tiết thứ hai!",
+      "items": [
+        {
+          "text": "above",
+          "highlight": "a-'BOVE",
+          "audioUrl": "/media/e5/audio/phonics/unit-08/ph-01.mp3"
+        },
+        {
+          "text": "The picture is above the window.",
+          "highlight": "The picture is a-'BOVE the window.",
+          "audioUrl": "/media/e5/audio/phonics/unit-08/ph-02.mp3"
+        },
+        {
+          "text": "beside",
+          "highlight": "be-'SIDE",
+          "audioUrl": "/media/e5/audio/phonics/unit-08/ph-03.mp3"
+        },
+        {
+          "text": "The map is beside the board.",
+          "highlight": "The map is be-'SIDE the board.",
+          "audioUrl": "/media/e5/audio/phonics/unit-08/ph-04.mp3"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e5-u08-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-08",
+      "promptEn": "Listen and choose the right picture.",
+      "promptVi": "Nghe và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e5/audio/vocab/unit-08/above.mp3",
+      "transcript": "above",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e5/vocab/unit-08/beside.webp",
+          "label": "beside"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e5/vocab/unit-08/above.webp",
+          "label": "above"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e5/vocab/unit-08/crayon.webp",
+          "label": "crayon"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"above\" nghĩa là \"ở phía trên (không chạm)\"."
+    },
+    {
+      "id": "e5-u08-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-08",
+      "promptEn": "Listen and choose the right picture.",
+      "promptVi": "Nghe thật kỹ và chọn bức tranh khớp nhé!",
+      "audioUrl": "/media/e5/audio/vocab/unit-08/set-square.mp3",
+      "transcript": "set square",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e5/vocab/unit-08/set-square.webp",
+          "label": "set square"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e5/vocab/unit-08/glue-stick.webp",
+          "label": "glue stick"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e5/vocab/unit-08/pencil-sharpener.webp",
+          "label": "pencil sharpener"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"set square\" nghĩa là \"thước ê-ke\"."
+    },
+    {
+      "id": "e5-u08-std-03",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-08",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e5/vocab/unit-08/in-front-of.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-08/in-front-of.mp3",
+      "options": [
+        "beside",
+        "under",
+        "in front of",
+        "glue stick"
+      ],
+      "answer": "in front of",
+      "explanationVi": "Bức tranh minh họa cho \"in front of\" (ở phía trước)."
+    },
+    {
+      "id": "e5-u08-std-04",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-08",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Bức tranh này nói về từ/cụm từ nào nhỉ?",
+      "imageUrl": "/media/e5/vocab/unit-08/pencil-sharpener.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-08/pencil-sharpener.mp3",
+      "options": [
+        "crayon",
+        "pencil sharpener",
+        "above",
+        "set square"
+      ],
+      "answer": "pencil sharpener",
+      "explanationVi": "Đáp án đúng là \"pencil sharpener\" (cái gọt bút chì)."
+    },
+    {
+      "id": "e5-u08-std-05",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-08",
+      "promptEn": "Match the English words with their Vietnamese meanings.",
+      "promptVi": "Nối từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "beside",
+          "right": "ở bên cạnh",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-08/beside.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "under",
+          "right": "ở phía dưới",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-08/under.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "glue stick",
+          "right": "keo dán khô",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-08/glue-stick.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "crayon",
+          "right": "bút sáp màu",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-08/crayon.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nhớ chính xác nghĩa của cả 4 từ vựng trọng tâm!"
+    },
+    {
+      "id": "e5-u08-std-06",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-08",
+      "promptEn": "Match each question with the best answer.",
+      "promptVi": "Nối câu hỏi với câu trả lời phù hợp nhất nhé!",
+      "pairs": [
+        {
+          "id": "qa1",
+          "left": "Where are the pencils?",
+          "right": "They're beside the book.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-08/l1-p01.mp3"
+        },
+        {
+          "id": "qa2",
+          "left": "Where are the pictures?",
+          "right": "They're above the window.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-08/l1-p05.mp3"
+        },
+        {
+          "id": "qa3",
+          "left": "Whose glue stick is this?",
+          "right": "It's Mary's.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-08/l2-p01.mp3"
+        },
+        {
+          "id": "qa4",
+          "left": "Whose pencil sharpener is this?",
+          "right": "It's Mai's.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-08/l2-p07.mp3"
+        }
+      ],
+      "explanationVi": "Chú ý từ để hỏi (What / Where / Why / Do / Did / Were / Whose) để chọn đúng câu trả lời nhé!"
+    },
+    {
+      "id": "e5-u08-std-07",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-08",
+      "promptEn": "Spell the school object.",
+      "promptVi": "Ghép chữ cái tạo từ \"bút sáp màu\"!",
+      "imageUrl": "/media/e5/vocab/unit-08/crayon.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-08/crayon.mp3",
+      "meaningVi": "bút sáp màu",
+      "answer": "crayon",
+      "explanationVi": "Bút sáp màu viết là c-r-a-y-o-n."
+    },
+    {
+      "id": "e5-u08-std-08",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-08",
+      "promptEn": "Spell the preposition.",
+      "promptVi": "Ghép chữ cái tạo giới từ \"bên cạnh\"!",
+      "imageUrl": "/media/e5/vocab/unit-08/beside.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-08/beside.mp3",
+      "meaningVi": "ở bên cạnh",
+      "answer": "beside",
+      "explanationVi": "Ở bên cạnh viết là b-e-s-i-d-e."
+    },
+    {
+      "id": "e5-u08-std-09",
+      "kind": "fill_in_blank",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-08",
+      "promptEn": "Complete the question.",
+      "promptVi": "Chọn từ để hỏi \"của ai\" cho đúng nhé!",
+      "sentenceWithBlank": "_____ set square is this? — It's Nam's.",
+      "wordBank": [
+        "Whose",
+        "Where",
+        "What",
+        "Why"
+      ],
+      "acceptedAnswers": [
+        "Whose"
+      ],
+      "explanationVi": "Dùng \"Whose\" để hỏi đồ vật là của ai."
+    },
+    {
+      "id": "e5-u08-std-10",
+      "kind": "reorder_words",
+      "tier": "standard",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-08",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp thành câu chỉ vị trí đồ dùng!",
+      "hintVi": "Chúng ở phía dưới bàn học.",
+      "chunks": [
+        "desk.",
+        "under",
+        "They're",
+        "the"
+      ],
+      "acceptedSentences": [
+        "They're under the desk.",
+        "They are under the desk."
+      ],
+      "explanationVi": "Cấu trúc: They're under the desk."
+    },
+    {
+      "id": "e5-u08-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-08",
+      "promptEn": "Choose the word with stress on the SECOND syllable.",
+      "promptVi": "Chọn từ nhấn trọng âm ở âm tiết THỨ HAI!",
+      "questionText": "Từ nào nhấn âm tiết 2 giống \"a'bove\"?",
+      "options": [
+        {
+          "id": "a",
+          "text": "beside"
+        },
+        {
+          "id": "b",
+          "text": "under"
+        },
+        {
+          "id": "c",
+          "text": "crayon"
+        },
+        {
+          "id": "d",
+          "text": "pencil"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "be'side và a'bove đều nhấn âm tiết thứ hai; còn 'under, 'crayon, 'pencil nhấn âm 1."
+    },
+    {
+      "id": "e5-u08-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-08",
+      "promptEn": "Choose the right verb.",
+      "promptVi": "Chọn động từ to be phù hợp với số nhiều!",
+      "questionText": "Where _____ the pencils? — They're beside the book.",
+      "options": [
+        {
+          "id": "a",
+          "text": "are"
+        },
+        {
+          "id": "b",
+          "text": "is"
+        },
+        {
+          "id": "c",
+          "text": "am"
+        },
+        {
+          "id": "d",
+          "text": "do"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "\"the pencils\" là danh từ số nhiều nên dùng \"are\"."
+    },
+    {
+      "id": "e5-u08-adv-03",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-08",
+      "promptEn": "Choose the right possessive answer.",
+      "promptVi": "Chọn câu trả lời sở hữu đúng!",
+      "questionText": "Whose pencil sharpener is this?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It's Mai's."
+        },
+        {
+          "id": "b",
+          "text": "It's Mai."
+        },
+        {
+          "id": "c",
+          "text": "She's Mai."
+        },
+        {
+          "id": "d",
+          "text": "They're under the desk."
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Sở hữu cách phải thêm \"'s\" sau tên người: \"It's Mai's.\" (Của Mai)."
+    },
+    {
+      "id": "e5-u08-adv-04",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-08",
+      "promptEn": "Choose the right school object.",
+      "promptVi": "Đọc gợi ý và chọn đúng đồ dùng học tập!",
+      "questionText": "We use a _____ to stick paper together.",
+      "options": [
+        {
+          "id": "a",
+          "text": "glue stick"
+        },
+        {
+          "id": "b",
+          "text": "set square"
+        },
+        {
+          "id": "c",
+          "text": "crayon"
+        },
+        {
+          "id": "d",
+          "text": "pencil sharpener"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Dùng để dán giấy (stick paper) là \"glue stick\" (keo dán)."
+    },
+    {
+      "id": "e5-u08-adv-05",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-08",
+      "promptEn": "Choose the right preposition.",
+      "promptVi": "Chọn giới từ đúng hoàn thành cụm!",
+      "questionText": "The pens are in _____ of the clock.",
+      "options": [
+        {
+          "id": "a",
+          "text": "front"
+        },
+        {
+          "id": "b",
+          "text": "above"
+        },
+        {
+          "id": "c",
+          "text": "beside"
+        },
+        {
+          "id": "d",
+          "text": "under"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Cụm cố định: \"in front of\" (ở phía trước)."
+    },
+    {
+      "id": "e5-u08-adv-06",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-08",
+      "promptEn": "Type the missing preposition.",
+      "promptVi": "Tự gõ giới từ \"ở phía trên\" (treo trên cửa sổ)!",
+      "sentenceWithBlank": "The pictures are _____ the window.",
+      "acceptedAnswers": [
+        "above"
+      ],
+      "explanationVi": "Ở phía trên (không chạm vào) là \"above\"."
+    },
+    {
+      "id": "e5-u08-adv-07",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-08",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Tự gõ từ để hỏi \"của ai\"!",
+      "sentenceWithBlank": "_____ glue stick is this? — It's Mary's.",
+      "acceptedAnswers": [
+        "Whose"
+      ],
+      "explanationVi": "Từ để hỏi sở hữu là \"Whose\"."
+    },
+    {
+      "id": "e5-u08-adv-08",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-08",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp thành câu hỏi sở hữu hoàn chỉnh!",
+      "hintVi": "Cái gọt bút chì này là của ai?",
+      "chunks": [
+        "is",
+        "pencil sharpener",
+        "Whose",
+        "this?"
+      ],
+      "acceptedSentences": [
+        "Whose pencil sharpener is this?"
+      ],
+      "explanationVi": "Mẫu câu chuẩn: Whose pencil sharpener is this?"
+    }
+  ]
+}

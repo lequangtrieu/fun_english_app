@@ -1,0 +1,795 @@
+{
+  "id": "unit-01",
+  "grade": "e5",
+  "semester": "hk1",
+  "number": 1,
+  "titleEn": "All about me!",
+  "titleVi": "Tất cả về mình!",
+  "summaryVi": "Giới thiệu bản thân, lớp học, nơi sống (thành phố / nông thôn) và hỏi đáp về sở thích yêu thích.",
+  "icon": "🐬",
+  "themeColor": "#1CB0F6",
+  "posterUrl": "/media/e5/posters/unit-01.webp",
+  "vocab": [
+    {
+      "id": "e5-u01-class-5a",
+      "word": "Class 5A",
+      "partOfSpeech": "n",
+      "ipa": "/klɑːs faɪv eɪ/",
+      "meaningVi": "lớp 5A",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-01/class-5a.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-01/class-5a.mp3",
+      "exampleEn": "I'm in Class 5A.",
+      "exampleVi": "Mình học lớp 5A.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-01/l1-p02.mp3",
+      "tags": [
+        "hk1",
+        "unit-01"
+      ]
+    },
+    {
+      "id": "e5-u01-class-5b",
+      "word": "Class 5B",
+      "partOfSpeech": "n",
+      "ipa": "/klɑːs faɪv biː/",
+      "meaningVi": "lớp 5B",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-01/class-5b.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-01/class-5b.mp3",
+      "exampleEn": "I'm in Class 5B.",
+      "exampleVi": "Mình học lớp 5B.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-01/l1-p04.mp3",
+      "tags": [
+        "hk1",
+        "unit-01"
+      ]
+    },
+    {
+      "id": "e5-u01-city",
+      "word": "city",
+      "partOfSpeech": "n",
+      "ipa": "/ˈsɪti/",
+      "meaningVi": "thành phố",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-01/city.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-01/city.mp3",
+      "exampleEn": "I live in the city.",
+      "exampleVi": "Mình sống ở thành phố.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-01/l1-p06.mp3",
+      "tags": [
+        "hk1",
+        "unit-01"
+      ]
+    },
+    {
+      "id": "e5-u01-countryside",
+      "word": "countryside",
+      "partOfSpeech": "n",
+      "ipa": "/ˈkʌntrisaɪd/",
+      "meaningVi": "nông thôn",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-01/countryside.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-01/countryside.mp3",
+      "exampleEn": "I live in the countryside.",
+      "exampleVi": "Mình sống ở nông thôn.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-01/l1-p08.mp3",
+      "tags": [
+        "hk1",
+        "unit-01"
+      ]
+    },
+    {
+      "id": "e5-u01-table-tennis",
+      "word": "table tennis",
+      "partOfSpeech": "n",
+      "ipa": "/ˈteɪbl tenɪs/",
+      "meaningVi": "bóng bàn",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-01/table-tennis.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-01/table-tennis.mp3",
+      "exampleEn": "It's table tennis.",
+      "exampleVi": "Đó là môn bóng bàn.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-01/l2-p02.mp3",
+      "tags": [
+        "hk1",
+        "unit-01"
+      ]
+    },
+    {
+      "id": "e5-u01-pink",
+      "word": "pink",
+      "partOfSpeech": "n",
+      "ipa": "/pɪŋk/",
+      "meaningVi": "màu hồng",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-01/pink.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-01/pink.mp3",
+      "exampleEn": "It's pink.",
+      "exampleVi": "Đó là màu hồng.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-01/l2-p04.mp3",
+      "tags": [
+        "hk1",
+        "unit-01"
+      ]
+    },
+    {
+      "id": "e5-u01-dolphin",
+      "word": "dolphin",
+      "partOfSpeech": "n",
+      "ipa": "/ˈdɒlfɪn/",
+      "meaningVi": "cá heo",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-01/dolphin.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-01/dolphin.mp3",
+      "exampleEn": "It's a dolphin.",
+      "exampleVi": "Đó là con cá heo.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-01/l2-p06.mp3",
+      "tags": [
+        "hk1",
+        "unit-01"
+      ]
+    },
+    {
+      "id": "e5-u01-sandwich",
+      "word": "sandwich",
+      "partOfSpeech": "n",
+      "ipa": "/ˈsænwɪtʃ/",
+      "meaningVi": "bánh mì kẹp",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-01/sandwich.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-01/sandwich.mp3",
+      "exampleEn": "It's a sandwich.",
+      "exampleVi": "Đó là bánh mì kẹp.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-01/l2-p08.mp3",
+      "tags": [
+        "hk1",
+        "unit-01"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e5-u01-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi và giới thiệu về bản thân (Lớp học & Nơi sống)",
+      "questionTemplate": "Can you tell me about yourself?",
+      "answerTemplate": "I'm in ___. / I live in the ___.",
+      "grammarTipVi": "Dùng \"I'm in Class ...\" cho lớp học và \"I live in the city / countryside\" cho nơi ở nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Lựa chọn",
+          "options": [
+            {
+              "id": "class-5a",
+              "en": "Class 5A",
+              "vi": "lớp 5A",
+              "questionEn": "Can you tell me about yourself?",
+              "answerEn": "I'm in Class 5A.",
+              "imageUrl": "/media/e5/vocab/unit-01/class-5a.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-01/l1-p01.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-01/l1-p02.mp3"
+            },
+            {
+              "id": "class-5b",
+              "en": "Class 5B",
+              "vi": "lớp 5B",
+              "questionEn": "Can you tell me about yourself?",
+              "answerEn": "I'm in Class 5B.",
+              "imageUrl": "/media/e5/vocab/unit-01/class-5b.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-01/l1-p03.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-01/l1-p04.mp3"
+            },
+            {
+              "id": "city",
+              "en": "the city",
+              "vi": "thành phố",
+              "questionEn": "Can you tell me about yourself?",
+              "answerEn": "I live in the city.",
+              "imageUrl": "/media/e5/vocab/unit-01/city.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-01/l1-p05.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-01/l1-p06.mp3"
+            },
+            {
+              "id": "countryside",
+              "en": "the countryside",
+              "vi": "nông thôn",
+              "questionEn": "Can you tell me about yourself?",
+              "answerEn": "I live in the countryside.",
+              "imageUrl": "/media/e5/vocab/unit-01/countryside.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-01/l1-p07.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-01/l1-p08.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "Can you tell me about yourself, Lan?",
+          "vi": "Cậu có thể kể về bản thân cậu không, Lan?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-01/l1-d07.mp3"
+        },
+        {
+          "speaker": "Lan",
+          "gender": "girl",
+          "en": "Well, I'm in Class 5C.",
+          "vi": "Ừm, mình học lớp 5C.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-01/l1-d08.mp3"
+        },
+        {
+          "speaker": "Lan",
+          "gender": "girl",
+          "en": "I live in the countryside.",
+          "vi": "Mình sống ở nông thôn.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-01/l1-d09.mp3"
+        },
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "I'm in Class 5B. I live in the city.",
+          "vi": "Mình học lớp 5B. Mình sống ở thành phố.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-01/l1-d10.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e5-u01-l2-p1",
+      "lesson": 2,
+      "titleVi": "Hỏi và trả lời về sở thích yêu thích",
+      "questionTemplate": "What's your favourite ___?",
+      "answerTemplate": "It's ___.",
+      "grammarTipVi": "Chú ý chính tả Anh–Anh chuẩn SGK: \"favourite\" và \"colour\" đều có chữ \"u\"!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Lựa chọn",
+          "options": [
+            {
+              "id": "table-tennis",
+              "en": "sport → table tennis",
+              "vi": "môn thể thao → bóng bàn",
+              "questionEn": "What's your favourite sport?",
+              "answerEn": "It's table tennis.",
+              "imageUrl": "/media/e5/vocab/unit-01/table-tennis.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-01/l2-p01.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-01/l2-p02.mp3"
+            },
+            {
+              "id": "pink",
+              "en": "colour → pink",
+              "vi": "màu sắc → màu hồng",
+              "questionEn": "What's your favourite colour?",
+              "answerEn": "It's pink.",
+              "imageUrl": "/media/e5/vocab/unit-01/pink.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-01/l2-p03.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-01/l2-p04.mp3"
+            },
+            {
+              "id": "dolphin",
+              "en": "animal → a dolphin",
+              "vi": "con vật → cá heo",
+              "questionEn": "What's your favourite animal?",
+              "answerEn": "It's a dolphin.",
+              "imageUrl": "/media/e5/vocab/unit-01/dolphin.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-01/l2-p05.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-01/l2-p06.mp3"
+            },
+            {
+              "id": "sandwich",
+              "en": "food → a sandwich",
+              "vi": "món ăn → bánh mì kẹp",
+              "questionEn": "What's your favourite food?",
+              "answerEn": "It's a sandwich.",
+              "imageUrl": "/media/e5/vocab/unit-01/sandwich.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-01/l2-p07.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-01/l2-p08.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "What's your favourite sport?",
+          "vi": "Môn thể thao yêu thích của cậu là gì?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-01/l2-d03.mp3"
+        },
+        {
+          "speaker": "Mary",
+          "gender": "girl",
+          "en": "It's basketball.",
+          "vi": "Đó là bóng rổ.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-01/l2-d04.mp3"
+        },
+        {
+          "speaker": "Mary",
+          "gender": "girl",
+          "en": "What about you?",
+          "vi": "Còn cậu thì sao?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-01/l2-d05.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "My favourite sport is swimming.",
+          "vi": "Môn thể thao yêu thích của mình là bơi lội.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-01/l2-d06.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [
+    {
+      "id": "e5-u01-ph1",
+      "type": "word_stress",
+      "titleVi": "Trọng âm ở âm tiết thứ nhất (Từ 2 âm tiết)",
+      "ruleVi": "Danh từ 2 âm tiết như 'dolphin và 'tennis nhấn mạnh vào âm tiết đầu tiên.",
+      "items": [
+        {
+          "text": "dolphin",
+          "highlight": "'DOL-phin",
+          "audioUrl": "/media/e5/audio/phonics/unit-01/ph-01.mp3"
+        },
+        {
+          "text": "I like dolphins.",
+          "highlight": "I like 'DOL-phins.",
+          "audioUrl": "/media/e5/audio/phonics/unit-01/ph-02.mp3"
+        },
+        {
+          "text": "tennis",
+          "highlight": "'TEN-nis",
+          "audioUrl": "/media/e5/audio/phonics/unit-01/ph-03.mp3"
+        },
+        {
+          "text": "He plays tennis on Sundays.",
+          "highlight": "He plays 'TEN-nis on Sundays.",
+          "audioUrl": "/media/e5/audio/phonics/unit-01/ph-04.mp3"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e5-u01-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-01",
+      "promptEn": "Listen and choose the right picture.",
+      "promptVi": "Nghe và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e5/audio/vocab/unit-01/city.mp3",
+      "transcript": "city",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e5/vocab/unit-01/class-5a.webp",
+          "label": "Class 5A"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e5/vocab/unit-01/city.webp",
+          "label": "city"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e5/vocab/unit-01/pink.webp",
+          "label": "pink"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"city\" nghĩa là \"thành phố\"."
+    },
+    {
+      "id": "e5-u01-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-01",
+      "promptEn": "Listen and choose the right picture.",
+      "promptVi": "Nghe thật kỹ và chọn bức tranh khớp nhé!",
+      "audioUrl": "/media/e5/audio/vocab/unit-01/dolphin.mp3",
+      "transcript": "dolphin",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e5/vocab/unit-01/dolphin.webp",
+          "label": "dolphin"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e5/vocab/unit-01/table-tennis.webp",
+          "label": "table tennis"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e5/vocab/unit-01/sandwich.webp",
+          "label": "sandwich"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"dolphin\" nghĩa là \"cá heo\"."
+    },
+    {
+      "id": "e5-u01-std-03",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-01",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e5/vocab/unit-01/countryside.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-01/countryside.mp3",
+      "options": [
+        "Class 5A",
+        "Class 5B",
+        "countryside",
+        "table tennis"
+      ],
+      "answer": "countryside",
+      "explanationVi": "Bức tranh minh họa cho \"countryside\" (nông thôn)."
+    },
+    {
+      "id": "e5-u01-std-04",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-01",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Bức tranh này nói về từ/cụm từ nào nhỉ?",
+      "imageUrl": "/media/e5/vocab/unit-01/sandwich.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-01/sandwich.mp3",
+      "options": [
+        "pink",
+        "sandwich",
+        "city",
+        "dolphin"
+      ],
+      "answer": "sandwich",
+      "explanationVi": "Đáp án đúng là \"sandwich\" (bánh mì kẹp)."
+    },
+    {
+      "id": "e5-u01-std-05",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-01",
+      "promptEn": "Match the English words with their Vietnamese meanings.",
+      "promptVi": "Nối từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Class 5A",
+          "right": "lớp 5A",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-01/class-5a.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "Class 5B",
+          "right": "lớp 5B",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-01/class-5b.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "table tennis",
+          "right": "bóng bàn",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-01/table-tennis.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "pink",
+          "right": "màu hồng",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-01/pink.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nhớ chính xác nghĩa của cả 4 từ vựng trọng tâm!"
+    },
+    {
+      "id": "e5-u01-std-06",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-01",
+      "promptEn": "Match each question with the best answer.",
+      "promptVi": "Nối câu hỏi với câu trả lời phù hợp nhất nhé!",
+      "pairs": [
+        {
+          "id": "qa1",
+          "left": "Can you tell me about yourself?",
+          "right": "I'm in Class 5A.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-01/l1-p01.mp3"
+        },
+        {
+          "id": "qa2",
+          "left": "(thành phố) Can you tell me about yourself?",
+          "right": "I live in the city.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-01/l1-p05.mp3"
+        },
+        {
+          "id": "qa3",
+          "left": "What's your favourite sport?",
+          "right": "It's table tennis.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-01/l2-p01.mp3"
+        },
+        {
+          "id": "qa4",
+          "left": "What's your favourite food?",
+          "right": "It's a sandwich.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-01/l2-p07.mp3"
+        }
+      ],
+      "explanationVi": "Chú ý từ để hỏi (What / Where / Why / Do / Did / Were / Whose) để chọn đúng câu trả lời nhé!"
+    },
+    {
+      "id": "e5-u01-std-07",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-01",
+      "promptEn": "Spell the word.",
+      "promptVi": "Ghép các chữ cái để tạo thành từ đúng!",
+      "imageUrl": "/media/e5/vocab/unit-01/dolphin.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-01/dolphin.mp3",
+      "meaningVi": "cá heo",
+      "answer": "dolphin",
+      "explanationVi": "Con cá heo viết là d-o-l-p-h-i-n (ph đọc là /f/)."
+    },
+    {
+      "id": "e5-u01-std-08",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-01",
+      "promptEn": "Spell the word.",
+      "promptVi": "Ghép chữ cái tạo từ đúng với tranh!",
+      "imageUrl": "/media/e5/vocab/unit-01/sandwich.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-01/sandwich.mp3",
+      "meaningVi": "bánh mì kẹp",
+      "answer": "sandwich",
+      "explanationVi": "Bánh mì kẹp viết là s-a-n-d-w-i-c-h."
+    },
+    {
+      "id": "e5-u01-std-09",
+      "kind": "fill_in_blank",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-01",
+      "promptEn": "Complete the sentence.",
+      "promptVi": "Chọn từ điền vào chỗ trống cho đúng nhé!",
+      "sentenceWithBlank": "I live in the _____.",
+      "wordBank": [
+        "countryside",
+        "pink",
+        "dolphin",
+        "sandwich"
+      ],
+      "acceptedAnswers": [
+        "countryside"
+      ],
+      "explanationVi": "\"live in the countryside\" nghĩa là sống ở nông thôn."
+    },
+    {
+      "id": "e5-u01-std-10",
+      "kind": "reorder_words",
+      "tier": "standard",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-01",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp các từ thành câu hỏi hoàn chỉnh!",
+      "hintVi": "Môn thể thao yêu thích của cậu là gì?",
+      "chunks": [
+        "favourite",
+        "What's",
+        "sport?",
+        "your"
+      ],
+      "acceptedSentences": [
+        "What's your favourite sport?",
+        "What is your favourite sport?"
+      ],
+      "explanationVi": "Mẫu câu hỏi sở thích: What's your favourite sport?"
+    },
+    {
+      "id": "e5-u01-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-01",
+      "promptEn": "Choose the word with stress on the FIRST syllable.",
+      "promptVi": "Chọn từ có trọng âm rơi vào âm tiết THỨ NHẤT!",
+      "questionText": "Từ nào nhấn trọng âm ở âm tiết đầu giống \"'dolphin\"?",
+      "options": [
+        {
+          "id": "a",
+          "text": "tennis"
+        },
+        {
+          "id": "b",
+          "text": "about"
+        },
+        {
+          "id": "c",
+          "text": "hello"
+        },
+        {
+          "id": "d",
+          "text": "today"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "'tennis nhấn âm tiết thứ nhất ('TEN-nis), giống 'dolphin!"
+    },
+    {
+      "id": "e5-u01-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-01",
+      "promptEn": "Choose the odd one out.",
+      "promptVi": "Chọn từ KHÁC LOẠI với các từ còn lại!",
+      "questionText": "Tìm từ khác nhóm chủ đề:",
+      "options": [
+        {
+          "id": "a",
+          "text": "dolphin"
+        },
+        {
+          "id": "b",
+          "text": "pink"
+        },
+        {
+          "id": "c",
+          "text": "blue"
+        },
+        {
+          "id": "d",
+          "text": "yellow"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "\"dolphin\" là con vật, còn pink/blue/yellow là màu sắc."
+    },
+    {
+      "id": "e5-u01-adv-03",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-01",
+      "promptEn": "Choose the best answer.",
+      "promptVi": "Chọn câu trả lời phù hợp nhất với Nam!",
+      "questionText": "Ben: Can you tell me about yourself?\nNam: ________________________",
+      "options": [
+        {
+          "id": "a",
+          "text": "I'm in Class 5A. I live in the city."
+        },
+        {
+          "id": "b",
+          "text": "It's a dolphin."
+        },
+        {
+          "id": "c",
+          "text": "Yes, I am."
+        },
+        {
+          "id": "d",
+          "text": "It's pink."
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Khi được hỏi \"Can you tell me about yourself?\", ta giới thiệu lớp học và nơi ở."
+    },
+    {
+      "id": "e5-u01-adv-04",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-01",
+      "promptEn": "Choose the correct British English spelling.",
+      "promptVi": "Chọn câu viết đúng chính tả Anh–Anh chuẩn SGK!",
+      "questionText": "Câu nào viết đúng chính tả Global Success?",
+      "options": [
+        {
+          "id": "a",
+          "text": "What's your favourite colour?"
+        },
+        {
+          "id": "b",
+          "text": "What's your favrite color?"
+        },
+        {
+          "id": "c",
+          "text": "What's you favourite colour?"
+        },
+        {
+          "id": "d",
+          "text": "What your favourite colour?"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "SGK dùng chính tả Anh–Anh: \"favourite\" và \"colour\"."
+    },
+    {
+      "id": "e5-u01-adv-05",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-01",
+      "promptEn": "Choose the right word.",
+      "promptVi": "Chọn từ đúng điền vào câu hỏi!",
+      "questionText": "What's your favourite _____? — It's a sandwich.",
+      "options": [
+        {
+          "id": "a",
+          "text": "food"
+        },
+        {
+          "id": "b",
+          "text": "sport"
+        },
+        {
+          "id": "c",
+          "text": "colour"
+        },
+        {
+          "id": "d",
+          "text": "animal"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Sandwich (bánh mì kẹp) là món ăn (food)."
+    },
+    {
+      "id": "e5-u01-adv-06",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-01",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Tự gõ 1 từ tiếng Anh vào chỗ trống nhé!",
+      "sentenceWithBlank": "Can you tell me _____ yourself?",
+      "acceptedAnswers": [
+        "about"
+      ],
+      "explanationVi": "Cụm từ cố định: \"tell me about yourself\" (kể cho mình nghe về bản thân cậu)."
+    },
+    {
+      "id": "e5-u01-adv-07",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-01",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Tự gõ từ tiếng Anh còn thiếu (chú ý chính tả Anh–Anh)!",
+      "sentenceWithBlank": "My _____ animal is a dolphin.",
+      "acceptedAnswers": [
+        "favourite",
+        "favorite"
+      ],
+      "explanationVi": "Từ cần điền là \"favourite\" (yêu thích)."
+    },
+    {
+      "id": "e5-u01-adv-08",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-01",
+      "promptEn": "Reorder the words to make a full sentence.",
+      "promptVi": "Sắp xếp thành câu giới thiệu bản thân hoàn chỉnh!",
+      "hintVi": "Mình sống ở nông thôn.",
+      "chunks": [
+        "the",
+        "live",
+        "in",
+        "I",
+        "countryside."
+      ],
+      "acceptedSentences": [
+        "I live in the countryside."
+      ],
+      "explanationVi": "Cấu trúc: I live in the countryside."
+    }
+  ]
+}

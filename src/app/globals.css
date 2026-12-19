@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-canvas: #FFFDF7;
+  --color-surface: #FFFFFF;
+  --color-border-soft: #E6ECF5;
+
+  --color-sky: #1CB0F6;
+  --color-sky-dark: #1492CE;
+  --color-meadow: #58CC02;
+  --color-meadow-dark: #46A302;
+  --color-gold: #FFC800;
+  --color-gold-dark: #E0A800;
+  --color-coral: #FF8A3D;
+  --color-coral-dark: #E06B1F;
+  --color-rose: #FF5C6C;
+  --color-rose-soft: #FFF0F2;
+  --color-rose-dark: #D94152;
+
+  --color-ink: #1E293B;
+  --color-muted: #64748B;
+
+  --font-display: "Baloo 2", system-ui, sans-serif;
+  --font-sans: "Nunito", system-ui, sans-serif;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+  }
+}
+
+/* 3D Flashcard flip helpers */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* Respect accessibility preference */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

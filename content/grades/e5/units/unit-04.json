@@ -1,0 +1,796 @@
+{
+  "id": "unit-04",
+  "grade": "e5",
+  "semester": "hk1",
+  "number": 4,
+  "titleEn": "Our free-time activities",
+  "titleVi": "Hoạt động lúc rảnh rỗi",
+  "summaryVi": "Nói về sở thích làm lúc rảnh rỗi (like + V-ing) và tần suất hoạt động cuối tuần (always, usually, often, sometimes).",
+  "icon": "🎻",
+  "themeColor": "#A855F7",
+  "posterUrl": "/media/e5/posters/unit-04.webp",
+  "vocab": [
+    {
+      "id": "e5-u04-play-the-violin",
+      "word": "play the violin",
+      "partOfSpeech": "v",
+      "ipa": "/pleɪ ðə ˌvaɪəˈlɪn/",
+      "meaningVi": "chơi đàn vi-ô-lông",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-04/play-the-violin.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-04/play-the-violin.mp3",
+      "exampleEn": "I like playing the violin.",
+      "exampleVi": "Mình thích chơi đàn vi-ô-lông.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-04/l1-p02.mp3",
+      "tags": [
+        "hk1",
+        "unit-04"
+      ]
+    },
+    {
+      "id": "e5-u04-surf-the-internet",
+      "word": "surf the Internet",
+      "partOfSpeech": "v",
+      "ipa": "/sɜːf ði ˈɪntənet/",
+      "meaningVi": "lướt mạng Internet",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-04/surf-the-internet.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-04/surf-the-internet.mp3",
+      "exampleEn": "I like surfing the Internet.",
+      "exampleVi": "Mình thích lướt mạng Internet.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-04/l1-p04.mp3",
+      "tags": [
+        "hk1",
+        "unit-04"
+      ]
+    },
+    {
+      "id": "e5-u04-go-for-a-walk",
+      "word": "go for a walk",
+      "partOfSpeech": "v",
+      "ipa": "/ˌɡəʊ fər ə ˈwɔːk/",
+      "meaningVi": "đi dạo bộ",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-04/go-for-a-walk.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-04/go-for-a-walk.mp3",
+      "exampleEn": "I like going for a walk.",
+      "exampleVi": "Mình thích đi dạo bộ.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-04/l1-p06.mp3",
+      "tags": [
+        "hk1",
+        "unit-04"
+      ]
+    },
+    {
+      "id": "e5-u04-water-the-flowers",
+      "word": "water the flowers",
+      "partOfSpeech": "v",
+      "ipa": "/ˌwɔːtə ðə ˈflaʊəz/",
+      "meaningVi": "tưới hoa",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-04/water-the-flowers.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-04/water-the-flowers.mp3",
+      "exampleEn": "I like watering the flowers.",
+      "exampleVi": "Mình thích tưới hoa.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-04/l1-p08.mp3",
+      "tags": [
+        "hk1",
+        "unit-04"
+      ]
+    },
+    {
+      "id": "e5-u04-always",
+      "word": "always",
+      "partOfSpeech": "adv",
+      "ipa": "/ˈɔːlweɪz/",
+      "meaningVi": "luôn luôn",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-04/always.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-04/always.mp3",
+      "exampleEn": "I always read stories.",
+      "exampleVi": "Mình luôn luôn đọc truyện.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-04/l2-p02.mp3",
+      "tags": [
+        "hk1",
+        "unit-04"
+      ]
+    },
+    {
+      "id": "e5-u04-usually",
+      "word": "usually",
+      "partOfSpeech": "adv",
+      "ipa": "/ˈjuːʒuəli/",
+      "meaningVi": "thường xuyên",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-04/usually.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-04/usually.mp3",
+      "exampleEn": "I usually water the flowers.",
+      "exampleVi": "Mình thường xuyên tưới hoa.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-04/l2-p04.mp3",
+      "tags": [
+        "hk1",
+        "unit-04"
+      ]
+    },
+    {
+      "id": "e5-u04-often",
+      "word": "often",
+      "partOfSpeech": "adv",
+      "ipa": "/ˈɒfn/",
+      "meaningVi": "thường",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-04/often.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-04/often.mp3",
+      "exampleEn": "I often ride my bike.",
+      "exampleVi": "Mình thường đi xe đạp.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-04/l2-p06.mp3",
+      "tags": [
+        "hk1",
+        "unit-04"
+      ]
+    },
+    {
+      "id": "e5-u04-sometimes",
+      "word": "sometimes",
+      "partOfSpeech": "adv",
+      "ipa": "/ˈsʌmtaɪmz/",
+      "meaningVi": "thỉnh thoảng",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-04/sometimes.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-04/sometimes.mp3",
+      "exampleEn": "I sometimes surf the Internet.",
+      "exampleVi": "Mình thỉnh thoảng lướt mạng.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-04/l2-p08.mp3",
+      "tags": [
+        "hk1",
+        "unit-04"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e5-u04-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi và nói về hoạt động yêu thích lúc rảnh rỗi",
+      "questionTemplate": "What do you like doing in your free time?",
+      "answerTemplate": "I like + V-ing.",
+      "grammarTipVi": "Nhớ thêm đuôi -ing vào động từ sau \"like\" nhé! (playing, surfing, going, watering).",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Lựa chọn",
+          "options": [
+            {
+              "id": "play-the-violin",
+              "en": "playing the violin",
+              "vi": "chơi đàn vi-ô-lông",
+              "questionEn": "What do you like doing in your free time?",
+              "answerEn": "I like playing the violin.",
+              "imageUrl": "/media/e5/vocab/unit-04/play-the-violin.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-04/l1-p01.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-04/l1-p02.mp3"
+            },
+            {
+              "id": "surf-the-internet",
+              "en": "surfing the Internet",
+              "vi": "lướt mạng Internet",
+              "questionEn": "What do you like doing in your free time?",
+              "answerEn": "I like surfing the Internet.",
+              "imageUrl": "/media/e5/vocab/unit-04/surf-the-internet.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-04/l1-p03.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-04/l1-p04.mp3"
+            },
+            {
+              "id": "go-for-a-walk",
+              "en": "going for a walk",
+              "vi": "đi dạo bộ",
+              "questionEn": "What do you like doing in your free time?",
+              "answerEn": "I like going for a walk.",
+              "imageUrl": "/media/e5/vocab/unit-04/go-for-a-walk.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-04/l1-p05.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-04/l1-p06.mp3"
+            },
+            {
+              "id": "water-the-flowers",
+              "en": "watering the flowers",
+              "vi": "tưới hoa",
+              "questionEn": "What do you like doing in your free time?",
+              "answerEn": "I like watering the flowers.",
+              "imageUrl": "/media/e5/vocab/unit-04/water-the-flowers.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-04/l1-p07.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-04/l1-p08.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Mary",
+          "gender": "girl",
+          "en": "What are you doing, Nam?",
+          "vi": "Cậu đang làm gì thế, Nam?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-04/l1-d01.mp3"
+        },
+        {
+          "speaker": "Nam",
+          "gender": "boy",
+          "en": "I'm watching a cartoon. I like watching cartoons in my free time.",
+          "vi": "Mình đang xem hoạt hình. Mình thích xem hoạt hình lúc rảnh.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-04/l1-d03.mp3"
+        },
+        {
+          "speaker": "Nam",
+          "gender": "boy",
+          "en": "What do you like doing in your free time, Mary?",
+          "vi": "Cậu thích làm gì lúc rảnh rỗi, Mary?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-04/l1-d04.mp3"
+        },
+        {
+          "speaker": "Mary",
+          "gender": "girl",
+          "en": "I like playing the violin.",
+          "vi": "Mình thích chơi đàn vi-ô-lông.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-04/l1-d05.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e5-u04-l2-p1",
+      "lesson": 2,
+      "titleVi": "Hỏi và nói về hoạt động cuối tuần (kèm trạng từ tần suất)",
+      "questionTemplate": "What do you do at the weekend?",
+      "answerTemplate": "I + [always / usually / often / sometimes] + V.",
+      "grammarTipVi": "Trạng từ tần suất (always, usually, often, sometimes) luôn đứng TRƯỚC động từ thường (I always read stories).",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Lựa chọn",
+          "options": [
+            {
+              "id": "always",
+              "en": "always read stories",
+              "vi": "luôn luôn đọc truyện",
+              "questionEn": "What do you do at the weekend?",
+              "answerEn": "I always read stories.",
+              "imageUrl": "/media/e5/vocab/unit-04/always.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-04/l2-p01.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-04/l2-p02.mp3"
+            },
+            {
+              "id": "usually",
+              "en": "usually water the flowers",
+              "vi": "thường tưới hoa",
+              "questionEn": "What do you do at the weekend?",
+              "answerEn": "I usually water the flowers.",
+              "imageUrl": "/media/e5/vocab/unit-04/usually.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-04/l2-p03.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-04/l2-p04.mp3"
+            },
+            {
+              "id": "often",
+              "en": "often ride my bike",
+              "vi": "hay đi xe đạp",
+              "questionEn": "What do you do at the weekend?",
+              "answerEn": "I often ride my bike.",
+              "imageUrl": "/media/e5/vocab/unit-04/often.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-04/l2-p05.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-04/l2-p06.mp3"
+            },
+            {
+              "id": "sometimes",
+              "en": "sometimes surf the Internet",
+              "vi": "thỉnh thoảng lướt mạng",
+              "questionEn": "What do you do at the weekend?",
+              "answerEn": "I sometimes surf the Internet.",
+              "imageUrl": "/media/e5/vocab/unit-04/sometimes.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-04/l2-p07.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-04/l2-p08.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "What do you do at the weekend?",
+          "vi": "Cậu làm gì vào cuối tuần?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-04/l2-d01.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "I usually listen to music.",
+          "vi": "Mình thường nghe nhạc.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-04/l2-d02.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "How about you, Bill? What do you do at the weekend?",
+          "vi": "Còn cậu thì sao, Bill? Cuối tuần cậu làm gì?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-04/l2-d04.mp3"
+        },
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "I often play table tennis.",
+          "vi": "Mình hay chơi bóng bàn.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-04/l2-d05.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [
+    {
+      "id": "e5-u04-ph1",
+      "type": "word_stress",
+      "titleVi": "Trọng âm ở âm tiết thứ nhất (Trạng từ tần suất 2 âm tiết)",
+      "ruleVi": "Các trạng từ tần suất 'always và 'sometimes đều nhấn trọng âm ở âm tiết đầu tiên!",
+      "items": [
+        {
+          "text": "always",
+          "highlight": "'AL-ways",
+          "audioUrl": "/media/e5/audio/phonics/unit-04/ph-01.mp3"
+        },
+        {
+          "text": "I always listen to music.",
+          "highlight": "I 'AL-ways listen to music.",
+          "audioUrl": "/media/e5/audio/phonics/unit-04/ph-02.mp3"
+        },
+        {
+          "text": "sometimes",
+          "highlight": "'SOME-times",
+          "audioUrl": "/media/e5/audio/phonics/unit-04/ph-03.mp3"
+        },
+        {
+          "text": "She sometimes plays the violin.",
+          "highlight": "She 'SOME-times plays the violin.",
+          "audioUrl": "/media/e5/audio/phonics/unit-04/ph-04.mp3"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e5-u04-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-04",
+      "promptEn": "Listen and choose the right picture.",
+      "promptVi": "Nghe và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e5/audio/vocab/unit-04/go-for-a-walk.mp3",
+      "transcript": "go for a walk",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e5/vocab/unit-04/play-the-violin.webp",
+          "label": "play the violin"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e5/vocab/unit-04/go-for-a-walk.webp",
+          "label": "go for a walk"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e5/vocab/unit-04/usually.webp",
+          "label": "usually"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"go for a walk\" nghĩa là \"đi dạo bộ\"."
+    },
+    {
+      "id": "e5-u04-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-04",
+      "promptEn": "Listen and choose the right picture.",
+      "promptVi": "Nghe thật kỹ và chọn bức tranh khớp nhé!",
+      "audioUrl": "/media/e5/audio/vocab/unit-04/often.mp3",
+      "transcript": "often",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e5/vocab/unit-04/often.webp",
+          "label": "often"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e5/vocab/unit-04/always.webp",
+          "label": "always"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e5/vocab/unit-04/sometimes.webp",
+          "label": "sometimes"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"often\" nghĩa là \"thường\"."
+    },
+    {
+      "id": "e5-u04-std-03",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-04",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e5/vocab/unit-04/water-the-flowers.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-04/water-the-flowers.mp3",
+      "options": [
+        "play the violin",
+        "surf the Internet",
+        "water the flowers",
+        "always"
+      ],
+      "answer": "water the flowers",
+      "explanationVi": "Bức tranh minh họa cho \"water the flowers\" (tưới hoa)."
+    },
+    {
+      "id": "e5-u04-std-04",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-04",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Bức tranh này nói về từ/cụm từ nào nhỉ?",
+      "imageUrl": "/media/e5/vocab/unit-04/sometimes.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-04/sometimes.mp3",
+      "options": [
+        "usually",
+        "sometimes",
+        "go for a walk",
+        "often"
+      ],
+      "answer": "sometimes",
+      "explanationVi": "Đáp án đúng là \"sometimes\" (thỉnh thoảng)."
+    },
+    {
+      "id": "e5-u04-std-05",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-04",
+      "promptEn": "Match the English words with their Vietnamese meanings.",
+      "promptVi": "Nối từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "play the violin",
+          "right": "chơi đàn vi-ô-lông",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-04/play-the-violin.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "surf the Internet",
+          "right": "lướt mạng Internet",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-04/surf-the-internet.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "always",
+          "right": "luôn luôn",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-04/always.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "usually",
+          "right": "thường xuyên",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-04/usually.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nhớ chính xác nghĩa của cả 4 từ vựng trọng tâm!"
+    },
+    {
+      "id": "e5-u04-std-06",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-04",
+      "promptEn": "Match each question with the best answer.",
+      "promptVi": "Nối câu hỏi với câu trả lời phù hợp nhất nhé!",
+      "pairs": [
+        {
+          "id": "qa1",
+          "left": "What do you like doing in your free time?",
+          "right": "I like playing the violin.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-04/l1-p01.mp3"
+        },
+        {
+          "id": "qa2",
+          "left": "(đi dạo bộ) What do you like doing in your free time?",
+          "right": "I like going for a walk.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-04/l1-p05.mp3"
+        },
+        {
+          "id": "qa3",
+          "left": "What do you do at the weekend?",
+          "right": "I always read stories.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-04/l2-p01.mp3"
+        },
+        {
+          "id": "qa4",
+          "left": "(thỉnh thoảng) What do you do at the weekend?",
+          "right": "I sometimes surf the Internet.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-04/l2-p07.mp3"
+        }
+      ],
+      "explanationVi": "Chú ý từ để hỏi (What / Where / Why / Do / Did / Were / Whose) để chọn đúng câu trả lời nhé!"
+    },
+    {
+      "id": "e5-u04-std-07",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-04",
+      "promptEn": "Spell the adverb.",
+      "promptVi": "Ghép chữ cái tạo trạng từ tần suất đúng!",
+      "imageUrl": "/media/e5/vocab/unit-04/always.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-04/always.mp3",
+      "meaningVi": "luôn luôn",
+      "answer": "always",
+      "explanationVi": "Luôn luôn viết là a-l-w-a-y-s."
+    },
+    {
+      "id": "e5-u04-std-08",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-04",
+      "promptEn": "Spell the adverb.",
+      "promptVi": "Ghép chữ cái tạo từ có nghĩa \"thỉnh thoảng\"!",
+      "imageUrl": "/media/e5/vocab/unit-04/sometimes.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-04/sometimes.mp3",
+      "meaningVi": "thỉnh thoảng",
+      "answer": "sometimes",
+      "explanationVi": "Thỉnh thoảng viết là s-o-m-e-t-i-m-e-s (nhớ có chữ s ở cuối!)."
+    },
+    {
+      "id": "e5-u04-std-09",
+      "kind": "fill_in_blank",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-04",
+      "promptEn": "Complete the sentence.",
+      "promptVi": "Chọn dạng đúng của động từ sau \"like\" nhé!",
+      "sentenceWithBlank": "I like _____ the violin in my free time.",
+      "wordBank": [
+        "playing",
+        "play",
+        "plays",
+        "played"
+      ],
+      "acceptedAnswers": [
+        "playing"
+      ],
+      "explanationVi": "Sau \"like\" ta dùng động từ thêm -ing: I like playing the violin."
+    },
+    {
+      "id": "e5-u04-std-10",
+      "kind": "reorder_words",
+      "tier": "standard",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-04",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp thành câu hoàn chỉnh nhé!",
+      "hintVi": "Mình thích tưới hoa.",
+      "chunks": [
+        "flowers.",
+        "watering",
+        "the",
+        "like",
+        "I"
+      ],
+      "acceptedSentences": [
+        "I like watering the flowers."
+      ],
+      "explanationVi": "Cấu trúc: I like watering the flowers."
+    },
+    {
+      "id": "e5-u04-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-04",
+      "promptEn": "Choose the word with stress on the FIRST syllable.",
+      "promptVi": "Chọn từ nhấn trọng âm ở âm tiết đầu tiên!",
+      "questionText": "Từ nào nhấn âm tiết thứ nhất giống \"'always\"?",
+      "options": [
+        {
+          "id": "a",
+          "text": "sometimes"
+        },
+        {
+          "id": "b",
+          "text": "sixteen"
+        },
+        {
+          "id": "c",
+          "text": "about"
+        },
+        {
+          "id": "d",
+          "text": "today"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "'sometimes nhấn âm tiết đầu tiên ('SOME-times)."
+    },
+    {
+      "id": "e5-u04-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-04",
+      "promptEn": "Choose the right verb form.",
+      "promptVi": "Chọn dạng đúng của động từ!",
+      "questionText": "What do you like _____ in your free time?",
+      "options": [
+        {
+          "id": "a",
+          "text": "doing"
+        },
+        {
+          "id": "b",
+          "text": "do"
+        },
+        {
+          "id": "c",
+          "text": "does"
+        },
+        {
+          "id": "d",
+          "text": "did"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Cấu trúc chuẩn: What do you like doing in your free time?"
+    },
+    {
+      "id": "e5-u04-adv-03",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-04",
+      "promptEn": "Choose the correct phrase.",
+      "promptVi": "Chọn cụm từ đúng!",
+      "questionText": "At the weekend, I often go _____ a walk in the park.",
+      "options": [
+        {
+          "id": "a",
+          "text": "for"
+        },
+        {
+          "id": "b",
+          "text": "to"
+        },
+        {
+          "id": "c",
+          "text": "at"
+        },
+        {
+          "id": "d",
+          "text": "on"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Cụm cố định: \"go for a walk\" (đi dạo bộ)."
+    },
+    {
+      "id": "e5-u04-adv-04",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-04",
+      "promptEn": "Choose the correct sentence.",
+      "promptVi": "Chọn câu đặt đúng vị trí trạng từ tần suất!",
+      "questionText": "Câu nào đúng ngữ pháp?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I usually listen to music at the weekend."
+        },
+        {
+          "id": "b",
+          "text": "I listen usually to music at the weekend."
+        },
+        {
+          "id": "c",
+          "text": "Usually listen I to music at the weekend."
+        },
+        {
+          "id": "d",
+          "text": "I listen to music usually at the weekend."
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trạng từ tần suất \"usually\" đứng ngay trước động từ thường \"listen\"."
+    },
+    {
+      "id": "e5-u04-adv-05",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-04",
+      "promptEn": "Choose the right preposition.",
+      "promptVi": "Chọn giới từ đúng theo Anh–Anh chuẩn SGK!",
+      "questionText": "What do you do _____ the weekend?",
+      "options": [
+        {
+          "id": "a",
+          "text": "at"
+        },
+        {
+          "id": "b",
+          "text": "in"
+        },
+        {
+          "id": "c",
+          "text": "under"
+        },
+        {
+          "id": "d",
+          "text": "beside"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong Tiếng Anh Anh (Global Success): \"at the weekend\" (vào cuối tuần)."
+    },
+    {
+      "id": "e5-u04-adv-06",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-04",
+      "promptEn": "Type the missing verb-ing.",
+      "promptVi": "Tự gõ dạng V-ing của \"surf\" vào chỗ trống!",
+      "sentenceWithBlank": "I like _____ the Internet in my free time.",
+      "acceptedAnswers": [
+        "surfing"
+      ],
+      "explanationVi": "surf → surfing (I like surfing the Internet)."
+    },
+    {
+      "id": "e5-u04-adv-07",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-04",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Tự gõ từ chỉ nhạc cụ trong tranh (đàn vi-ô-lông)!",
+      "sentenceWithBlank": "Mary sometimes plays the _____.",
+      "acceptedAnswers": [
+        "violin"
+      ],
+      "explanationVi": "Đàn vi-ô-lông viết là \"violin\"."
+    },
+    {
+      "id": "e5-u04-adv-08",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-04",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp thành câu hỏi cuối tuần hoàn chỉnh!",
+      "hintVi": "Cậu làm gì vào cuối tuần?",
+      "chunks": [
+        "weekend?",
+        "do",
+        "you",
+        "What",
+        "at",
+        "the",
+        "do"
+      ],
+      "acceptedSentences": [
+        "What do you do at the weekend?"
+      ],
+      "explanationVi": "Mẫu câu chuẩn: What do you do at the weekend?"
+    }
+  ]
+}
