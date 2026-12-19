@@ -7,6 +7,7 @@ import { getMediaUrl } from '@/lib/media/mediaUrl';
 import { audioManager } from '@/lib/audio/AudioManager';
 import { isAcceptedAnswer } from '@/lib/scoring/normalize';
 import { KidButton } from '@/components/ui/KidButton';
+import { StickySubmitBar } from '@/features/exercises/StickySubmitBar';
 
 type ReorderWordsItem = Extract<ExerciseItem, { kind: 'reorder_words' }>;
 
@@ -99,25 +100,27 @@ export function ReorderWordsView({ item, disabled, onSubmit }: Props) {
         ))}
       </div>
 
-      <div className="flex flex-wrap items-center justify-center gap-3 pt-1">
-        <KidButton
-          variant="secondary"
-          size="md"
-          disabled={disabled || pickedKeys.length === 0}
-          onClick={() => setPickedKeys([])}
-        >
-          <RotateCcw className="w-4 h-4" /> Xếp lại
-        </KidButton>
-        <KidButton
-          variant="success"
-          size="lg"
-          disabled={disabled || pickedKeys.length !== tokens.length}
-          onClick={handleCheck}
-          className="w-full sm:w-64"
-        >
-          Kiểm tra câu
-        </KidButton>
-      </div>
+      {!disabled && (
+        <StickySubmitBar>
+          <KidButton
+            variant="secondary"
+            size="md"
+            disabled={pickedKeys.length === 0}
+            onClick={() => setPickedKeys([])}
+          >
+            <RotateCcw className="w-4 h-4" /> Xếp lại
+          </KidButton>
+          <KidButton
+            variant="success"
+            size="lg"
+            disabled={pickedKeys.length !== tokens.length}
+            onClick={handleCheck}
+            className="flex-1 sm:flex-none sm:w-64"
+          >
+            Kiểm tra câu
+          </KidButton>
+        </StickySubmitBar>
+      )}
     </div>
   );
 }

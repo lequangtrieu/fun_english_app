@@ -8,6 +8,7 @@ import { audioManager } from '@/lib/audio/AudioManager';
 import { isAcceptedAnswer } from '@/lib/scoring/normalize';
 import { AudioPlayButton } from '@/components/audio/AudioPlayButton';
 import { KidButton } from '@/components/ui/KidButton';
+import { StickySubmitBar } from '@/features/exercises/StickySubmitBar';
 
 type WordSpellingItem = Extract<ExerciseItem, { kind: 'word_spelling' }>;
 
@@ -127,25 +128,27 @@ export function WordSpellingView({ item, disabled, onSubmit }: Props) {
         ))}
       </div>
 
-      <div className="flex flex-wrap items-center justify-center gap-3 pt-1">
-        <KidButton
-          variant="secondary"
-          size="md"
-          disabled={disabled || pickedKeys.length === 0}
-          onClick={() => setPickedKeys([])}
-        >
-          <RotateCcw className="w-4 h-4" /> Xếp lại
-        </KidButton>
-        <KidButton
-          variant="success"
-          size="lg"
-          disabled={disabled || pickedKeys.length === 0}
-          onClick={handleCheck}
-          className="w-full sm:w-60"
-        >
-          Kiểm tra đáp án
-        </KidButton>
-      </div>
+      {!disabled && (
+        <StickySubmitBar>
+          <KidButton
+            variant="secondary"
+            size="md"
+            disabled={pickedKeys.length === 0}
+            onClick={() => setPickedKeys([])}
+          >
+            <RotateCcw className="w-4 h-4" /> Xếp lại
+          </KidButton>
+          <KidButton
+            variant="success"
+            size="lg"
+            disabled={pickedKeys.length === 0}
+            onClick={handleCheck}
+            className="flex-1 sm:flex-none sm:w-60"
+          >
+            Kiểm tra đáp án
+          </KidButton>
+        </StickySubmitBar>
+      )}
     </div>
   );
 }

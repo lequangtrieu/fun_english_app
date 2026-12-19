@@ -6,6 +6,7 @@ import { getMediaUrl } from '@/lib/media/mediaUrl';
 import { audioManager } from '@/lib/audio/AudioManager';
 import { AudioPlayButton } from '@/components/audio/AudioPlayButton';
 import { KidButton } from '@/components/ui/KidButton';
+import { StickySubmitBar } from '@/features/exercises/StickySubmitBar';
 import { cn } from '@/lib/cn';
 
 type MultipleChoiceItem = Extract<ExerciseItem, { kind: 'multiple_choice' }>;
@@ -88,17 +89,19 @@ export function MultipleChoiceView({ item, disabled, onSubmit }: Props) {
         })}
       </div>
 
-      <div className="flex justify-center pt-1">
-        <KidButton
-          variant="success"
-          size="lg"
-          disabled={disabled || !selectedId}
-          onClick={handleCheck}
-          className="w-full sm:w-64"
-        >
-          Kiểm tra đáp án
-        </KidButton>
-      </div>
+      {!disabled && (
+        <StickySubmitBar>
+          <KidButton
+            variant="success"
+            size="lg"
+            disabled={!selectedId}
+            onClick={handleCheck}
+            className="w-full sm:w-64"
+          >
+            Kiểm tra đáp án
+          </KidButton>
+        </StickySubmitBar>
+      )}
     </div>
   );
 }

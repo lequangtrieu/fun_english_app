@@ -6,6 +6,7 @@ import { getMediaUrl } from '@/lib/media/mediaUrl';
 import { audioManager } from '@/lib/audio/AudioManager';
 import { AudioPlayButton } from '@/components/audio/AudioPlayButton';
 import { KidButton } from '@/components/ui/KidButton';
+import { StickySubmitBar } from '@/features/exercises/StickySubmitBar';
 import { cn } from '@/lib/cn';
 
 type PictureToWordItem = Extract<ExerciseItem, { kind: 'picture_to_word' }>;
@@ -65,17 +66,19 @@ export function PictureToWordView({ item, disabled, onSubmit }: Props) {
         })}
       </div>
 
-      <div className="flex justify-center pt-1">
-        <KidButton
-          variant="success"
-          size="lg"
-          disabled={disabled || !selected}
-          onClick={() => selected && onSubmit(selected === item.answer, item.answer)}
-          className="w-full sm:w-64"
-        >
-          Kiểm tra đáp án
-        </KidButton>
-      </div>
+      {!disabled && (
+        <StickySubmitBar>
+          <KidButton
+            variant="success"
+            size="lg"
+            disabled={!selected}
+            onClick={() => selected && onSubmit(selected === item.answer, item.answer)}
+            className="w-full sm:w-64"
+          >
+            Kiểm tra đáp án
+          </KidButton>
+        </StickySubmitBar>
+      )}
     </div>
   );
 }

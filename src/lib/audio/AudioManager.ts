@@ -23,9 +23,24 @@ class FunEnglishAudioManager {
   private currentAudio: HTMLAudioElement | null = null;
   private audioCtx: AudioContext | null = null;
   private sfxEnabled = true;
+  private preloadedUrls = new Set<string>();
 
   public setSfxEnabled(enabled: boolean) {
     this.sfxEnabled = enabled;
+  }
+
+  public preload(url?: string) {
+    if (typeof window === 'undefined' || !url) return;
+    const resolved = getMediaUrl(url);
+    if (!resolved || this.preloadedUrls.has(resolved)) return;
+    this.preloadedUrls.add(resolved);
+    try {
+      const a = new Audio();
+      a.preload = 'auto';
+      a.src = resolved;
+    } catch {
+      // Ignore preload errors silently
+    }
   }
 
   public stop() {

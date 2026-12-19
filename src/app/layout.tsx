@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
 import '@fontsource/baloo-2/600.css';
 import '@fontsource/baloo-2/700.css';
 import '@fontsource/baloo-2/800.css';
@@ -10,10 +10,26 @@ import { AppProviders } from '@/components/layout/AppProviders';
 import { TopNav } from '@/components/layout/TopNav';
 import './globals.css';
 
+export const viewport: Viewport = {
+  themeColor: '#FFFDF7',
+  width: 'device-width',
+  initialScale: 1,
+  viewportFit: 'cover',
+};
+
 export const metadata: Metadata = {
   title: 'FunEnglish — Tiếng Anh Tiểu học Global Success',
   description:
     'Webapp tự học từ vựng, mẫu câu, ôn tập học kỳ và luyện thi Tiếng Anh Tiểu học bám sát SGK Global Success & chuẩn Thông tư 27.',
+  icons: {
+    icon: '/icon-192.png',
+    apple: '/apple-touch-icon.png',
+  },
+  appleWebApp: {
+    capable: true,
+    title: 'FunEnglish',
+    statusBarStyle: 'default',
+  },
 };
 
 export default function RootLayout({

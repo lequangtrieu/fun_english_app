@@ -2,145 +2,130 @@ import Link from 'next/link';
 import { ArrowRight, BookOpen, Headphones, Sparkles, Trophy } from 'lucide-react';
 import { getGradeIndex } from '@/lib/content/loader';
 import { SurfaceCard } from '@/components/ui/SurfaceCard';
-import { KidButton } from '@/components/ui/KidButton';
 import { QuickStudentBadge } from '@/features/profile/QuickStudentBadge';
+import { HomePrimaryCta } from '@/features/profile/HomePrimaryCta';
 
 export default function HomePage() {
   const { grades } = getGradeIndex();
+  const activeGrades = grades.filter((g) => g.status === 'active');
+  const upcomingGrades = grades.filter((g) => g.status !== 'active');
 
   return (
-    <div className="space-y-8">
-      {/* Hero Banner */}
-      <SurfaceCard className="bg-gradient-to-br from-[#EFF6FF] via-white to-[#FFF7ED] border-[#BFDBFE] p-6 sm:p-8">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 items-center">
-          <div className="md:col-span-2 space-y-4">
-            <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#FEFCE8] border-2 border-[#FDE047] font-display font-bold text-sm text-[#B45309]">
-              <Sparkles className="w-4 h-4" />
-              Global Success • Học vui mỗi ngày, không cần đăng nhập
+    <div className="space-y-5 sm:space-y-8">
+      {/* Compact Above-The-Fold Mobile-First Hero */}
+      <SurfaceCard className="bg-gradient-to-br from-[#EFF6FF] via-white to-[#FFF7ED] border-[#BFDBFE] p-5 sm:p-8">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-5 items-center">
+          <div className="md:col-span-2 space-y-3 sm:space-y-4">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FEFCE8] border-2 border-[#FDE047] font-display font-bold text-xs sm:text-sm text-[#B45309]">
+              <Sparkles className="w-3.5 h-3.5" />
+              Global Success • Học ngay không cần mật khẩu
             </span>
             <h1 className="font-display font-extrabold text-3xl sm:text-5xl text-[#1E293B] leading-tight">
-              Chào mừng đến với{' '}
+              Học vui cùng{' '}
               <span className="text-[#1CB0F6]">Fun</span>
               <span className="text-[#FF8A3D]">English</span>!
             </h1>
-            <p className="text-lg font-semibold text-[#475569] leading-relaxed">
-              Ôn tập Từ vựng, Mẫu câu, Trọng âm và Luyện thi Tiếng Anh Tiểu học bám sát
-              100% sách giáo khoa với giọng đọc chuẩn phòng thu bản ngữ.
+            <p className="text-base sm:text-lg font-semibold text-[#475569] leading-relaxed">
+              Ôn Từ vựng, Mẫu câu, Trọng âm và Bài tập Tiếng Anh Tiểu học bám sát 100% SGK
+              với giọng đọc phòng thu bản ngữ.
             </p>
-            <div className="flex flex-wrap gap-3 pt-1">
-              <Link href="/e5">
-                <KidButton variant="primary" size="lg">
-                  Bắt đầu học Lớp 5 ngay <ArrowRight className="w-5 h-5" />
-                </KidButton>
-              </Link>
-              <Link href="/e5/unit/unit-01">
-                <KidButton variant="gold" size="lg">
-                  Vào ngay Unit 1 🐬
-                </KidButton>
-              </Link>
-            </div>
+            <HomePrimaryCta />
           </div>
 
           <QuickStudentBadge />
         </div>
       </SurfaceCard>
 
-      {/* Feature Highlights */}
-      <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-        <SurfaceCard className="flex items-start gap-3.5">
-          <span className="w-12 h-12 rounded-2xl bg-[#EFF6FF] text-[#1CB0F6] flex items-center justify-center shrink-0">
-            <Headphones className="w-6 h-6" />
+      {/* Compact 3-Column Feature Strip (No Vertical Bloat on Mobile!) */}
+      <div className="grid grid-cols-3 gap-2.5 sm:gap-4">
+        <SurfaceCard padded={false} className="p-3 sm:p-5 flex flex-col sm:flex-row items-center sm:items-start text-center sm:text-left gap-2 sm:gap-3.5">
+          <span className="w-10 h-10 sm:w-12 sm:h-12 rounded-2xl bg-[#EFF6FF] text-[#1CB0F6] flex items-center justify-center shrink-0">
+            <Headphones className="w-5 h-5 sm:w-6 sm:h-6" />
           </span>
           <div>
-            <h2 className="font-display font-bold text-xl">Audio Chuẩn SGK</h2>
-            <p className="text-base text-[#64748B] font-semibold mt-0.5">
-              Giọng bản ngữ phòng thu kèm chế độ nghe chậm 0.8x giúp bé nghe rõ từng âm.
+            <h2 className="font-display font-bold text-sm sm:text-xl leading-tight">Audio SGK</h2>
+            <p className="hidden sm:block text-sm text-[#64748B] font-semibold mt-0.5">
+              Giọng bản ngữ chuẩn + chế độ nghe chậm 0.8x.
             </p>
           </div>
         </SurfaceCard>
 
-        <SurfaceCard className="flex items-start gap-3.5">
-          <span className="w-12 h-12 rounded-2xl bg-[#FFF7ED] text-[#FF8A3D] flex items-center justify-center shrink-0">
-            <BookOpen className="w-6 h-6" />
+        <SurfaceCard padded={false} className="p-3 sm:p-5 flex flex-col sm:flex-row items-center sm:items-start text-center sm:text-left gap-2 sm:gap-3.5">
+          <span className="w-10 h-10 sm:w-12 sm:h-12 rounded-2xl bg-[#FFF7ED] text-[#FF8A3D] flex items-center justify-center shrink-0">
+            <BookOpen className="w-5 h-5 sm:w-6 sm:h-6" />
           </span>
           <div>
-            <h2 className="font-display font-bold text-xl">Flashcard & Mẫu câu</h2>
-            <p className="text-base text-[#64748B] font-semibold mt-0.5">
-              Thẻ lật 3D minh họa sạch không watermark và bảng ghép mẫu câu tương tác.
+            <h2 className="font-display font-bold text-sm sm:text-xl leading-tight">Flashcard 3D</h2>
+            <p className="hidden sm:block text-sm text-[#64748B] font-semibold mt-0.5">
+              Tranh sạch không watermark & bảng ghép câu.
             </p>
           </div>
         </SurfaceCard>
 
-        <SurfaceCard className="flex items-start gap-3.5">
-          <span className="w-12 h-12 rounded-2xl bg-[#ECFDDF] text-[#58CC02] flex items-center justify-center shrink-0">
-            <Trophy className="w-6 h-6" />
+        <SurfaceCard padded={false} className="p-3 sm:p-5 flex flex-col sm:flex-row items-center sm:items-start text-center sm:text-left gap-2 sm:gap-3.5">
+          <span className="w-10 h-10 sm:w-12 sm:h-12 rounded-2xl bg-[#ECFDDF] text-[#58CC02] flex items-center justify-center shrink-0">
+            <Trophy className="w-5 h-5 sm:w-6 sm:h-6" />
           </span>
           <div>
-            <h2 className="font-display font-bold text-xl">Bài tập & Phiếu khen</h2>
-            <p className="text-base text-[#64748B] font-semibold mt-0.5">
-              180 câu hỏi tương tác trọn HK1 kèm nút xuất Phiếu khen gửi nhóm Zalo lớp!
+            <h2 className="font-display font-bold text-sm sm:text-xl leading-tight">Phiếu Zalo</h2>
+            <p className="hidden sm:block text-sm text-[#64748B] font-semibold mt-0.5">
+              180 bài tập HK1 kèm phiếu khen gửi Ba/Mẹ.
             </p>
           </div>
         </SurfaceCard>
       </div>
 
-      {/* Grade Selector */}
-      <section className="space-y-4">
-        <div className="flex items-center justify-between">
-          <h2 className="font-display font-extrabold text-2xl sm:text-3xl text-[#1E293B]">
-            Chọn khối lớp của con
+      {/* Active Grade Card + Compact Upcoming Chips */}
+      <section className="space-y-3.5">
+        <div className="flex items-center justify-between gap-2">
+          <h2 className="font-display font-extrabold text-xl sm:text-2xl text-[#1E293B]">
+            Khối lớp đang mở
           </h2>
-          <span className="text-sm font-bold text-[#58CC02]">✅ Lớp 5 HK1 (U1–10) đã sẵn sàng</span>
+          <span className="text-xs sm:text-sm font-bold text-[#58CC02]">✅ HK1 (U1–10) sẵn sàng</span>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-          {grades.map((g) => {
-            const isActive = g.status === 'active';
-            const card = (
+        <div className="grid grid-cols-1 gap-3">
+          {activeGrades.map((g) => (
+            <Link key={g.id} href={`/${g.id}`}>
               <SurfaceCard
-                interactive={isActive}
-                className={
-                  isActive
-                    ? 'border-[#1CB0F6] bg-gradient-to-br from-white to-[#EFF6FF]/60 h-full flex flex-col justify-between gap-4'
-                    : 'opacity-65 h-full flex flex-col justify-between gap-4'
-                }
+                interactive
+                className="border-[#1CB0F6] bg-gradient-to-r from-white to-[#EFF6FF]/70 p-4 sm:p-6 flex items-center justify-between gap-4"
               >
-                <div className="flex items-start justify-between gap-2">
+                <div className="flex items-center gap-3.5">
+                  <span
+                    className="w-14 h-14 rounded-2xl text-white font-display font-extrabold text-2xl flex items-center justify-center shrink-0 border-b-4 border-[#1492CE]"
+                    style={{ backgroundColor: g.accentColor }}
+                  >
+                    5
+                  </span>
                   <div>
-                    <span
-                      className="inline-block px-3 py-1 rounded-full text-xs font-extrabold text-white mb-2"
-                      style={{ backgroundColor: g.accentColor }}
-                    >
-                      {g.id.toUpperCase()}
-                    </span>
-                    <h3 className="font-display font-extrabold text-2xl text-[#1E293B]">
+                    <h3 className="font-display font-extrabold text-xl sm:text-2xl text-[#1E293B]">
                       {g.nameVi}
                     </h3>
-                    <p className="text-base font-semibold text-[#64748B] mt-1">{g.subtitleVi}</p>
+                    <p className="text-sm sm:text-base font-semibold text-[#64748B]">
+                      {g.subtitleVi}
+                    </p>
                   </div>
                 </div>
-                <div className="pt-2">
-                  {isActive ? (
-                    <span className="inline-flex items-center gap-1.5 font-display font-bold text-[#1CB0F6] text-lg">
-                      Vào bản đồ Unit <ArrowRight className="w-5 h-5" />
-                    </span>
-                  ) : (
-                    <span className="inline-block px-3 py-1 rounded-xl bg-[#F1F5F9] text-sm font-bold text-[#64748B]">
-                      Mở rộng ở Phase 5
-                    </span>
-                  )}
-                </div>
+                <span className="inline-flex items-center gap-1 font-display font-bold text-[#1CB0F6] text-base sm:text-lg shrink-0">
+                  Mở bản đồ <ArrowRight className="w-5 h-5" />
+                </span>
               </SurfaceCard>
-            );
+            </Link>
+          ))}
+        </div>
 
-            return isActive ? (
-              <Link key={g.id} href={`/${g.id}`}>
-                {card}
-              </Link>
-            ) : (
-              <div key={g.id}>{card}</div>
-            );
-          })}
+        {/* Compact Upcoming Grades Row */}
+        <div className="flex flex-wrap items-center gap-2 pt-1">
+          <span className="text-xs sm:text-sm font-bold text-[#64748B]">Sắp ra mắt:</span>
+          {upcomingGrades.map((g) => (
+            <span
+              key={g.id}
+              className="px-3 py-1 rounded-full bg-white border border-[#E6ECF5] text-xs sm:text-sm font-bold text-[#64748B]"
+            >
+              {g.nameVi}
+            </span>
+          ))}
         </div>
       </section>
     </div>

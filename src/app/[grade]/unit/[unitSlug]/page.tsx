@@ -23,30 +23,33 @@ export default async function UnitPage({
   if (!unit) notFound();
 
   return (
-    <div className="space-y-6">
-      <div>
+    <div className="space-y-4 sm:space-y-6">
+      {/* Compact Mobile-First Header */}
+      <div className="flex items-center gap-3">
         <Link
           href={`/${parsed.data}`}
-          className="inline-flex items-center gap-1.5 text-sm font-bold text-[#64748B] hover:text-[#1CB0F6] mb-2"
+          aria-label="Quay lại Bản đồ Unit"
+          className="w-11 h-11 rounded-2xl border-2 border-[#E6ECF5] bg-white hover:border-[#1CB0F6] flex items-center justify-center text-[#64748B] hover:text-[#1CB0F6] shrink-0 transition-colors"
         >
-          <ArrowLeft className="w-4 h-4" /> Quay lại Bản đồ Unit
+          <ArrowLeft className="w-5 h-5" />
         </Link>
 
-        <div className="flex flex-wrap items-center gap-3">
-          <span className="text-4xl">{unit.icon}</span>
-          <div>
-            <span className="text-sm font-extrabold uppercase tracking-wider text-[#1CB0F6]">
+        <div className="flex items-center gap-2.5 min-w-0 flex-1">
+          <span className="text-3xl sm:text-4xl shrink-0">{unit.icon}</span>
+          <div className="min-w-0">
+            <p className="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-[#1CB0F6] leading-tight">
               Tiếng Anh 5 • Unit {unit.number}
-            </span>
-            <h1 className="font-display font-extrabold text-3xl sm:text-4xl text-[#1E293B]">
-              {unit.titleEn}{' '}
-              <span className="text-xl sm:text-2xl font-bold text-[#64748B]">
+            </p>
+            <h1 className="font-display font-extrabold text-xl sm:text-3xl text-[#1E293B] truncate leading-tight">
+              {unit.titleEn}
+              <span className="hidden sm:inline text-xl font-bold text-[#64748B]">
+                {' '}
                 — {unit.titleVi}
               </span>
             </h1>
+            <p className="sm:hidden text-xs font-bold text-[#64748B] truncate">{unit.titleVi}</p>
           </div>
         </div>
-        <p className="text-base font-semibold text-[#475569] mt-2">{unit.summaryVi}</p>
       </div>
 
       <UnitShowcaseClient unit={unit} />

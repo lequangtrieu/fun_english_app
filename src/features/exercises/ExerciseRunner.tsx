@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import confetti from 'canvas-confetti';
 import { Flame, RotateCcw, Share2, Trophy, X } from 'lucide-react';
 import type { ExerciseItem } from '@/types/schema';
@@ -65,6 +65,14 @@ export function ExerciseRunner({
   const [showPraiseModal, setShowPraiseModal] = useState(false);
 
   const currentEntry = queue[currentIdx];
+
+  // Preload audio for current & next exercise so tapping play is instant on 4G
+  useEffect(() => {
+    const curr = queue[currentIdx]?.item;
+    const next = queue[currentIdx + 1]?.item;
+    if (curr && 'audioUrl' in curr && curr.audioUrl) audioManager.preload(curr.audioUrl);
+    if (next && 'audioUrl' in next && next.audioUrl) audioManager.preload(next.audioUrl);
+  }, [currentIdx, queue]);
   const totalBase = Math.max(1, exercises.length);
   const progressPct = finished ? 100 : Math.round((currentIdx / Math.max(1, queue.length)) * 100);
 

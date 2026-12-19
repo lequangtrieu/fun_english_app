@@ -26,14 +26,42 @@ export function LearningPathMap({ meta }: { meta: GradeMeta }) {
   const hk1Pct = Math.round((hk1EarnedStars / Math.max(1, hk1MaxStars)) * 100);
 
   return (
-    <div className="space-y-6">
-      {/* Progress Overview Card */}
-      <SurfaceCard className="bg-gradient-to-r from-[#EFF6FF] via-white to-[#FFF7ED] border-[#BFDBFE]">
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-          <div className="space-y-1 flex-1">
+    <div className="space-y-4 sm:space-y-6">
+      {/* Compact 1-Row 50/50 Semester Segmented Control */}
+      <div className="grid grid-cols-2 gap-2 bg-white p-1.5 rounded-2xl border-2 border-[#E6ECF5]">
+        <button
+          type="button"
+          onClick={() => setSemesterTab('hk1')}
+          className={cn(
+            'min-h-[46px] px-3 py-2 rounded-xl font-display font-extrabold text-sm sm:text-base cursor-pointer transition-all',
+            semesterTab === 'hk1'
+              ? 'bg-[#1CB0F6] text-white shadow-sm'
+              : 'text-[#64748B] hover:text-[#1E293B]'
+          )}
+        >
+          📘 Học kỳ 1 (U1–10)
+        </button>
+        <button
+          type="button"
+          onClick={() => setSemesterTab('hk2')}
+          className={cn(
+            'min-h-[46px] px-3 py-2 rounded-xl font-display font-extrabold text-sm sm:text-base cursor-pointer transition-all',
+            semesterTab === 'hk2'
+              ? 'bg-[#FF8A3D] text-white shadow-sm'
+              : 'text-[#64748B] hover:text-[#1E293B]'
+          )}
+        >
+          📙 Học kỳ 2 (U11–20)
+        </button>
+      </div>
+
+      {/* Progress Overview Strip */}
+      {semesterTab === 'hk1' && (
+        <SurfaceCard className="bg-gradient-to-r from-[#EFF6FF] via-white to-[#FFF7ED] border-[#BFDBFE] p-4 sm:p-5">
+          <div className="space-y-1.5">
             <p className="inline-flex items-center gap-1.5 text-sm font-extrabold text-[#1D4ED8]">
               <Sparkles className="w-4 h-4" />
-              Tiến độ chinh phục Học kỳ 1 (Unit 1 – Unit 10)
+              Tiến độ chinh phục Học kỳ 1
             </p>
             <ProgressBar
               value={hk1Pct}
@@ -41,37 +69,11 @@ export function LearningPathMap({ meta }: { meta: GradeMeta }) {
               label={`Đạt ${hk1EarnedStars}/${hk1MaxStars} sao vàng`}
             />
           </div>
-          <div className="flex gap-2 shrink-0">
-            <button
-              type="button"
-              onClick={() => setSemesterTab('hk1')}
-              className={cn(
-                'min-h-[48px] px-4 py-2 rounded-2xl font-display font-bold text-base border-b-4 cursor-pointer transition-all',
-                semesterTab === 'hk1'
-                  ? 'bg-[#1CB0F6] text-white border-[#1492CE]'
-                  : 'bg-white text-[#64748B] border-2 border-[#E6ECF5]'
-              )}
-            >
-              📘 Học kỳ 1 (U1–10)
-            </button>
-            <button
-              type="button"
-              onClick={() => setSemesterTab('hk2')}
-              className={cn(
-                'min-h-[48px] px-4 py-2 rounded-2xl font-display font-bold text-base border-b-4 cursor-pointer transition-all',
-                semesterTab === 'hk2'
-                  ? 'bg-[#FF8A3D] text-white border-[#E06B1F]'
-                  : 'bg-white text-[#64748B] border-2 border-[#E6ECF5]'
-              )}
-            >
-              📙 Học kỳ 2 (U11–20)
-            </button>
-          </div>
-        </div>
-      </SurfaceCard>
+        </SurfaceCard>
+      )}
 
       {/* Unit Cards Grid */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
         {displayedUnits.map((unit) => {
           const uProg = progress.unitProgress[unit.slug];
           const stars = uProg?.starsEarned ?? 0;
@@ -80,8 +82,9 @@ export function LearningPathMap({ meta }: { meta: GradeMeta }) {
           const card = (
             <SurfaceCard
               interactive={unit.ready}
+              padded={false}
               className={cn(
-                'flex items-center justify-between gap-4 h-full',
+                'p-3.5 sm:p-5 flex items-center justify-between gap-3 h-full',
                 unit.ready
                   ? stars === 3
                     ? 'border-[#58CC02] bg-[#F7FEE7]/50'
@@ -89,9 +92,9 @@ export function LearningPathMap({ meta }: { meta: GradeMeta }) {
                   : 'opacity-65 bg-[#F8FAFC]'
               )}
             >
-              <div className="flex items-center gap-4 min-w-0">
+              <div className="flex items-center gap-3 sm:gap-4 min-w-0">
                 <div
-                  className="w-16 h-16 rounded-2xl flex items-center justify-center text-3xl shrink-0 border-b-4"
+                  className="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl flex items-center justify-center text-2xl sm:text-3xl shrink-0 border-b-4"
                   style={{
                     backgroundColor: `${unit.themeColor}22`,
                     borderColor: `${unit.themeColor}66`,
@@ -100,35 +103,37 @@ export function LearningPathMap({ meta }: { meta: GradeMeta }) {
                   {unit.icon}
                 </div>
                 <div className="min-w-0">
-                  <div className="flex items-center gap-2">
+                  <div className="flex items-center gap-1.5">
                     <span className="text-xs font-extrabold uppercase tracking-wider text-[#64748B]">
                       Unit {unit.number}
                     </span>
                     {stars === 3 && <CheckCircle2 className="w-4 h-4 text-[#58CC02]" />}
                   </div>
-                  <h3 className="font-display font-extrabold text-xl text-[#1E293B] truncate">
+                  <h3 className="font-display font-extrabold text-lg sm:text-xl text-[#1E293B] truncate leading-tight">
                     {unit.titleEn}
                   </h3>
-                  <p className="text-sm font-semibold text-[#64748B] truncate">{unit.titleVi}</p>
+                  <p className="text-xs sm:text-sm font-semibold text-[#64748B] truncate">
+                    {unit.titleVi}
+                  </p>
                   {bestScore > 0 && (
-                    <p className="text-xs font-extrabold text-[#58CC02] mt-1">
-                      Kỷ lục bài tập: {bestScore}%
+                    <p className="text-xs font-extrabold text-[#58CC02] mt-0.5">
+                      Kỷ lục: {bestScore}%
                     </p>
                   )}
                 </div>
               </div>
 
-              <div className="flex flex-col items-end gap-2 shrink-0">
+              <div className="flex flex-col items-end gap-1.5 shrink-0">
                 {unit.ready ? (
                   <>
                     <StarRating earned={stars} size="sm" />
-                    <span className="inline-flex items-center gap-1 px-3.5 py-1.5 rounded-xl bg-[#58CC02] text-white font-display font-bold text-sm shadow-xs">
-                      <Play className="w-3.5 h-3.5 fill-white" /> Vào học
+                    <span className="inline-flex items-center gap-1 px-3 py-1 rounded-xl bg-[#58CC02] text-white font-display font-bold text-xs sm:text-sm shadow-xs">
+                      <Play className="w-3 h-3 fill-white" /> Học
                     </span>
                   </>
                 ) : (
-                  <span className="inline-flex items-center gap-1 px-3 py-1 rounded-xl bg-[#E2E8F0] text-[#64748B] font-bold text-xs">
-                    <Lock className="w-3.5 h-3.5" /> Phase 2
+                  <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-xl bg-[#E2E8F0] text-[#64748B] font-bold text-xs">
+                    <Lock className="w-3 h-3" /> Phase 2
                   </span>
                 )}
               </div>

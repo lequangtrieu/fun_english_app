@@ -27,7 +27,7 @@ export function BottomFeedbackSheet({
   return (
     <div
       className={cn(
-        'fixed inset-x-0 bottom-0 z-50 border-t-4 px-4 py-5 shadow-2xl transition-transform',
+        'fixed inset-x-0 bottom-0 z-50 border-t-4 px-4 pt-4 pb-[calc(1.25rem+env(safe-area-inset-bottom))] shadow-2xl transition-transform',
         isCorrect
           ? 'bg-[#ECFDDF] border-[#58CC02] text-[#1E4600]'
           : 'bg-[#FFF0F2] border-[#FF5C6C] text-[#7F1D1D]'

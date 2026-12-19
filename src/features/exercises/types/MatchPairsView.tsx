@@ -67,15 +67,15 @@ export function MatchPairsView({ item, disabled, onSubmit }: Props) {
   };
 
   return (
-    <div className="space-y-4">
-      <p className="text-center text-base font-bold text-[#64748B]">
-        Chạm 1 ô bên trái rồi chạm ô tương ứng bên phải để ghép cặp ({matchedIds.length}/
-        {item.pairs.length})
+    <div className="space-y-3 sm:space-y-4">
+      <p className="text-center text-sm sm:text-base font-bold text-[#64748B]">
+        Chạm 1 ô bên trái → chạm ô khớp bên phải ({matchedIds.length}/{item.pairs.length})
       </p>
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+      {/* Always 2 Parallel Columns Even on Mobile — Zero Up/Down Scrolling! */}
+      <div className="grid grid-cols-2 gap-2.5 sm:gap-4">
         {/* Left Column */}
-        <div className="space-y-3">
+        <div className="space-y-2.5 sm:space-y-3">
           {item.pairs.map((p) => {
             const isMatched = matchedIds.includes(p.id);
             const isSelected = selectedLeft === p.id;
@@ -93,22 +93,22 @@ export function MatchPairsView({ item, disabled, onSubmit }: Props) {
                   }
                 }}
                 className={cn(
-                  'w-full min-h-[60px] px-4 py-3 rounded-2xl border-2 border-b-4 text-left font-display font-bold text-lg flex items-center justify-between gap-2 transition-all cursor-pointer',
+                  'w-full min-h-[62px] sm:min-h-[64px] px-2.5 sm:px-4 py-2.5 rounded-2xl border-2 border-b-4 text-left font-display font-bold text-[14px] sm:text-lg leading-snug flex items-center justify-between gap-1.5 transition-all cursor-pointer',
                   isMatched && 'bg-[#ECFDDF] border-[#58CC02] text-[#166534] opacity-85 cursor-default',
                   !isMatched && isWrong && 'bg-[#FFF0F2] border-[#FF5C6C] text-[#9F1239]',
-                  !isMatched && !isWrong && isSelected && 'bg-[#EFF6FF] border-[#1CB0F6] text-[#0369A1] ring-4 ring-[#1CB0F6]/20',
+                  !isMatched && !isWrong && isSelected && 'bg-[#EFF6FF] border-[#1CB0F6] text-[#0369A1] ring-2 sm:ring-4 ring-[#1CB0F6]/25',
                   !isMatched && !isWrong && !isSelected && 'bg-white border-[#E6ECF5] text-[#1E293B] hover:border-[#94A3B8]'
                 )}
               >
-                <span>{p.left}</span>
-                {isMatched && <CheckCircle2 className="w-5 h-5 text-[#58CC02] shrink-0" />}
+                <span className="break-words">{p.left}</span>
+                {isMatched && <CheckCircle2 className="w-4 h-4 sm:w-5 sm:h-5 text-[#58CC02] shrink-0" />}
               </button>
             );
           })}
         </div>
 
         {/* Right Column */}
-        <div className="space-y-3">
+        <div className="space-y-2.5 sm:space-y-3">
           {rightOrder.map((p) => {
             const isMatched = matchedIds.includes(p.id);
             const isWrong = wrongFlash?.right === p.id;
@@ -119,15 +119,15 @@ export function MatchPairsView({ item, disabled, onSubmit }: Props) {
                 disabled={disabled || isMatched || !selectedLeft}
                 onClick={() => handleRightTap(p.id)}
                 className={cn(
-                  'w-full min-h-[60px] px-4 py-3 rounded-2xl border-2 border-b-4 text-left font-bold text-lg flex items-center justify-between gap-2 transition-all cursor-pointer',
+                  'w-full min-h-[62px] sm:min-h-[64px] px-2.5 sm:px-4 py-2.5 rounded-2xl border-2 border-b-4 text-left font-bold text-[14px] sm:text-lg leading-snug flex items-center justify-between gap-1.5 transition-all cursor-pointer',
                   isMatched && 'bg-[#ECFDDF] border-[#58CC02] text-[#166534] opacity-85 cursor-default',
                   !isMatched && isWrong && 'bg-[#FFF0F2] border-[#FF5C6C] text-[#9F1239]',
                   !isMatched && !isWrong && selectedLeft && 'bg-[#FFFDF7] border-[#FF8A3D]/60 text-[#1E293B] hover:bg-[#FFF7ED]',
                   !isMatched && !isWrong && !selectedLeft && 'bg-white border-[#E6ECF5] text-[#475569]'
                 )}
               >
-                <span>{p.right}</span>
-                {isMatched && <CheckCircle2 className="w-5 h-5 text-[#58CC02] shrink-0" />}
+                <span className="break-words">{p.right}</span>
+                {isMatched && <CheckCircle2 className="w-4 h-4 sm:w-5 sm:h-5 text-[#58CC02] shrink-0" />}
               </button>
             );
           })}

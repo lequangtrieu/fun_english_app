@@ -6,6 +6,7 @@ import { getMediaUrl } from '@/lib/media/mediaUrl';
 import { audioManager } from '@/lib/audio/AudioManager';
 import { isAcceptedAnswer } from '@/lib/scoring/normalize';
 import { KidButton } from '@/components/ui/KidButton';
+import { StickySubmitBar } from '@/features/exercises/StickySubmitBar';
 import { cn } from '@/lib/cn';
 
 type FillInBlankItem = Extract<ExerciseItem, { kind: 'fill_in_blank' }>;
@@ -101,17 +102,19 @@ export function FillInBlankView({ item, disabled, onSubmit }: Props) {
         </div>
       )}
 
-      <div className="flex justify-center pt-1">
-        <KidButton
-          variant="success"
-          size="lg"
-          disabled={disabled || !value.trim()}
-          onClick={handleCheck}
-          className="w-full sm:w-64"
-        >
-          Kiểm tra đáp án
-        </KidButton>
-      </div>
+      {!disabled && (
+        <StickySubmitBar>
+          <KidButton
+            variant="success"
+            size="lg"
+            disabled={!value.trim()}
+            onClick={handleCheck}
+            className="w-full sm:w-64"
+          >
+            Kiểm tra đáp án
+          </KidButton>
+        </StickySubmitBar>
+      )}
     </div>
   );
 }
