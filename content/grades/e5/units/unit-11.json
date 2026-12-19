@@ -1,0 +1,794 @@
+{
+  "id": "unit-11",
+  "grade": "e5",
+  "semester": "hk2",
+  "number": 11,
+  "titleEn": "Family time",
+  "titleVi": "Thời gian bên gia đình",
+  "summaryVi": "Hỏi đáp về các hoạt động du lịch biển và chuyến đi cùng gia đình ở thì Quá khứ đơn (Did you...? / What did your family do...?).",
+  "icon": "🏖️",
+  "themeColor": "#0EA5E9",
+  "posterUrl": "/media/e5/posters/unit-11.webp",
+  "vocab": [
+    {
+      "id": "e5-u11-swim",
+      "word": "swim",
+      "partOfSpeech": "v",
+      "ipa": "/swɪm/",
+      "meaningVi": "bơi lội",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-11/swim.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-11/swim.mp3",
+      "exampleEn": "Did you swim? – Yes, I did. I swam with my mother.",
+      "exampleVi": "Cậu có bơi không? – Có, mình bơi cùng mẹ.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-11/l1-p03.mp3",
+      "tags": [
+        "hk2",
+        "unit-11"
+      ]
+    },
+    {
+      "id": "e5-u11-take-photos",
+      "word": "take photos",
+      "partOfSpeech": "v",
+      "ipa": "/teɪk ˈfəʊtəʊz/",
+      "meaningVi": "chụp ảnh",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-11/take-photos.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-11/take-photos.mp3",
+      "exampleEn": "I took photos with my father.",
+      "exampleVi": "Mình đã chụp ảnh cùng bố.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-11/l1-p06.mp3",
+      "tags": [
+        "hk2",
+        "unit-11"
+      ]
+    },
+    {
+      "id": "e5-u11-collect-seashells",
+      "word": "collect seashells",
+      "partOfSpeech": "v",
+      "ipa": "/kəˈlekt ˈsiːʃelz/",
+      "meaningVi": "nhặt vỏ sò",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-11/collect-seashells.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-11/collect-seashells.mp3",
+      "exampleEn": "I collected seashells with my brother.",
+      "exampleVi": "Mình đã nhặt vỏ sò cùng anh trai.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-11/l1-p09.mp3",
+      "tags": [
+        "hk2",
+        "unit-11"
+      ]
+    },
+    {
+      "id": "e5-u11-walk-on-the-beach",
+      "word": "walk on the beach",
+      "partOfSpeech": "v",
+      "ipa": "/wɔːk ɒn ðə biːtʃ/",
+      "meaningVi": "đi dạo trên bãi biển",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-11/walk-on-the-beach.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-11/walk-on-the-beach.mp3",
+      "exampleEn": "I walked on the beach with my family.",
+      "exampleVi": "Mình đã đi dạo trên bãi biển cùng gia đình.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-11/l1-p12.mp3",
+      "tags": [
+        "hk2",
+        "unit-11"
+      ]
+    },
+    {
+      "id": "e5-u11-take-a-boat-trip-around-the-bay",
+      "word": "take a boat trip around the bay",
+      "partOfSpeech": "v",
+      "ipa": "/teɪk ə bəʊt trɪp əˈraʊnd ðə beɪ/",
+      "meaningVi": "đi thuyền dạo quanh vịnh",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-11/take-a-boat-trip-around-the-bay.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-11/take-a-boat-trip-around-the-bay.mp3",
+      "exampleEn": "We took a boat trip around the bay.",
+      "exampleVi": "Chúng mình đã đi thuyền quanh vịnh.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-11/l2-p02.mp3",
+      "tags": [
+        "hk2",
+        "unit-11"
+      ]
+    },
+    {
+      "id": "e5-u11-eat-seafood",
+      "word": "eat seafood",
+      "partOfSpeech": "v",
+      "ipa": "/iːt ˈsiːfuːd/",
+      "meaningVi": "ăn hải sản",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-11/eat-seafood.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-11/eat-seafood.mp3",
+      "exampleEn": "We ate seafood.",
+      "exampleVi": "Chúng mình đã ăn hải sản.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-11/l2-p04.mp3",
+      "tags": [
+        "hk2",
+        "unit-11"
+      ]
+    },
+    {
+      "id": "e5-u11-see-some-interesting-places",
+      "word": "see some interesting places",
+      "partOfSpeech": "v",
+      "ipa": "/siː sʌm ˈɪntrəstɪŋ ˈpleɪsɪz/",
+      "meaningVi": "tham quan vài nơi thú vị",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-11/see-some-interesting-places.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-11/see-some-interesting-places.mp3",
+      "exampleEn": "We saw some interesting places.",
+      "exampleVi": "Chúng mình đã tham quan vài địa điểm thú vị.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-11/l2-p06.mp3",
+      "tags": [
+        "hk2",
+        "unit-11"
+      ]
+    },
+    {
+      "id": "e5-u11-buy-souvenirs",
+      "word": "buy souvenirs",
+      "partOfSpeech": "v",
+      "ipa": "/baɪ ˌsuːvəˈnɪəz/",
+      "meaningVi": "mua quà lưu niệm",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-11/buy-souvenirs.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-11/buy-souvenirs.mp3",
+      "exampleEn": "We bought souvenirs.",
+      "exampleVi": "Chúng mình đã mua quà lưu niệm.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-11/l2-p08.mp3",
+      "tags": [
+        "hk2",
+        "unit-11"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e5-u11-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi xem ai đó đã làm hoạt động gì chưa (Quá khứ đơn)",
+      "questionTemplate": "Did you ___?",
+      "answerTemplate": "Yes, I did. I ___ with my ___.",
+      "grammarTipVi": "Trong câu hỏi \"Did you + V nguyên thể\", nhưng khi trả lời phải chia động từ quá khứ: swim → swam, take → took, collect → collected, walk → walked!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn mục minh họa",
+          "options": [
+            {
+              "id": "swim",
+              "en": "swim → swam with my mother",
+              "vi": "bơi cùng mẹ",
+              "questionEn": "Did you swim?",
+              "answerEn": "Yes, I did. I swam with my mother.",
+              "imageUrl": "/media/e5/vocab/unit-11/swim.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-11/l1-p01.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-11/l1-p03.mp3"
+            },
+            {
+              "id": "take-photos",
+              "en": "take photos → took photos with my father",
+              "vi": "chụp ảnh cùng bố",
+              "questionEn": "Did you take photos?",
+              "answerEn": "Yes, I did. I took photos with my father.",
+              "imageUrl": "/media/e5/vocab/unit-11/take-photos.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-11/l1-p04.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-11/l1-p06.mp3"
+            },
+            {
+              "id": "collect-seashells",
+              "en": "collect seashells → collected with my brother",
+              "vi": "nhặt vỏ sò cùng anh",
+              "questionEn": "Did you collect seashells?",
+              "answerEn": "Yes, I did. I collected seashells with my brother.",
+              "imageUrl": "/media/e5/vocab/unit-11/collect-seashells.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-11/l1-p07.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-11/l1-p09.mp3"
+            },
+            {
+              "id": "walk-on-the-beach",
+              "en": "walk on the beach → walked with my family",
+              "vi": "đi dạo cùng gia đình",
+              "questionEn": "Did you walk on the beach?",
+              "answerEn": "Yes, I did. I walked on the beach with my family.",
+              "imageUrl": "/media/e5/vocab/unit-11/walk-on-the-beach.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-11/l1-p10.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-11/l1-p12.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "Where did your family go last Sunday?",
+          "vi": "Chủ nhật trước gia đình cậu đã đi đâu?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-11/l1-d02.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "We went to the beach.",
+          "vi": "Chúng mình đã đi biển.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-11/l1-d03.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "Did you swim?",
+          "vi": "Cậu có bơi không?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-11/l1-d04.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "Yes, I did. I swam with my mother.",
+          "vi": "Có chứ. Mình đã bơi cùng mẹ.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-11/l1-d05.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e5-u11-p2",
+      "lesson": 2,
+      "titleVi": "Hỏi xem gia đình đã làm gì ở địa điểm du lịch",
+      "questionTemplate": "What did your family do in ___?",
+      "answerTemplate": "We ___.",
+      "grammarTipVi": "Ghi nhớ 4 động từ bất quy tắc siêu hay thi: take → took, eat → ate, see → saw, buy → bought!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn mục minh họa",
+          "options": [
+            {
+              "id": "take-a-boat-trip-around-the-bay",
+              "en": "Ha Long → took a boat trip",
+              "vi": "Hạ Long → đi thuyền quanh vịnh",
+              "questionEn": "What did your family do in Ha Long?",
+              "answerEn": "We took a boat trip around the bay.",
+              "imageUrl": "/media/e5/vocab/unit-11/take-a-boat-trip-around-the-bay.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-11/l2-p01.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-11/l2-p02.mp3"
+            },
+            {
+              "id": "eat-seafood",
+              "en": "Nha Trang → ate seafood",
+              "vi": "Nha Trang → ăn hải sản",
+              "questionEn": "What did your family do in Nha Trang?",
+              "answerEn": "We ate seafood.",
+              "imageUrl": "/media/e5/vocab/unit-11/eat-seafood.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-11/l2-p03.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-11/l2-p04.mp3"
+            },
+            {
+              "id": "see-some-interesting-places",
+              "en": "Sydney → saw interesting places",
+              "vi": "Sydney → thăm nơi thú vị",
+              "questionEn": "What did your family do in Sydney?",
+              "answerEn": "We saw some interesting places.",
+              "imageUrl": "/media/e5/vocab/unit-11/see-some-interesting-places.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-11/l2-p05.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-11/l2-p06.mp3"
+            },
+            {
+              "id": "buy-souvenirs",
+              "en": "Singapore → bought souvenirs",
+              "vi": "Singapore → mua quà lưu niệm",
+              "questionEn": "What did your family do in Singapore?",
+              "answerEn": "We bought souvenirs.",
+              "imageUrl": "/media/e5/vocab/unit-11/buy-souvenirs.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-11/l2-p07.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-11/l2-p08.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "Where were you?",
+          "vi": "Các cậu đã ở đâu thế?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-11/l2-d02.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "We were in Ha Long.",
+          "vi": "Chúng mình ở Hạ Long.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-11/l2-d03.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "What did your family do in Ha Long?",
+          "vi": "Gia đình cậu đã làm gì ở Hạ Long?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-11/l2-d06.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "We took a boat trip around the bay.",
+          "vi": "Chúng mình đã đi thuyền dạo quanh vịnh.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-11/l2-d07.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [
+    {
+      "id": "e5-u11-ph1",
+      "type": "sentence_stress",
+      "titleVi": "Trọng âm câu trong câu hỏi Wh- (Quá khứ đơn)",
+      "ruleVi": "Nhấn giọng vào từ để hỏi (When/What), động từ chính (go/do) và tên địa danh (London, Finland, Sydney, Paris...).",
+      "items": [
+        {
+          "text": "When did you go to London?",
+          "highlight": "'WHEN did you 'GO to 'LONdon?",
+          "audioUrl": "/media/e5/audio/phonics/unit-11/ph-01.mp3"
+        },
+        {
+          "text": "What did they do in Finland?",
+          "highlight": "'WHAT did they 'DO in 'FINland?",
+          "audioUrl": "/media/e5/audio/phonics/unit-11/ph-02.mp3"
+        },
+        {
+          "text": "When did you go to Sydney?",
+          "highlight": "'WHEN did you 'GO to 'SYDney?",
+          "audioUrl": "/media/e5/audio/phonics/unit-11/ph-03.mp3"
+        },
+        {
+          "text": "What did he do in Paris?",
+          "highlight": "'WHAT did he 'DO in 'PAris?",
+          "audioUrl": "/media/e5/audio/phonics/unit-11/ph-04.mp3"
+        },
+        {
+          "text": "When did she go to England?",
+          "highlight": "'WHEN did she 'GO to 'ENGland?",
+          "audioUrl": "/media/e5/audio/phonics/unit-11/ph-05.mp3"
+        },
+        {
+          "text": "What did they do in Thailand?",
+          "highlight": "'WHAT did they 'DO in 'THAIland?",
+          "audioUrl": "/media/e5/audio/phonics/unit-11/ph-06.mp3"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e5-u11-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-11",
+      "promptEn": "Listen and choose the right picture.",
+      "promptVi": "Nghe và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e5/audio/vocab/unit-11/collect-seashells.mp3",
+      "transcript": "collect seashells",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e5/vocab/unit-11/swim.webp",
+          "label": "swim"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e5/vocab/unit-11/collect-seashells.webp",
+          "label": "collect seashells"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e5/vocab/unit-11/take-photos.webp",
+          "label": "take photos"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"collect seashells\" nghĩa là \"nhặt vỏ sò\"."
+    },
+    {
+      "id": "e5-u11-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-11",
+      "promptEn": "Listen and choose the right picture.",
+      "promptVi": "Nghe thật kỹ và chọn bức tranh khớp nhé!",
+      "audioUrl": "/media/e5/audio/vocab/unit-11/see-some-interesting-places.mp3",
+      "transcript": "see some interesting places",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e5/vocab/unit-11/see-some-interesting-places.webp",
+          "label": "see some interesting places"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e5/vocab/unit-11/take-a-boat-trip-around-the-bay.webp",
+          "label": "take a boat trip around the bay"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e5/vocab/unit-11/eat-seafood.webp",
+          "label": "eat seafood"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"see some interesting places\" nghĩa là \"tham quan vài nơi thú vị\"."
+    },
+    {
+      "id": "e5-u11-std-03",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-11",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ/cụm từ tiếng Anh đúng!",
+      "imageUrl": "/media/e5/vocab/unit-11/walk-on-the-beach.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-11/walk-on-the-beach.mp3",
+      "options": [
+        "swim",
+        "take photos",
+        "walk on the beach",
+        "take a boat trip around the bay"
+      ],
+      "answer": "walk on the beach",
+      "explanationVi": "Bức tranh minh họa cho \"walk on the beach\" (đi dạo trên bãi biển)."
+    },
+    {
+      "id": "e5-u11-std-04",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-11",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Bức tranh này nói về từ/cụm từ nào nhỉ?",
+      "imageUrl": "/media/e5/vocab/unit-11/buy-souvenirs.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-11/buy-souvenirs.mp3",
+      "options": [
+        "eat seafood",
+        "buy souvenirs",
+        "collect seashells",
+        "see some interesting places"
+      ],
+      "answer": "buy souvenirs",
+      "explanationVi": "Đáp án đúng là \"buy souvenirs\" (mua quà lưu niệm)."
+    },
+    {
+      "id": "e5-u11-std-05",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-11",
+      "promptEn": "Match the English words with their Vietnamese meanings.",
+      "promptVi": "Nối từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "swim",
+          "right": "bơi lội",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-11/swim.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "take photos",
+          "right": "chụp ảnh",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-11/take-photos.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "take a boat trip around the bay",
+          "right": "đi thuyền dạo quanh vịnh",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-11/take-a-boat-trip-around-the-bay.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "eat seafood",
+          "right": "ăn hải sản",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-11/eat-seafood.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nhớ chính xác nghĩa của cả 4 từ vựng trọng tâm!"
+    },
+    {
+      "id": "e5-u11-std-06",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-11",
+      "promptEn": "Match each question with the best answer.",
+      "promptVi": "Nối câu hỏi với câu trả lời phù hợp nhất nhé!",
+      "pairs": [
+        {
+          "id": "qa1",
+          "left": "Did you swim?",
+          "right": "Yes, I did. I swam with my mother.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-11/l1-p01.mp3"
+        },
+        {
+          "id": "qa2",
+          "left": "Did you collect seashells?",
+          "right": "Yes, I did. I collected seashells with my brother.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-11/l1-p07.mp3"
+        },
+        {
+          "id": "qa3",
+          "left": "What did your family do in Ha Long?",
+          "right": "We took a boat trip around the bay.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-11/l2-p01.mp3"
+        },
+        {
+          "id": "qa4",
+          "left": "What did your family do in Singapore?",
+          "right": "We bought souvenirs.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-11/l2-p07.mp3"
+        }
+      ],
+      "explanationVi": "Chú ý từ để hỏi và thì của động từ (quá khứ / tương lai / hiện tại) để nối đúng nhé!"
+    },
+    {
+      "id": "e5-u11-std-07",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-11",
+      "promptEn": "Spell the word.",
+      "promptVi": "Ghép chữ cái để viết đúng từ \"hải sản\"!",
+      "imageUrl": "/media/e5/vocab/unit-11/eat-seafood.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-11/eat-seafood.mp3",
+      "meaningVi": "hải sản",
+      "answer": "seafood",
+      "explanationVi": "Hải sản viết là s-e-a-f-o-o-d (sea + food)."
+    },
+    {
+      "id": "e5-u11-std-08",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-11",
+      "promptEn": "Spell the word.",
+      "promptVi": "Ghép chữ cái viết đúng từ \"bãi biển\"!",
+      "imageUrl": "/media/e5/vocab/unit-11/walk-on-the-beach.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-11/walk-on-the-beach.mp3",
+      "meaningVi": "bãi biển",
+      "answer": "beach",
+      "explanationVi": "Bãi biển viết là b-e-a-c-h."
+    },
+    {
+      "id": "e5-u11-std-09",
+      "kind": "fill_in_blank",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-11",
+      "promptEn": "Complete the sentence.",
+      "promptVi": "Chọn động từ quá khứ đúng điền vào chỗ trống!",
+      "sentenceWithBlank": "We _____ a boat trip around the bay.",
+      "wordBank": [
+        "took",
+        "take",
+        "ate",
+        "bought"
+      ],
+      "acceptedAnswers": [
+        "took"
+      ],
+      "explanationVi": "Quá khứ của \"take a boat trip\" là \"took a boat trip\"."
+    },
+    {
+      "id": "e5-u11-std-10",
+      "kind": "reorder_words",
+      "tier": "standard",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-11",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp thành câu hỏi hoàn chỉnh!",
+      "hintVi": "Gia đình cậu đã làm gì ở Nha Trang?",
+      "chunks": [
+        "your family",
+        "What did",
+        "in Nha Trang?",
+        "do"
+      ],
+      "acceptedSentences": [
+        "What did your family do in Nha Trang?"
+      ],
+      "explanationVi": "Cấu trúc: What did + your family + do + in + địa điểm?"
+    },
+    {
+      "id": "e5-u11-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-11",
+      "promptEn": "Choose the correct answer.",
+      "promptVi": "Chọn động từ quá khứ đúng của \"swim\"!",
+      "questionText": "Did you swim? – Yes, I did. I _____ with my mother.",
+      "options": [
+        {
+          "id": "a",
+          "text": "swim"
+        },
+        {
+          "id": "b",
+          "text": "swam"
+        },
+        {
+          "id": "c",
+          "text": "swims"
+        },
+        {
+          "id": "d",
+          "text": "swimming"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "swim là động từ bất quy tắc, quá khứ là swam."
+    },
+    {
+      "id": "e5-u11-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-11",
+      "promptEn": "Choose the correct answer.",
+      "promptVi": "Chọn cặp động từ đúng thì quá khứ!",
+      "questionText": "In Singapore, we _____ souvenirs and _____ seafood.",
+      "options": [
+        {
+          "id": "a",
+          "text": "buy / eat"
+        },
+        {
+          "id": "b",
+          "text": "bought / ate"
+        },
+        {
+          "id": "c",
+          "text": "buyed / eated"
+        },
+        {
+          "id": "d",
+          "text": "buying / eating"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Quá khứ của buy là bought, quá khứ của eat là ate."
+    },
+    {
+      "id": "e5-u11-adv-03",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-11",
+      "promptEn": "Choose the correct answer.",
+      "promptVi": "Điền đúng dạng động từ sau \"Did you\"!",
+      "questionText": "Did you _____ seashells on the beach?",
+      "options": [
+        {
+          "id": "a",
+          "text": "collect"
+        },
+        {
+          "id": "b",
+          "text": "collected"
+        },
+        {
+          "id": "c",
+          "text": "collecting"
+        },
+        {
+          "id": "d",
+          "text": "collects"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Sau trợ động từ Did, động từ luôn giữ nguyên thể không chia: Did you collect...?"
+    },
+    {
+      "id": "e5-u11-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-11",
+      "promptEn": "Type the missing verb.",
+      "promptVi": "Tự gõ động từ quá khứ của \"see\" vào chỗ trống!",
+      "sentenceWithBlank": "We _____ some interesting places in Sydney.",
+      "acceptedAnswers": [
+        "saw"
+      ],
+      "explanationVi": "Quá khứ của see là saw."
+    },
+    {
+      "id": "e5-u11-adv-05",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-11",
+      "promptEn": "Type the missing verb.",
+      "promptVi": "Tự gõ động từ quá khứ của \"take\" vào chỗ trống!",
+      "sentenceWithBlank": "I _____ photos with my father yesterday.",
+      "acceptedAnswers": [
+        "took"
+      ],
+      "explanationVi": "Quá khứ của take là took."
+    },
+    {
+      "id": "e5-u11-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-11",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp thành câu kể hoàn chỉnh!",
+      "hintVi": "Chúng mình đã đi thuyền dạo quanh vịnh.",
+      "chunks": [
+        "a boat trip",
+        "We",
+        "around the bay.",
+        "took"
+      ],
+      "acceptedSentences": [
+        "We took a boat trip around the bay."
+      ],
+      "explanationVi": "Câu chuẩn: We took a boat trip around the bay."
+    },
+    {
+      "id": "e5-u11-adv-07",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-11",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp câu kể về hoạt động trên biển!",
+      "hintVi": "Mình đã nhặt vỏ sò cùng anh trai.",
+      "chunks": [
+        "with",
+        "I",
+        "seashells",
+        "collected",
+        "my brother."
+      ],
+      "acceptedSentences": [
+        "I collected seashells with my brother."
+      ],
+      "explanationVi": "Câu chuẩn: I collected seashells with my brother."
+    },
+    {
+      "id": "e5-u11-adv-08",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-11",
+      "promptEn": "Listen and choose the stressed words.",
+      "promptVi": "Nghe câu hỏi và chọn nhóm từ được nhấn trọng âm câu!",
+      "audioUrl": "/media/e5/audio/phonics/unit-11/ph-01.mp3",
+      "questionText": "When did you go to London?",
+      "options": [
+        {
+          "id": "a",
+          "text": "When / go / London"
+        },
+        {
+          "id": "b",
+          "text": "did / you / to"
+        },
+        {
+          "id": "c",
+          "text": "you / to"
+        },
+        {
+          "id": "d",
+          "text": "did / to"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong câu hỏi Wh-, ta nhấn trọng âm vào từ để hỏi (When), động từ chính (go) và danh từ riêng (London)."
+    }
+  ]
+}

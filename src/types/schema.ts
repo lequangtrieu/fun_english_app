@@ -176,6 +176,7 @@ export const ExerciseItemSchema = z.discriminatedUnion('kind', [
   BaseExerciseSchema.extend({
     kind: z.literal('multiple_choice'),
     audioUrl: z.string().optional(),
+    transcript: z.string().optional(),
     imageUrl: z.string().optional(),
     questionText: z.string().min(1),
     options: z
@@ -215,6 +216,7 @@ export const ExerciseItemSchema = z.discriminatedUnion('kind', [
   BaseExerciseSchema.extend({
     kind: z.literal('listen_number'),
     audioUrl: z.string().min(1),
+    transcript: z.string().optional(),
     items: z
       .array(
         z.object({
@@ -225,6 +227,14 @@ export const ExerciseItemSchema = z.discriminatedUnion('kind', [
         })
       )
       .min(2),
+  }),
+  BaseExerciseSchema.extend({
+    kind: z.literal('listen_tick_cross'),
+    audioUrl: z.string().min(1),
+    transcript: z.string().optional(),
+    imageUrl: z.string().min(1),
+    pictureLabel: z.string().min(1),
+    expectedTick: z.boolean(),
   }),
 ]);
 export type ExerciseItem = z.infer<typeof ExerciseItemSchema>;
@@ -300,6 +310,8 @@ export const MockExamDataSchema = z.object({
   grade: GradeIdSchema,
   semester: SemesterIdSchema,
   title: z.string().min(1),
+  subtitleVi: z.string().optional(),
+  difficultyLabel: z.string().optional(),
   durationMinutes: z.number().int().positive().default(35),
   totalPoints: z.literal(10),
   maxAudioReplays: z.number().int().positive().default(2),
@@ -320,6 +332,7 @@ export const MockExamDataSchema = z.object({
           instructionEn: z.string().min(1),
           instructionVi: z.string().min(1),
           pointsPerQuestion: z.number().positive(),
+          exampleText: z.string().optional(),
           questions: z.array(ExerciseItemSchema).min(1),
         })
       ),
@@ -327,6 +340,46 @@ export const MockExamDataSchema = z.object({
   ),
 });
 export type MockExamData = z.infer<typeof MockExamDataSchema>;
+
+export const SpeakingPracticeSetSchema = z.object({
+  id: z.string().min(1),
+  grade: GradeIdSchema,
+  semester: SemesterIdSchema,
+  titleVi: z.string().min(1),
+  subtitleVi: z.string().min(1),
+  part1Warmup: z.array(
+    z.object({
+      id: z.string().min(1),
+      questionEn: z.string().min(1),
+      questionVi: z.string().min(1),
+      sampleAnswerEn: z.string().min(1),
+      audioUrl: z.string().optional(),
+      unitRef: z.string().min(1),
+    })
+  ),
+  part2Pictures: z.array(
+    z.object({
+      id: z.string().min(1),
+      imageUrl: z.string().min(1),
+      promptEn: z.string().min(1),
+      promptVi: z.string().min(1),
+      sampleAnswerEn: z.string().min(1),
+      audioUrl: z.string().optional(),
+      unitRef: z.string().min(1),
+    })
+  ),
+  part3Topics: z.array(
+    z.object({
+      id: z.string().min(1),
+      topicEn: z.string().min(1),
+      topicVi: z.string().min(1),
+      guidingQuestions: z.array(z.string().min(1)).min(2),
+      sampleTalkEn: z.string().min(1),
+      unitRef: z.string().min(1),
+    })
+  ),
+});
+export type SpeakingPracticeSet = z.infer<typeof SpeakingPracticeSetSchema>;
 
 // ============================================================================
 // 5. STUDENT PROGRESS (LOCALSTORAGE NOW -> SUPABASE PHASE 4)

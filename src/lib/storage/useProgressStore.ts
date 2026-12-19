@@ -16,6 +16,13 @@ interface ProgressState {
   recordPracticeResult: (unitId: string, tier: 'standard' | 'advance', scorePercent: number) => 1 | 2 | 3;
   recordMistake: (questionId: string, unitId: string) => void;
   resolveMistake: (questionId: string) => void;
+  recordExamAttempt: (attempt: {
+    examId: string;
+    score: number;
+    durationSeconds: number;
+    scoreBySkill: { listening: number; reading: number; writing: number };
+    weakUnits: string[];
+  }) => void;
   resetAll: () => Promise<void>;
 }
 
@@ -210,6 +217,43 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
       mistakesBank: current.mistakesBank.map((m) =>
         m.questionId === questionId ? { ...m, resolved: true } : m
       ),
+    };
+    set({ progress: next });
+    void progressRepository.save(next);
+  },
+
+  recordExamAttempt: (attempt) => {
+    const current = get().progress;
+    const bonusStars = attempt.score >= 9 ? 3 : attempt.score >= 7 ? 2 : 1;
+    const prevBest = current.examHistory
+      .filter((h) => h.examId === attempt.examId)
+      .reduce((max, h) => Math.max(max, h.score), -1);
+    const prevStars = prevBest >= 9 ? 3 : prevBest >= 7 ? 2 : prevBest >= 0 ? 1 : 0;
+    const starDiff = Math.max(0, bonusStars - prevStars);
+
+    const newEntry = {
+      attemptId: `att-${Date.now()}`,
+      examId: attempt.examId,
+      takenAt: new Date().toISOString(),
+      score: Math.round(attempt.score * 100) / 100,
+      maxScore: 10,
+      durationSeconds: attempt.durationSeconds,
+      scoreBySkill: {
+        listening: Math.round(attempt.scoreBySkill.listening * 100) / 100,
+        reading: Math.round(attempt.scoreBySkill.reading * 100) / 100,
+        writing: Math.round(attempt.scoreBySkill.writing * 100) / 100,
+      },
+      weakUnits: attempt.weakUnits,
+    };
+
+    const next: StudentProgress = {
+      ...current,
+      gamification: {
+        ...withUpdatedStreak(current),
+        totalStars: current.gamification.totalStars + starDiff,
+        xp: current.gamification.xp + Math.round(40 + attempt.score * 6),
+      },
+      examHistory: [newEntry, ...current.examHistory].slice(0, 30),
     };
     set({ progress: next });
     void progressRepository.save(next);

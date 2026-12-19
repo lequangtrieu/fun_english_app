@@ -67,9 +67,9 @@ export default function HomePage() {
             <Trophy className="w-5 h-5 sm:w-6 sm:h-6" />
           </span>
           <div>
-            <h2 className="font-display font-bold text-sm sm:text-xl leading-tight">Phiếu Zalo</h2>
+            <h2 className="font-display font-bold text-sm sm:text-xl leading-tight">Thi thử 10đ</h2>
             <p className="hidden sm:block text-sm text-[#64748B] font-semibold mt-0.5">
-              180 bài tập HK1 kèm phiếu khen gửi Ba/Mẹ.
+              360 bài tập, 6 đề chuẩn TT27 &amp; phiếu khen Zalo.
             </p>
           </div>
         </SurfaceCard>
@@ -81,7 +81,7 @@ export default function HomePage() {
           <h2 className="font-display font-extrabold text-xl sm:text-2xl text-[#1E293B]">
             Khối lớp đang mở
           </h2>
-          <span className="text-xs sm:text-sm font-bold text-[#58CC02]">✅ HK1 (U1–10) sẵn sàng</span>
+          <span className="text-xs sm:text-sm font-bold text-[#58CC02]">✅ Đủ 20 Unit (HK1–HK2)</span>
         </div>
 
         <div className="grid grid-cols-1 gap-3">
@@ -113,6 +113,28 @@ export default function HomePage() {
               </SurfaceCard>
             </Link>
           ))}
+        </div>
+
+        {/* Quick Access Bar for Grade 5 */}
+        <div className="grid grid-cols-3 gap-2 sm:gap-3">
+          <Link
+            href="/e5/semester/hk1"
+            className="rounded-2xl bg-white border-2 border-[#BFDBFE] hover:border-[#1CB0F6] p-3 text-center font-display font-extrabold text-xs sm:text-base text-[#1D4ED8] transition-all"
+          >
+            📘 Ôn Học kỳ 1
+          </Link>
+          <Link
+            href="/e5/semester/hk2"
+            className="rounded-2xl bg-white border-2 border-[#FED7AA] hover:border-[#FF8A3D] p-3 text-center font-display font-extrabold text-xs sm:text-base text-[#C2410C] transition-all"
+          >
+            📙 Ôn Học kỳ 2
+          </Link>
+          <Link
+            href="/e5/exams"
+            className="rounded-2xl bg-[#FEFCE8] border-2 border-[#FDE047] hover:border-[#F59E0B] p-3 text-center font-display font-extrabold text-xs sm:text-base text-[#B45309] transition-all"
+          >
+            🏆 Thi thử 10đ
+          </Link>
         </div>
 
         {/* Compact Upcoming Grades Row */}

@@ -145,7 +145,7 @@
       "titleVi": "Thời gian bên gia đình",
       "icon": "🏖️",
       "themeColor": "#06B6D4",
-      "ready": false
+      "ready": true
     },
     {
       "slug": "unit-12",
@@ -155,7 +155,7 @@
       "titleVi": "Ngày Tết của chúng mình",
       "icon": "🧧",
       "themeColor": "#EF4444",
-      "ready": false
+      "ready": true
     },
     {
       "slug": "unit-13",
@@ -165,7 +165,7 @@
       "titleVi": "Những ngày đặc biệt",
       "icon": "🎉",
       "themeColor": "#F59E0B",
-      "ready": false
+      "ready": true
     },
     {
       "slug": "unit-14",
@@ -175,7 +175,7 @@
       "titleVi": "Giữ gìn sức khỏe",
       "icon": "🥗",
       "themeColor": "#22C55E",
-      "ready": false
+      "ready": true
     },
     {
       "slug": "unit-15",
@@ -185,7 +185,7 @@
       "titleVi": "Sức khỏe của chúng mình",
       "icon": "🩺",
       "themeColor": "#14B8A6",
-      "ready": false
+      "ready": true
     },
     {
       "slug": "unit-16",
@@ -195,7 +195,7 @@
       "titleVi": "Các mùa và thời tiết",
       "icon": "☀️",
       "themeColor": "#F97316",
-      "ready": false
+      "ready": true
     },
     {
       "slug": "unit-17",
@@ -205,7 +205,7 @@
       "titleVi": "Truyện thiếu nhi",
       "icon": "📖",
       "themeColor": "#8B5CF6",
-      "ready": false
+      "ready": true
     },
     {
       "slug": "unit-18",
@@ -215,7 +215,7 @@
       "titleVi": "Phương tiện giao thông",
       "icon": "🚲",
       "themeColor": "#3B82F6",
-      "ready": false
+      "ready": true
     },
     {
       "slug": "unit-19",
@@ -225,7 +225,7 @@
       "titleVi": "Danh lam thắng cảnh",
       "icon": "🏞️",
       "themeColor": "#10B981",
-      "ready": false
+      "ready": true
     },
     {
       "slug": "unit-20",
@@ -235,7 +235,7 @@
       "titleVi": "Kỳ nghỉ hè của chúng mình",
       "icon": "🏝️",
       "themeColor": "#0EA5E9",
-      "ready": false
+      "ready": true
     }
   ]
 }

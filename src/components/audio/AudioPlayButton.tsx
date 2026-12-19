@@ -12,6 +12,7 @@ interface AudioPlayButtonProps {
   label?: string;
   size?: 'sm' | 'md';
   className?: string;
+  onPlayStart?: () => void;
 }
 
 export function AudioPlayButton({
@@ -21,6 +22,7 @@ export function AudioPlayButton({
   label = 'Nghe',
   size = 'md',
   className,
+  onPlayStart,
 }: AudioPlayButtonProps) {
   const [playingRate, setPlayingRate] = useState<null | 1.0 | 0.8>(null);
 
@@ -29,7 +31,10 @@ export function AudioPlayButton({
     void audioManager.playClip(audioUrl, {
       rate,
       fallbackText,
-      onStart: () => setPlayingRate(rate),
+      onStart: () => {
+        setPlayingRate(rate);
+        onPlayStart?.();
+      },
       onEnd: () => setPlayingRate(null),
       onError: () => setPlayingRate(null),
     });

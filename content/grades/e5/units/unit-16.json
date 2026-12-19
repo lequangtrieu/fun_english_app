@@ -1,0 +1,784 @@
+{
+  "id": "unit-16",
+  "grade": "e5",
+  "semester": "hk2",
+  "number": 16,
+  "titleEn": "Seasons and the weather",
+  "titleVi": "Các mùa và thời tiết",
+  "summaryVi": "Hỏi đáp về thời tiết các mùa (How's the weather in...?) và trang phục thường mặc theo mùa (What do you usually wear in...?).",
+  "icon": "🌦️",
+  "themeColor": "#F59E0B",
+  "posterUrl": "/media/e5/posters/unit-16.webp",
+  "vocab": [
+    {
+      "id": "e5-u16-summer",
+      "word": "summer",
+      "partOfSpeech": "n",
+      "ipa": "/ˈsʌmə/",
+      "meaningVi": "mùa hè (nóng – hot)",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-16/summer.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-16/summer.mp3",
+      "exampleEn": "How's the weather in Ha Noi in summer? – It's hot.",
+      "exampleVi": "Thời tiết Hà Nội mùa hè thế nào? – Trời nóng.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-16/l1-p01.mp3",
+      "tags": [
+        "hk2",
+        "unit-16"
+      ]
+    },
+    {
+      "id": "e5-u16-autumn",
+      "word": "autumn",
+      "partOfSpeech": "n",
+      "ipa": "/ˈɔːtəm/",
+      "meaningVi": "mùa thu (mát – cool)",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-16/autumn.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-16/autumn.mp3",
+      "exampleEn": "How's the weather in Ha Noi in autumn? – It's cool.",
+      "exampleVi": "Thời tiết Hà Nội mùa thu thế nào? – Trời mát.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-16/l1-p03.mp3",
+      "tags": [
+        "hk2",
+        "unit-16"
+      ]
+    },
+    {
+      "id": "e5-u16-winter",
+      "word": "winter",
+      "partOfSpeech": "n",
+      "ipa": "/ˈwɪntə/",
+      "meaningVi": "mùa đông (lạnh – cold)",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-16/winter.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-16/winter.mp3",
+      "exampleEn": "How's the weather in Ha Noi in winter? – It's cold.",
+      "exampleVi": "Thời tiết Hà Nội mùa đông thế nào? – Trời lạnh.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-16/l1-p05.mp3",
+      "tags": [
+        "hk2",
+        "unit-16"
+      ]
+    },
+    {
+      "id": "e5-u16-spring",
+      "word": "spring",
+      "partOfSpeech": "n",
+      "ipa": "/sprɪŋ/",
+      "meaningVi": "mùa xuân (ấm – warm)",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-16/spring.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-16/spring.mp3",
+      "exampleEn": "How's the weather in Ha Noi in spring? – It's warm.",
+      "exampleVi": "Thời tiết Hà Nội mùa xuân thế nào? – Trời ấm áp.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-16/l1-p07.mp3",
+      "tags": [
+        "hk2",
+        "unit-16"
+      ]
+    },
+    {
+      "id": "e5-u16-blouse",
+      "word": "blouse",
+      "partOfSpeech": "n",
+      "ipa": "/blaʊz/",
+      "meaningVi": "áo sơ mi nữ / áo kiểu",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-16/blouse.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-16/blouse.mp3",
+      "exampleEn": "I wear a blouse.",
+      "exampleVi": "Mình mặc một chiếc áo kiểu.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-16/l2-p02.mp3",
+      "tags": [
+        "hk2",
+        "unit-16"
+      ]
+    },
+    {
+      "id": "e5-u16-trousers",
+      "word": "trousers",
+      "partOfSpeech": "n",
+      "ipa": "/ˈtraʊzəz/",
+      "meaningVi": "quần dài",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-16/trousers.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-16/trousers.mp3",
+      "exampleEn": "I wear trousers.",
+      "exampleVi": "Mình mặc quần dài.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-16/l2-p04.mp3",
+      "tags": [
+        "hk2",
+        "unit-16"
+      ]
+    },
+    {
+      "id": "e5-u16-jeans",
+      "word": "jeans",
+      "partOfSpeech": "n",
+      "ipa": "/dʒiːnz/",
+      "meaningVi": "quần bò / quần jeans",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-16/jeans.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-16/jeans.mp3",
+      "exampleEn": "I wear jeans.",
+      "exampleVi": "Mình mặc quần jeans.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-16/l2-p06.mp3",
+      "tags": [
+        "hk2",
+        "unit-16"
+      ]
+    },
+    {
+      "id": "e5-u16-jumper",
+      "word": "jumper",
+      "partOfSpeech": "n",
+      "ipa": "/ˈdʒʌmpə/",
+      "meaningVi": "áo len chui đầu",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-16/jumper.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-16/jumper.mp3",
+      "exampleEn": "I wear a jumper.",
+      "exampleVi": "Mình mặc một chiếc áo len.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-16/l2-p08.mp3",
+      "tags": [
+        "hk2",
+        "unit-16"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e5-u16-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi đáp về thời tiết theo từng mùa",
+      "questionTemplate": "How's the weather in Ha Noi in ___?",
+      "answerTemplate": "It's ___.",
+      "grammarTipVi": "Ghi nhớ 4 cặp mùa – thời tiết chuẩn Anh–Anh: spring (warm), summer (hot), autumn (cool), winter (cold)! Dùng \"in\" trước mùa.",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn mục minh họa",
+          "options": [
+            {
+              "id": "summer",
+              "en": "summer → hot",
+              "vi": "mùa hè → nóng",
+              "questionEn": "How's the weather in Ha Noi in summer?",
+              "answerEn": "It's hot.",
+              "imageUrl": "/media/e5/vocab/unit-16/summer.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-16/l1-p01.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-16/l1-p02.mp3"
+            },
+            {
+              "id": "autumn",
+              "en": "autumn → cool",
+              "vi": "mùa thu → mát mẻ",
+              "questionEn": "How's the weather in Ha Noi in autumn?",
+              "answerEn": "It's cool.",
+              "imageUrl": "/media/e5/vocab/unit-16/autumn.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-16/l1-p03.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-16/l1-p04.mp3"
+            },
+            {
+              "id": "winter",
+              "en": "winter → cold",
+              "vi": "mùa đông → lạnh",
+              "questionEn": "How's the weather in Ha Noi in winter?",
+              "answerEn": "It's cold.",
+              "imageUrl": "/media/e5/vocab/unit-16/winter.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-16/l1-p05.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-16/l1-p06.mp3"
+            },
+            {
+              "id": "spring",
+              "en": "spring → warm",
+              "vi": "mùa xuân → ấm áp",
+              "questionEn": "How's the weather in Ha Noi in spring?",
+              "answerEn": "It's warm.",
+              "imageUrl": "/media/e5/vocab/unit-16/spring.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-16/l1-p07.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-16/l1-p08.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "Hi, Bill. Is it cold there?",
+          "vi": "Chào Bill. Ở đó trời có lạnh không?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-16/l1-d02.mp3"
+        },
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "Yes, it is. It's winter in Sydney, you know.",
+          "vi": "Có chứ. Ở Sydney đang là mùa đông mà.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-16/l1-d04.mp3"
+        },
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "How's the weather in Ha Noi?",
+          "vi": "Thời tiết ở Hà Nội thế nào?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-16/l1-d05.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "It's very hot. It's summer here.",
+          "vi": "Trời rất nóng. Ở đây đang là mùa hè.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-16/l1-d06.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e5-u16-p2",
+      "lesson": 2,
+      "titleVi": "Hỏi đáp về trang phục thường mặc theo mùa",
+      "questionTemplate": "What do you usually wear in ___?",
+      "answerTemplate": "I wear ___.",
+      "grammarTipVi": "Dùng \"a\" với đồ số ít (a blouse, a jumper), KHÔNG dùng \"a\" với đồ luôn ở số nhiều (trousers, jeans)!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn mục minh họa",
+          "options": [
+            {
+              "id": "blouse",
+              "en": "spring → a blouse",
+              "vi": "mùa xuân → áo kiểu",
+              "questionEn": "What do you usually wear in spring?",
+              "answerEn": "I wear a blouse.",
+              "imageUrl": "/media/e5/vocab/unit-16/blouse.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-16/l2-p01.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-16/l2-p02.mp3"
+            },
+            {
+              "id": "trousers",
+              "en": "summer → trousers",
+              "vi": "mùa hè → quần dài",
+              "questionEn": "What do you usually wear in summer?",
+              "answerEn": "I wear trousers.",
+              "imageUrl": "/media/e5/vocab/unit-16/trousers.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-16/l2-p03.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-16/l2-p04.mp3"
+            },
+            {
+              "id": "jeans",
+              "en": "autumn → jeans",
+              "vi": "mùa thu → quần jeans",
+              "questionEn": "What do you usually wear in autumn?",
+              "answerEn": "I wear jeans.",
+              "imageUrl": "/media/e5/vocab/unit-16/jeans.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-16/l2-p05.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-16/l2-p06.mp3"
+            },
+            {
+              "id": "jumper",
+              "en": "winter → a jumper",
+              "vi": "mùa đông → áo len",
+              "questionEn": "What do you usually wear in winter?",
+              "answerEn": "I wear a jumper.",
+              "imageUrl": "/media/e5/vocab/unit-16/jumper.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-16/l2-p07.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-16/l2-p08.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "How's the weather in Ha Noi in winter?",
+          "vi": "Thời tiết Hà Nội mùa đông thế nào?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-16/l2-d01.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "It's cold and dry.",
+          "vi": "Trời lạnh và khô.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-16/l2-d02.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "What do you usually wear in winter?",
+          "vi": "Cậu thường mặc gì vào mùa đông?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-16/l2-d03.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "I wear a jumper.",
+          "vi": "Mình mặc áo len.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-16/l2-d04.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [
+    {
+      "id": "e5-u16-ph1",
+      "type": "intonation",
+      "titleVi": "Ngữ điệu xuống giọng (↘) ở cuối câu trần thuật",
+      "ruleVi": "Khi đọc câu kể (Statements) về thời tiết hoặc trang phục, ta hạ thấp giọng ở cuối câu (↘).",
+      "items": [
+        {
+          "text": "It's cloudy in autumn.",
+          "highlight": "It's cloudy in autumn. ↘",
+          "audioUrl": "/media/e5/audio/phonics/unit-16/ph-01.mp3"
+        },
+        {
+          "text": "I wear jeans in winter.",
+          "highlight": "I wear jeans in winter. ↘",
+          "audioUrl": "/media/e5/audio/phonics/unit-16/ph-02.mp3"
+        },
+        {
+          "text": "It's humid in spring.",
+          "highlight": "It's humid in spring. ↘",
+          "audioUrl": "/media/e5/audio/phonics/unit-16/ph-03.mp3"
+        },
+        {
+          "text": "Dresses are perfect for today.",
+          "highlight": "Dresses are perfect for today. ↘",
+          "audioUrl": "/media/e5/audio/phonics/unit-16/ph-04.mp3"
+        },
+        {
+          "text": "I wear trousers in summer.",
+          "highlight": "I wear trousers in summer. ↘",
+          "audioUrl": "/media/e5/audio/phonics/unit-16/ph-05.mp3"
+        },
+        {
+          "text": "Jackets are good for winter.",
+          "highlight": "Jackets are good for winter. ↘",
+          "audioUrl": "/media/e5/audio/phonics/unit-16/ph-06.mp3"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e5-u16-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-16",
+      "promptEn": "Listen and choose the right picture.",
+      "promptVi": "Nghe và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e5/audio/vocab/unit-16/winter.mp3",
+      "transcript": "winter",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e5/vocab/unit-16/summer.webp",
+          "label": "summer"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e5/vocab/unit-16/winter.webp",
+          "label": "winter"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e5/vocab/unit-16/autumn.webp",
+          "label": "autumn"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"winter\" nghĩa là \"mùa đông (lạnh – cold)\"."
+    },
+    {
+      "id": "e5-u16-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-16",
+      "promptEn": "Listen and choose the right picture.",
+      "promptVi": "Nghe thật kỹ và chọn bức tranh khớp nhé!",
+      "audioUrl": "/media/e5/audio/vocab/unit-16/jeans.mp3",
+      "transcript": "jeans",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e5/vocab/unit-16/jeans.webp",
+          "label": "jeans"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e5/vocab/unit-16/blouse.webp",
+          "label": "blouse"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e5/vocab/unit-16/trousers.webp",
+          "label": "trousers"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"jeans\" nghĩa là \"quần bò / quần jeans\"."
+    },
+    {
+      "id": "e5-u16-std-03",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-16",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ/cụm từ tiếng Anh đúng!",
+      "imageUrl": "/media/e5/vocab/unit-16/spring.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-16/spring.mp3",
+      "options": [
+        "summer",
+        "autumn",
+        "spring",
+        "blouse"
+      ],
+      "answer": "spring",
+      "explanationVi": "Bức tranh minh họa cho \"spring\" (mùa xuân (ấm – warm))."
+    },
+    {
+      "id": "e5-u16-std-04",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-16",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Bức tranh này nói về từ/cụm từ nào nhỉ?",
+      "imageUrl": "/media/e5/vocab/unit-16/jumper.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-16/jumper.mp3",
+      "options": [
+        "trousers",
+        "jumper",
+        "winter",
+        "jeans"
+      ],
+      "answer": "jumper",
+      "explanationVi": "Đáp án đúng là \"jumper\" (áo len chui đầu)."
+    },
+    {
+      "id": "e5-u16-std-05",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-16",
+      "promptEn": "Match the English words with their Vietnamese meanings.",
+      "promptVi": "Nối từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "summer",
+          "right": "mùa hè (nóng – hot)",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-16/summer.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "autumn",
+          "right": "mùa thu (mát – cool)",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-16/autumn.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "blouse",
+          "right": "áo sơ mi nữ / áo kiểu",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-16/blouse.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "trousers",
+          "right": "quần dài",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-16/trousers.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nhớ chính xác nghĩa của cả 4 từ vựng trọng tâm!"
+    },
+    {
+      "id": "e5-u16-std-06",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-16",
+      "promptEn": "Match each question with the best answer.",
+      "promptVi": "Nối câu hỏi với câu trả lời phù hợp nhất nhé!",
+      "pairs": [
+        {
+          "id": "qa1",
+          "left": "How's the weather in Ha Noi in summer?",
+          "right": "It's hot.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-16/l1-p01.mp3"
+        },
+        {
+          "id": "qa2",
+          "left": "How's the weather in Ha Noi in winter?",
+          "right": "It's cold.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-16/l1-p05.mp3"
+        },
+        {
+          "id": "qa3",
+          "left": "What do you usually wear in spring?",
+          "right": "I wear a blouse.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-16/l2-p01.mp3"
+        },
+        {
+          "id": "qa4",
+          "left": "What do you usually wear in winter?",
+          "right": "I wear a jumper.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-16/l2-p07.mp3"
+        }
+      ],
+      "explanationVi": "Chú ý từ để hỏi và thì của động từ (quá khứ / tương lai / hiện tại) để nối đúng nhé!"
+    },
+    {
+      "id": "e5-u16-std-07",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-16",
+      "promptEn": "Spell the word.",
+      "promptVi": "Ghép chữ cái tạo từ \"mùa thu\" chuẩn Anh–Anh!",
+      "imageUrl": "/media/e5/vocab/unit-16/autumn.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-16/autumn.mp3",
+      "meaningVi": "mùa thu",
+      "answer": "autumn",
+      "explanationVi": "Mùa thu theo chuẩn Anh–Anh viết là a-u-t-u-m-n (chữ n cuối câm)."
+    },
+    {
+      "id": "e5-u16-std-08",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-16",
+      "promptEn": "Spell the word.",
+      "promptVi": "Ghép chữ cái tạo từ \"áo len chui đầu\"!",
+      "imageUrl": "/media/e5/vocab/unit-16/jumper.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-16/jumper.mp3",
+      "meaningVi": "áo len chui đầu",
+      "answer": "jumper",
+      "explanationVi": "Áo len chui đầu viết là j-u-m-p-e-r."
+    },
+    {
+      "id": "e5-u16-std-09",
+      "kind": "fill_in_blank",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-16",
+      "promptEn": "Complete the sentence.",
+      "promptVi": "Chọn tính từ thời tiết đúng cho mùa đông!",
+      "sentenceWithBlank": "How's the weather in winter? – It's _____.",
+      "wordBank": [
+        "cold",
+        "hot",
+        "warm",
+        "jeans"
+      ],
+      "acceptedAnswers": [
+        "cold"
+      ],
+      "explanationVi": "Mùa đông (winter) thời tiết lạnh (cold)."
+    },
+    {
+      "id": "e5-u16-std-10",
+      "kind": "reorder_words",
+      "tier": "standard",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-16",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp thành câu hỏi hoàn chỉnh!",
+      "hintVi": "Cậu thường mặc gì vào mùa đông?",
+      "chunks": [
+        "usually wear",
+        "What do you",
+        "in winter?"
+      ],
+      "acceptedSentences": [
+        "What do you usually wear in winter?"
+      ],
+      "explanationVi": "Câu chuẩn: What do you usually wear in winter?"
+    },
+    {
+      "id": "e5-u16-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-16",
+      "promptEn": "Choose the correct answer.",
+      "promptVi": "Chọn câu đúng ngữ pháp với \"trousers\"!",
+      "questionText": "What do you usually wear in summer?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I wear a trousers."
+        },
+        {
+          "id": "b",
+          "text": "I wear trousers."
+        },
+        {
+          "id": "c",
+          "text": "I wearing trousers."
+        },
+        {
+          "id": "d",
+          "text": "I wears trousers."
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "trousers là danh từ số nhiều nên KHÔNG dùng mạo từ \"a\"."
+    },
+    {
+      "id": "e5-u16-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-16",
+      "promptEn": "Choose the correct answer.",
+      "promptVi": "Mùa nào ở Hà Nội trời mát mẻ (cool)?",
+      "questionText": "It is cool and windy in Ha Noi in _____.",
+      "options": [
+        {
+          "id": "a",
+          "text": "summer"
+        },
+        {
+          "id": "b",
+          "text": "autumn"
+        },
+        {
+          "id": "c",
+          "text": "winter"
+        },
+        {
+          "id": "d",
+          "text": "hot"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Mùa thu (autumn) ở Hà Nội thời tiết mát mẻ (cool)."
+    },
+    {
+      "id": "e5-u16-adv-03",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-16",
+      "promptEn": "Choose the correct question.",
+      "promptVi": "Chọn câu hỏi thời tiết chuẩn SGK!",
+      "questionText": "_____ in Ha Noi in spring? – It's warm.",
+      "options": [
+        {
+          "id": "a",
+          "text": "What's the weather"
+        },
+        {
+          "id": "b",
+          "text": "How's the weather"
+        },
+        {
+          "id": "c",
+          "text": "Where's the weather"
+        },
+        {
+          "id": "d",
+          "text": "Who's the weather"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Mẫu câu chuẩn SGK lớp 5: How's the weather in ... in ...?"
+    },
+    {
+      "id": "e5-u16-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-16",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Tự gõ từ còn thiếu cho \"mùa xuân\"!",
+      "sentenceWithBlank": "It's warm in _____.",
+      "acceptedAnswers": [
+        "spring"
+      ],
+      "explanationVi": "Mùa xuân là spring."
+    },
+    {
+      "id": "e5-u16-adv-05",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-16",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Tự gõ động từ \"mặc\" vào chỗ trống!",
+      "sentenceWithBlank": "I usually _____ a jumper in winter.",
+      "acceptedAnswers": [
+        "wear"
+      ],
+      "explanationVi": "Động từ mặc quần áo là wear."
+    },
+    {
+      "id": "e5-u16-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-16",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp thành câu hỏi thời tiết hoàn chỉnh!",
+      "hintVi": "Thời tiết ở Hà Nội vào mùa thu thế nào?",
+      "chunks": [
+        "in Ha Noi",
+        "How's",
+        "the weather",
+        "in autumn?"
+      ],
+      "acceptedSentences": [
+        "How's the weather in Ha Noi in autumn?"
+      ],
+      "explanationVi": "Câu chuẩn: How's the weather in Ha Noi in autumn?"
+    },
+    {
+      "id": "e5-u16-adv-07",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-16",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp câu kể về trang phục!",
+      "hintVi": "Mình mặc một chiếc áo len vào mùa đông.",
+      "chunks": [
+        "a jumper",
+        "I",
+        "in winter.",
+        "wear"
+      ],
+      "acceptedSentences": [
+        "I wear a jumper in winter."
+      ],
+      "explanationVi": "Câu chuẩn: I wear a jumper in winter."
+    },
+    {
+      "id": "e5-u16-adv-08",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-16",
+      "promptEn": "Listen and choose the intonation.",
+      "promptVi": "Nghe câu và chọn đúng ngữ điệu cuối câu (Lên ↗ hay Xuống ↘)!",
+      "audioUrl": "/media/e5/audio/phonics/unit-16/ph-01.mp3",
+      "questionText": "It's cloudy in autumn.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Xuống giọng (↘ Falling)"
+        },
+        {
+          "id": "b",
+          "text": "Lên giọng (↗ Rising)"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Câu trần thuật (Statements) luôn xuống giọng ở cuối câu (↘)."
+    }
+  ]
+}

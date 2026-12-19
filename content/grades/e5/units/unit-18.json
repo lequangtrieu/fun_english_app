@@ -1,0 +1,783 @@
+{
+  "id": "unit-18",
+  "grade": "e5",
+  "semester": "hk2",
+  "number": 18,
+  "titleEn": "Means of transport",
+  "titleVi": "Phương tiện giao thông",
+  "summaryVi": "Hỏi đáp về địa danh muốn tham quan ở Việt Nam (Where do you want to visit?) và phương tiện di chuyển (How can I get to...?).",
+  "icon": "🚌",
+  "themeColor": "#3B82F6",
+  "posterUrl": "/media/e5/posters/unit-18.webp",
+  "vocab": [
+    {
+      "id": "e5-u18-ha-noi-opera-house",
+      "word": "Ha Noi Opera House",
+      "partOfSpeech": "n",
+      "ipa": "/hɑː nɔɪ ˈɒprə haʊs/",
+      "meaningVi": "Nhà hát Lớn Hà Nội",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-18/ha-noi-opera-house.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-18/ha-noi-opera-house.mp3",
+      "exampleEn": "I want to visit Ha Noi Opera House.",
+      "exampleVi": "Mình muốn tham quan Nhà hát Lớn Hà Nội.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-18/l1-p02.mp3",
+      "tags": [
+        "hk2",
+        "unit-18"
+      ]
+    },
+    {
+      "id": "e5-u18-dragon-bridge",
+      "word": "Dragon Bridge",
+      "partOfSpeech": "n",
+      "ipa": "/ˈdræɡən brɪdʒ/",
+      "meaningVi": "Cầu Rồng (Đà Nẵng)",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-18/dragon-bridge.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-18/dragon-bridge.mp3",
+      "exampleEn": "I want to visit Dragon Bridge.",
+      "exampleVi": "Mình muốn tham quan Cầu Rồng.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-18/l1-p04.mp3",
+      "tags": [
+        "hk2",
+        "unit-18"
+      ]
+    },
+    {
+      "id": "e5-u18-ngo-mon-square",
+      "word": "Ngo Mon Square",
+      "partOfSpeech": "n",
+      "ipa": "/ŋɔː mɒn skweə/",
+      "meaningVi": "Quảng trường Ngọ Môn (Huế)",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-18/ngo-mon-square.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-18/ngo-mon-square.mp3",
+      "exampleEn": "I want to visit Ngo Mon Square.",
+      "exampleVi": "Mình muốn tham quan Quảng trường Ngọ Môn.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-18/l1-p06.mp3",
+      "tags": [
+        "hk2",
+        "unit-18"
+      ]
+    },
+    {
+      "id": "e5-u18-ho-chi-minh-city-museum",
+      "word": "Ho Chi Minh City Museum",
+      "partOfSpeech": "n",
+      "ipa": "/həʊ tʃiː mɪn ˈsɪti mjuˈziːəm/",
+      "meaningVi": "Bảo tàng TP. Hồ Chí Minh",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-18/ho-chi-minh-city-museum.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-18/ho-chi-minh-city-museum.mp3",
+      "exampleEn": "I want to visit Ho Chi Minh City Museum.",
+      "exampleVi": "Mình muốn tham quan Bảo tàng TP. Hồ Chí Minh.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-18/l1-p08.mp3",
+      "tags": [
+        "hk2",
+        "unit-18"
+      ]
+    },
+    {
+      "id": "e5-u18-by-bus",
+      "word": "by bus",
+      "partOfSpeech": "adv",
+      "ipa": "/baɪ bʌs/",
+      "meaningVi": "bằng xe buýt",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-18/bus.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-18/by-bus.mp3",
+      "exampleEn": "You can get there by bus.",
+      "exampleVi": "Bạn có thể đến đó bằng xe buýt.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-18/l2-p02.mp3",
+      "tags": [
+        "hk2",
+        "unit-18"
+      ]
+    },
+    {
+      "id": "e5-u18-by-bicycle",
+      "word": "by bicycle",
+      "partOfSpeech": "adv",
+      "ipa": "/baɪ ˈbaɪsɪkl/",
+      "meaningVi": "bằng xe đạp",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-18/bicycle.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-18/by-bicycle.mp3",
+      "exampleEn": "You can get there by bicycle.",
+      "exampleVi": "Bạn có thể đến đó bằng xe đạp.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-18/l2-p04.mp3",
+      "tags": [
+        "hk2",
+        "unit-18"
+      ]
+    },
+    {
+      "id": "e5-u18-by-taxi",
+      "word": "by taxi",
+      "partOfSpeech": "adv",
+      "ipa": "/baɪ ˈtæksi/",
+      "meaningVi": "bằng xe taxi",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-18/taxi.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-18/by-taxi.mp3",
+      "exampleEn": "You can get there by taxi.",
+      "exampleVi": "Bạn có thể đến đó bằng taxi.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-18/l2-p06.mp3",
+      "tags": [
+        "hk2",
+        "unit-18"
+      ]
+    },
+    {
+      "id": "e5-u18-on-foot",
+      "word": "on foot",
+      "partOfSpeech": "adv",
+      "ipa": "/ɒn fʊt/",
+      "meaningVi": "đi bộ",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-18/on-foot.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-18/on-foot.mp3",
+      "exampleEn": "You can get there on foot.",
+      "exampleVi": "Bạn có thể đi bộ đến đó.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-18/l2-p08.mp3",
+      "tags": [
+        "hk2",
+        "unit-18"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e5-u18-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi xem ai đó muốn tham quan địa danh nào",
+      "questionTemplate": "Where do you want to visit?",
+      "answerTemplate": "I want to visit ___.",
+      "grammarTipVi": "Sau \"want to\" luôn dùng động từ nguyên thể (visit): I want to visit Dragon Bridge.",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn mục minh họa",
+          "options": [
+            {
+              "id": "ha-noi-opera-house",
+              "en": "Ha Noi Opera House",
+              "vi": "Nhà hát Lớn Hà Nội",
+              "questionEn": "Where do you want to visit?",
+              "answerEn": "I want to visit Ha Noi Opera House.",
+              "imageUrl": "/media/e5/vocab/unit-18/ha-noi-opera-house.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-18/l1-p01.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-18/l1-p02.mp3"
+            },
+            {
+              "id": "dragon-bridge",
+              "en": "Dragon Bridge",
+              "vi": "Cầu Rồng",
+              "questionEn": "Where do you want to visit?",
+              "answerEn": "I want to visit Dragon Bridge.",
+              "imageUrl": "/media/e5/vocab/unit-18/dragon-bridge.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-18/l1-p03.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-18/l1-p04.mp3"
+            },
+            {
+              "id": "ngo-mon-square",
+              "en": "Ngo Mon Square",
+              "vi": "Quảng trường Ngọ Môn",
+              "questionEn": "Where do you want to visit?",
+              "answerEn": "I want to visit Ngo Mon Square.",
+              "imageUrl": "/media/e5/vocab/unit-18/ngo-mon-square.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-18/l1-p05.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-18/l1-p06.mp3"
+            },
+            {
+              "id": "ho-chi-minh-city-museum",
+              "en": "Ho Chi Minh City Museum",
+              "vi": "Bảo tàng TP. HCM",
+              "questionEn": "Where do you want to visit?",
+              "answerEn": "I want to visit Ho Chi Minh City Museum.",
+              "imageUrl": "/media/e5/vocab/unit-18/ho-chi-minh-city-museum.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-18/l1-p07.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-18/l1-p08.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "Is it time for a trip? Let's go somewhere.",
+          "vi": "Đến lúc đi chơi rồi phải không? Mình đi đâu đó nhé.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-18/l1-d03.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "Where do you want to visit?",
+          "vi": "Cậu muốn tham quan nơi nào?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-18/l1-d04.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "I want to visit Hoan Kiem Lake.",
+          "vi": "Mình muốn tham quan Hồ Hoàn Kiếm.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-18/l1-d05.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "Sounds good. I can't wait to go.",
+          "vi": "Nghe tuyệt đấy. Mình nóng lòng muốn đi quá.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-18/l1-d07.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e5-u18-p2",
+      "lesson": 2,
+      "titleVi": "Hỏi đường & phương tiện di chuyển tới địa điểm",
+      "questionTemplate": "How can I get to ___?",
+      "answerTemplate": "You can get there ___.",
+      "grammarTipVi": "Mẹo siêu hay ra thi: dùng \"by\" cho xe cộ (by bus, by bicycle, by taxi), nhưng đi bộ bắt buộc dùng \"on foot\" (KHÔNG dùng by foot)!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn mục minh họa",
+          "options": [
+            {
+              "id": "bus",
+              "en": "Hoan Kiem Lake → by bus",
+              "vi": "Hồ Hoàn Kiếm → xe buýt",
+              "questionEn": "How can I get to Hoan Kiem Lake?",
+              "answerEn": "You can get there by bus.",
+              "imageUrl": "/media/e5/vocab/unit-18/bus.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-18/l2-p01.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-18/l2-p02.mp3"
+            },
+            {
+              "id": "bicycle",
+              "en": "Dragon Bridge → by bicycle",
+              "vi": "Cầu Rồng → xe đạp",
+              "questionEn": "How can I get to Dragon Bridge?",
+              "answerEn": "You can get there by bicycle.",
+              "imageUrl": "/media/e5/vocab/unit-18/bicycle.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-18/l2-p03.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-18/l2-p04.mp3"
+            },
+            {
+              "id": "taxi",
+              "en": "Dam Sen Water Park → by taxi",
+              "vi": "Đầm Sen → taxi",
+              "questionEn": "How can I get to Dam Sen Water Park?",
+              "answerEn": "You can get there by taxi.",
+              "imageUrl": "/media/e5/vocab/unit-18/taxi.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-18/l2-p05.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-18/l2-p06.mp3"
+            },
+            {
+              "id": "on-foot",
+              "en": "Thien Mu Pagoda → on foot",
+              "vi": "Chùa Thiên Mụ → đi bộ",
+              "questionEn": "How can I get to Thien Mu Pagoda?",
+              "answerEn": "You can get there on foot.",
+              "imageUrl": "/media/e5/vocab/unit-18/on-foot.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-18/l2-p07.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-18/l2-p08.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Man",
+          "gender": "man",
+          "en": "Excuse me. I'm lost.",
+          "vi": "Xin lỗi. Tôi bị lạc đường rồi.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-18/l2-d02.mp3"
+        },
+        {
+          "speaker": "Woman",
+          "gender": "woman",
+          "en": "Where do you want to go?",
+          "vi": "Ông muốn đi đâu ạ?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-18/l2-d03.mp3"
+        },
+        {
+          "speaker": "Man",
+          "gender": "man",
+          "en": "How can I get to Hoan Kiem Lake?",
+          "vi": "Tôi có thể đến Hồ Hoàn Kiếm bằng cách nào?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-18/l2-d06.mp3"
+        },
+        {
+          "speaker": "Woman",
+          "gender": "woman",
+          "en": "You can get there by bus.",
+          "vi": "Ông có thể đến đó bằng xe buýt ạ.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-18/l2-d07.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [
+    {
+      "id": "e5-u18-ph1",
+      "type": "intonation",
+      "titleVi": "Ngữ điệu lên giọng (↗) trong câu hỏi Yes/No về đi lại",
+      "ruleVi": "Câu hỏi bắt đầu bằng Is / Would / Will / Can / Do đều lên giọng nhẹ ở cuối câu (↗).",
+      "items": [
+        {
+          "text": "Is it time for a trip?",
+          "highlight": "Is it time for a trip? ↗",
+          "audioUrl": "/media/e5/audio/phonics/unit-18/ph-01.mp3"
+        },
+        {
+          "text": "Is it far from here?",
+          "highlight": "Is it far from here? ↗",
+          "audioUrl": "/media/e5/audio/phonics/unit-18/ph-02.mp3"
+        },
+        {
+          "text": "Would you like to go somewhere this morning?",
+          "highlight": "Would you like to go somewhere this morning? ↗",
+          "audioUrl": "/media/e5/audio/phonics/unit-18/ph-03.mp3"
+        },
+        {
+          "text": "Will we go to Golden Bridge?",
+          "highlight": "Will we go to Golden Bridge? ↗",
+          "audioUrl": "/media/e5/audio/phonics/unit-18/ph-04.mp3"
+        },
+        {
+          "text": "Can I get there by bicycle?",
+          "highlight": "Can I get there by bicycle? ↗",
+          "audioUrl": "/media/e5/audio/phonics/unit-18/ph-05.mp3"
+        },
+        {
+          "text": "Do you want to visit Hyde Park?",
+          "highlight": "Do you want to visit Hyde Park? ↗",
+          "audioUrl": "/media/e5/audio/phonics/unit-18/ph-06.mp3"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e5-u18-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-18",
+      "promptEn": "Listen and choose the right picture.",
+      "promptVi": "Nghe và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e5/audio/vocab/unit-18/ngo-mon-square.mp3",
+      "transcript": "Ngo Mon Square",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e5/vocab/unit-18/ha-noi-opera-house.webp",
+          "label": "Ha Noi Opera House"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e5/vocab/unit-18/ngo-mon-square.webp",
+          "label": "Ngo Mon Square"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e5/vocab/unit-18/dragon-bridge.webp",
+          "label": "Dragon Bridge"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"Ngo Mon Square\" nghĩa là \"Quảng trường Ngọ Môn (Huế)\"."
+    },
+    {
+      "id": "e5-u18-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-18",
+      "promptEn": "Listen and choose the right picture.",
+      "promptVi": "Nghe thật kỹ và chọn bức tranh khớp nhé!",
+      "audioUrl": "/media/e5/audio/vocab/unit-18/by-taxi.mp3",
+      "transcript": "by taxi",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e5/vocab/unit-18/taxi.webp",
+          "label": "by taxi"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e5/vocab/unit-18/bus.webp",
+          "label": "by bus"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e5/vocab/unit-18/bicycle.webp",
+          "label": "by bicycle"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"by taxi\" nghĩa là \"bằng xe taxi\"."
+    },
+    {
+      "id": "e5-u18-std-03",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-18",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ/cụm từ tiếng Anh đúng!",
+      "imageUrl": "/media/e5/vocab/unit-18/ho-chi-minh-city-museum.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-18/ho-chi-minh-city-museum.mp3",
+      "options": [
+        "Ha Noi Opera House",
+        "Dragon Bridge",
+        "Ho Chi Minh City Museum",
+        "by bus"
+      ],
+      "answer": "Ho Chi Minh City Museum",
+      "explanationVi": "Bức tranh minh họa cho \"Ho Chi Minh City Museum\" (Bảo tàng TP. Hồ Chí Minh)."
+    },
+    {
+      "id": "e5-u18-std-04",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-18",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Bức tranh này nói về từ/cụm từ nào nhỉ?",
+      "imageUrl": "/media/e5/vocab/unit-18/on-foot.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-18/on-foot.mp3",
+      "options": [
+        "by bicycle",
+        "on foot",
+        "Ngo Mon Square",
+        "by taxi"
+      ],
+      "answer": "on foot",
+      "explanationVi": "Đáp án đúng là \"on foot\" (đi bộ)."
+    },
+    {
+      "id": "e5-u18-std-05",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-18",
+      "promptEn": "Match the English words with their Vietnamese meanings.",
+      "promptVi": "Nối từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Ha Noi Opera House",
+          "right": "Nhà hát Lớn Hà Nội",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-18/ha-noi-opera-house.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "Dragon Bridge",
+          "right": "Cầu Rồng (Đà Nẵng)",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-18/dragon-bridge.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "by bus",
+          "right": "bằng xe buýt",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-18/by-bus.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "by bicycle",
+          "right": "bằng xe đạp",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-18/by-bicycle.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nhớ chính xác nghĩa của cả 4 từ vựng trọng tâm!"
+    },
+    {
+      "id": "e5-u18-std-06",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-18",
+      "promptEn": "Match each question with the best answer.",
+      "promptVi": "Nối câu hỏi với câu trả lời phù hợp nhất nhé!",
+      "pairs": [
+        {
+          "id": "qa1",
+          "left": "Where do you want to visit?",
+          "right": "I want to visit Ha Noi Opera House.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-18/l1-p01.mp3"
+        },
+        {
+          "id": "qa2",
+          "left": "(Quảng trường Ngọ Môn) Where do you want to visit?",
+          "right": "I want to visit Ngo Mon Square.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-18/l1-p05.mp3"
+        },
+        {
+          "id": "qa3",
+          "left": "How can I get to Hoan Kiem Lake?",
+          "right": "You can get there by bus.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-18/l2-p01.mp3"
+        },
+        {
+          "id": "qa4",
+          "left": "How can I get to Thien Mu Pagoda?",
+          "right": "You can get there on foot.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-18/l2-p07.mp3"
+        }
+      ],
+      "explanationVi": "Chú ý từ để hỏi và thì của động từ (quá khứ / tương lai / hiện tại) để nối đúng nhé!"
+    },
+    {
+      "id": "e5-u18-std-07",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-18",
+      "promptEn": "Spell the word.",
+      "promptVi": "Ghép chữ cái tạo từ \"xe đạp\"!",
+      "imageUrl": "/media/e5/vocab/unit-18/bicycle.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-18/by-bicycle.mp3",
+      "meaningVi": "xe đạp",
+      "answer": "bicycle",
+      "explanationVi": "Xe đạp viết là b-i-c-y-c-l-e."
+    },
+    {
+      "id": "e5-u18-std-08",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-18",
+      "promptEn": "Spell the word.",
+      "promptVi": "Ghép chữ cái viết đúng từ \"bảo tàng\"!",
+      "imageUrl": "/media/e5/vocab/unit-18/ho-chi-minh-city-museum.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-18/ho-chi-minh-city-museum.mp3",
+      "meaningVi": "bảo tàng",
+      "answer": "museum",
+      "explanationVi": "Bảo tàng viết là m-u-s-e-u-m."
+    },
+    {
+      "id": "e5-u18-std-09",
+      "kind": "fill_in_blank",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-18",
+      "promptEn": "Complete the sentence.",
+      "promptVi": "Chọn giới từ đúng cho \"đi bộ\"!",
+      "sentenceWithBlank": "Thien Mu Pagoda is near here. You can get there _____ foot.",
+      "wordBank": [
+        "on",
+        "by",
+        "in",
+        "to"
+      ],
+      "acceptedAnswers": [
+        "on"
+      ],
+      "explanationVi": "Đi bộ luôn dùng \"on foot\"!"
+    },
+    {
+      "id": "e5-u18-std-10",
+      "kind": "reorder_words",
+      "tier": "standard",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-18",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp thành câu hỏi phương tiện đi lại!",
+      "hintVi": "Tôi có thể đến Cầu Rồng bằng cách nào?",
+      "chunks": [
+        "get to",
+        "How can I",
+        "Dragon Bridge?"
+      ],
+      "acceptedSentences": [
+        "How can I get to Dragon Bridge?"
+      ],
+      "explanationVi": "Câu chuẩn: How can I get to Dragon Bridge?"
+    },
+    {
+      "id": "e5-u18-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-18",
+      "promptEn": "Choose the correct answer.",
+      "promptVi": "Chọn câu đúng ngữ pháp với phương tiện di chuyển!",
+      "questionText": "How can I get to Dam Sen Water Park? – You can get there _____.",
+      "options": [
+        {
+          "id": "a",
+          "text": "on taxi"
+        },
+        {
+          "id": "b",
+          "text": "by taxi"
+        },
+        {
+          "id": "c",
+          "text": "by foot"
+        },
+        {
+          "id": "d",
+          "text": "in bicycle"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Dùng \"by\" trước tên phương tiện xe cộ (by taxi, by bus, by bicycle)."
+    },
+    {
+      "id": "e5-u18-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-18",
+      "promptEn": "Choose the correct answer.",
+      "promptVi": "Điền đúng dạng động từ sau \"want\"!",
+      "questionText": "Where do you want to visit? – I want _____ Ngo Mon Square.",
+      "options": [
+        {
+          "id": "a",
+          "text": "visit"
+        },
+        {
+          "id": "b",
+          "text": "to visit"
+        },
+        {
+          "id": "c",
+          "text": "visiting"
+        },
+        {
+          "id": "d",
+          "text": "visited"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Cấu trúc: want + to + V nguyên thể (want to visit)."
+    },
+    {
+      "id": "e5-u18-adv-03",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-18",
+      "promptEn": "Choose the matching city.",
+      "promptVi": "Địa danh Dragon Bridge (Cầu Rồng) nằm ở thành phố nào?",
+      "questionText": "Dragon Bridge is a famous place in _____.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Da Nang"
+        },
+        {
+          "id": "b",
+          "text": "Ha Noi"
+        },
+        {
+          "id": "c",
+          "text": "Hue"
+        },
+        {
+          "id": "d",
+          "text": "Ho Chi Minh City"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Cầu Rồng (Dragon Bridge) là biểu tượng nổi tiếng của Đà Nẵng."
+    },
+    {
+      "id": "e5-u18-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-18",
+      "promptEn": "Type the missing preposition.",
+      "promptVi": "Tự gõ giới từ còn thiếu cho \"bằng xe buýt\"!",
+      "sentenceWithBlank": "You can get to Hoan Kiem Lake _____ bus.",
+      "acceptedAnswers": [
+        "by"
+      ],
+      "explanationVi": "by bus = bằng xe buýt."
+    },
+    {
+      "id": "e5-u18-adv-05",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-18",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Tự gõ từ còn thiếu để hoàn thành câu hỏi đường!",
+      "sentenceWithBlank": "How can I _____ to Ha Noi Opera House?",
+      "acceptedAnswers": [
+        "get"
+      ],
+      "explanationVi": "How can I get to ...? = Tôi có thể đến ... bằng cách nào?"
+    },
+    {
+      "id": "e5-u18-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-18",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp thành câu hỏi hoàn chỉnh!",
+      "hintVi": "Cậu muốn tham quan nơi nào?",
+      "chunks": [
+        "to visit?",
+        "want",
+        "Where",
+        "do you"
+      ],
+      "acceptedSentences": [
+        "Where do you want to visit?"
+      ],
+      "explanationVi": "Câu chuẩn: Where do you want to visit?"
+    },
+    {
+      "id": "e5-u18-adv-07",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-18",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp câu chỉ phương tiện!",
+      "hintVi": "Bạn có thể đến đó bằng xe đạp.",
+      "chunks": [
+        "by bicycle.",
+        "get there",
+        "You can"
+      ],
+      "acceptedSentences": [
+        "You can get there by bicycle."
+      ],
+      "explanationVi": "Câu chuẩn: You can get there by bicycle."
+    },
+    {
+      "id": "e5-u18-adv-08",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-18",
+      "promptEn": "Listen and choose the intonation.",
+      "promptVi": "Nghe câu hỏi và chọn đúng ngữ điệu cuối câu (Lên ↗ hay Xuống ↘)!",
+      "audioUrl": "/media/e5/audio/phonics/unit-18/ph-05.mp3",
+      "questionText": "Can I get there by bicycle?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lên giọng (↗ Rising)"
+        },
+        {
+          "id": "b",
+          "text": "Xuống giọng (↘ Falling)"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Câu hỏi Yes/No (Can I...?) luôn lên giọng ở cuối câu (↗)."
+    }
+  ]
+}

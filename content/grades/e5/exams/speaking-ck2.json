@@ -1,0 +1,146 @@
+{
+  "id": "speaking-ck2",
+  "grade": "e5",
+  "semester": "hk2",
+  "titleVi": "Góc Tự luyện Speaking Cuối kỳ 2 (U11–U20)",
+  "subtitleVi": "Tách riêng khỏi bài thi viết 10đ trên máy • Đủ 3 phần chuẩn thi Nói Tiểu học!",
+  "part1Warmup": [
+    {
+      "id": "sp2-w1",
+      "questionEn": "What will you do for Tet next year?",
+      "questionVi": "Tết tới con sẽ làm gì cùng gia đình?",
+      "sampleAnswerEn": "I'll decorate the house and go to my grandparents' house.",
+      "audioUrl": "/media/e5/audio/patterns/unit-12/l1-p01.mp3",
+      "unitRef": "unit-12"
+    },
+    {
+      "id": "sp2-w2",
+      "questionEn": "How do you stay healthy? How often do you play sports?",
+      "questionVi": "Con giữ sức khỏe thế nào và chơi thể thao mấy lần/tuần?",
+      "sampleAnswerEn": "I do morning exercise every day and play badminton twice a week.",
+      "audioUrl": "/media/e5/audio/patterns/unit-14/l1-p01.mp3",
+      "unitRef": "unit-14"
+    },
+    {
+      "id": "sp2-w3",
+      "questionEn": "How's the weather in your city in winter? What do you wear?",
+      "questionVi": "Mùa đông ở nơi con sống thế nào? Con mặc gì?",
+      "sampleAnswerEn": "It's cold in winter. I usually wear jeans and a jumper.",
+      "audioUrl": "/media/e5/audio/patterns/unit-16/l1-p05.mp3",
+      "unitRef": "unit-16"
+    },
+    {
+      "id": "sp2-w4",
+      "questionEn": "Where do you want to visit? How can you get there?",
+      "questionVi": "Con muốn đi tham quan nơi nào và đi bằng phương tiện gì?",
+      "sampleAnswerEn": "I want to visit Dragon Bridge in Da Nang. I can get there by taxi.",
+      "audioUrl": "/media/e5/audio/patterns/unit-18/l1-p01.mp3",
+      "unitRef": "unit-18"
+    },
+    {
+      "id": "sp2-w5",
+      "questionEn": "Where are you going to visit this summer? What are you going to do?",
+      "questionVi": "Hè này con dự định đi đâu và làm gì?",
+      "sampleAnswerEn": "I'm going to visit Phu Quoc Island and practise swimming.",
+      "audioUrl": "/media/e5/audio/patterns/unit-20/l1-p01.mp3",
+      "unitRef": "unit-20"
+    }
+  ],
+  "part2Pictures": [
+    {
+      "id": "sp2-p1",
+      "imageUrl": "/media/e5/vocab/unit-11/take-a-boat-trip-around-the-bay.webp",
+      "promptEn": "What did your family do in Ha Long?",
+      "promptVi": "Nhìn tranh và kể hoạt động ở Hạ Long (Quá khứ đơn)!",
+      "sampleAnswerEn": "We took a boat trip around the bay.",
+      "audioUrl": "/media/e5/audio/patterns/unit-11/l2-p02.mp3",
+      "unitRef": "unit-11"
+    },
+    {
+      "id": "sp2-p2",
+      "imageUrl": "/media/e5/vocab/unit-15/toothache.webp",
+      "promptEn": "What's the matter with him? Give him some advice!",
+      "promptVi": "Nói triệu chứng và đưa ra lời khuyên sức khỏe!",
+      "sampleAnswerEn": "He has a toothache. He should go to the dentist.",
+      "audioUrl": "/media/e5/audio/patterns/unit-15/l1-p02.mp3",
+      "unitRef": "unit-15"
+    },
+    {
+      "id": "sp2-p3",
+      "imageUrl": "/media/e5/vocab/unit-16/autumn.webp",
+      "promptEn": "What season is it? How's the weather?",
+      "promptVi": "Nói tên mùa và thời tiết!",
+      "sampleAnswerEn": "It's autumn. It's cool and windy.",
+      "audioUrl": "/media/e5/audio/patterns/unit-16/l1-p04.mp3",
+      "unitRef": "unit-16"
+    },
+    {
+      "id": "sp2-p4",
+      "imageUrl": "/media/e5/vocab/unit-17/the-tortoise-and-the-hare.webp",
+      "promptEn": "Who are the main characters? How did the hare run?",
+      "promptVi": "Kể tên nhân vật chính và cách nhân vật hành động!",
+      "sampleAnswerEn": "They're the tortoise and the hare. The hare ran fast.",
+      "audioUrl": "/media/e5/audio/patterns/unit-17/l1-p06.mp3",
+      "unitRef": "unit-17"
+    },
+    {
+      "id": "sp2-p5",
+      "imageUrl": "/media/e5/vocab/unit-19/hoi-an-old-town.webp",
+      "promptEn": "What do you think of Hoi An Old Town?",
+      "promptVi": "Nêu cảm nhận về Phố cổ Hội An!",
+      "sampleAnswerEn": "I think it's exciting and beautiful.",
+      "audioUrl": "/media/e5/audio/patterns/unit-19/l1-p04.mp3",
+      "unitRef": "unit-19"
+    },
+    {
+      "id": "sp2-p6",
+      "imageUrl": "/media/e5/vocab/unit-20/phong-nha-cave.webp",
+      "promptEn": "Where are you going to visit this summer?",
+      "promptVi": "Nói dự định tham quan mùa hè với be going to!",
+      "sampleAnswerEn": "I'm going to visit Phong Nha Cave.",
+      "audioUrl": "/media/e5/audio/patterns/unit-20/l1-p04.mp3",
+      "unitRef": "unit-20"
+    }
+  ],
+  "part3Topics": [
+    {
+      "id": "sp2-t1",
+      "topicEn": "Talk about how you stay healthy",
+      "topicVi": "Chủ đề 1: Thói quen sống khỏe mỗi ngày",
+      "guidingQuestions": [
+        "How do you stay healthy?",
+        "What healthy food or drinks do you have?",
+        "How often do you play sports?",
+        "What should we do when we have a sore throat?"
+      ],
+      "sampleTalkEn": "I always try to stay healthy. I do morning exercise every day and play badminton twice a week. I eat vegetables and drink fresh orange juice three times a week. When I have a sore throat, I drink warm water and have a rest.",
+      "unitRef": "unit-14"
+    },
+    {
+      "id": "sp2-t2",
+      "topicEn": "Talk about your favourite season and weather",
+      "topicVi": "Chủ đề 2: Mùa yêu thích, thời tiết & trang phục",
+      "guidingQuestions": [
+        "What's your favourite season?",
+        "How's the weather in that season?",
+        "What do you usually wear?",
+        "What do you like doing then?"
+      ],
+      "sampleTalkEn": "My favourite season is autumn. The weather in Ha Noi in autumn is cool and sunny. I usually wear a blouse and jeans. At the weekend, I like riding my bicycle in the park with my family.",
+      "unitRef": "unit-16"
+    },
+    {
+      "id": "sp2-t3",
+      "topicEn": "Talk about your summer holiday plan",
+      "topicVi": "Chủ đề 3: Kế hoạch kỳ nghỉ hè sắp tới",
+      "guidingQuestions": [
+        "Where are you going to visit this summer?",
+        "How can you get there?",
+        "What do you think of that place?",
+        "What are you going to do this summer?"
+      ],
+      "sampleTalkEn": "This summer, I'm going to visit Phu Quoc Island with my family. We can get there by plane. I think Phu Quoc Island is beautiful and peaceful. I'm going to swim, eat seafood and practise swimming every morning!",
+      "unitRef": "unit-20"
+    }
+  ]
+}

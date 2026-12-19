@@ -1,0 +1,792 @@
+{
+  "id": "unit-13",
+  "grade": "e5",
+  "semester": "hk2",
+  "number": 13,
+  "titleEn": "Our special days",
+  "titleVi": "Những ngày đặc biệt của chúng mình",
+  "summaryVi": "Hỏi đáp về kế hoạch hoạt động và đồ ăn/thức uống trong những ngày lễ đặc biệt (Children's Day, Teachers' Day, Sports Day, Mid-Autumn Festival).",
+  "icon": "🎉",
+  "themeColor": "#EC4899",
+  "posterUrl": "/media/e5/posters/unit-13.webp",
+  "vocab": [
+    {
+      "id": "e5-u13-childrens-day",
+      "word": "Children's Day",
+      "partOfSpeech": "n",
+      "ipa": "/ˈtʃɪldrənz deɪ/",
+      "meaningVi": "Ngày Quốc tế Thiếu nhi",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-13/childrens-day.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-13/on-children-s-day.mp3",
+      "exampleEn": "What will you do on Children's Day? – We'll dance.",
+      "exampleVi": "Các cậu sẽ làm gì vào ngày Thiếu nhi? – Chúng mình sẽ nhảy múa.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-13/l1-p01.mp3",
+      "tags": [
+        "hk2",
+        "unit-13"
+      ]
+    },
+    {
+      "id": "e5-u13-teachers-day",
+      "word": "Teachers' Day",
+      "partOfSpeech": "n",
+      "ipa": "/ˈtiːtʃəz deɪ/",
+      "meaningVi": "Ngày Nhà giáo Việt Nam",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-13/teachers-day.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-13/on-teachers-day.mp3",
+      "exampleEn": "What will you do on Teachers' Day? – We'll sing.",
+      "exampleVi": "Các cậu sẽ làm gì vào ngày Nhà giáo? – Chúng mình sẽ hát.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-13/l1-p03.mp3",
+      "tags": [
+        "hk2",
+        "unit-13"
+      ]
+    },
+    {
+      "id": "e5-u13-sports-day",
+      "word": "Sports Day",
+      "partOfSpeech": "n",
+      "ipa": "/spɔːts deɪ/",
+      "meaningVi": "Ngày hội Thể thao",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-13/sports-day.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-13/on-sports-day.mp3",
+      "exampleEn": "What will you do on Sports Day? – We'll play badminton.",
+      "exampleVi": "Các cậu sẽ làm gì vào ngày Thể thao? – Chúng mình sẽ chơi cầu lông.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-13/l1-p05.mp3",
+      "tags": [
+        "hk2",
+        "unit-13"
+      ]
+    },
+    {
+      "id": "e5-u13-mid-autumn-festival",
+      "word": "Mid-Autumn Festival",
+      "partOfSpeech": "n",
+      "ipa": "/ˌmɪd ˈɔːtəm ˈfestɪvl/",
+      "meaningVi": "Tết Trung thu",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-13/mid-autumn-festival.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-13/at-mid-autumn-festival.mp3",
+      "exampleEn": "What will you do at Mid-Autumn Festival? – We'll have a party.",
+      "exampleVi": "Các cậu sẽ làm gì vào Tết Trung thu? – Chúng mình sẽ tổ chức tiệc.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-13/l1-p07.mp3",
+      "tags": [
+        "hk2",
+        "unit-13"
+      ]
+    },
+    {
+      "id": "e5-u13-pizza",
+      "word": "pizza",
+      "partOfSpeech": "n",
+      "ipa": "/ˈpiːtsə/",
+      "meaningVi": "bánh pizza",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-13/pizza.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-13/pizza.mp3",
+      "exampleEn": "We'll have pizza.",
+      "exampleVi": "Chúng mình sẽ ăn bánh pizza.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-13/l2-p02.mp3",
+      "tags": [
+        "hk2",
+        "unit-13"
+      ]
+    },
+    {
+      "id": "e5-u13-burgers",
+      "word": "burgers",
+      "partOfSpeech": "n",
+      "ipa": "/ˈbɜːɡəz/",
+      "meaningVi": "bánh mì kẹp thịt (burger)",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-13/burgers.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-13/burgers.mp3",
+      "exampleEn": "We'll have burgers.",
+      "exampleVi": "Chúng mình sẽ ăn burger.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-13/l2-p04.mp3",
+      "tags": [
+        "hk2",
+        "unit-13"
+      ]
+    },
+    {
+      "id": "e5-u13-milk-tea",
+      "word": "milk tea",
+      "partOfSpeech": "n",
+      "ipa": "/mɪlk tiː/",
+      "meaningVi": "trà sữa",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-13/milk-tea.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-13/milk-tea.mp3",
+      "exampleEn": "We'll have milk tea.",
+      "exampleVi": "Chúng mình sẽ uống trà sữa.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-13/l2-p06.mp3",
+      "tags": [
+        "hk2",
+        "unit-13"
+      ]
+    },
+    {
+      "id": "e5-u13-apple-juice",
+      "word": "apple juice",
+      "partOfSpeech": "n",
+      "ipa": "/ˈæpl dʒuːs/",
+      "meaningVi": "nước ép táo",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-13/apple-juice.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-13/apple-juice.mp3",
+      "exampleEn": "We'll have apple juice.",
+      "exampleVi": "Chúng mình sẽ uống nước ép táo.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-13/l2-p08.mp3",
+      "tags": [
+        "hk2",
+        "unit-13"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e5-u13-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi xem sẽ làm gì vào ngày đặc biệt",
+      "questionTemplate": "What will you do on / at ___?",
+      "answerTemplate": "We'll ___.",
+      "grammarTipVi": "Rất hay ra thi: dùng \"on\" trước ngày có chữ Day (on Children's Day, on Teachers' Day, on Sports Day) nhưng dùng \"at\" cho Mid-Autumn Festival!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn mục minh họa",
+          "options": [
+            {
+              "id": "childrens-day",
+              "en": "on Children's Day → dance",
+              "vi": "Ngày Thiếu nhi → nhảy múa",
+              "questionEn": "What will you do on Children's Day?",
+              "answerEn": "We'll dance.",
+              "imageUrl": "/media/e5/vocab/unit-13/childrens-day.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-13/l1-p01.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-13/l1-p02.mp3"
+            },
+            {
+              "id": "teachers-day",
+              "en": "on Teachers' Day → sing",
+              "vi": "Ngày Nhà giáo → hát",
+              "questionEn": "What will you do on Teachers' Day?",
+              "answerEn": "We'll sing.",
+              "imageUrl": "/media/e5/vocab/unit-13/teachers-day.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-13/l1-p03.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-13/l1-p04.mp3"
+            },
+            {
+              "id": "sports-day",
+              "en": "on Sports Day → play badminton",
+              "vi": "Ngày Thể thao → chơi cầu lông",
+              "questionEn": "What will you do on Sports Day?",
+              "answerEn": "We'll play badminton.",
+              "imageUrl": "/media/e5/vocab/unit-13/sports-day.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-13/l1-p05.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-13/l1-p06.mp3"
+            },
+            {
+              "id": "mid-autumn-festival",
+              "en": "at Mid-Autumn Festival → have a party",
+              "vi": "Tết Trung thu → tổ chức tiệc",
+              "questionEn": "What will you do at Mid-Autumn Festival?",
+              "answerEn": "We'll have a party.",
+              "imageUrl": "/media/e5/vocab/unit-13/mid-autumn-festival.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-13/l1-p07.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-13/l1-p08.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "Do you have Children's Day in your country?",
+          "vi": "Ở nước cậu có Ngày Quốc tế Thiếu nhi không?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-13/l1-d02.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "Yes, we do. It's coming soon.",
+          "vi": "Có chứ. Sắp đến rồi đấy.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-13/l1-d03.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "What will you do on Children's Day?",
+          "vi": "Các cậu sẽ làm gì vào ngày Thiếu nhi?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-13/l1-d05.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "We'll sing, dance and have a party.",
+          "vi": "Chúng mình sẽ hát, nhảy và tổ chức tiệc.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-13/l1-d06.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e5-u13-p2",
+      "lesson": 2,
+      "titleVi": "Hỏi đáp về đồ ăn và thức uống trong bữa tiệc",
+      "questionTemplate": "What food / drinks will you have at the party?",
+      "answerTemplate": "We'll have ___.",
+      "grammarTipVi": "Dùng \"food\" cho đồ ăn (pizza, burgers) và \"drinks\" (số nhiều) cho thức uống (milk tea, apple juice).",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn mục minh họa",
+          "options": [
+            {
+              "id": "pizza",
+              "en": "food → pizza",
+              "vi": "đồ ăn → pizza",
+              "questionEn": "What food will you have at the party?",
+              "answerEn": "We'll have pizza.",
+              "imageUrl": "/media/e5/vocab/unit-13/pizza.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-13/l2-p01.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-13/l2-p02.mp3"
+            },
+            {
+              "id": "burgers",
+              "en": "food → burgers",
+              "vi": "đồ ăn → burger",
+              "questionEn": "What food will you have at the party?",
+              "answerEn": "We'll have burgers.",
+              "imageUrl": "/media/e5/vocab/unit-13/burgers.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-13/l2-p03.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-13/l2-p04.mp3"
+            },
+            {
+              "id": "milk-tea",
+              "en": "drinks → milk tea",
+              "vi": "đồ uống → trà sữa",
+              "questionEn": "What drinks will you have at the party?",
+              "answerEn": "We'll have milk tea.",
+              "imageUrl": "/media/e5/vocab/unit-13/milk-tea.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-13/l2-p05.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-13/l2-p06.mp3"
+            },
+            {
+              "id": "apple-juice",
+              "en": "drinks → apple juice",
+              "vi": "đồ uống → nước ép táo",
+              "questionEn": "What drinks will you have at the party?",
+              "answerEn": "We'll have apple juice.",
+              "imageUrl": "/media/e5/vocab/unit-13/apple-juice.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-13/l2-p07.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-13/l2-p08.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "Will you come to my birthday party next Sunday?",
+          "vi": "Chủ nhật tới cậu sẽ đến tiệc sinh nhật mình chứ?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-13/l2-d02.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "Yes, I will. Thanks.",
+          "vi": "Mình sẽ đến. Cảm ơn nhé.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-13/l2-d03.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "What drinks will you have at the party?",
+          "vi": "Tiệc sẽ có những thức uống gì vậy?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-13/l2-d05.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "We'll have fruit juice and milk tea.",
+          "vi": "Chúng mình sẽ có nước ép hoa quả và trà sữa.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-13/l2-d06.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [
+    {
+      "id": "e5-u13-ph1",
+      "type": "sentence_stress",
+      "titleVi": "Trọng âm câu trong câu hỏi What ... will ...?",
+      "ruleVi": "Nhấn trọng âm vào từ để hỏi (What), danh từ chính (food, drinks, party) và động từ chính (have, do).",
+      "items": [
+        {
+          "text": "What food will you have at the party?",
+          "highlight": "'WHAT 'FOOD will you 'HAVE at the 'PARty?",
+          "audioUrl": "/media/e5/audio/phonics/unit-13/ph-01.mp3"
+        },
+        {
+          "text": "What drinks will you have at the party?",
+          "highlight": "'WHAT 'DRINKS will you 'HAVE at the 'PARty?",
+          "audioUrl": "/media/e5/audio/phonics/unit-13/ph-02.mp3"
+        },
+        {
+          "text": "What food will you have at the party?",
+          "highlight": "'WHAT 'FOOD will you 'HAVE at the 'PARty?",
+          "audioUrl": "/media/e5/audio/phonics/unit-13/ph-03.mp3"
+        },
+        {
+          "text": "What drinks will they have at the party?",
+          "highlight": "'WHAT 'DRINKS will they 'HAVE at the 'PARty?",
+          "audioUrl": "/media/e5/audio/phonics/unit-13/ph-04.mp3"
+        },
+        {
+          "text": "What will you do at her party?",
+          "highlight": "'WHAT will you 'DO at her 'PARty?",
+          "audioUrl": "/media/e5/audio/phonics/unit-13/ph-05.mp3"
+        },
+        {
+          "text": "What will we do at their party?",
+          "highlight": "'WHAT will we 'DO at their 'PARty?",
+          "audioUrl": "/media/e5/audio/phonics/unit-13/ph-06.mp3"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e5-u13-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-13",
+      "promptEn": "Listen and choose the right picture.",
+      "promptVi": "Nghe và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e5/audio/vocab/unit-13/on-sports-day.mp3",
+      "transcript": "Sports Day",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e5/vocab/unit-13/childrens-day.webp",
+          "label": "Children's Day"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e5/vocab/unit-13/sports-day.webp",
+          "label": "Sports Day"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e5/vocab/unit-13/teachers-day.webp",
+          "label": "Teachers' Day"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"Sports Day\" nghĩa là \"Ngày hội Thể thao\"."
+    },
+    {
+      "id": "e5-u13-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-13",
+      "promptEn": "Listen and choose the right picture.",
+      "promptVi": "Nghe thật kỹ và chọn bức tranh khớp nhé!",
+      "audioUrl": "/media/e5/audio/vocab/unit-13/milk-tea.mp3",
+      "transcript": "milk tea",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e5/vocab/unit-13/milk-tea.webp",
+          "label": "milk tea"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e5/vocab/unit-13/pizza.webp",
+          "label": "pizza"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e5/vocab/unit-13/burgers.webp",
+          "label": "burgers"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"milk tea\" nghĩa là \"trà sữa\"."
+    },
+    {
+      "id": "e5-u13-std-03",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-13",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ/cụm từ tiếng Anh đúng!",
+      "imageUrl": "/media/e5/vocab/unit-13/mid-autumn-festival.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-13/at-mid-autumn-festival.mp3",
+      "options": [
+        "Children's Day",
+        "Teachers' Day",
+        "Mid-Autumn Festival",
+        "pizza"
+      ],
+      "answer": "Mid-Autumn Festival",
+      "explanationVi": "Bức tranh minh họa cho \"Mid-Autumn Festival\" (Tết Trung thu)."
+    },
+    {
+      "id": "e5-u13-std-04",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-13",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Bức tranh này nói về từ/cụm từ nào nhỉ?",
+      "imageUrl": "/media/e5/vocab/unit-13/apple-juice.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-13/apple-juice.mp3",
+      "options": [
+        "burgers",
+        "apple juice",
+        "Sports Day",
+        "milk tea"
+      ],
+      "answer": "apple juice",
+      "explanationVi": "Đáp án đúng là \"apple juice\" (nước ép táo)."
+    },
+    {
+      "id": "e5-u13-std-05",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-13",
+      "promptEn": "Match the English words with their Vietnamese meanings.",
+      "promptVi": "Nối từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Children's Day",
+          "right": "Ngày Quốc tế Thiếu nhi",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-13/on-children-s-day.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "Teachers' Day",
+          "right": "Ngày Nhà giáo Việt Nam",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-13/on-teachers-day.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "pizza",
+          "right": "bánh pizza",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-13/pizza.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "burgers",
+          "right": "bánh mì kẹp thịt (burger)",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-13/burgers.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nhớ chính xác nghĩa của cả 4 từ vựng trọng tâm!"
+    },
+    {
+      "id": "e5-u13-std-06",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-13",
+      "promptEn": "Match each question with the best answer.",
+      "promptVi": "Nối câu hỏi với câu trả lời phù hợp nhất nhé!",
+      "pairs": [
+        {
+          "id": "qa1",
+          "left": "What will you do on Children's Day?",
+          "right": "We'll dance.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-13/l1-p01.mp3"
+        },
+        {
+          "id": "qa2",
+          "left": "What will you do on Sports Day?",
+          "right": "We'll play badminton.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-13/l1-p05.mp3"
+        },
+        {
+          "id": "qa3",
+          "left": "What food will you have at the party?",
+          "right": "We'll have pizza.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-13/l2-p01.mp3"
+        },
+        {
+          "id": "qa4",
+          "left": "What drinks will you have at the party?",
+          "right": "We'll have apple juice.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-13/l2-p07.mp3"
+        }
+      ],
+      "explanationVi": "Chú ý từ để hỏi và thì của động từ (quá khứ / tương lai / hiện tại) để nối đúng nhé!"
+    },
+    {
+      "id": "e5-u13-std-07",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-13",
+      "promptEn": "Spell the word.",
+      "promptVi": "Ghép chữ cái tạo từ \"bánh pizza\"!",
+      "imageUrl": "/media/e5/vocab/unit-13/pizza.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-13/pizza.mp3",
+      "meaningVi": "bánh pizza",
+      "answer": "pizza",
+      "explanationVi": "Pizza viết là p-i-z-z-a."
+    },
+    {
+      "id": "e5-u13-std-08",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-13",
+      "promptEn": "Spell the word.",
+      "promptVi": "Ghép chữ cái viết đúng từ \"bánh burger\"!",
+      "imageUrl": "/media/e5/vocab/unit-13/burgers.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-13/burgers.mp3",
+      "meaningVi": "bánh mì kẹp thịt (số nhiều)",
+      "answer": "burgers",
+      "explanationVi": "Burgers viết là b-u-r-g-e-r-s."
+    },
+    {
+      "id": "e5-u13-std-09",
+      "kind": "fill_in_blank",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-13",
+      "promptEn": "Complete the sentence.",
+      "promptVi": "Chọn từ điền đúng giới từ cho Tết Trung thu!",
+      "sentenceWithBlank": "What will you do _____ Mid-Autumn Festival?",
+      "wordBank": [
+        "at",
+        "on",
+        "in",
+        "to"
+      ],
+      "acceptedAnswers": [
+        "at"
+      ],
+      "explanationVi": "Với Mid-Autumn Festival ta luôn dùng giới từ \"at\"."
+    },
+    {
+      "id": "e5-u13-std-10",
+      "kind": "reorder_words",
+      "tier": "standard",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-13",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp thành câu hỏi hoàn chỉnh!",
+      "hintVi": "Tiệc sẽ có đồ uống gì?",
+      "chunks": [
+        "will you",
+        "What drinks",
+        "at the party?",
+        "have"
+      ],
+      "acceptedSentences": [
+        "What drinks will you have at the party?"
+      ],
+      "explanationVi": "Câu chuẩn: What drinks will you have at the party?"
+    },
+    {
+      "id": "e5-u13-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-13",
+      "promptEn": "Choose the correct preposition.",
+      "promptVi": "Chọn giới từ đúng trước \"Teachers' Day\"!",
+      "questionText": "We'll sing and dance _____ Teachers' Day.",
+      "options": [
+        {
+          "id": "a",
+          "text": "at"
+        },
+        {
+          "id": "b",
+          "text": "on"
+        },
+        {
+          "id": "c",
+          "text": "in"
+        },
+        {
+          "id": "d",
+          "text": "with"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Ngày lễ có từ Day luôn dùng giới từ \"on\" (on Teachers' Day)."
+    },
+    {
+      "id": "e5-u13-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-13",
+      "promptEn": "Choose the correct word.",
+      "promptVi": "Chọn từ phù hợp cho câu hỏi về trà sữa và nước táo!",
+      "questionText": "What _____ will you have at the party? – Milk tea and apple juice.",
+      "options": [
+        {
+          "id": "a",
+          "text": "food"
+        },
+        {
+          "id": "b",
+          "text": "drinks"
+        },
+        {
+          "id": "c",
+          "text": "sports"
+        },
+        {
+          "id": "d",
+          "text": "festivals"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Milk tea và apple juice là đồ uống (drinks)."
+    },
+    {
+      "id": "e5-u13-adv-03",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-13",
+      "promptEn": "Choose the best response.",
+      "promptVi": "Chọn câu trả lời khớp với ngày hội Thể thao!",
+      "questionText": "What will you do on Sports Day?",
+      "options": [
+        {
+          "id": "a",
+          "text": "We'll have pizza."
+        },
+        {
+          "id": "b",
+          "text": "We'll play badminton."
+        },
+        {
+          "id": "c",
+          "text": "It's in November."
+        },
+        {
+          "id": "d",
+          "text": "I played yesterday."
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Hỏi \"What will you do on Sports Day?\" → trả lời hoạt động tương lai \"We'll play badminton.\""
+    },
+    {
+      "id": "e5-u13-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-13",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Tự gõ từ còn thiếu cho thức uống \"nước ép táo\"!",
+      "sentenceWithBlank": "We'll have milk tea and apple _____.",
+      "acceptedAnswers": [
+        "juice"
+      ],
+      "explanationVi": "Nước ép táo là apple juice."
+    },
+    {
+      "id": "e5-u13-adv-05",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-13",
+      "promptEn": "Type the missing verb.",
+      "promptVi": "Tự gõ động từ còn thiếu vào chỗ trống!",
+      "sentenceWithBlank": "We'll _____ a party at Mid-Autumn Festival.",
+      "acceptedAnswers": [
+        "have"
+      ],
+      "explanationVi": "have a party = tổ chức bữa tiệc."
+    },
+    {
+      "id": "e5-u13-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-13",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp thành câu hỏi hoàn chỉnh!",
+      "hintVi": "Các cậu sẽ làm gì vào Ngày Quốc tế Thiếu nhi?",
+      "chunks": [
+        "will you do",
+        "What",
+        "on Children's Day?"
+      ],
+      "acceptedSentences": [
+        "What will you do on Children's Day?"
+      ],
+      "explanationVi": "Câu chuẩn: What will you do on Children's Day?"
+    },
+    {
+      "id": "e5-u13-adv-07",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-13",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp câu kể về bữa tiệc!",
+      "hintVi": "Chúng mình sẽ ăn pizza và burger ở bữa tiệc.",
+      "chunks": [
+        "pizza and burgers",
+        "We'll",
+        "at the party.",
+        "have"
+      ],
+      "acceptedSentences": [
+        "We'll have pizza and burgers at the party."
+      ],
+      "explanationVi": "Câu chuẩn: We'll have pizza and burgers at the party."
+    },
+    {
+      "id": "e5-u13-adv-08",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-13",
+      "promptEn": "Listen and choose the stressed words.",
+      "promptVi": "Nghe câu hỏi và chọn nhóm từ mang trọng âm câu!",
+      "audioUrl": "/media/e5/audio/phonics/unit-13/ph-02.mp3",
+      "questionText": "What drinks will you have at the party?",
+      "options": [
+        {
+          "id": "a",
+          "text": "What / drinks / have / party"
+        },
+        {
+          "id": "b",
+          "text": "will / you / at / the"
+        },
+        {
+          "id": "c",
+          "text": "you / at / the"
+        },
+        {
+          "id": "d",
+          "text": "will / at"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trọng âm câu rơi vào What, drinks, have và party."
+    }
+  ]
+}

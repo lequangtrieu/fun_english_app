@@ -1,0 +1,785 @@
+{
+  "id": "unit-19",
+  "grade": "e5",
+  "semester": "hk2",
+  "number": 19,
+  "titleEn": "Places of interest",
+  "titleVi": "Những danh lam thắng cảnh",
+  "summaryVi": "Nêu cảm nhận về các danh lam thắng cảnh (What do you think of...?) và hỏi đáp khoảng cách bằng km (How far is it from... to...?).",
+  "icon": "🏞️",
+  "themeColor": "#06B6D4",
+  "posterUrl": "/media/e5/posters/unit-19.webp",
+  "vocab": [
+    {
+      "id": "e5-u19-ban-gioc-waterfall",
+      "word": "Ban Gioc Waterfall",
+      "partOfSpeech": "n",
+      "ipa": "/bæn dʒɒk ˈwɔːtəfɔːl/",
+      "meaningVi": "Thác Bản Giốc",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-19/ban-gioc-waterfall.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-19/ban-gioc-waterfall.mp3",
+      "exampleEn": "What do you think of Ban Gioc Waterfall? – I think it's peaceful.",
+      "exampleVi": "Cậu thấy Thác Bản Giốc thế nào? – Mình thấy nó yên bình.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-19/l1-p01.mp3",
+      "tags": [
+        "hk2",
+        "unit-19"
+      ]
+    },
+    {
+      "id": "e5-u19-hoi-an-old-town",
+      "word": "Hoi An Old Town",
+      "partOfSpeech": "n",
+      "ipa": "/hɔɪ æn əʊld taʊn/",
+      "meaningVi": "Phố cổ Hội An",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-19/hoi-an-old-town.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-19/hoi-an-old-town.mp3",
+      "exampleEn": "What do you think of Hoi An Old Town? – I think it's exciting.",
+      "exampleVi": "Cậu thấy Phố cổ Hội An thế nào? – Mình thấy nó sôi động.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-19/l1-p03.mp3",
+      "tags": [
+        "hk2",
+        "unit-19"
+      ]
+    },
+    {
+      "id": "e5-u19-sydney-opera-house",
+      "word": "Sydney Opera House",
+      "partOfSpeech": "n",
+      "ipa": "/ˈsɪdni ˈɒprə haʊs/",
+      "meaningVi": "Nhà hát Opera Sydney",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-19/sydney-opera-house.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-19/sydney-opera-house.mp3",
+      "exampleEn": "What do you think of Sydney Opera House? – I think it's beautiful.",
+      "exampleVi": "Cậu thấy Nhà hát Opera Sydney thế nào? – Mình thấy nó đẹp.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-19/l1-p05.mp3",
+      "tags": [
+        "hk2",
+        "unit-19"
+      ]
+    },
+    {
+      "id": "e5-u19-petronas-twin-towers",
+      "word": "Petronas Twin Towers",
+      "partOfSpeech": "n",
+      "ipa": "/peˈtrəʊnəs twɪn ˈtaʊəz/",
+      "meaningVi": "Tháp đôi Petronas (Malaysia)",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-19/petronas-twin-towers.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-19/petronas-twin-towers.mp3",
+      "exampleEn": "I think they're fantastic.",
+      "exampleVi": "Mình thấy chúng thật tuyệt vời.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-19/l1-p08.mp3",
+      "tags": [
+        "hk2",
+        "unit-19"
+      ]
+    },
+    {
+      "id": "e5-u19-peaceful",
+      "word": "peaceful",
+      "partOfSpeech": "adj",
+      "ipa": "/ˈpiːsfl/",
+      "meaningVi": "yên bình",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-19/ban-gioc-waterfall.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-19/peaceful.mp3",
+      "exampleEn": "I think it's peaceful.",
+      "exampleVi": "Mình thấy nơi đó yên bình.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-19/l1-p02.mp3",
+      "tags": [
+        "hk2",
+        "unit-19"
+      ]
+    },
+    {
+      "id": "e5-u19-exciting",
+      "word": "exciting",
+      "partOfSpeech": "adj",
+      "ipa": "/ɪkˈsaɪtɪŋ/",
+      "meaningVi": "thú vị / sôi động",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-19/hoi-an-old-town.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-19/exciting.mp3",
+      "exampleEn": "I think it's exciting.",
+      "exampleVi": "Mình thấy nơi đó thú vị.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-19/l1-p04.mp3",
+      "tags": [
+        "hk2",
+        "unit-19"
+      ]
+    },
+    {
+      "id": "e5-u19-beautiful",
+      "word": "beautiful",
+      "partOfSpeech": "adj",
+      "ipa": "/ˈbjuːtɪfl/",
+      "meaningVi": "xinh đẹp",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-19/sydney-opera-house.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-19/beautiful.mp3",
+      "exampleEn": "I think it's beautiful.",
+      "exampleVi": "Mình thấy nơi đó đẹp.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-19/l1-p06.mp3",
+      "tags": [
+        "hk2",
+        "unit-19"
+      ]
+    },
+    {
+      "id": "e5-u19-fantastic",
+      "word": "fantastic",
+      "partOfSpeech": "adj",
+      "ipa": "/fænˈtæstɪk/",
+      "meaningVi": "tuyệt vời",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-19/petronas-twin-towers.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-19/fantastic.mp3",
+      "exampleEn": "I think they're fantastic.",
+      "exampleVi": "Mình thấy chúng tuyệt vời.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-19/l1-p08.mp3",
+      "tags": [
+        "hk2",
+        "unit-19"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e5-u19-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi và nêu cảm nhận về danh lam thắng cảnh",
+      "questionTemplate": "What do you think of ___?",
+      "answerTemplate": "I think it's / they're ___.",
+      "grammarTipVi": "Chú ý số ít/số nhiều: Ban Gioc Waterfall / Hoi An Old Town / Sydney Opera House → \"it's\", nhưng Petronas Twin Towers (2 tòa tháp số nhiều) → \"they're\"!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn mục minh họa",
+          "options": [
+            {
+              "id": "ban-gioc-waterfall",
+              "en": "Ban Gioc Waterfall → peaceful",
+              "vi": "Thác Bản Giốc → yên bình",
+              "questionEn": "What do you think of Ban Gioc Waterfall?",
+              "answerEn": "I think it's peaceful.",
+              "imageUrl": "/media/e5/vocab/unit-19/ban-gioc-waterfall.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-19/l1-p01.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-19/l1-p02.mp3"
+            },
+            {
+              "id": "hoi-an-old-town",
+              "en": "Hoi An Old Town → exciting",
+              "vi": "Phố cổ Hội An → sôi động",
+              "questionEn": "What do you think of Hoi An Old Town?",
+              "answerEn": "I think it's exciting.",
+              "imageUrl": "/media/e5/vocab/unit-19/hoi-an-old-town.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-19/l1-p03.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-19/l1-p04.mp3"
+            },
+            {
+              "id": "sydney-opera-house",
+              "en": "Sydney Opera House → beautiful",
+              "vi": "Nhà hát Sydney → đẹp",
+              "questionEn": "What do you think of Sydney Opera House?",
+              "answerEn": "I think it's beautiful.",
+              "imageUrl": "/media/e5/vocab/unit-19/sydney-opera-house.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-19/l1-p05.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-19/l1-p06.mp3"
+            },
+            {
+              "id": "petronas-twin-towers",
+              "en": "Petronas Twin Towers → fantastic",
+              "vi": "Tháp đôi Petronas → tuyệt vời",
+              "questionEn": "What do you think of Petronas Twin Towers?",
+              "answerEn": "I think they're fantastic.",
+              "imageUrl": "/media/e5/vocab/unit-19/petronas-twin-towers.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-19/l1-p07.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-19/l1-p08.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "It's a pity you didn't come to Ban Gioc Waterfall with us.",
+          "vi": "Tiếc quá cậu không đi Thác Bản Giốc cùng bọn mình.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-19/l1-d02.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "I had to finish my project.",
+          "vi": "Mình phải làm xong dự án.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-19/l1-d03.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "What do you think of Ban Gioc Waterfall?",
+          "vi": "Cậu thấy Thác Bản Giốc thế nào?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-19/l1-d05.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "I think it's beautiful.",
+          "vi": "Mình thấy nó rất đẹp.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-19/l1-d06.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e5-u19-p2",
+      "lesson": 2,
+      "titleVi": "Hỏi và trả lời khoảng cách giữa hai địa điểm",
+      "questionTemplate": "How far is it from ___ to ___?",
+      "answerTemplate": "It's about ___ kilometres.",
+      "grammarTipVi": "Chính tả Anh–Anh chuẩn SGK: \"kilometres\" (đuôi -tres). Công thức: How far is it from A to B? – It's about + số + kilometres.",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn mục minh họa",
+          "options": [
+            {
+              "id": "ban-gioc-waterfall",
+              "en": "Can Tho → Vinh Long (40 km)",
+              "vi": "Cần Thơ → Vĩnh Long (40 km)",
+              "questionEn": "How far is it from Can Tho to Vinh Long?",
+              "answerEn": "It's about 40 kilometres.",
+              "imageUrl": "/media/e5/vocab/unit-19/ban-gioc-waterfall.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-19/l2-p01.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-19/l2-p02.mp3"
+            },
+            {
+              "id": "hoi-an-old-town",
+              "en": "Da Nang → Hoi An (29 km)",
+              "vi": "Đà Nẵng → Hội An (29 km)",
+              "questionEn": "How far is it from Da Nang to Hoi An?",
+              "answerEn": "It's about 29 kilometres.",
+              "imageUrl": "/media/e5/vocab/unit-19/hoi-an-old-town.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-19/l2-p03.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-19/l2-p04.mp3"
+            },
+            {
+              "id": "sydney-opera-house",
+              "en": "Hue → Da Nang (100 km)",
+              "vi": "Huế → Đà Nẵng (100 km)",
+              "questionEn": "How far is it from Hue to Da Nang?",
+              "answerEn": "It's about 100 kilometres.",
+              "imageUrl": "/media/e5/vocab/unit-19/sydney-opera-house.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-19/l2-p05.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-19/l2-p06.mp3"
+            },
+            {
+              "id": "petronas-twin-towers",
+              "en": "Hue → Hoi An (129 km)",
+              "vi": "Huế → Hội An (129 km)",
+              "questionEn": "How far is it from Hue to Hoi An?",
+              "answerEn": "It's about 129 kilometres.",
+              "imageUrl": "/media/e5/vocab/unit-19/petronas-twin-towers.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-19/l2-p07.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-19/l2-p08.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "We're going to Ho Guom Walking Streets this weekend.",
+          "vi": "Cuối tuần này bọn mình đi Phố đi bộ Hồ Gươm.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-19/l2-d01.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "Yes, I'd love to.",
+          "vi": "Ừ, mình rất thích.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-19/l2-d03.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "How far is it from our school to Ho Guom Walking Street?",
+          "vi": "Từ trường mình đến Phố đi bộ Hồ Gươm bao xa?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-19/l2-d04.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "It's about two kilometres.",
+          "vi": "Khoảng hai ki-lô-mét.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-19/l2-d05.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [
+    {
+      "id": "e5-u19-ph1",
+      "type": "intonation",
+      "titleVi": "Ngữ điệu xuống giọng (↘) trong câu hỏi Wh- (What / How far)",
+      "ruleVi": "Khác với câu hỏi Yes/No, câu hỏi có từ để hỏi Wh- (What, How far...) luôn xuống giọng ở cuối câu (↘)!",
+      "items": [
+        {
+          "text": "What do you think of Ba Na Hills?",
+          "highlight": "What do you think of Ba Na Hills? ↘",
+          "audioUrl": "/media/e5/audio/phonics/unit-19/ph-01.mp3"
+        },
+        {
+          "text": "How far is it from Long An to Can Tho?",
+          "highlight": "How far is it from Long An to Can Tho? ↘",
+          "audioUrl": "/media/e5/audio/phonics/unit-19/ph-02.mp3"
+        },
+        {
+          "text": "What do you think of Hoan Kiem Lake?",
+          "highlight": "What do you think of Hoan Kiem Lake? ↘",
+          "audioUrl": "/media/e5/audio/phonics/unit-19/ph-03.mp3"
+        },
+        {
+          "text": "What do you think of London?",
+          "highlight": "What do you think of London? ↘",
+          "audioUrl": "/media/e5/audio/phonics/unit-19/ph-04.mp3"
+        },
+        {
+          "text": "How far is it from Hue to Da Nang?",
+          "highlight": "How far is it from Hue to Da Nang? ↘",
+          "audioUrl": "/media/e5/audio/phonics/unit-19/ph-05.mp3"
+        },
+        {
+          "text": "How far is it from London to Manchester?",
+          "highlight": "How far is it from London to Manchester? ↘",
+          "audioUrl": "/media/e5/audio/phonics/unit-19/ph-06.mp3"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e5-u19-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-19",
+      "promptEn": "Listen and choose the right picture.",
+      "promptVi": "Nghe và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e5/audio/vocab/unit-19/sydney-opera-house.mp3",
+      "transcript": "Sydney Opera House",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e5/vocab/unit-19/ban-gioc-waterfall.webp",
+          "label": "Ban Gioc Waterfall"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e5/vocab/unit-19/sydney-opera-house.webp",
+          "label": "Sydney Opera House"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e5/vocab/unit-19/hoi-an-old-town.webp",
+          "label": "Hoi An Old Town"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"Sydney Opera House\" nghĩa là \"Nhà hát Opera Sydney\"."
+    },
+    {
+      "id": "e5-u19-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-19",
+      "promptEn": "Listen and choose the right picture.",
+      "promptVi": "Nghe thật kỹ và chọn bức tranh khớp nhé!",
+      "audioUrl": "/media/e5/audio/vocab/unit-19/beautiful.mp3",
+      "transcript": "beautiful",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e5/vocab/unit-19/sydney-opera-house.webp",
+          "label": "beautiful"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e5/vocab/unit-19/ban-gioc-waterfall.webp",
+          "label": "peaceful"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e5/vocab/unit-19/hoi-an-old-town.webp",
+          "label": "exciting"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"beautiful\" nghĩa là \"xinh đẹp\"."
+    },
+    {
+      "id": "e5-u19-std-03",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-19",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ/cụm từ tiếng Anh đúng!",
+      "imageUrl": "/media/e5/vocab/unit-19/petronas-twin-towers.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-19/petronas-twin-towers.mp3",
+      "options": [
+        "Ban Gioc Waterfall",
+        "Hoi An Old Town",
+        "Petronas Twin Towers",
+        "peaceful"
+      ],
+      "answer": "Petronas Twin Towers",
+      "explanationVi": "Bức tranh minh họa cho \"Petronas Twin Towers\" (Tháp đôi Petronas (Malaysia))."
+    },
+    {
+      "id": "e5-u19-std-04",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-19",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Bức tranh này nói về từ/cụm từ nào nhỉ?",
+      "imageUrl": "/media/e5/vocab/unit-19/petronas-twin-towers.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-19/fantastic.mp3",
+      "options": [
+        "exciting",
+        "fantastic",
+        "Sydney Opera House",
+        "beautiful"
+      ],
+      "answer": "fantastic",
+      "explanationVi": "Đáp án đúng là \"fantastic\" (tuyệt vời)."
+    },
+    {
+      "id": "e5-u19-std-05",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-19",
+      "promptEn": "Match the English words with their Vietnamese meanings.",
+      "promptVi": "Nối từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Ban Gioc Waterfall",
+          "right": "Thác Bản Giốc",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-19/ban-gioc-waterfall.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "Hoi An Old Town",
+          "right": "Phố cổ Hội An",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-19/hoi-an-old-town.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "peaceful",
+          "right": "yên bình",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-19/peaceful.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "exciting",
+          "right": "thú vị / sôi động",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-19/exciting.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nhớ chính xác nghĩa của cả 4 từ vựng trọng tâm!"
+    },
+    {
+      "id": "e5-u19-std-06",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-19",
+      "promptEn": "Match each question with the best answer.",
+      "promptVi": "Nối câu hỏi với câu trả lời phù hợp nhất nhé!",
+      "pairs": [
+        {
+          "id": "qa1",
+          "left": "What do you think of Ban Gioc Waterfall?",
+          "right": "I think it's peaceful.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-19/l1-p01.mp3"
+        },
+        {
+          "id": "qa2",
+          "left": "What do you think of Sydney Opera House?",
+          "right": "I think it's beautiful.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-19/l1-p05.mp3"
+        },
+        {
+          "id": "qa3",
+          "left": "How far is it from Can Tho to Vinh Long?",
+          "right": "It's about 40 kilometres.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-19/l2-p01.mp3"
+        },
+        {
+          "id": "qa4",
+          "left": "How far is it from Hue to Hoi An?",
+          "right": "It's about 129 kilometres.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-19/l2-p07.mp3"
+        }
+      ],
+      "explanationVi": "Chú ý từ để hỏi và thì của động từ (quá khứ / tương lai / hiện tại) để nối đúng nhé!"
+    },
+    {
+      "id": "e5-u19-std-07",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-19",
+      "promptEn": "Spell the word.",
+      "promptVi": "Ghép chữ cái tạo tính từ \"yên bình\"!",
+      "imageUrl": "/media/e5/vocab/unit-19/ban-gioc-waterfall.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-19/peaceful.mp3",
+      "meaningVi": "yên bình",
+      "answer": "peaceful",
+      "explanationVi": "Yên bình viết là p-e-a-c-e-f-u-l."
+    },
+    {
+      "id": "e5-u19-std-08",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-19",
+      "promptEn": "Spell the word.",
+      "promptVi": "Ghép chữ cái viết đúng tính từ \"tuyệt vời\"!",
+      "imageUrl": "/media/e5/vocab/unit-19/petronas-twin-towers.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-19/fantastic.mp3",
+      "meaningVi": "tuyệt vời",
+      "answer": "fantastic",
+      "explanationVi": "Tuyệt vời viết là f-a-n-t-a-s-t-i-c."
+    },
+    {
+      "id": "e5-u19-std-09",
+      "kind": "fill_in_blank",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-19",
+      "promptEn": "Complete the sentence.",
+      "promptVi": "Chọn từ để hỏi khoảng cách đúng nhất!",
+      "sentenceWithBlank": "How _____ is it from Da Nang to Hoi An? – It's about 29 kilometres.",
+      "wordBank": [
+        "far",
+        "often",
+        "old",
+        "many"
+      ],
+      "acceptedAnswers": [
+        "far"
+      ],
+      "explanationVi": "Hỏi khoảng cách dùng \"How far is it from ... to ...?\"."
+    },
+    {
+      "id": "e5-u19-std-10",
+      "kind": "reorder_words",
+      "tier": "standard",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-19",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp thành câu hỏi cảm nhận hoàn chỉnh!",
+      "hintVi": "Cậu thấy Phố cổ Hội An thế nào?",
+      "chunks": [
+        "think of",
+        "What do you",
+        "Hoi An Old Town?"
+      ],
+      "acceptedSentences": [
+        "What do you think of Hoi An Old Town?"
+      ],
+      "explanationVi": "Câu chuẩn: What do you think of Hoi An Old Town?"
+    },
+    {
+      "id": "e5-u19-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-19",
+      "promptEn": "Choose the correct answer.",
+      "promptVi": "Chú ý danh từ số nhiều \"Petronas Twin Towers\"!",
+      "questionText": "What do you think of Petronas Twin Towers? – I think _____ fantastic.",
+      "options": [
+        {
+          "id": "a",
+          "text": "it's"
+        },
+        {
+          "id": "b",
+          "text": "they're"
+        },
+        {
+          "id": "c",
+          "text": "he's"
+        },
+        {
+          "id": "d",
+          "text": "she's"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Petronas Twin Towers là 2 tòa tháp (số nhiều) nên dùng \"they're\"."
+    },
+    {
+      "id": "e5-u19-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-19",
+      "promptEn": "Choose the correct prepositions.",
+      "promptVi": "Chọn cặp giới từ đúng cho câu hỏi khoảng cách!",
+      "questionText": "How far is it _____ Hue _____ Da Nang?",
+      "options": [
+        {
+          "id": "a",
+          "text": "from / to"
+        },
+        {
+          "id": "b",
+          "text": "in / at"
+        },
+        {
+          "id": "c",
+          "text": "on / to"
+        },
+        {
+          "id": "d",
+          "text": "from / in"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Cấu trúc cố định: from A to B (từ A đến B)."
+    },
+    {
+      "id": "e5-u19-adv-03",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-19",
+      "promptEn": "Choose the correct number.",
+      "promptVi": "Viết đúng số \"129\" bằng chữ tiếng Anh!",
+      "questionText": "It's about 129 kilometres from Hue to Hoi An.",
+      "options": [
+        {
+          "id": "a",
+          "text": "one hundred and twenty-nine"
+        },
+        {
+          "id": "b",
+          "text": "one hundred and ninety-two"
+        },
+        {
+          "id": "c",
+          "text": "twenty-nine"
+        },
+        {
+          "id": "d",
+          "text": "one hundred and forty"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "129 = one hundred and twenty-nine."
+    },
+    {
+      "id": "e5-u19-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-19",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Tự gõ giới từ đi với \"think\" trong câu hỏi cảm nhận!",
+      "sentenceWithBlank": "What do you think _____ Sydney Opera House?",
+      "acceptedAnswers": [
+        "of"
+      ],
+      "explanationVi": "What do you think of ...? = Cậu nghĩ gì về...?"
+    },
+    {
+      "id": "e5-u19-adv-05",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-19",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Tự gõ đơn vị đo khoảng cách (chuẩn Anh–Anh: kilometres)!",
+      "sentenceWithBlank": "It's about 40 _____ from Can Tho to Vinh Long.",
+      "acceptedAnswers": [
+        "kilometres",
+        "kilometers"
+      ],
+      "explanationVi": "Khoảng cách dùng kilometres (Anh–Anh)."
+    },
+    {
+      "id": "e5-u19-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-19",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp thành câu hỏi khoảng cách hoàn chỉnh!",
+      "hintVi": "Từ Huế đến Đà Nẵng bao xa?",
+      "chunks": [
+        "is it",
+        "How far",
+        "from Hue",
+        "to Da Nang?"
+      ],
+      "acceptedSentences": [
+        "How far is it from Hue to Da Nang?"
+      ],
+      "explanationVi": "Câu chuẩn: How far is it from Hue to Da Nang?"
+    },
+    {
+      "id": "e5-u19-adv-07",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-19",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp câu trả lời khoảng cách!",
+      "hintVi": "Khoảng 100 ki-lô-mét.",
+      "chunks": [
+        "100",
+        "about",
+        "It's",
+        "kilometres."
+      ],
+      "acceptedSentences": [
+        "It's about 100 kilometres."
+      ],
+      "explanationVi": "Câu chuẩn: It's about 100 kilometres."
+    },
+    {
+      "id": "e5-u19-adv-08",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-19",
+      "promptEn": "Listen and choose the intonation.",
+      "promptVi": "Nghe câu hỏi Wh- và chọn đúng ngữ điệu cuối câu (Lên ↗ hay Xuống ↘)!",
+      "audioUrl": "/media/e5/audio/phonics/unit-19/ph-02.mp3",
+      "questionText": "How far is it from Long An to Can Tho?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Xuống giọng (↘ Falling)"
+        },
+        {
+          "id": "b",
+          "text": "Lên giọng (↗ Rising)"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Câu hỏi Wh- (How far...?) luôn xuống giọng ở cuối câu (↘)."
+    }
+  ]
+}

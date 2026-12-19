@@ -2,7 +2,15 @@
 
 import React, { useState } from 'react';
 import Link from 'next/link';
-import { CheckCircle2, Lock, Play, Sparkles } from 'lucide-react';
+import {
+  CheckCircle2,
+  ClipboardCheck,
+  Layers,
+  Lock,
+  NotebookPen,
+  Play,
+  Sparkles,
+} from 'lucide-react';
 import type { GradeMeta } from '@/types/schema';
 import { useProgressStore } from '@/lib/storage/useProgressStore';
 import { SurfaceCard } from '@/components/ui/SurfaceCard';
@@ -18,15 +26,75 @@ export function LearningPathMap({ meta }: { meta: GradeMeta }) {
   const hk2Units = meta.units.filter((u) => u.semester === 'hk2');
   const displayedUnits = semesterTab === 'hk1' ? hk1Units : hk2Units;
 
-  const hk1EarnedStars = hk1Units.reduce(
+  const earnedStars = displayedUnits.reduce(
     (sum, u) => sum + (progress.unitProgress[u.slug]?.starsEarned ?? 0),
     0
   );
-  const hk1MaxStars = hk1Units.length * 3;
-  const hk1Pct = Math.round((hk1EarnedStars / Math.max(1, hk1MaxStars)) * 100);
+  const maxStars = displayedUnits.length * 3;
+  const pct = Math.round((earnedStars / Math.max(1, maxStars)) * 100);
+  const unresolvedMistakes = progress.mistakesBank.filter((m) => !m.resolved).length;
 
   return (
     <div className="space-y-4 sm:space-y-6">
+      {/* Quick Hub Actions (Semester Review, Mock Exams, Mistakes Notebook) */}
+      <div className="grid grid-cols-3 gap-2 sm:gap-3">
+        <Link
+          href={`/${meta.id}/semester/${semesterTab}`}
+          className="rounded-2xl bg-white border-2 border-[#BFDBFE] hover:border-[#1CB0F6] p-2.5 sm:p-3.5 flex flex-col sm:flex-row items-center gap-1.5 sm:gap-3 transition-all active:scale-[0.98]"
+        >
+          <span className="w-10 h-10 rounded-xl bg-[#EFF6FF] text-[#1CB0F6] flex items-center justify-center shrink-0">
+            <Layers className="w-5 h-5" />
+          </span>
+          <div className="text-center sm:text-left min-w-0">
+            <p className="font-display font-extrabold text-xs sm:text-base text-[#1E293B] leading-tight">
+              Ôn {semesterTab === 'hk1' ? 'HK1' : 'HK2'}
+            </p>
+            <p className="text-[11px] font-semibold text-[#64748B] hidden sm:block">
+              Review &amp; Tra cứu
+            </p>
+          </div>
+        </Link>
+
+        <Link
+          href={`/${meta.id}/exams`}
+          className="rounded-2xl bg-gradient-to-b from-[#FEFCE8] to-white border-2 border-[#FDE047] hover:border-[#F59E0B] p-2.5 sm:p-3.5 flex flex-col sm:flex-row items-center gap-1.5 sm:gap-3 transition-all active:scale-[0.98]"
+        >
+          <span className="w-10 h-10 rounded-xl bg-[#FEF08A] text-[#B45309] flex items-center justify-center shrink-0">
+            <ClipboardCheck className="w-5 h-5" />
+          </span>
+          <div className="text-center sm:text-left min-w-0">
+            <p className="font-display font-extrabold text-xs sm:text-base text-[#1E293B] leading-tight">
+              Thi thử 10đ
+            </p>
+            <p className="text-[11px] font-semibold text-[#64748B] hidden sm:block">
+              6 Đề chuẩn TT27
+            </p>
+          </div>
+        </Link>
+
+        <Link
+          href={`/${meta.id}/mistakes`}
+          className="relative rounded-2xl bg-white border-2 border-[#FECDD3] hover:border-[#FF5C6C] p-2.5 sm:p-3.5 flex flex-col sm:flex-row items-center gap-1.5 sm:gap-3 transition-all active:scale-[0.98]"
+        >
+          <span className="w-10 h-10 rounded-xl bg-[#FFF1F2] text-[#E11D48] flex items-center justify-center shrink-0">
+            <NotebookPen className="w-5 h-5" />
+          </span>
+          <div className="text-center sm:text-left min-w-0">
+            <p className="font-display font-extrabold text-xs sm:text-base text-[#1E293B] leading-tight">
+              Sổ Lỗi Sai
+            </p>
+            <p className="text-[11px] font-semibold text-[#64748B] hidden sm:block">
+              {unresolvedMistakes > 0 ? `${unresolvedMistakes} câu chờ sửa` : 'Sạch bóng!'}
+            </p>
+          </div>
+          {unresolvedMistakes > 0 && (
+            <span className="absolute -top-2 -right-1.5 min-w-[22px] h-[22px] px-1.5 rounded-full bg-[#FF5C6C] text-white font-display font-extrabold text-xs flex items-center justify-center shadow-xs">
+              {unresolvedMistakes}
+            </span>
+          )}
+        </Link>
+      </div>
+
       {/* Compact 1-Row 50/50 Semester Segmented Control */}
       <div className="grid grid-cols-2 gap-2 bg-white p-1.5 rounded-2xl border-2 border-[#E6ECF5]">
         <button
@@ -55,22 +123,32 @@ export function LearningPathMap({ meta }: { meta: GradeMeta }) {
         </button>
       </div>
 
-      {/* Progress Overview Strip */}
-      {semesterTab === 'hk1' && (
-        <SurfaceCard className="bg-gradient-to-r from-[#EFF6FF] via-white to-[#FFF7ED] border-[#BFDBFE] p-4 sm:p-5">
-          <div className="space-y-1.5">
-            <p className="inline-flex items-center gap-1.5 text-sm font-extrabold text-[#1D4ED8]">
-              <Sparkles className="w-4 h-4" />
-              Tiến độ chinh phục Học kỳ 1
-            </p>
-            <ProgressBar
-              value={hk1Pct}
-              color="gold"
-              label={`Đạt ${hk1EarnedStars}/${hk1MaxStars} sao vàng`}
-            />
-          </div>
-        </SurfaceCard>
-      )}
+      {/* Progress Overview Strip (Both HK1 & HK2!) */}
+      <SurfaceCard
+        className={cn(
+          'p-4 sm:p-5',
+          semesterTab === 'hk1'
+            ? 'bg-gradient-to-r from-[#EFF6FF] via-white to-[#FFF7ED] border-[#BFDBFE]'
+            : 'bg-gradient-to-r from-[#FFF7ED] via-white to-[#F0FDF4] border-[#FED7AA]'
+        )}
+      >
+        <div className="space-y-1.5">
+          <p
+            className={cn(
+              'inline-flex items-center gap-1.5 text-sm font-extrabold',
+              semesterTab === 'hk1' ? 'text-[#1D4ED8]' : 'text-[#C2410C]'
+            )}
+          >
+            <Sparkles className="w-4 h-4" />
+            Tiến độ chinh phục {semesterTab === 'hk1' ? 'Học kỳ 1' : 'Học kỳ 2'}
+          </p>
+          <ProgressBar
+            value={pct}
+            color="gold"
+            label={`Đạt ${earnedStars}/${maxStars} sao vàng`}
+          />
+        </div>
+      </SurfaceCard>
 
       {/* Unit Cards Grid */}
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">

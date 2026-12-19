@@ -1,0 +1,794 @@
+{
+  "id": "unit-15",
+  "grade": "e5",
+  "semester": "hk2",
+  "number": 15,
+  "titleEn": "Our health",
+  "titleVi": "Sức khỏe của chúng mình",
+  "summaryVi": "Hỏi thăm khi ai đó không khỏe (What's the matter?) và đưa ra lời khuyên sức khỏe lịch sự (You should... – Thanks for your advice.).",
+  "icon": "🩺",
+  "themeColor": "#14B8A6",
+  "posterUrl": "/media/e5/posters/unit-15.webp",
+  "vocab": [
+    {
+      "id": "e5-u15-toothache",
+      "word": "toothache",
+      "partOfSpeech": "n",
+      "ipa": "/ˈtuːθeɪk/",
+      "meaningVi": "đau răng",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-15/toothache.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-15/toothache.mp3",
+      "exampleEn": "I have a toothache.",
+      "exampleVi": "Mình bị đau răng.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-15/l1-p02.mp3",
+      "tags": [
+        "hk2",
+        "unit-15"
+      ]
+    },
+    {
+      "id": "e5-u15-headache",
+      "word": "headache",
+      "partOfSpeech": "n",
+      "ipa": "/ˈhedeɪk/",
+      "meaningVi": "đau đầu",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-15/headache.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-15/headache.mp3",
+      "exampleEn": "I have a headache.",
+      "exampleVi": "Mình bị đau đầu.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-15/l1-p04.mp3",
+      "tags": [
+        "hk2",
+        "unit-15"
+      ]
+    },
+    {
+      "id": "e5-u15-sore-throat",
+      "word": "sore throat",
+      "partOfSpeech": "n",
+      "ipa": "/sɔː θrəʊt/",
+      "meaningVi": "đau họng",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-15/sore-throat.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-15/sore-throat.mp3",
+      "exampleEn": "I have a sore throat.",
+      "exampleVi": "Mình bị đau họng.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-15/l1-p06.mp3",
+      "tags": [
+        "hk2",
+        "unit-15"
+      ]
+    },
+    {
+      "id": "e5-u15-stomach-ache",
+      "word": "stomach ache",
+      "partOfSpeech": "n",
+      "ipa": "/ˈstʌmək eɪk/",
+      "meaningVi": "đau bụng",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-15/stomach-ache.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-15/stomach-ache.mp3",
+      "exampleEn": "I have a stomach ache.",
+      "exampleVi": "Mình bị đau bụng.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-15/l1-p08.mp3",
+      "tags": [
+        "hk2",
+        "unit-15"
+      ]
+    },
+    {
+      "id": "e5-u15-go-to-the-dentist",
+      "word": "go to the dentist",
+      "partOfSpeech": "v",
+      "ipa": "/ɡəʊ tə ðə ˈdentɪst/",
+      "meaningVi": "đi khám nha sĩ",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-15/go-to-the-dentist.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-15/go-to-the-dentist.mp3",
+      "exampleEn": "You should go to the dentist.",
+      "exampleVi": "Cậu nên đi khám nha sĩ.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-15/l2-p01.mp3",
+      "tags": [
+        "hk2",
+        "unit-15"
+      ]
+    },
+    {
+      "id": "e5-u15-have-a-rest",
+      "word": "have a rest",
+      "partOfSpeech": "v",
+      "ipa": "/hæv ə rest/",
+      "meaningVi": "nghỉ ngơi",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-15/have-a-rest.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-15/have-a-rest.mp3",
+      "exampleEn": "You should have a rest.",
+      "exampleVi": "Cậu nên nghỉ ngơi.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-15/l2-p03.mp3",
+      "tags": [
+        "hk2",
+        "unit-15"
+      ]
+    },
+    {
+      "id": "e5-u15-drink-warm-water",
+      "word": "drink warm water",
+      "partOfSpeech": "v",
+      "ipa": "/drɪŋk wɔːm ˈwɔːtə/",
+      "meaningVi": "uống nước ấm",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-15/drink-warm-water.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-15/drink-warm-water.mp3",
+      "exampleEn": "You should drink warm water.",
+      "exampleVi": "Cậu nên uống nước ấm.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-15/l2-p05.mp3",
+      "tags": [
+        "hk2",
+        "unit-15"
+      ]
+    },
+    {
+      "id": "e5-u15-take-some-medicine",
+      "word": "take some medicine",
+      "partOfSpeech": "v",
+      "ipa": "/teɪk sʌm ˈmedsn/",
+      "meaningVi": "uống thuốc",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-15/take-some-medicine.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-15/take-some-medicine.mp3",
+      "exampleEn": "You should take some medicine.",
+      "exampleVi": "Cậu nên uống thuốc.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-15/l2-p07.mp3",
+      "tags": [
+        "hk2",
+        "unit-15"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e5-u15-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi thăm vấn đề sức khỏe",
+      "questionTemplate": "What's the matter?",
+      "answerTemplate": "I have a ___.",
+      "grammarTipVi": "Đừng quên mạo từ \"a\" trước các triệu chứng: a toothache, a headache, a sore throat, a stomach ache! (Chú ý Anh–Anh: \"stomach ache\" tách 2 từ).",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn mục minh họa",
+          "options": [
+            {
+              "id": "toothache",
+              "en": "a toothache",
+              "vi": "đau răng",
+              "questionEn": "What's the matter?",
+              "answerEn": "I have a toothache.",
+              "imageUrl": "/media/e5/vocab/unit-15/toothache.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-15/l1-p01.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-15/l1-p02.mp3"
+            },
+            {
+              "id": "headache",
+              "en": "a headache",
+              "vi": "đau đầu",
+              "questionEn": "What's the matter?",
+              "answerEn": "I have a headache.",
+              "imageUrl": "/media/e5/vocab/unit-15/headache.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-15/l1-p03.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-15/l1-p04.mp3"
+            },
+            {
+              "id": "sore-throat",
+              "en": "a sore throat",
+              "vi": "đau họng",
+              "questionEn": "What's the matter?",
+              "answerEn": "I have a sore throat.",
+              "imageUrl": "/media/e5/vocab/unit-15/sore-throat.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-15/l1-p05.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-15/l1-p06.mp3"
+            },
+            {
+              "id": "stomach-ache",
+              "en": "a stomach ache",
+              "vi": "đau bụng",
+              "questionEn": "What's the matter?",
+              "answerEn": "I have a stomach ache.",
+              "imageUrl": "/media/e5/vocab/unit-15/stomach-ache.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-15/l1-p07.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-15/l1-p08.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Woman",
+          "gender": "woman",
+          "en": "Are you OK, Lucy?",
+          "vi": "Con có sao không, Lucy?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-15/l1-d01.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "I don't feel well.",
+          "vi": "Con thấy không được khỏe ạ.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-15/l1-d02.mp3"
+        },
+        {
+          "speaker": "Woman",
+          "gender": "woman",
+          "en": "What's the matter?",
+          "vi": "Con bị làm sao thế?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-15/l1-d03.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "I have a headache.",
+          "vi": "Con bị đau đầu ạ.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-15/l1-d05.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e5-u15-p2",
+      "lesson": 2,
+      "titleVi": "Đưa ra lời khuyên và đáp lại lịch sự",
+      "questionTemplate": "You should ___.",
+      "answerTemplate": "Thanks for your advice.",
+      "grammarTipVi": "Sau \"should\" (nên) và \"shouldn't\" (không nên) luôn dùng động từ nguyên thể! Đáp lại lời khuyên: \"Thanks for your advice.\"",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn mục minh họa",
+          "options": [
+            {
+              "id": "go-to-the-dentist",
+              "en": "go to the dentist",
+              "vi": "đi khám nha sĩ",
+              "questionEn": "You should go to the dentist.",
+              "answerEn": "Thanks for your advice.",
+              "imageUrl": "/media/e5/vocab/unit-15/go-to-the-dentist.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-15/l2-p01.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-15/l2-p02.mp3"
+            },
+            {
+              "id": "have-a-rest",
+              "en": "have a rest",
+              "vi": "nghỉ ngơi",
+              "questionEn": "You should have a rest.",
+              "answerEn": "Thanks for your advice.",
+              "imageUrl": "/media/e5/vocab/unit-15/have-a-rest.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-15/l2-p03.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-15/l2-p04.mp3"
+            },
+            {
+              "id": "drink-warm-water",
+              "en": "drink warm water",
+              "vi": "uống nước ấm",
+              "questionEn": "You should drink warm water.",
+              "answerEn": "Thanks for your advice.",
+              "imageUrl": "/media/e5/vocab/unit-15/drink-warm-water.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-15/l2-p05.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-15/l2-p06.mp3"
+            },
+            {
+              "id": "take-some-medicine",
+              "en": "take some medicine",
+              "vi": "uống thuốc",
+              "questionEn": "You should take some medicine.",
+              "answerEn": "Thanks for your advice.",
+              "imageUrl": "/media/e5/vocab/unit-15/take-some-medicine.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-15/l2-p07.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-15/l2-p08.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "How are you today, Nam?",
+          "vi": "Hôm nay cậu thế nào, Nam?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-15/l2-d01.mp3"
+        },
+        {
+          "speaker": "Nam",
+          "gender": "boy",
+          "en": "I don't feel very well. I have a toothache.",
+          "vi": "Mình không khỏe lắm. Mình bị đau răng.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-15/l2-d03.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "You should go to the dentist, Nam.",
+          "vi": "Cậu nên đi khám nha sĩ đi, Nam.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-15/l2-d04.mp3"
+        },
+        {
+          "speaker": "Nam",
+          "gender": "boy",
+          "en": "OK, I will. Thanks for your advice.",
+          "vi": "Ừ, mình sẽ đi. Cảm ơn lời khuyên của cậu.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-15/l2-d07.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [
+    {
+      "id": "e5-u15-ph1",
+      "type": "sentence_stress",
+      "titleVi": "Trọng âm câu trong câu hỏi sức khỏe",
+      "ruleVi": "Nhấn trọng âm vào từ để hỏi (What/How/When) và danh từ/động từ chính (matter, do, feeling, bed, dentist, teeth).",
+      "items": [
+        {
+          "text": "What's the matter?",
+          "highlight": "'WHAT'S the 'MATter?",
+          "audioUrl": "/media/e5/audio/phonics/unit-15/ph-01.mp3"
+        },
+        {
+          "text": "What should I do?",
+          "highlight": "'WHAT should I 'DO?",
+          "audioUrl": "/media/e5/audio/phonics/unit-15/ph-02.mp3"
+        },
+        {
+          "text": "How are you feeling today?",
+          "highlight": "'HOW are you 'FEELing to'DAY?",
+          "audioUrl": "/media/e5/audio/phonics/unit-15/ph-03.mp3"
+        },
+        {
+          "text": "What time do you go to bed?",
+          "highlight": "'WHAT 'TIME do you 'GO to 'BED?",
+          "audioUrl": "/media/e5/audio/phonics/unit-15/ph-04.mp3"
+        },
+        {
+          "text": "When should I go to the dentist?",
+          "highlight": "'WHEN should I 'GO to the 'DENtist?",
+          "audioUrl": "/media/e5/audio/phonics/unit-15/ph-05.mp3"
+        },
+        {
+          "text": "What's wrong with your teeth?",
+          "highlight": "'WHAT'S 'WRONG with your 'TEETH?",
+          "audioUrl": "/media/e5/audio/phonics/unit-15/ph-06.mp3"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e5-u15-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-15",
+      "promptEn": "Listen and choose the right picture.",
+      "promptVi": "Nghe và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e5/audio/vocab/unit-15/sore-throat.mp3",
+      "transcript": "sore throat",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e5/vocab/unit-15/toothache.webp",
+          "label": "toothache"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e5/vocab/unit-15/sore-throat.webp",
+          "label": "sore throat"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e5/vocab/unit-15/headache.webp",
+          "label": "headache"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"sore throat\" nghĩa là \"đau họng\"."
+    },
+    {
+      "id": "e5-u15-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-15",
+      "promptEn": "Listen and choose the right picture.",
+      "promptVi": "Nghe thật kỹ và chọn bức tranh khớp nhé!",
+      "audioUrl": "/media/e5/audio/vocab/unit-15/drink-warm-water.mp3",
+      "transcript": "drink warm water",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e5/vocab/unit-15/drink-warm-water.webp",
+          "label": "drink warm water"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e5/vocab/unit-15/go-to-the-dentist.webp",
+          "label": "go to the dentist"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e5/vocab/unit-15/have-a-rest.webp",
+          "label": "have a rest"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"drink warm water\" nghĩa là \"uống nước ấm\"."
+    },
+    {
+      "id": "e5-u15-std-03",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-15",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ/cụm từ tiếng Anh đúng!",
+      "imageUrl": "/media/e5/vocab/unit-15/stomach-ache.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-15/stomach-ache.mp3",
+      "options": [
+        "toothache",
+        "headache",
+        "stomach ache",
+        "go to the dentist"
+      ],
+      "answer": "stomach ache",
+      "explanationVi": "Bức tranh minh họa cho \"stomach ache\" (đau bụng)."
+    },
+    {
+      "id": "e5-u15-std-04",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-15",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Bức tranh này nói về từ/cụm từ nào nhỉ?",
+      "imageUrl": "/media/e5/vocab/unit-15/take-some-medicine.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-15/take-some-medicine.mp3",
+      "options": [
+        "have a rest",
+        "take some medicine",
+        "sore throat",
+        "drink warm water"
+      ],
+      "answer": "take some medicine",
+      "explanationVi": "Đáp án đúng là \"take some medicine\" (uống thuốc)."
+    },
+    {
+      "id": "e5-u15-std-05",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-15",
+      "promptEn": "Match the English words with their Vietnamese meanings.",
+      "promptVi": "Nối từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "toothache",
+          "right": "đau răng",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-15/toothache.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "headache",
+          "right": "đau đầu",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-15/headache.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "go to the dentist",
+          "right": "đi khám nha sĩ",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-15/go-to-the-dentist.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "have a rest",
+          "right": "nghỉ ngơi",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-15/have-a-rest.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nhớ chính xác nghĩa của cả 4 từ vựng trọng tâm!"
+    },
+    {
+      "id": "e5-u15-std-06",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-15",
+      "promptEn": "Match each question with the best answer.",
+      "promptVi": "Nối câu hỏi với câu trả lời phù hợp nhất nhé!",
+      "pairs": [
+        {
+          "id": "qa1",
+          "left": "What's the matter?",
+          "right": "I have a toothache.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-15/l1-p01.mp3"
+        },
+        {
+          "id": "qa2",
+          "left": "(đau họng) What's the matter?",
+          "right": "I have a sore throat.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-15/l1-p05.mp3"
+        },
+        {
+          "id": "qa3",
+          "left": "You should go to the dentist.",
+          "right": "Thanks for your advice.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-15/l2-p01.mp3"
+        },
+        {
+          "id": "qa4",
+          "left": "You should take some medicine.",
+          "right": "Thanks for your advice.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-15/l2-p07.mp3"
+        }
+      ],
+      "explanationVi": "Chú ý từ để hỏi và thì của động từ (quá khứ / tương lai / hiện tại) để nối đúng nhé!"
+    },
+    {
+      "id": "e5-u15-std-07",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-15",
+      "promptEn": "Spell the word.",
+      "promptVi": "Ghép chữ cái tạo từ \"đau đầu\"!",
+      "imageUrl": "/media/e5/vocab/unit-15/headache.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-15/headache.mp3",
+      "meaningVi": "đau đầu",
+      "answer": "headache",
+      "explanationVi": "Đau đầu viết là h-e-a-d-a-c-h-e (head + ache)."
+    },
+    {
+      "id": "e5-u15-std-08",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-15",
+      "promptEn": "Spell the word.",
+      "promptVi": "Ghép chữ cái viết đúng từ \"nha sĩ\"!",
+      "imageUrl": "/media/e5/vocab/unit-15/go-to-the-dentist.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-15/go-to-the-dentist.mp3",
+      "meaningVi": "nha sĩ",
+      "answer": "dentist",
+      "explanationVi": "Nha sĩ viết là d-e-n-t-i-s-t."
+    },
+    {
+      "id": "e5-u15-std-09",
+      "kind": "fill_in_blank",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-15",
+      "promptEn": "Complete the sentence.",
+      "promptVi": "Chọn lời khuyên phù hợp nhất cho người bị đau răng!",
+      "sentenceWithBlank": "I have a toothache. – You should go to the _____.",
+      "wordBank": [
+        "dentist",
+        "rest",
+        "water",
+        "medicine"
+      ],
+      "acceptedAnswers": [
+        "dentist"
+      ],
+      "explanationVi": "Bị đau răng (toothache) → nên đi khám nha sĩ (go to the dentist)."
+    },
+    {
+      "id": "e5-u15-std-10",
+      "kind": "reorder_words",
+      "tier": "standard",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-15",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp thành câu khuyên hoàn chỉnh!",
+      "hintVi": "Cậu nên uống nước ấm.",
+      "chunks": [
+        "drink",
+        "You",
+        "warm water.",
+        "should"
+      ],
+      "acceptedSentences": [
+        "You should drink warm water."
+      ],
+      "explanationVi": "Câu chuẩn: You should drink warm water."
+    },
+    {
+      "id": "e5-u15-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-15",
+      "promptEn": "Choose the best advice.",
+      "promptVi": "Chọn lời khuyên phù hợp cho bạn bị đau họng!",
+      "questionText": "Nam has a sore throat. He should _____.",
+      "options": [
+        {
+          "id": "a",
+          "text": "drink warm water"
+        },
+        {
+          "id": "b",
+          "text": "eat ice cream"
+        },
+        {
+          "id": "c",
+          "text": "drink cold water"
+        },
+        {
+          "id": "d",
+          "text": "shout loudly"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Đau họng (sore throat) nên uống nước ấm (drink warm water)."
+    },
+    {
+      "id": "e5-u15-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-15",
+      "promptEn": "Choose the correct answer.",
+      "promptVi": "Chọn câu hỏi thăm sức khỏe đúng mẫu SGK!",
+      "questionText": "_____? – I have a stomach ache.",
+      "options": [
+        {
+          "id": "a",
+          "text": "What's the matter"
+        },
+        {
+          "id": "b",
+          "text": "Where are you"
+        },
+        {
+          "id": "c",
+          "text": "How old are you"
+        },
+        {
+          "id": "d",
+          "text": "How far is it"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Hỏi ai đó bị làm sao: What's the matter?"
+    },
+    {
+      "id": "e5-u15-adv-03",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-15",
+      "promptEn": "Choose the correct verb.",
+      "promptVi": "Chọn động từ đúng đi với \"some medicine\"!",
+      "questionText": "You have a headache. You should _____ some medicine.",
+      "options": [
+        {
+          "id": "a",
+          "text": "eat"
+        },
+        {
+          "id": "b",
+          "text": "take"
+        },
+        {
+          "id": "c",
+          "text": "do"
+        },
+        {
+          "id": "d",
+          "text": "play"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Uống thuốc trong tiếng Anh dùng động từ \"take\": take some medicine."
+    },
+    {
+      "id": "e5-u15-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-15",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Tự gõ từ còn thiếu để cảm ơn lời khuyên!",
+      "sentenceWithBlank": "Thanks for your _____.",
+      "acceptedAnswers": [
+        "advice"
+      ],
+      "explanationVi": "Thanks for your advice = Cảm ơn lời khuyên của cậu."
+    },
+    {
+      "id": "e5-u15-adv-05",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-15",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Tự gõ từ \"should\" hoặc \"shouldn't\" cho đúng!",
+      "sentenceWithBlank": "You have a toothache. You _____ eat a lot of sweets.",
+      "acceptedAnswers": [
+        "shouldn't",
+        "should not"
+      ],
+      "explanationVi": "Đau răng thì KHÔNG nên ăn nhiều kẹo → shouldn't."
+    },
+    {
+      "id": "e5-u15-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-15",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp thành câu lời khuyên hoàn chỉnh!",
+      "hintVi": "Cậu nên nghỉ ngơi.",
+      "chunks": [
+        "a rest.",
+        "should",
+        "You",
+        "have"
+      ],
+      "acceptedSentences": [
+        "You should have a rest."
+      ],
+      "explanationVi": "Câu chuẩn: You should have a rest."
+    },
+    {
+      "id": "e5-u15-adv-07",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-15",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp thành câu nói về triệu chứng!",
+      "hintVi": "Mình bị đau họng.",
+      "chunks": [
+        "sore throat.",
+        "have",
+        "I",
+        "a"
+      ],
+      "acceptedSentences": [
+        "I have a sore throat."
+      ],
+      "explanationVi": "Câu chuẩn: I have a sore throat."
+    },
+    {
+      "id": "e5-u15-adv-08",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-15",
+      "promptEn": "Listen and choose the stressed words.",
+      "promptVi": "Nghe câu hỏi và chọn từ mang trọng âm câu!",
+      "audioUrl": "/media/e5/audio/phonics/unit-15/ph-01.mp3",
+      "questionText": "What's the matter?",
+      "options": [
+        {
+          "id": "a",
+          "text": "What's / matter"
+        },
+        {
+          "id": "b",
+          "text": "the"
+        },
+        {
+          "id": "c",
+          "text": "the / matter"
+        },
+        {
+          "id": "d",
+          "text": "What's / the"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trọng âm câu rơi vào What's và matter."
+    }
+  ]
+}

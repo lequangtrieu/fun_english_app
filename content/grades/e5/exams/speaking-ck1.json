@@ -1,0 +1,146 @@
+{
+  "id": "speaking-ck1",
+  "grade": "e5",
+  "semester": "hk1",
+  "titleVi": "Góc Tự luyện Speaking Cuối kỳ 1 (U1–U10)",
+  "subtitleVi": "Tách riêng khỏi bài thi viết 10đ trên máy • Đủ 3 phần chuẩn thi Nói Tiểu học!",
+  "part1Warmup": [
+    {
+      "id": "sp1-w1",
+      "questionEn": "Can you tell me about yourself? What class are you in?",
+      "questionVi": "Con giới thiệu về bản thân và lớp học của con nhé!",
+      "sampleAnswerEn": "Hello! My name is Minh. I'm in Class 5A. I live in the city.",
+      "audioUrl": "/media/e5/audio/patterns/unit-01/l1-p01.mp3",
+      "unitRef": "unit-01"
+    },
+    {
+      "id": "sp1-w2",
+      "questionEn": "What's your favourite sport or animal?",
+      "questionVi": "Môn thể thao hoặc con vật yêu thích của con là gì?",
+      "sampleAnswerEn": "My favourite sport is table tennis, and my favourite animal is a dolphin.",
+      "audioUrl": "/media/e5/audio/patterns/unit-01/l2-p01.mp3",
+      "unitRef": "unit-01"
+    },
+    {
+      "id": "sp1-w3",
+      "questionEn": "What do you like doing in your free time?",
+      "questionVi": "Lúc rảnh rỗi con thích làm gì?",
+      "sampleAnswerEn": "In my free time, I like playing the violin and watering the flowers.",
+      "audioUrl": "/media/e5/audio/patterns/unit-04/l1-p01.mp3",
+      "unitRef": "unit-04"
+    },
+    {
+      "id": "sp1-w4",
+      "questionEn": "What would you like to be in the future? Why?",
+      "questionVi": "Tương lai con muốn làm nghề gì? Vì sao?",
+      "sampleAnswerEn": "I'd like to be a teacher because I'd like to teach children.",
+      "audioUrl": "/media/e5/audio/patterns/unit-05/l1-p01.mp3",
+      "unitRef": "unit-05"
+    },
+    {
+      "id": "sp1-w5",
+      "questionEn": "Were you at home yesterday? What did you do?",
+      "questionVi": "Hôm qua con ở đâu và đã làm gì?",
+      "sampleAnswerEn": "Yes, I was. I listened to music and read comic books.",
+      "audioUrl": "/media/e5/audio/patterns/unit-09/l2-p01.mp3",
+      "unitRef": "unit-09"
+    }
+  ],
+  "part2Pictures": [
+    {
+      "id": "sp1-p1",
+      "imageUrl": "/media/e5/vocab/unit-05/firefighter.webp",
+      "promptEn": "What would he like to be in the future?",
+      "promptVi": "Nhìn tranh và nói nghề nghiệp tương lai!",
+      "sampleAnswerEn": "He'd like to be a firefighter.",
+      "audioUrl": "/media/e5/audio/patterns/unit-05/l1-p02.mp3",
+      "unitRef": "unit-05"
+    },
+    {
+      "id": "sp1-p2",
+      "imageUrl": "/media/e5/vocab/unit-06/second-floor.webp",
+      "promptEn": "Where's the music room?",
+      "promptVi": "Nhìn tranh và nói vị trí tầng lầu!",
+      "sampleAnswerEn": "It's on the second floor.",
+      "audioUrl": "/media/e5/audio/patterns/unit-06/l1-p06.mp3",
+      "unitRef": "unit-06"
+    },
+    {
+      "id": "sp1-p3",
+      "imageUrl": "/media/e5/vocab/unit-07/solve-maths-problems.webp",
+      "promptEn": "What school activity does she like? Why?",
+      "promptVi": "Nói hoạt động ở trường và lý do thích!",
+      "sampleAnswerEn": "She likes solving maths problems because she thinks it's useful.",
+      "audioUrl": "/media/e5/audio/patterns/unit-07/l1-p08.mp3",
+      "unitRef": "unit-07"
+    },
+    {
+      "id": "sp1-p4",
+      "imageUrl": "/media/e5/vocab/unit-08/glue-stick.webp",
+      "promptEn": "What is this? Whose glue stick is it?",
+      "promptVi": "Gọi tên đồ dùng học tập và đặt câu trả lời!",
+      "sampleAnswerEn": "It's a glue stick. It's Mary's.",
+      "audioUrl": "/media/e5/audio/patterns/unit-08/l2-p04.mp3",
+      "unitRef": "unit-08"
+    },
+    {
+      "id": "sp1-p5",
+      "imageUrl": "/media/e5/vocab/unit-09/campsite.webp",
+      "promptEn": "Were they at the campsite yesterday? What did they do?",
+      "promptVi": "Mô tả hoạt động ngoài trời trong tranh!",
+      "sampleAnswerEn": "Yes, they were. They danced around the campfire.",
+      "audioUrl": "/media/e5/audio/patterns/unit-09/l1-p06.mp3",
+      "unitRef": "unit-09"
+    },
+    {
+      "id": "sp1-p6",
+      "imageUrl": "/media/e5/vocab/unit-10/ba-na-hills.webp",
+      "promptEn": "Did they go to Ba Na Hills? What did they do there?",
+      "promptVi": "Kể về chuyến tham quan trường!",
+      "sampleAnswerEn": "Yes, they did. They visited the old buildings and played games.",
+      "audioUrl": "/media/e5/audio/patterns/unit-10/l1-p04.mp3",
+      "unitRef": "unit-10"
+    }
+  ],
+  "part3Topics": [
+    {
+      "id": "sp1-t1",
+      "topicEn": "Talk about yourself and your dream job",
+      "topicVi": "Chủ đề 1: Giới thiệu bản thân & Nghề nghiệp mơ ước",
+      "guidingQuestions": [
+        "What's your name and class?",
+        "Where do you live?",
+        "What do you like doing in your free time?",
+        "What would you like to be in the future? Why?"
+      ],
+      "sampleTalkEn": "Hello! My name is Linh. I'm in Class 5A and I live in the city. In my free time, I like reading books and watering the flowers. In the future, I'd like to be a writer because I'd like to write stories for children.",
+      "unitRef": "unit-05"
+    },
+    {
+      "id": "sp1-t2",
+      "topicEn": "Talk about your school rooms and favourite school activity",
+      "topicVi": "Chủ đề 2: Các phòng học & Hoạt động yêu thích ở trường",
+      "guidingQuestions": [
+        "Where is your classroom?",
+        "Where is the library or computer room?",
+        "What school activity do you like?",
+        "Why do you like it?"
+      ],
+      "sampleTalkEn": "My school is big and lovely. My classroom is on the second floor, and the library is on the first floor. At school, I like doing projects with my friends because I think it is interesting and good for group work.",
+      "unitRef": "unit-07"
+    },
+    {
+      "id": "sp1-t3",
+      "topicEn": "Talk about your last school trip",
+      "topicVi": "Chủ đề 3: Kể về chuyến tham quan của trường",
+      "guidingQuestions": [
+        "Where did you go?",
+        "When did you go there?",
+        "What did you do there?",
+        "Did you enjoy the trip?"
+      ],
+      "sampleTalkEn": "Last Sunday, my class went to Hoan Kiem Lake. It was sunny and cool. We walked around the lake, visited the old buildings and played games together. We were very happy!",
+      "unitRef": "unit-10"
+    }
+  ]
+}

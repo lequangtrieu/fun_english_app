@@ -1,0 +1,952 @@
+{
+  "id": "e5-ck2-de-02",
+  "grade": "e5",
+  "semester": "hk2",
+  "title": "Đề thi thử Cuối kỳ 2 — Đề số 2",
+  "subtitleVi": "Trọng tâm 70% nửa sau Học kỳ 2 (Unit 16 – Unit 20) • Thang 10.0đ",
+  "difficultyLabel": "Trọng tâm U16–U20",
+  "durationMinutes": 35,
+  "totalPoints": 10,
+  "maxAudioReplays": 2,
+  "matrixSummary": {
+    "m1Percent": 40,
+    "m2Percent": 40,
+    "m3Percent": 20,
+    "unitCoverage": [
+      "unit-11",
+      "unit-12",
+      "unit-13",
+      "unit-14",
+      "unit-15",
+      "unit-16",
+      "unit-17",
+      "unit-18",
+      "unit-19",
+      "unit-20"
+    ]
+  },
+  "sections": [
+    {
+      "id": "listening",
+      "title": "PART 1. LISTENING (Nghe hiểu — 3.0 điểm)",
+      "points": 3.0,
+      "tasks": [
+        {
+          "id": "e5-ck2-de-02-t1",
+          "instructionEn": "Task 1. Listen and choose the correct picture (A, B or C).",
+          "instructionVi": "Nghe và chọn bức tranh đúng (Mỗi câu nghe tối đa 2 lần).",
+          "pointsPerQuestion": 0.25,
+          "questions": [
+            {
+              "id": "e5-ck2-de-02-l1-01",
+              "kind": "listen_choose_picture",
+              "tier": "standard",
+              "cognitiveLevel": "M1",
+              "unitRef": "unit-16",
+              "promptEn": "Question 1. Listen and choose the correct picture.",
+              "promptVi": "Câu 1: Nghe câu mẫu chuẩn SGK và chọn bức tranh đúng (A, B hoặc C).",
+              "audioUrl": "/media/e5/audio/patterns/unit-16/l1-p06.mp3",
+              "transcript": "It's cold.",
+              "options": [
+                {
+                  "id": "a",
+                  "imageUrl": "/media/e5/vocab/unit-16/summer.webp",
+                  "label": "summer"
+                },
+                {
+                  "id": "b",
+                  "imageUrl": "/media/e5/vocab/unit-16/spring.webp",
+                  "label": "spring"
+                },
+                {
+                  "id": "c",
+                  "imageUrl": "/media/e5/vocab/unit-16/winter.webp",
+                  "label": "winter → cold"
+                }
+              ],
+              "answerId": "c",
+              "explanationVi": "Lời băng: \"It's cold.\" → khớp với tranh C (mùa đông → lạnh)."
+            },
+            {
+              "id": "e5-ck2-de-02-l1-02",
+              "kind": "listen_choose_picture",
+              "tier": "standard",
+              "cognitiveLevel": "M1",
+              "unitRef": "unit-17",
+              "promptEn": "Question 2. Listen and choose the correct picture.",
+              "promptVi": "Câu 2: Nghe câu mẫu chuẩn SGK và chọn bức tranh đúng (A, B hoặc C).",
+              "audioUrl": "/media/e5/audio/patterns/unit-17/l1-p06.mp3",
+              "transcript": "They're the tortoise and the hare.",
+              "options": [
+                {
+                  "id": "a",
+                  "imageUrl": "/media/e5/vocab/unit-17/the-fox-and-the-crow.webp",
+                  "label": "the fox and the crow"
+                },
+                {
+                  "id": "b",
+                  "imageUrl": "/media/e5/vocab/unit-17/the-tortoise-and-the-hare.webp",
+                  "label": "the tortoise & the hare"
+                },
+                {
+                  "id": "c",
+                  "imageUrl": "/media/e5/vocab/unit-17/snow-white-and-the-seven-dwarfs.webp",
+                  "label": "Snow White and the seven dwarfs"
+                }
+              ],
+              "answerId": "b",
+              "explanationVi": "Lời băng: \"They're the tortoise and the hare.\" → khớp với tranh B (rùa & thỏ)."
+            },
+            {
+              "id": "e5-ck2-de-02-l1-03",
+              "kind": "listen_choose_picture",
+              "tier": "standard",
+              "cognitiveLevel": "M1",
+              "unitRef": "unit-18",
+              "promptEn": "Question 3. Listen and choose the correct picture.",
+              "promptVi": "Câu 3: Nghe câu mẫu chuẩn SGK và chọn bức tranh đúng (A, B hoặc C).",
+              "audioUrl": "/media/e5/audio/patterns/unit-18/l1-p04.mp3",
+              "transcript": "I want to visit Dragon Bridge.",
+              "options": [
+                {
+                  "id": "a",
+                  "imageUrl": "/media/e5/vocab/unit-18/dragon-bridge.webp",
+                  "label": "Dragon Bridge"
+                },
+                {
+                  "id": "b",
+                  "imageUrl": "/media/e5/vocab/unit-18/ha-noi-opera-house.webp",
+                  "label": "Ha Noi Opera House"
+                },
+                {
+                  "id": "c",
+                  "imageUrl": "/media/e5/vocab/unit-18/ho-chi-minh-city-museum.webp",
+                  "label": "Ho Chi Minh City Museum"
+                }
+              ],
+              "answerId": "a",
+              "explanationVi": "Lời băng: \"I want to visit Dragon Bridge.\" → khớp với tranh A (Cầu Rồng)."
+            },
+            {
+              "id": "e5-ck2-de-02-l1-04",
+              "kind": "listen_choose_picture",
+              "tier": "standard",
+              "cognitiveLevel": "M1",
+              "unitRef": "unit-19",
+              "promptEn": "Question 4. Listen and choose the correct picture.",
+              "promptVi": "Câu 4: Nghe câu mẫu chuẩn SGK và chọn bức tranh đúng (A, B hoặc C).",
+              "audioUrl": "/media/e5/audio/patterns/unit-19/l1-p02.mp3",
+              "transcript": "I think it's peaceful.",
+              "options": [
+                {
+                  "id": "a",
+                  "imageUrl": "/media/e5/vocab/unit-19/hoi-an-old-town.webp",
+                  "label": "Hoi An Old Town"
+                },
+                {
+                  "id": "b",
+                  "imageUrl": "/media/e5/vocab/unit-19/sydney-opera-house.webp",
+                  "label": "Sydney Opera House"
+                },
+                {
+                  "id": "c",
+                  "imageUrl": "/media/e5/vocab/unit-19/ban-gioc-waterfall.webp",
+                  "label": "Ban Gioc Waterfall → peaceful"
+                }
+              ],
+              "answerId": "c",
+              "explanationVi": "Lời băng: \"I think it's peaceful.\" → khớp với tranh C (Thác Bản Giốc → yên bình)."
+            }
+          ]
+        },
+        {
+          "id": "e5-ck2-de-02-t2",
+          "instructionEn": "Task 2. Listen and tick (✓) or cross (✗).",
+          "instructionVi": "Nghe và chọn Đúng (✓) nếu khớp tranh hoặc Sai (✗) nếu không khớp.",
+          "pointsPerQuestion": 0.25,
+          "questions": [
+            {
+              "id": "e5-ck2-de-02-l2-01",
+              "kind": "listen_tick_cross",
+              "tier": "standard",
+              "cognitiveLevel": "M1",
+              "unitRef": "unit-15",
+              "promptEn": "Question 5. Listen and tick (✓) or cross (✗).",
+              "promptVi": "Câu 5: Nghe câu nói và xem có khớp với bức tranh không nhé!",
+              "audioUrl": "/media/e5/audio/patterns/unit-15/l2-p08.mp3",
+              "transcript": "Thanks for your advice.",
+              "imageUrl": "/media/e5/vocab/unit-15/take-some-medicine.webp",
+              "pictureLabel": "take some medicine",
+              "expectedTick": true,
+              "explanationVi": "ĐÚNG (✓)! Trong băng nói \"Thanks for your advice.\", hoàn toàn khớp với bức tranh."
+            },
+            {
+              "id": "e5-ck2-de-02-l2-02",
+              "kind": "listen_tick_cross",
+              "tier": "standard",
+              "cognitiveLevel": "M1",
+              "unitRef": "unit-16",
+              "promptEn": "Question 6. Listen and tick (✓) or cross (✗).",
+              "promptVi": "Câu 6: Nghe câu nói và xem có khớp với bức tranh không nhé!",
+              "audioUrl": "/media/e5/audio/patterns/unit-16/l2-p02.mp3",
+              "transcript": "I wear a blouse.",
+              "imageUrl": "/media/e5/vocab/unit-16/jumper.webp",
+              "pictureLabel": "jumper",
+              "expectedTick": false,
+              "explanationVi": "SAI (✗)! Trong băng nói \"I wear a blouse.\" (mùa xuân → áo kiểu), nhưng tranh lại vẽ \"jumper\" (áo len chui đầu)."
+            },
+            {
+              "id": "e5-ck2-de-02-l2-03",
+              "kind": "listen_tick_cross",
+              "tier": "standard",
+              "cognitiveLevel": "M2",
+              "unitRef": "unit-18",
+              "promptEn": "Question 7. Listen and tick (✓) or cross (✗).",
+              "promptVi": "Câu 7: Nghe câu nói và xem có khớp với bức tranh không nhé!",
+              "audioUrl": "/media/e5/audio/patterns/unit-18/l2-p08.mp3",
+              "transcript": "You can get there on foot.",
+              "imageUrl": "/media/e5/vocab/unit-18/on-foot.webp",
+              "pictureLabel": "Thien Mu Pagoda → on foot",
+              "expectedTick": true,
+              "explanationVi": "ĐÚNG (✓)! Trong băng nói \"You can get there on foot.\", hoàn toàn khớp với bức tranh."
+            },
+            {
+              "id": "e5-ck2-de-02-l2-04",
+              "kind": "listen_tick_cross",
+              "tier": "standard",
+              "cognitiveLevel": "M2",
+              "unitRef": "unit-20",
+              "promptEn": "Question 8. Listen and tick (✓) or cross (✗).",
+              "promptVi": "Câu 8: Nghe câu nói và xem có khớp với bức tranh không nhé!",
+              "audioUrl": "/media/e5/audio/patterns/unit-20/l1-p06.mp3",
+              "transcript": "I'm going to visit Phu Quoc Island.",
+              "imageUrl": "/media/e5/vocab/unit-20/huong-river.webp",
+              "pictureLabel": "Huong River",
+              "expectedTick": false,
+              "explanationVi": "SAI (✗)! Trong băng nói \"I'm going to visit Phu Quoc Island.\" (Đảo Phú Quốc), nhưng tranh lại vẽ \"Huong River\" (Sông Hương (Huế))."
+            }
+          ]
+        },
+        {
+          "id": "e5-ck2-de-02-t3",
+          "instructionEn": "Task 3. Listen and number the pictures (1–4).",
+          "instructionVi": "Nghe 4 câu liên tiếp và đánh số thứ tự 1, 2, 3, 4 cho 4 bức tranh.",
+          "pointsPerQuestion": 0.25,
+          "questions": [
+            {
+              "id": "e5-ck2-de-02-l3-01",
+              "kind": "listen_number",
+              "tier": "standard",
+              "cognitiveLevel": "M2",
+              "unitRef": "unit-14",
+              "promptEn": "Questions 9–12. Listen and number the pictures from 1 to 4.",
+              "promptVi": "Câu 9–12: Nghe băng đọc lần lượt 4 câu rồi chạm chọn thứ tự 1, 2, 3, 4 cho từng bức tranh nhé!",
+              "audioUrl": "/media/e5/audio/exams/e5-ck2-de-02-number.mp3",
+              "transcript": "1. She does morning exercise. | 2. She cooked well. | 3. You can get there by bicycle. | 4. I'm going to visit an eco-farm.",
+              "items": [
+                {
+                  "id": "pic-3",
+                  "imageUrl": "/media/e5/vocab/unit-18/bicycle.webp",
+                  "label": "Dragon Bridge → by bicycle",
+                  "expectedOrder": 3
+                },
+                {
+                  "id": "pic-1",
+                  "imageUrl": "/media/e5/vocab/unit-14/do-morning-exercise.webp",
+                  "label": "she → does morning exercise",
+                  "expectedOrder": 1
+                },
+                {
+                  "id": "pic-4",
+                  "imageUrl": "/media/e5/vocab/unit-20/visit-an-eco-farm.webp",
+                  "label": "visit an eco-farm",
+                  "expectedOrder": 4
+                },
+                {
+                  "id": "pic-2",
+                  "imageUrl": "/media/e5/vocab/unit-17/cook-well.webp",
+                  "label": "cook → cooked well",
+                  "expectedOrder": 2
+                }
+              ],
+              "explanationVi": "Thứ tự đúng theo băng: 1. She does morning exercise. → 2. She cooked well. → 3. You can get there by bicycle. → 4. I'm going to visit an eco-farm."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "title": "PART 2. READING (Đọc hiểu — 3.5 điểm)",
+      "points": 3.5,
+      "tasks": [
+        {
+          "id": "e5-ck2-de-02-t4",
+          "instructionEn": "Task 4. Find the odd one out.",
+          "instructionVi": "Chọn 1 từ khác loại với 3 từ còn lại.",
+          "pointsPerQuestion": 0.25,
+          "questions": [
+            {
+              "id": "e5-ck2-de-02-r4-01",
+              "kind": "multiple_choice",
+              "tier": "standard",
+              "cognitiveLevel": "M1",
+              "unitRef": "unit-16",
+              "promptEn": "Choose the best answer.",
+              "promptVi": "Chọn từ KHÁC LOẠI!",
+              "questionText": "Find the odd one out:",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "spring"
+                },
+                {
+                  "id": "b",
+                  "text": "summer"
+                },
+                {
+                  "id": "c",
+                  "text": "autumn"
+                },
+                {
+                  "id": "d",
+                  "text": "jumper"
+                }
+              ],
+              "answerId": "d",
+              "explanationVi": "\"jumper\" là trang phục; 3 từ kia là các mùa."
+            },
+            {
+              "id": "e5-ck2-de-02-r4-02",
+              "kind": "multiple_choice",
+              "tier": "standard",
+              "cognitiveLevel": "M1",
+              "unitRef": "unit-17",
+              "promptEn": "Choose the best answer.",
+              "promptVi": "Chọn từ KHÁC LOẠI!",
+              "questionText": "Find the odd one out:",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ant"
+                },
+                {
+                  "id": "b",
+                  "text": "tortoise"
+                },
+                {
+                  "id": "c",
+                  "text": "hare"
+                },
+                {
+                  "id": "d",
+                  "text": "fantastic"
+                }
+              ],
+              "answerId": "d",
+              "explanationVi": "\"fantastic\" là tính từ; 3 từ kia là con vật trong truyện."
+            },
+            {
+              "id": "e5-ck2-de-02-r4-03",
+              "kind": "multiple_choice",
+              "tier": "standard",
+              "cognitiveLevel": "M1",
+              "unitRef": "unit-18",
+              "promptEn": "Choose the best answer.",
+              "promptVi": "Chọn từ KHÁC LOẠI!",
+              "questionText": "Find the odd one out:",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Dragon Bridge"
+                },
+                {
+                  "id": "b",
+                  "text": "Ngo Mon Square"
+                },
+                {
+                  "id": "c",
+                  "text": "Ha Noi Opera House"
+                },
+                {
+                  "id": "d",
+                  "text": "bicycle"
+                }
+              ],
+              "answerId": "d",
+              "explanationVi": "\"bicycle\" là phương tiện; 3 cụm kia là danh thắng."
+            },
+            {
+              "id": "e5-ck2-de-02-r4-04",
+              "kind": "multiple_choice",
+              "tier": "standard",
+              "cognitiveLevel": "M1",
+              "unitRef": "unit-19",
+              "promptEn": "Choose the best answer.",
+              "promptVi": "Chọn từ KHÁC LOẠI!",
+              "questionText": "Find the odd one out:",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "peaceful"
+                },
+                {
+                  "id": "b",
+                  "text": "exciting"
+                },
+                {
+                  "id": "c",
+                  "text": "beautiful"
+                },
+                {
+                  "id": "d",
+                  "text": "dentist"
+                }
+              ],
+              "answerId": "d",
+              "explanationVi": "\"dentist\" là nghề nghiệp; 3 từ kia là tính từ miêu tả địa danh."
+            }
+          ]
+        },
+        {
+          "id": "e5-ck2-de-02-t5",
+          "instructionEn": "Task 5. Read and choose the best answer.",
+          "instructionVi": "Chọn đáp án đúng nhất để hoàn thành câu / hội thoại.",
+          "pointsPerQuestion": 0.25,
+          "questions": [
+            {
+              "id": "e5-ck2-de-02-r5-01",
+              "kind": "multiple_choice",
+              "tier": "standard",
+              "cognitiveLevel": "M2",
+              "unitRef": "unit-16",
+              "promptEn": "Choose the best answer.",
+              "promptVi": "Chọn câu trả lời đúng về trang phục!",
+              "questionText": "What do you usually wear in autumn? – _____",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "I wear jeans."
+                },
+                {
+                  "id": "b",
+                  "text": "It's 100 kilometres."
+                },
+                {
+                  "id": "c",
+                  "text": "She sang beautifully."
+                },
+                {
+                  "id": "d",
+                  "text": "Thanks for your advice."
+                }
+              ],
+              "answerId": "a",
+              "explanationVi": "Hỏi trang phục mặc mùa thu → I wear jeans."
+            },
+            {
+              "id": "e5-ck2-de-02-r5-02",
+              "kind": "multiple_choice",
+              "tier": "standard",
+              "cognitiveLevel": "M2",
+              "unitRef": "unit-17",
+              "promptEn": "Choose the best answer.",
+              "promptVi": "Chọn đáp án đúng với \"How did she cook?\"!",
+              "questionText": "How did Snow White cook? – She _____.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "cooked well"
+                },
+                {
+                  "id": "b",
+                  "text": "cooks good"
+                },
+                {
+                  "id": "c",
+                  "text": "cook well"
+                },
+                {
+                  "id": "d",
+                  "text": "ran fast"
+                }
+              ],
+              "answerId": "a",
+              "explanationVi": "Quá khứ + trạng từ của good là well → cooked well."
+            },
+            {
+              "id": "e5-ck2-de-02-r5-03",
+              "kind": "multiple_choice",
+              "tier": "standard",
+              "cognitiveLevel": "M2",
+              "unitRef": "unit-19",
+              "promptEn": "Choose the best answer.",
+              "promptVi": "Chọn cặp giới từ hỏi khoảng cách đúng!",
+              "questionText": "How far is it _____ Can Tho _____ Vinh Long?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "from / to"
+                },
+                {
+                  "id": "b",
+                  "text": "in / on"
+                },
+                {
+                  "id": "c",
+                  "text": "at / to"
+                },
+                {
+                  "id": "d",
+                  "text": "by / from"
+                }
+              ],
+              "answerId": "a",
+              "explanationVi": "Cấu trúc cố định: How far is it from A to B?"
+            },
+            {
+              "id": "e5-ck2-de-02-r5-04",
+              "kind": "multiple_choice",
+              "tier": "standard",
+              "cognitiveLevel": "M2",
+              "unitRef": "unit-20",
+              "promptEn": "Choose the best answer.",
+              "promptVi": "Chọn câu đúng cho dự định mùa hè!",
+              "questionText": "What are you going to do this summer? – _____",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "I'm going to visit an eco-farm."
+                },
+                {
+                  "id": "b",
+                  "text": "I went to the beach."
+                },
+                {
+                  "id": "c",
+                  "text": "It's warm and sunny."
+                },
+                {
+                  "id": "d",
+                  "text": "You should have a rest."
+                }
+              ],
+              "answerId": "a",
+              "explanationVi": "Hỏi dự định với be going to → I'm going to visit an eco-farm."
+            }
+          ]
+        },
+        {
+          "id": "e5-ck2-de-02-t6",
+          "instructionEn": "Task 6. Read the passage and answer the questions (6 items).",
+          "instructionVi": "Đọc đoạn văn và trả lời 6 câu hỏi Đúng/Sai & Trắc nghiệm.",
+          "pointsPerQuestion": 0.25,
+          "questions": [
+            {
+              "id": "e5-ck2-de-02-r6-01",
+              "kind": "reading_comprehension",
+              "tier": "standard",
+              "cognitiveLevel": "M2",
+              "unitRef": "unit-17",
+              "promptEn": "Read the passage carefully and answer Questions 21–26.",
+              "promptVi": "Đọc kỹ đoạn văn ngắn và chọn đáp án đúng cho 6 câu hỏi bên dưới!",
+              "explanationVi": "Đọc gạch chân các từ khóa về nhân vật, địa điểm và thời gian trong đoạn văn sẽ giúp con chọn đúng 100%!",
+              "passageTitle": "Bill's Favourite Story and Trip",
+              "passageEn": "My name is Bill. In my free time, I love reading fairy tales. My favourite story is 'The Tortoise and the Hare'. The main characters are the tortoise and the hare. The hare ran very fast, but he stopped to sleep. The tortoise worked hard and won the race! Next month, I want to visit Hue. I want to see Ngo Mon Square and Huong River. Hue is about 100 kilometres from Da Nang, and I think Hue is very peaceful.",
+              "subQuestions": [
+                {
+                  "id": "q1",
+                  "question": "Bill's favourite story is 'The Fox and the Crow'.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "True (Đúng)"
+                    },
+                    {
+                      "id": "b",
+                      "text": "False (Sai)"
+                    }
+                  ],
+                  "answerId": "b",
+                  "explanationVi": "Sai! Truyện yêu thích của Bill là 'The Tortoise and the Hare'."
+                },
+                {
+                  "id": "q2",
+                  "question": "The hare ran very fast in the story.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "True (Đúng)"
+                    },
+                    {
+                      "id": "b",
+                      "text": "False (Sai)"
+                    }
+                  ],
+                  "answerId": "a",
+                  "explanationVi": "Đúng: \"The hare ran very fast\"."
+                },
+                {
+                  "id": "q3",
+                  "question": "Bill wants to visit Ngo Mon Square and Huong River.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "True (Đúng)"
+                    },
+                    {
+                      "id": "b",
+                      "text": "False (Sai)"
+                    }
+                  ],
+                  "answerId": "a",
+                  "explanationVi": "Đúng nguyên văn trong bài đọc."
+                },
+                {
+                  "id": "q4",
+                  "question": "Hue is about 40 kilometres from Da Nang.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "True (Đúng)"
+                    },
+                    {
+                      "id": "b",
+                      "text": "False (Sai)"
+                    }
+                  ],
+                  "answerId": "b",
+                  "explanationVi": "Sai! Trong bài ghi khoảng 100 kilometres."
+                },
+                {
+                  "id": "q5",
+                  "question": "Who won the race in the story?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "The hare"
+                    },
+                    {
+                      "id": "b",
+                      "text": "The tortoise"
+                    },
+                    {
+                      "id": "c",
+                      "text": "The fox"
+                    }
+                  ],
+                  "answerId": "b",
+                  "explanationVi": "Trong bài: \"The tortoise worked hard and won the race!\"."
+                },
+                {
+                  "id": "q6",
+                  "question": "What does Bill think of Hue?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "He thinks it's peaceful."
+                    },
+                    {
+                      "id": "b",
+                      "text": "He thinks it's noisy."
+                    },
+                    {
+                      "id": "c",
+                      "text": "He thinks it's cold."
+                    }
+                  ],
+                  "answerId": "a",
+                  "explanationVi": "Trong bài: \"I think Hue is very peaceful.\""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "title": "PART 3. WRITING (Viết — 3.5 điểm)",
+      "points": 3.5,
+      "tasks": [
+        {
+          "id": "e5-ck2-de-02-t7",
+          "instructionEn": "Task 7. Choose the correct word to complete each sentence.",
+          "instructionVi": "Chọn từ trong khung để hoàn thành 5 câu sau.",
+          "pointsPerQuestion": 0.25,
+          "questions": [
+            {
+              "id": "e5-ck2-de-02-w7-01",
+              "kind": "fill_in_blank",
+              "tier": "standard",
+              "cognitiveLevel": "M1",
+              "unitRef": "unit-15",
+              "promptEn": "Complete the sentence.",
+              "promptVi": "Chọn từ điền đúng mẫu câu!",
+              "sentenceWithBlank": "Thanks for your _____.",
+              "acceptedAnswers": [
+                "advice"
+              ],
+              "explanationVi": "Cảm ơn lời khuyên: Thanks for your advice.",
+              "wordBank": [
+                "advice",
+                "matter",
+                "dentist",
+                "summer"
+              ]
+            },
+            {
+              "id": "e5-ck2-de-02-w7-02",
+              "kind": "fill_in_blank",
+              "tier": "standard",
+              "cognitiveLevel": "M1",
+              "unitRef": "unit-16",
+              "promptEn": "Complete the sentence.",
+              "promptVi": "Chọn từ hoàn thành câu!",
+              "sentenceWithBlank": "In winter, it's cold, so I wear a _____.",
+              "acceptedAnswers": [
+                "jumper"
+              ],
+              "explanationVi": "Mùa đông lạnh mặc áo len: a jumper.",
+              "wordBank": [
+                "jumper",
+                "blouse",
+                "hot",
+                "spring"
+              ]
+            },
+            {
+              "id": "e5-ck2-de-02-w7-03",
+              "kind": "fill_in_blank",
+              "tier": "standard",
+              "cognitiveLevel": "M2",
+              "unitRef": "unit-17",
+              "promptEn": "Complete the sentence.",
+              "promptVi": "Chọn từ hỏi nhân vật!",
+              "sentenceWithBlank": "_____ are the main characters in the story?",
+              "acceptedAnswers": [
+                "Who"
+              ],
+              "explanationVi": "Hỏi nhân vật (ai) dùng Who.",
+              "wordBank": [
+                "Who",
+                "Where",
+                "How far",
+                "When"
+              ]
+            },
+            {
+              "id": "e5-ck2-de-02-w7-04",
+              "kind": "fill_in_blank",
+              "tier": "standard",
+              "cognitiveLevel": "M2",
+              "unitRef": "unit-18",
+              "promptEn": "Complete the sentence.",
+              "promptVi": "Chọn động từ đi với \"want\"!",
+              "sentenceWithBlank": "I want _____ Dragon Bridge in Da Nang.",
+              "acceptedAnswers": [
+                "to visit"
+              ],
+              "explanationVi": "want + to + V nguyên thể → want to visit.",
+              "wordBank": [
+                "to visit",
+                "visit",
+                "visiting",
+                "visited"
+              ]
+            },
+            {
+              "id": "e5-ck2-de-02-w7-05",
+              "kind": "fill_in_blank",
+              "tier": "standard",
+              "cognitiveLevel": "M2",
+              "unitRef": "unit-20",
+              "promptEn": "Complete the sentence.",
+              "promptVi": "Chọn mạo từ đúng!",
+              "sentenceWithBlank": "We are going to visit _____ eco-farm.",
+              "acceptedAnswers": [
+                "an"
+              ],
+              "explanationVi": "eco-farm bắt đầu bằng nguyên âm nên dùng \"an\".",
+              "wordBank": [
+                "an",
+                "a",
+                "by",
+                "on"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e5-ck2-de-02-t8",
+          "instructionEn": "Task 8. Reorder the words to make correct sentences.",
+          "instructionVi": "Chạm lần lượt các cụm từ để sắp xếp thành câu đúng.",
+          "pointsPerQuestion": 0.25,
+          "questions": [
+            {
+              "id": "e5-ck2-de-02-w8-01",
+              "kind": "reorder_words",
+              "tier": "standard",
+              "cognitiveLevel": "M2",
+              "unitRef": "unit-14",
+              "promptEn": "Reorder the words to make a correct sentence.",
+              "promptVi": "Chạm lần lượt các cụm từ để xếp thành câu hoàn chỉnh nhé!",
+              "hintVi": "Bạn ấy giữ gìn sức khỏe bằng cách nào?",
+              "chunks": [
+                "stay healthy?",
+                "does he",
+                "How"
+              ],
+              "acceptedSentences": [
+                "How does he stay healthy?"
+              ],
+              "explanationVi": "Mẫu câu Unit 14: How does he stay healthy?"
+            },
+            {
+              "id": "e5-ck2-de-02-w8-02",
+              "kind": "reorder_words",
+              "tier": "standard",
+              "cognitiveLevel": "M2",
+              "unitRef": "unit-16",
+              "promptEn": "Reorder the words to make a correct sentence.",
+              "promptVi": "Chạm lần lượt các cụm từ để xếp thành câu hoàn chỉnh nhé!",
+              "hintVi": "Thời tiết Hà Nội mùa xuân thế nào?",
+              "chunks": [
+                "in Ha Noi",
+                "How's the weather",
+                "in spring?"
+              ],
+              "acceptedSentences": [
+                "How's the weather in Ha Noi in spring?"
+              ],
+              "explanationVi": "Mẫu câu Unit 16: How's the weather in Ha Noi in spring?"
+            },
+            {
+              "id": "e5-ck2-de-02-w8-03",
+              "kind": "reorder_words",
+              "tier": "standard",
+              "cognitiveLevel": "M2",
+              "unitRef": "unit-17",
+              "promptEn": "Reorder the words to make a correct sentence.",
+              "promptVi": "Chạm lần lượt các cụm từ để xếp thành câu hoàn chỉnh nhé!",
+              "hintVi": "Chú thỏ đã chạy nhanh thế nào?",
+              "chunks": [
+                "run?",
+                "How",
+                "did the hare"
+              ],
+              "acceptedSentences": [
+                "How did the hare run?"
+              ],
+              "explanationVi": "Mẫu câu Unit 17: How did the hare run?"
+            },
+            {
+              "id": "e5-ck2-de-02-w8-04",
+              "kind": "reorder_words",
+              "tier": "standard",
+              "cognitiveLevel": "M3",
+              "unitRef": "unit-19",
+              "promptEn": "Reorder the words to make a correct sentence.",
+              "promptVi": "Chạm lần lượt các cụm từ để xếp thành câu hoàn chỉnh nhé!",
+              "hintVi": "Cậu thấy Thác Bản Giốc thế nào?",
+              "chunks": [
+                "think of",
+                "What do you",
+                "Ban Gioc Waterfall?"
+              ],
+              "acceptedSentences": [
+                "What do you think of Ban Gioc Waterfall?"
+              ],
+              "explanationVi": "Mẫu câu Unit 19: What do you think of Ban Gioc Waterfall?"
+            },
+            {
+              "id": "e5-ck2-de-02-w8-05",
+              "kind": "reorder_words",
+              "tier": "standard",
+              "cognitiveLevel": "M3",
+              "unitRef": "unit-20",
+              "promptEn": "Reorder the words to make a correct sentence.",
+              "promptVi": "Chạm lần lượt các cụm từ để xếp thành câu hoàn chỉnh nhé!",
+              "hintVi": "Hè này cậu dự định tham quan nơi nào?",
+              "chunks": [
+                "to visit",
+                "Where are you",
+                "going",
+                "this summer?"
+              ],
+              "acceptedSentences": [
+                "Where are you going to visit this summer?"
+              ],
+              "explanationVi": "Mẫu câu Unit 20: Where are you going to visit this summer?"
+            }
+          ]
+        },
+        {
+          "id": "e5-ck2-de-02-t9",
+          "instructionEn": "Task 9. Type the missing word to complete each sentence.",
+          "instructionVi": "Vận dụng: Tự gõ từ còn thiếu để hoàn thành câu (chú ý ngữ pháp & chính tả Anh–Anh).",
+          "pointsPerQuestion": 0.25,
+          "questions": [
+            {
+              "id": "e5-ck2-de-02-w9-01",
+              "kind": "fill_in_blank",
+              "tier": "advance",
+              "cognitiveLevel": "M3",
+              "unitRef": "unit-11",
+              "promptEn": "Complete the sentence.",
+              "promptVi": "Tự gõ quá khứ bất quy tắc của \"buy\"!",
+              "sentenceWithBlank": "We _____ (buy) souvenirs in Singapore last summer.",
+              "acceptedAnswers": [
+                "bought"
+              ],
+              "explanationVi": "Quá khứ của buy là bought."
+            },
+            {
+              "id": "e5-ck2-de-02-w9-02",
+              "kind": "fill_in_blank",
+              "tier": "advance",
+              "cognitiveLevel": "M3",
+              "unitRef": "unit-16",
+              "promptEn": "Complete the sentence.",
+              "promptVi": "Tự gõ tên mùa thu chuẩn Anh–Anh!",
+              "sentenceWithBlank": "It's cool and windy in _____.",
+              "acceptedAnswers": [
+                "autumn"
+              ],
+              "explanationVi": "Mùa thu chuẩn Anh–Anh là autumn."
+            },
+            {
+              "id": "e5-ck2-de-02-w9-03",
+              "kind": "fill_in_blank",
+              "tier": "advance",
+              "cognitiveLevel": "M3",
+              "unitRef": "unit-18",
+              "promptEn": "Complete the sentence.",
+              "promptVi": "Tự gõ giới từ đi với phương tiện taxi!",
+              "sentenceWithBlank": "You can get to Dam Sen Water Park _____ taxi.",
+              "acceptedAnswers": [
+                "by"
+              ],
+              "explanationVi": "Đi bằng xe cộ dùng \"by\": by taxi."
+            },
+            {
+              "id": "e5-ck2-de-02-w9-04",
+              "kind": "fill_in_blank",
+              "tier": "advance",
+              "cognitiveLevel": "M3",
+              "unitRef": "unit-20",
+              "promptEn": "Complete the sentence.",
+              "promptVi": "Tự gõ động từ luyện tập (chuẩn Anh–Anh: practise)!",
+              "sentenceWithBlank": "I'm going to _____ swimming this summer.",
+              "acceptedAnswers": [
+                "practise",
+                "practice"
+              ],
+              "explanationVi": "practise swimming = luyện tập bơi lội."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

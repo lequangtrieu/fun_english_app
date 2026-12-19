@@ -28,6 +28,9 @@ interface ExerciseRunnerProps {
   tier: 'standard' | 'advance';
   exercises: ExerciseItem[];
   onExit: () => void;
+  sessionLabel?: string;
+  exitLabel?: string;
+  skipUnitRecord?: boolean;
 }
 
 const PRAISE_TITLES = [
@@ -44,6 +47,9 @@ export function ExerciseRunner({
   tier,
   exercises,
   onExit,
+  sessionLabel,
+  exitLabel,
+  skipUnitRecord = false,
 }: ExerciseRunnerProps) {
   const { recordPracticeResult, recordMistake, resolveMistake } = useProgressStore();
 
@@ -101,7 +107,7 @@ export function ExerciseRunner({
     } else {
       audioManager.playSfx('wrong');
       setCombo(0);
-      recordMistake(item.id, unitId);
+      recordMistake(item.id, item.unitRef || unitId);
       // Gentle mastery loop: re-queue missed item once so student practices it again!
       if (!isRetry) {
         setQueue((prev) => [
@@ -122,7 +128,13 @@ export function ExerciseRunner({
     setFeedback(null);
     if (currentIdx + 1 >= queue.length) {
       const finalPct = Math.round((firstTryCorrect / totalBase) * 100);
-      const stars = recordPracticeResult(unitId, tier, finalPct);
+      const stars: 1 | 2 | 3 = skipUnitRecord
+        ? finalPct >= 90
+          ? 3
+          : finalPct >= 70
+            ? 2
+            : 1
+        : recordPracticeResult(unitId, tier, finalPct);
       setEarnedStars(stars);
       setFinished(true);
       audioManager.playSfx('celebrate');
@@ -163,7 +175,7 @@ export function ExerciseRunner({
               {tt27.labelVi}
             </span>
             <h2 className="font-display font-extrabold text-3xl sm:text-4xl text-[#1E293B]">
-              Hoàn thành Unit {unitNumber}!
+              {sessionLabel ? `Hoàn thành ${sessionLabel}!` : `Hoàn thành Unit ${unitNumber}!`}
             </h2>
             <p className="text-base sm:text-lg font-semibold text-[#475569]">{tt27.messageVi}</p>
           </div>
@@ -203,15 +215,21 @@ export function ExerciseRunner({
 
           <div>
             <KidButton variant="ghost" size="sm" onClick={onExit}>
-              Quay về trang Unit {unitNumber}
+              {exitLabel ?? `Quay về trang Unit ${unitNumber}`}
             </KidButton>
           </div>
         </SurfaceCard>
 
         {showPraiseModal && (
           <PraiseCardModal
-            activityTitle={`Unit ${unitNumber}: ${unitTitleEn}`}
-            modeLabel={tier === 'standard' ? 'Bài tập Cơ bản' : 'Bài tập Thử thách'}
+            activityTitle={sessionLabel ?? `Unit ${unitNumber}: ${unitTitleEn}`}
+            modeLabel={
+              sessionLabel
+                ? 'Ôn tập Tổng hợp'
+                : tier === 'standard'
+                  ? 'Bài tập Cơ bản'
+                  : 'Bài tập Thử thách'
+            }
             scoreText={`${scorePercent}% (${firstTryCorrect}/${totalBase} câu đúng)`}
             stars={earnedStars}
             badgeLabel={tt27.labelVi}

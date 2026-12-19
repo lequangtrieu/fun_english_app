@@ -1,0 +1,794 @@
+{
+  "id": "unit-12",
+  "grade": "e5",
+  "semester": "hk2",
+  "number": 12,
+  "titleEn": "Our Tet holiday",
+  "titleVi": "Kỳ nghỉ Tết của chúng mình",
+  "summaryVi": "Hỏi đáp về các hoạt động chuẩn bị Tết và những nơi sẽ đi vào dịp Tết bằng thì Tương lai đơn (Will you...? / Where will you go...?).",
+  "icon": "🧧",
+  "themeColor": "#EF4444",
+  "posterUrl": "/media/e5/posters/unit-12.webp",
+  "vocab": [
+    {
+      "id": "e5-u12-decorate-the-house",
+      "word": "decorate the house",
+      "partOfSpeech": "v",
+      "ipa": "/ˈdekəreɪt ðə haʊs/",
+      "meaningVi": "trang trí nhà cửa",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-12/decorate-the-house.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-12/decorate-the-house.mp3",
+      "exampleEn": "Will you decorate the house for Tet? – Yes, I will.",
+      "exampleVi": "Cậu sẽ trang trí nhà đón Tết chứ? – Có chứ.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-12/l1-p01.mp3",
+      "tags": [
+        "hk2",
+        "unit-12"
+      ]
+    },
+    {
+      "id": "e5-u12-do-the-shopping",
+      "word": "do the shopping",
+      "partOfSpeech": "v",
+      "ipa": "/duː ðə ˈʃɒpɪŋ/",
+      "meaningVi": "đi mua sắm",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-12/do-the-shopping.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-12/do-the-shopping.mp3",
+      "exampleEn": "Will you do the shopping for Tet? – Yes, I will.",
+      "exampleVi": "Cậu sẽ đi mua sắm Tết chứ? – Có chứ.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-12/l1-p03.mp3",
+      "tags": [
+        "hk2",
+        "unit-12"
+      ]
+    },
+    {
+      "id": "e5-u12-make-spring-rolls",
+      "word": "make spring rolls",
+      "partOfSpeech": "v",
+      "ipa": "/meɪk sprɪŋ rəʊlz/",
+      "meaningVi": "làm nem rán (chả giò)",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-12/make-spring-rolls.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-12/make-spring-rolls.mp3",
+      "exampleEn": "I'll make spring rolls.",
+      "exampleVi": "Mình sẽ làm nem rán.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-12/l1-p07.mp3",
+      "tags": [
+        "hk2",
+        "unit-12"
+      ]
+    },
+    {
+      "id": "e5-u12-buy-a-branch-of-peach-blossoms",
+      "word": "buy a branch of peach blossoms",
+      "partOfSpeech": "v",
+      "ipa": "/baɪ ə brɑːntʃ əv piːtʃ ˈblɒsəmz/",
+      "meaningVi": "mua một cành hoa đào",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-12/buy-a-branch-of-peach-blossoms.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-12/buy-a-branch-of-peach-blossoms.mp3",
+      "exampleEn": "I'll buy a branch of peach blossoms.",
+      "exampleVi": "Mình sẽ mua một cành hoa đào.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-12/l1-p10.mp3",
+      "tags": [
+        "hk2",
+        "unit-12"
+      ]
+    },
+    {
+      "id": "e5-u12-my-grandparents-house",
+      "word": "my grandparents' house",
+      "partOfSpeech": "n",
+      "ipa": "/maɪ ˈɡrænpeərənts haʊs/",
+      "meaningVi": "nhà ông bà mình",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-12/my-grandparents-house.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-12/my-grandparents-house.mp3",
+      "exampleEn": "I'll go to my grandparents' house.",
+      "exampleVi": "Mình sẽ đến nhà ông bà.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-12/l2-p02.mp3",
+      "tags": [
+        "hk2",
+        "unit-12"
+      ]
+    },
+    {
+      "id": "e5-u12-fireworks-show",
+      "word": "a fireworks show",
+      "partOfSpeech": "n",
+      "ipa": "/ə ˈfaɪəwɜːks ʃəʊ/",
+      "meaningVi": "màn bắn pháo hoa",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-12/fireworks-show.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-12/fireworks-show.mp3",
+      "exampleEn": "I'll go to a fireworks show.",
+      "exampleVi": "Mình sẽ đi xem bắn pháo hoa.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-12/l2-p04.mp3",
+      "tags": [
+        "hk2",
+        "unit-12"
+      ]
+    },
+    {
+      "id": "e5-u12-new-year-party",
+      "word": "a New Year party",
+      "partOfSpeech": "n",
+      "ipa": "/ə njuː jɪə ˈpɑːti/",
+      "meaningVi": "tiệc mừng Năm mới",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-12/new-year-party.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-12/new-year-party.mp3",
+      "exampleEn": "I'll go to a New Year party.",
+      "exampleVi": "Mình sẽ đi dự tiệc Năm mới.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-12/l2-p06.mp3",
+      "tags": [
+        "hk2",
+        "unit-12"
+      ]
+    },
+    {
+      "id": "e5-u12-flower-festival",
+      "word": "a flower festival",
+      "partOfSpeech": "n",
+      "ipa": "/ə ˈflaʊə ˈfestɪvl/",
+      "meaningVi": "lễ hội hoa",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-12/flower-festival.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-12/flower-festival.mp3",
+      "exampleEn": "I'll go to a flower festival.",
+      "exampleVi": "Mình sẽ đi lễ hội hoa.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-12/l2-p08.mp3",
+      "tags": [
+        "hk2",
+        "unit-12"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e5-u12-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi xem ai đó sẽ chuẩn bị gì cho dịp Tết",
+      "questionTemplate": "Will you ___ for Tet?",
+      "answerTemplate": "Yes, I will. / No, I won't. I'll ___.",
+      "grammarTipVi": "I'll = I will (mình sẽ), won't = will not (sẽ không). Sau will / won't luôn dùng động từ nguyên thể!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn mục minh họa",
+          "options": [
+            {
+              "id": "decorate-the-house",
+              "en": "decorate the house (Yes)",
+              "vi": "trang trí nhà (Có)",
+              "questionEn": "Will you decorate the house for Tet?",
+              "answerEn": "Yes, I will.",
+              "imageUrl": "/media/e5/vocab/unit-12/decorate-the-house.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-12/l1-p01.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-12/l1-p02.mp3"
+            },
+            {
+              "id": "do-the-shopping",
+              "en": "do the shopping (Yes)",
+              "vi": "đi mua sắm (Có)",
+              "questionEn": "Will you do the shopping for Tet?",
+              "answerEn": "Yes, I will.",
+              "imageUrl": "/media/e5/vocab/unit-12/do-the-shopping.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-12/l1-p03.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-12/l1-p04.mp3"
+            },
+            {
+              "id": "make-spring-rolls",
+              "en": "make banh chung → make spring rolls",
+              "vi": "gói bánh chưng → làm nem",
+              "questionEn": "Will you make banh chung for Tet?",
+              "answerEn": "No, I won't. I'll make spring rolls.",
+              "imageUrl": "/media/e5/vocab/unit-12/make-spring-rolls.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-12/l1-p05.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-12/l1-p07.mp3"
+            },
+            {
+              "id": "buy-a-branch-of-peach-blossoms",
+              "en": "buy roses → peach blossoms",
+              "vi": "mua hoa hồng → hoa đào",
+              "questionEn": "Will you buy roses for Tet?",
+              "answerEn": "No, I won't. I'll buy a branch of peach blossoms.",
+              "imageUrl": "/media/e5/vocab/unit-12/buy-a-branch-of-peach-blossoms.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-12/l1-p08.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-12/l1-p10.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "Pretty peach blossoms! Tet is coming.",
+          "vi": "Hoa đào đẹp quá! Tết sắp đến rồi.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-12/l1-d02.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "What is Tet?",
+          "vi": "Tết là gì vậy?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-12/l1-d04.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "It's our New Year festival.",
+          "vi": "Đó là lễ hội Năm mới của chúng mình.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-12/l1-d05.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "Will you buy a branch of peach blossoms for Tet?",
+          "vi": "Cậu sẽ mua một cành hoa đào đón Tết chứ?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-12/l1-d06.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e5-u12-p2",
+      "lesson": 2,
+      "titleVi": "Hỏi xem ai đó sẽ đi đâu vào dịp Tết",
+      "questionTemplate": "Where will you go at Tet?",
+      "answerTemplate": "I'll go to ___.",
+      "grammarTipVi": "Dùng giới từ \"at Tet\" (vào dịp Tết) và \"for Tet\" (cho dịp Tết).",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn mục minh họa",
+          "options": [
+            {
+              "id": "my-grandparents-house",
+              "en": "my grandparents' house",
+              "vi": "nhà ông bà mình",
+              "questionEn": "Where will you go at Tet?",
+              "answerEn": "I'll go to my grandparents' house.",
+              "imageUrl": "/media/e5/vocab/unit-12/my-grandparents-house.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-12/l2-p01.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-12/l2-p02.mp3"
+            },
+            {
+              "id": "fireworks-show",
+              "en": "a fireworks show",
+              "vi": "màn bắn pháo hoa",
+              "questionEn": "Where will you go at Tet?",
+              "answerEn": "I'll go to a fireworks show.",
+              "imageUrl": "/media/e5/vocab/unit-12/fireworks-show.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-12/l2-p03.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-12/l2-p04.mp3"
+            },
+            {
+              "id": "new-year-party",
+              "en": "a New Year party",
+              "vi": "tiệc Năm mới",
+              "questionEn": "Where will you go at Tet?",
+              "answerEn": "I'll go to a New Year party.",
+              "imageUrl": "/media/e5/vocab/unit-12/new-year-party.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-12/l2-p05.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-12/l2-p06.mp3"
+            },
+            {
+              "id": "flower-festival",
+              "en": "a flower festival",
+              "vi": "lễ hội hoa",
+              "questionEn": "Where will you go at Tet?",
+              "answerEn": "I'll go to a flower festival.",
+              "imageUrl": "/media/e5/vocab/unit-12/flower-festival.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-12/l2-p07.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-12/l2-p08.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "What are you doing, Linh?",
+          "vi": "Cậu đang làm gì thế, Linh?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-12/l2-d01.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "gender": "girl",
+          "en": "I'm decorating my house for Tet.",
+          "vi": "Mình đang trang trí nhà đón Tết.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-12/l2-d02.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "Where will you go at Tet?",
+          "vi": "Tết này cậu sẽ đi đâu?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-12/l2-d03.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "gender": "girl",
+          "en": "I'll go to my grandparents' house in the countryside.",
+          "vi": "Mình sẽ về nhà ông bà ở nông thôn.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-12/l2-d04.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [
+    {
+      "id": "e5-u12-ph1",
+      "type": "sentence_stress",
+      "titleVi": "Trọng âm câu trong câu kể tương lai với 'll (will)",
+      "ruleVi": "Nhấn trọng âm vào động từ chính và danh từ mang thông tin quan trọng; đọc nhẹ các từ chức năng (the, for, our, with, a).",
+      "items": [
+        {
+          "text": "I'll do the shopping for Tet.",
+          "highlight": "I'll 'DO the 'SHOPping for 'TET.",
+          "audioUrl": "/media/e5/audio/phonics/unit-12/ph-01.mp3"
+        },
+        {
+          "text": "We'll decorate our house with flowers.",
+          "highlight": "We'll 'DEcorate our 'HOUSE with 'FLOWers.",
+          "audioUrl": "/media/e5/audio/phonics/unit-12/ph-02.mp3"
+        },
+        {
+          "text": "He'll watch a fireworks show.",
+          "highlight": "He'll 'WATCH a 'FIREworks 'SHOW.",
+          "audioUrl": "/media/e5/audio/phonics/unit-12/ph-03.mp3"
+        },
+        {
+          "text": "She'll buy flowers for Tet.",
+          "highlight": "She'll 'BUY 'FLOWers for 'TET.",
+          "audioUrl": "/media/e5/audio/phonics/unit-12/ph-04.mp3"
+        },
+        {
+          "text": "We'll eat spring rolls at Tet.",
+          "highlight": "We'll 'EAT 'SPRING 'ROLLS at 'TET.",
+          "audioUrl": "/media/e5/audio/phonics/unit-12/ph-05.mp3"
+        },
+        {
+          "text": "They'll have a big party.",
+          "highlight": "They'll 'HAVE a 'BIG 'PARty.",
+          "audioUrl": "/media/e5/audio/phonics/unit-12/ph-06.mp3"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e5-u12-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-12",
+      "promptEn": "Listen and choose the right picture.",
+      "promptVi": "Nghe và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e5/audio/vocab/unit-12/make-spring-rolls.mp3",
+      "transcript": "make spring rolls",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e5/vocab/unit-12/decorate-the-house.webp",
+          "label": "decorate the house"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e5/vocab/unit-12/make-spring-rolls.webp",
+          "label": "make spring rolls"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e5/vocab/unit-12/do-the-shopping.webp",
+          "label": "do the shopping"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"make spring rolls\" nghĩa là \"làm nem rán (chả giò)\"."
+    },
+    {
+      "id": "e5-u12-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-12",
+      "promptEn": "Listen and choose the right picture.",
+      "promptVi": "Nghe thật kỹ và chọn bức tranh khớp nhé!",
+      "audioUrl": "/media/e5/audio/vocab/unit-12/new-year-party.mp3",
+      "transcript": "a New Year party",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e5/vocab/unit-12/new-year-party.webp",
+          "label": "a New Year party"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e5/vocab/unit-12/my-grandparents-house.webp",
+          "label": "my grandparents' house"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e5/vocab/unit-12/fireworks-show.webp",
+          "label": "a fireworks show"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"a New Year party\" nghĩa là \"tiệc mừng Năm mới\"."
+    },
+    {
+      "id": "e5-u12-std-03",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-12",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ/cụm từ tiếng Anh đúng!",
+      "imageUrl": "/media/e5/vocab/unit-12/buy-a-branch-of-peach-blossoms.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-12/buy-a-branch-of-peach-blossoms.mp3",
+      "options": [
+        "decorate the house",
+        "do the shopping",
+        "buy a branch of peach blossoms",
+        "my grandparents' house"
+      ],
+      "answer": "buy a branch of peach blossoms",
+      "explanationVi": "Bức tranh minh họa cho \"buy a branch of peach blossoms\" (mua một cành hoa đào)."
+    },
+    {
+      "id": "e5-u12-std-04",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-12",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Bức tranh này nói về từ/cụm từ nào nhỉ?",
+      "imageUrl": "/media/e5/vocab/unit-12/flower-festival.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-12/flower-festival.mp3",
+      "options": [
+        "a fireworks show",
+        "a flower festival",
+        "make spring rolls",
+        "a New Year party"
+      ],
+      "answer": "a flower festival",
+      "explanationVi": "Đáp án đúng là \"a flower festival\" (lễ hội hoa)."
+    },
+    {
+      "id": "e5-u12-std-05",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-12",
+      "promptEn": "Match the English words with their Vietnamese meanings.",
+      "promptVi": "Nối từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "decorate the house",
+          "right": "trang trí nhà cửa",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-12/decorate-the-house.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "do the shopping",
+          "right": "đi mua sắm",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-12/do-the-shopping.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "my grandparents' house",
+          "right": "nhà ông bà mình",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-12/my-grandparents-house.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "a fireworks show",
+          "right": "màn bắn pháo hoa",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-12/fireworks-show.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nhớ chính xác nghĩa của cả 4 từ vựng trọng tâm!"
+    },
+    {
+      "id": "e5-u12-std-06",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-12",
+      "promptEn": "Match each question with the best answer.",
+      "promptVi": "Nối câu hỏi với câu trả lời phù hợp nhất nhé!",
+      "pairs": [
+        {
+          "id": "qa1",
+          "left": "Will you decorate the house for Tet?",
+          "right": "Yes, I will.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-12/l1-p01.mp3"
+        },
+        {
+          "id": "qa2",
+          "left": "Will you make banh chung for Tet?",
+          "right": "No, I won't. I'll make spring rolls.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-12/l1-p05.mp3"
+        },
+        {
+          "id": "qa3",
+          "left": "Where will you go at Tet?",
+          "right": "I'll go to my grandparents' house.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-12/l2-p01.mp3"
+        },
+        {
+          "id": "qa4",
+          "left": "(lễ hội hoa) Where will you go at Tet?",
+          "right": "I'll go to a flower festival.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-12/l2-p07.mp3"
+        }
+      ],
+      "explanationVi": "Chú ý từ để hỏi và thì của động từ (quá khứ / tương lai / hiện tại) để nối đúng nhé!"
+    },
+    {
+      "id": "e5-u12-std-07",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-12",
+      "promptEn": "Spell the word.",
+      "promptVi": "Ghép chữ cái tạo động từ \"trang trí\"!",
+      "imageUrl": "/media/e5/vocab/unit-12/decorate-the-house.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-12/decorate-the-house.mp3",
+      "meaningVi": "trang trí",
+      "answer": "decorate",
+      "explanationVi": "Trang trí viết là d-e-c-o-r-a-t-e."
+    },
+    {
+      "id": "e5-u12-std-08",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-12",
+      "promptEn": "Spell the word.",
+      "promptVi": "Ghép chữ cái viết đúng từ \"pháo hoa\"!",
+      "imageUrl": "/media/e5/vocab/unit-12/fireworks-show.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-12/fireworks-show.mp3",
+      "meaningVi": "pháo hoa",
+      "answer": "fireworks",
+      "explanationVi": "Pháo hoa viết là f-i-r-e-w-o-r-k-s."
+    },
+    {
+      "id": "e5-u12-std-09",
+      "kind": "fill_in_blank",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-12",
+      "promptEn": "Complete the sentence.",
+      "promptVi": "Chọn từ điền vào chỗ trống cho đúng nhé!",
+      "sentenceWithBlank": "Will you _____ a branch of peach blossoms for Tet?",
+      "wordBank": [
+        "buy",
+        "go",
+        "watch",
+        "at"
+      ],
+      "acceptedAnswers": [
+        "buy"
+      ],
+      "explanationVi": "Cụm chuẩn: buy a branch of peach blossoms (mua một cành hoa đào)."
+    },
+    {
+      "id": "e5-u12-std-10",
+      "kind": "reorder_words",
+      "tier": "standard",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-12",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp thành câu hỏi hoàn chỉnh!",
+      "hintVi": "Tết này cậu sẽ đi đâu?",
+      "chunks": [
+        "will",
+        "Where",
+        "at Tet?",
+        "you go"
+      ],
+      "acceptedSentences": [
+        "Where will you go at Tet?"
+      ],
+      "explanationVi": "Mẫu câu: Where will you go at Tet?"
+    },
+    {
+      "id": "e5-u12-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-12",
+      "promptEn": "Choose the correct answer.",
+      "promptVi": "Chọn câu trả lời phủ định đúng với \"Will you...?\"!",
+      "questionText": "Will you make banh chung for Tet? – No, I _____.",
+      "options": [
+        {
+          "id": "a",
+          "text": "don't"
+        },
+        {
+          "id": "b",
+          "text": "didn't"
+        },
+        {
+          "id": "c",
+          "text": "won't"
+        },
+        {
+          "id": "d",
+          "text": "will"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Câu hỏi với Will you...? trả lời phủ định là No, I won't."
+    },
+    {
+      "id": "e5-u12-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-12",
+      "promptEn": "Choose the correct answer.",
+      "promptVi": "Chọn động từ đúng đi với \"the shopping\"!",
+      "questionText": "My mum and I will _____ the shopping for Tet.",
+      "options": [
+        {
+          "id": "a",
+          "text": "make"
+        },
+        {
+          "id": "b",
+          "text": "do"
+        },
+        {
+          "id": "c",
+          "text": "go"
+        },
+        {
+          "id": "d",
+          "text": "play"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Cụm từ cố định trong SGK: do the shopping."
+    },
+    {
+      "id": "e5-u12-adv-03",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-12",
+      "promptEn": "Choose the correct preposition.",
+      "promptVi": "Chọn giới từ đúng trước \"Tet\"!",
+      "questionText": "Where will you go _____ Tet? – I'll go to a flower festival.",
+      "options": [
+        {
+          "id": "a",
+          "text": "on"
+        },
+        {
+          "id": "b",
+          "text": "at"
+        },
+        {
+          "id": "c",
+          "text": "to"
+        },
+        {
+          "id": "d",
+          "text": "with"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Ta dùng \"at Tet\" (vào dịp Tết)."
+    },
+    {
+      "id": "e5-u12-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-12",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Tự gõ từ còn thiếu để hoàn thành câu!",
+      "sentenceWithBlank": "I'll go to my _____ house at Tet.",
+      "acceptedAnswers": [
+        "grandparents'",
+        "grandparents"
+      ],
+      "explanationVi": "Nhà ông bà là my grandparents' house."
+    },
+    {
+      "id": "e5-u12-adv-05",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-12",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Tự gõ động từ còn thiếu (làm nem rán)!",
+      "sentenceWithBlank": "No, I won't. I'll _____ spring rolls.",
+      "acceptedAnswers": [
+        "make"
+      ],
+      "explanationVi": "make spring rolls = làm nem rán."
+    },
+    {
+      "id": "e5-u12-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-12",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp thành câu hỏi hoàn chỉnh!",
+      "hintVi": "Cậu sẽ trang trí nhà cho dịp Tết chứ?",
+      "chunks": [
+        "decorate",
+        "Will you",
+        "for Tet?",
+        "the house"
+      ],
+      "acceptedSentences": [
+        "Will you decorate the house for Tet?"
+      ],
+      "explanationVi": "Câu chuẩn: Will you decorate the house for Tet?"
+    },
+    {
+      "id": "e5-u12-adv-07",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-12",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp thành câu kể tương lai hoàn chỉnh!",
+      "hintVi": "Mình sẽ đi xem màn bắn pháo hoa.",
+      "chunks": [
+        "to",
+        "I'll",
+        "a fireworks show.",
+        "go"
+      ],
+      "acceptedSentences": [
+        "I'll go to a fireworks show."
+      ],
+      "explanationVi": "Câu chuẩn: I'll go to a fireworks show."
+    },
+    {
+      "id": "e5-u12-adv-08",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-12",
+      "promptEn": "Listen and choose the stressed words.",
+      "promptVi": "Nghe câu và chọn nhóm từ mang trọng âm câu!",
+      "audioUrl": "/media/e5/audio/phonics/unit-12/ph-01.mp3",
+      "questionText": "I'll do the shopping for Tet.",
+      "options": [
+        {
+          "id": "a",
+          "text": "do / shopping / Tet"
+        },
+        {
+          "id": "b",
+          "text": "I'll / the / for"
+        },
+        {
+          "id": "c",
+          "text": "the / for"
+        },
+        {
+          "id": "d",
+          "text": "I'll / for"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Nhấn trọng âm vào động từ (do) và danh từ chính (shopping, Tet)."
+    }
+  ]
+}

@@ -1,0 +1,784 @@
+{
+  "id": "unit-20",
+  "grade": "e5",
+  "semester": "hk2",
+  "number": 20,
+  "titleEn": "Our summer holidays",
+  "titleVi": "Kỳ nghỉ hè của chúng mình",
+  "summaryVi": "Hỏi đáp về dự định tham quan và hoạt động trong kỳ nghỉ hè sắp tới bằng cấu trúc \"be going to\" (Where are you going to visit...? / What are you going to do...?).",
+  "icon": "☀️",
+  "themeColor": "#F97316",
+  "posterUrl": "/media/e5/posters/unit-20.webp",
+  "vocab": [
+    {
+      "id": "e5-u20-huong-river",
+      "word": "Huong River",
+      "partOfSpeech": "n",
+      "ipa": "/hwʌŋ ˈrɪvə/",
+      "meaningVi": "Sông Hương (Huế)",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-20/huong-river.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-20/huong-river.mp3",
+      "exampleEn": "I'm going to visit Huong River.",
+      "exampleVi": "Mình dự định thăm Sông Hương.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-20/l1-p02.mp3",
+      "tags": [
+        "hk2",
+        "unit-20"
+      ]
+    },
+    {
+      "id": "e5-u20-phong-nha-cave",
+      "word": "Phong Nha Cave",
+      "partOfSpeech": "n",
+      "ipa": "/fɒŋ nɑː keɪv/",
+      "meaningVi": "Động Phong Nha",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-20/phong-nha-cave.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-20/phong-nha-cave.mp3",
+      "exampleEn": "I'm going to visit Phong Nha Cave.",
+      "exampleVi": "Mình dự định thăm Động Phong Nha.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-20/l1-p04.mp3",
+      "tags": [
+        "hk2",
+        "unit-20"
+      ]
+    },
+    {
+      "id": "e5-u20-phu-quoc-island",
+      "word": "Phu Quoc Island",
+      "partOfSpeech": "n",
+      "ipa": "/fuː kwɒk ˈaɪlənd/",
+      "meaningVi": "Đảo Phú Quốc",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-20/phu-quoc-island.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-20/phu-quoc-island.mp3",
+      "exampleEn": "I'm going to visit Phu Quoc Island.",
+      "exampleVi": "Mình dự định thăm Đảo Phú Quốc.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-20/l1-p06.mp3",
+      "tags": [
+        "hk2",
+        "unit-20"
+      ]
+    },
+    {
+      "id": "e5-u20-dam-sen-aquarium",
+      "word": "Dam Sen Aquarium",
+      "partOfSpeech": "n",
+      "ipa": "/dæm sen əˈkweəriəm/",
+      "meaningVi": "Thủy cung Đầm Sen",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-20/dam-sen-aquarium.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-20/dam-sen-aquarium.mp3",
+      "exampleEn": "I'm going to visit Dam Sen Aquarium.",
+      "exampleVi": "Mình dự định thăm Thủy cung Đầm Sen.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-20/l1-p08.mp3",
+      "tags": [
+        "hk2",
+        "unit-20"
+      ]
+    },
+    {
+      "id": "e5-u20-join-a-music-club",
+      "word": "join a music club",
+      "partOfSpeech": "v",
+      "ipa": "/dʒɔɪn ə ˈmjuːzɪk klʌb/",
+      "meaningVi": "tham gia câu lạc bộ âm nhạc",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-20/join-a-music-club.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-20/join-a-music-club.mp3",
+      "exampleEn": "I'm going to join a music club.",
+      "exampleVi": "Mình dự định tham gia CLB âm nhạc.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-20/l2-p02.mp3",
+      "tags": [
+        "hk2",
+        "unit-20"
+      ]
+    },
+    {
+      "id": "e5-u20-go-camping",
+      "word": "go camping",
+      "partOfSpeech": "v",
+      "ipa": "/ɡəʊ ˈkæmpɪŋ/",
+      "meaningVi": "đi cắm trại",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-20/go-camping.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-20/go-camping.mp3",
+      "exampleEn": "I'm going to go camping.",
+      "exampleVi": "Mình dự định đi cắm trại.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-20/l2-p04.mp3",
+      "tags": [
+        "hk2",
+        "unit-20"
+      ]
+    },
+    {
+      "id": "e5-u20-visit-an-eco-farm",
+      "word": "visit an eco-farm",
+      "partOfSpeech": "v",
+      "ipa": "/ˈvɪzɪt ən ˈiːkəʊ fɑːm/",
+      "meaningVi": "thăm trang trại sinh thái",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-20/visit-an-eco-farm.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-20/visit-an-eco-farm.mp3",
+      "exampleEn": "I'm going to visit an eco-farm.",
+      "exampleVi": "Mình dự định thăm trang trại sinh thái.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-20/l2-p06.mp3",
+      "tags": [
+        "hk2",
+        "unit-20"
+      ]
+    },
+    {
+      "id": "e5-u20-practise-swimming",
+      "word": "practise swimming",
+      "partOfSpeech": "v",
+      "ipa": "/ˈpræktɪs ˈswɪmɪŋ/",
+      "meaningVi": "luyện tập bơi lội",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-20/practise-swimming.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-20/practise-swimming.mp3",
+      "exampleEn": "I'm going to practise swimming.",
+      "exampleVi": "Mình dự định tập bơi.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-20/l2-p08.mp3",
+      "tags": [
+        "hk2",
+        "unit-20"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e5-u20-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi dự định sẽ đi tham quan nơi nào vào mùa hè",
+      "questionTemplate": "Where are you going to visit this summer?",
+      "answerTemplate": "I'm going to visit ___.",
+      "grammarTipVi": "Dùng \"be going to + V nguyên thể\" để nói về kế hoạch/dự định tương lai gần (mùa hè này: this summer)!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn mục minh họa",
+          "options": [
+            {
+              "id": "huong-river",
+              "en": "Huong River",
+              "vi": "Sông Hương",
+              "questionEn": "Where are you going to visit this summer?",
+              "answerEn": "I'm going to visit Huong River.",
+              "imageUrl": "/media/e5/vocab/unit-20/huong-river.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-20/l1-p01.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-20/l1-p02.mp3"
+            },
+            {
+              "id": "phong-nha-cave",
+              "en": "Phong Nha Cave",
+              "vi": "Động Phong Nha",
+              "questionEn": "Where are you going to visit this summer?",
+              "answerEn": "I'm going to visit Phong Nha Cave.",
+              "imageUrl": "/media/e5/vocab/unit-20/phong-nha-cave.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-20/l1-p03.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-20/l1-p04.mp3"
+            },
+            {
+              "id": "phu-quoc-island",
+              "en": "Phu Quoc Island",
+              "vi": "Đảo Phú Quốc",
+              "questionEn": "Where are you going to visit this summer?",
+              "answerEn": "I'm going to visit Phu Quoc Island.",
+              "imageUrl": "/media/e5/vocab/unit-20/phu-quoc-island.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-20/l1-p05.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-20/l1-p06.mp3"
+            },
+            {
+              "id": "dam-sen-aquarium",
+              "en": "Dam Sen Aquarium",
+              "vi": "Thủy cung Đầm Sen",
+              "questionEn": "Where are you going to visit this summer?",
+              "answerEn": "I'm going to visit Dam Sen Aquarium.",
+              "imageUrl": "/media/e5/vocab/unit-20/dam-sen-aquarium.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-20/l1-p07.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-20/l1-p08.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "Summer's almost here!",
+          "vi": "Mùa hè sắp đến rồi!",
+          "audioUrl": "/media/e5/audio/dialogues/unit-20/l1-d01.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "Our summer holidays start next week.",
+          "vi": "Kỳ nghỉ hè của chúng mình bắt đầu tuần tới.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-20/l1-d03.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "Where are you going to visit this summer?",
+          "vi": "Hè này cậu dự định đi thăm đâu?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-20/l1-d04.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "I'm going to visit My Khe Beach in Da Nang City.",
+          "vi": "Mình dự định đến bãi biển Mỹ Khê ở Đà Nẵng.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-20/l1-d05.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e5-u20-p2",
+      "lesson": 2,
+      "titleVi": "Hỏi dự định sẽ làm hoạt động gì vào mùa hè",
+      "questionTemplate": "What are you going to do this summer?",
+      "answerTemplate": "I'm going to ___.",
+      "grammarTipVi": "Chú ý chính tả Anh–Anh chuẩn SGK: động từ \"practise\" (luyện tập) dùng chữ \"s\"!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn mục minh họa",
+          "options": [
+            {
+              "id": "join-a-music-club",
+              "en": "join a music club",
+              "vi": "tham gia CLB âm nhạc",
+              "questionEn": "What are you going to do this summer?",
+              "answerEn": "I'm going to join a music club.",
+              "imageUrl": "/media/e5/vocab/unit-20/join-a-music-club.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-20/l2-p01.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-20/l2-p02.mp3"
+            },
+            {
+              "id": "go-camping",
+              "en": "go camping",
+              "vi": "đi cắm trại",
+              "questionEn": "What are you going to do this summer?",
+              "answerEn": "I'm going to go camping.",
+              "imageUrl": "/media/e5/vocab/unit-20/go-camping.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-20/l2-p03.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-20/l2-p04.mp3"
+            },
+            {
+              "id": "visit-an-eco-farm",
+              "en": "visit an eco-farm",
+              "vi": "thăm trang trại sinh thái",
+              "questionEn": "What are you going to do this summer?",
+              "answerEn": "I'm going to visit an eco-farm.",
+              "imageUrl": "/media/e5/vocab/unit-20/visit-an-eco-farm.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-20/l2-p05.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-20/l2-p06.mp3"
+            },
+            {
+              "id": "practise-swimming",
+              "en": "practise swimming",
+              "vi": "luyện tập bơi lội",
+              "questionEn": "What are you going to do this summer?",
+              "answerEn": "I'm going to practise swimming.",
+              "imageUrl": "/media/e5/vocab/unit-20/practise-swimming.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-20/l2-p07.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-20/l2-p08.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "What did you do last summer?",
+          "vi": "Hè năm ngoái cậu đã làm gì?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-20/l2-d01.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "I grew vegetables on a farm with my grandparents.",
+          "vi": "Mình đã trồng rau ở nông trại cùng ông bà.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-20/l2-d02.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "What are you going to do this summer?",
+          "vi": "Còn hè này cậu dự định làm gì?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-20/l2-d04.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "I'm going to join a music club.",
+          "vi": "Mình dự định tham gia câu lạc bộ âm nhạc.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-20/l2-d05.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [
+    {
+      "id": "e5-u20-ph1",
+      "type": "intonation",
+      "titleVi": "Tổng ôn Ngữ điệu xuống giọng (↘) trong các câu hỏi Wh-",
+      "ruleVi": "Mọi câu hỏi Wh- (Where, What, Why, How...) trong chương trình lớp 5 đều đọc xuống giọng tự nhiên ở cuối câu (↘).",
+      "items": [
+        {
+          "text": "Where are you going to visit this summer?",
+          "highlight": "Where are you going to visit this summer? ↘",
+          "audioUrl": "/media/e5/audio/phonics/unit-20/ph-01.mp3"
+        },
+        {
+          "text": "What are you going to do this summer?",
+          "highlight": "What are you going to do this summer? ↘",
+          "audioUrl": "/media/e5/audio/phonics/unit-20/ph-02.mp3"
+        },
+        {
+          "text": "What nationality is she?",
+          "highlight": "What nationality is she? ↘",
+          "audioUrl": "/media/e5/audio/phonics/unit-20/ph-03.mp3"
+        },
+        {
+          "text": "Where did you go last summer?",
+          "highlight": "Where did you go last summer? ↘",
+          "audioUrl": "/media/e5/audio/phonics/unit-20/ph-04.mp3"
+        },
+        {
+          "text": "Why didn't you go to school?",
+          "highlight": "Why didn't you go to school? ↘",
+          "audioUrl": "/media/e5/audio/phonics/unit-20/ph-05.mp3"
+        },
+        {
+          "text": "How can I get to the supermarket?",
+          "highlight": "How can I get to the supermarket? ↘",
+          "audioUrl": "/media/e5/audio/phonics/unit-20/ph-06.mp3"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e5-u20-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-20",
+      "promptEn": "Listen and choose the right picture.",
+      "promptVi": "Nghe và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e5/audio/vocab/unit-20/phu-quoc-island.mp3",
+      "transcript": "Phu Quoc Island",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e5/vocab/unit-20/huong-river.webp",
+          "label": "Huong River"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e5/vocab/unit-20/phu-quoc-island.webp",
+          "label": "Phu Quoc Island"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e5/vocab/unit-20/phong-nha-cave.webp",
+          "label": "Phong Nha Cave"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"Phu Quoc Island\" nghĩa là \"Đảo Phú Quốc\"."
+    },
+    {
+      "id": "e5-u20-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-20",
+      "promptEn": "Listen and choose the right picture.",
+      "promptVi": "Nghe thật kỹ và chọn bức tranh khớp nhé!",
+      "audioUrl": "/media/e5/audio/vocab/unit-20/visit-an-eco-farm.mp3",
+      "transcript": "visit an eco-farm",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e5/vocab/unit-20/visit-an-eco-farm.webp",
+          "label": "visit an eco-farm"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e5/vocab/unit-20/join-a-music-club.webp",
+          "label": "join a music club"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e5/vocab/unit-20/go-camping.webp",
+          "label": "go camping"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"visit an eco-farm\" nghĩa là \"thăm trang trại sinh thái\"."
+    },
+    {
+      "id": "e5-u20-std-03",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-20",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ/cụm từ tiếng Anh đúng!",
+      "imageUrl": "/media/e5/vocab/unit-20/dam-sen-aquarium.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-20/dam-sen-aquarium.mp3",
+      "options": [
+        "Huong River",
+        "Phong Nha Cave",
+        "Dam Sen Aquarium",
+        "join a music club"
+      ],
+      "answer": "Dam Sen Aquarium",
+      "explanationVi": "Bức tranh minh họa cho \"Dam Sen Aquarium\" (Thủy cung Đầm Sen)."
+    },
+    {
+      "id": "e5-u20-std-04",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-20",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Bức tranh này nói về từ/cụm từ nào nhỉ?",
+      "imageUrl": "/media/e5/vocab/unit-20/practise-swimming.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-20/practise-swimming.mp3",
+      "options": [
+        "go camping",
+        "practise swimming",
+        "Phu Quoc Island",
+        "visit an eco-farm"
+      ],
+      "answer": "practise swimming",
+      "explanationVi": "Đáp án đúng là \"practise swimming\" (luyện tập bơi lội)."
+    },
+    {
+      "id": "e5-u20-std-05",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-20",
+      "promptEn": "Match the English words with their Vietnamese meanings.",
+      "promptVi": "Nối từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Huong River",
+          "right": "Sông Hương (Huế)",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-20/huong-river.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "Phong Nha Cave",
+          "right": "Động Phong Nha",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-20/phong-nha-cave.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "join a music club",
+          "right": "tham gia câu lạc bộ âm nhạc",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-20/join-a-music-club.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "go camping",
+          "right": "đi cắm trại",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-20/go-camping.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nhớ chính xác nghĩa của cả 4 từ vựng trọng tâm!"
+    },
+    {
+      "id": "e5-u20-std-06",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-20",
+      "promptEn": "Match each question with the best answer.",
+      "promptVi": "Nối câu hỏi với câu trả lời phù hợp nhất nhé!",
+      "pairs": [
+        {
+          "id": "qa1",
+          "left": "Where are you going to visit this summer?",
+          "right": "I'm going to visit Huong River.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-20/l1-p01.mp3"
+        },
+        {
+          "id": "qa2",
+          "left": "(Đảo Phú Quốc) Where are you going to visit this summer?",
+          "right": "I'm going to visit Phu Quoc Island.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-20/l1-p05.mp3"
+        },
+        {
+          "id": "qa3",
+          "left": "What are you going to do this summer?",
+          "right": "I'm going to join a music club.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-20/l2-p01.mp3"
+        },
+        {
+          "id": "qa4",
+          "left": "(luyện tập bơi lội) What are you going to do this summer?",
+          "right": "I'm going to practise swimming.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-20/l2-p07.mp3"
+        }
+      ],
+      "explanationVi": "Chú ý từ để hỏi và thì của động từ (quá khứ / tương lai / hiện tại) để nối đúng nhé!"
+    },
+    {
+      "id": "e5-u20-std-07",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-20",
+      "promptEn": "Spell the word.",
+      "promptVi": "Ghép chữ cái tạo từ \"hòn đảo\" trong Phu Quoc Island!",
+      "imageUrl": "/media/e5/vocab/unit-20/phu-quoc-island.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-20/phu-quoc-island.mp3",
+      "meaningVi": "hòn đảo",
+      "answer": "island",
+      "explanationVi": "Hòn đảo viết là i-s-l-a-n-d (chữ s câm, đọc là /ˈaɪlənd/)."
+    },
+    {
+      "id": "e5-u20-std-08",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-20",
+      "promptEn": "Spell the word.",
+      "promptVi": "Ghép chữ cái tạo từ \"đi cắm trại\" (camping)!",
+      "imageUrl": "/media/e5/vocab/unit-20/go-camping.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-20/go-camping.mp3",
+      "meaningVi": "cắm trại",
+      "answer": "camping",
+      "explanationVi": "Cắm trại viết là c-a-m-p-i-n-g."
+    },
+    {
+      "id": "e5-u20-std-09",
+      "kind": "fill_in_blank",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-20",
+      "promptEn": "Complete the sentence.",
+      "promptVi": "Chọn từ điền vào cấu trúc dự định \"be going to\"!",
+      "sentenceWithBlank": "I'm _____ to visit Phong Nha Cave this summer.",
+      "wordBank": [
+        "going",
+        "go",
+        "went",
+        "goes"
+      ],
+      "acceptedAnswers": [
+        "going"
+      ],
+      "explanationVi": "Cấu trúc tương lai gần: I'm going to + V nguyên thể."
+    },
+    {
+      "id": "e5-u20-std-10",
+      "kind": "reorder_words",
+      "tier": "standard",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-20",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp thành câu hỏi dự định mùa hè!",
+      "hintVi": "Hè này cậu dự định làm gì?",
+      "chunks": [
+        "going to do",
+        "What are you",
+        "this summer?"
+      ],
+      "acceptedSentences": [
+        "What are you going to do this summer?"
+      ],
+      "explanationVi": "Câu chuẩn: What are you going to do this summer?"
+    },
+    {
+      "id": "e5-u20-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-20",
+      "promptEn": "Choose the correct answer.",
+      "promptVi": "Chọn câu đúng ngữ pháp với \"be going to\"!",
+      "questionText": "Where are you going to visit this summer?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I'm going to visit Phu Quoc Island."
+        },
+        {
+          "id": "b",
+          "text": "I'm going visit Phu Quoc Island."
+        },
+        {
+          "id": "c",
+          "text": "I going to visit Phu Quoc Island."
+        },
+        {
+          "id": "d",
+          "text": "I visited Phu Quoc Island."
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Đủ 3 thành phần: I'm + going to + visit."
+    },
+    {
+      "id": "e5-u20-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-20",
+      "promptEn": "Choose the correct article.",
+      "promptVi": "Chọn mạo từ đúng trước \"eco-farm\"!",
+      "questionText": "She's going to visit _____ eco-farm this summer.",
+      "options": [
+        {
+          "id": "a",
+          "text": "a"
+        },
+        {
+          "id": "b",
+          "text": "an"
+        },
+        {
+          "id": "c",
+          "text": "some"
+        },
+        {
+          "id": "d",
+          "text": "many"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "eco-farm bắt đầu bằng nguyên âm /iː/ nên dùng \"an eco-farm\"."
+    },
+    {
+      "id": "e5-u20-adv-03",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-20",
+      "promptEn": "Choose the correct verb.",
+      "promptVi": "Chọn động từ đúng đi với \"a music club\"!",
+      "questionText": "I'm going to _____ a music club this summer.",
+      "options": [
+        {
+          "id": "a",
+          "text": "join"
+        },
+        {
+          "id": "b",
+          "text": "swim"
+        },
+        {
+          "id": "c",
+          "text": "go"
+        },
+        {
+          "id": "d",
+          "text": "do"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Cụm từ chuẩn SGK: join a music club (tham gia CLB âm nhạc)."
+    },
+    {
+      "id": "e5-u20-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-20",
+      "promptEn": "Type the missing verb.",
+      "promptVi": "Tự gõ động từ luyện tập (Anh–Anh: practise)!",
+      "sentenceWithBlank": "I'm going to _____ swimming this summer.",
+      "acceptedAnswers": [
+        "practise",
+        "practice"
+      ],
+      "explanationVi": "practise swimming = luyện tập bơi lội (Anh–Anh dùng chữ s)."
+    },
+    {
+      "id": "e5-u20-adv-05",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-20",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Tự gõ từ còn thiếu để hoàn thành câu hỏi!",
+      "sentenceWithBlank": "_____ are you going to visit this summer? – Huong River.",
+      "acceptedAnswers": [
+        "Where"
+      ],
+      "explanationVi": "Hỏi nơi chốn dự định thăm dùng Where."
+    },
+    {
+      "id": "e5-u20-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-20",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp thành câu hỏi hoàn chỉnh!",
+      "hintVi": "Hè này cậu dự định đi tham quan ở đâu?",
+      "chunks": [
+        "to visit",
+        "Where are you",
+        "going",
+        "this summer?"
+      ],
+      "acceptedSentences": [
+        "Where are you going to visit this summer?"
+      ],
+      "explanationVi": "Câu chuẩn: Where are you going to visit this summer?"
+    },
+    {
+      "id": "e5-u20-adv-07",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-20",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp câu kể dự định mùa hè!",
+      "hintVi": "Mình dự định thăm Thủy cung Đầm Sen.",
+      "chunks": [
+        "to visit",
+        "I'm going",
+        "Dam Sen Aquarium."
+      ],
+      "acceptedSentences": [
+        "I'm going to visit Dam Sen Aquarium."
+      ],
+      "explanationVi": "Câu chuẩn: I'm going to visit Dam Sen Aquarium."
+    },
+    {
+      "id": "e5-u20-adv-08",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-20",
+      "promptEn": "Listen and choose the intonation.",
+      "promptVi": "Nghe câu hỏi Wh- và chọn đúng ngữ điệu cuối câu (Lên ↗ hay Xuống ↘)!",
+      "audioUrl": "/media/e5/audio/phonics/unit-20/ph-01.mp3",
+      "questionText": "Where are you going to visit this summer?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Xuống giọng (↘ Falling)"
+        },
+        {
+          "id": "b",
+          "text": "Lên giọng (↗ Rising)"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Câu hỏi Wh- (Where are you...?) luôn xuống giọng ở cuối câu (↘)."
+    }
+  ]
+}

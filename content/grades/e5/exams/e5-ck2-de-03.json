@@ -1,0 +1,951 @@
+{
+  "id": "e5-ck2-de-03",
+  "grade": "e5",
+  "semester": "hk2",
+  "title": "Đề thi thử Cuối kỳ 2 — Đề số 3",
+  "subtitleVi": "Thử thách Điểm 10 • Tổng hợp toàn diện HK2 (Unit 11 – Unit 20)",
+  "difficultyLabel": "Thử thách Điểm 10",
+  "durationMinutes": 35,
+  "totalPoints": 10,
+  "maxAudioReplays": 2,
+  "matrixSummary": {
+    "m1Percent": 40,
+    "m2Percent": 40,
+    "m3Percent": 20,
+    "unitCoverage": [
+      "unit-11",
+      "unit-12",
+      "unit-13",
+      "unit-14",
+      "unit-15",
+      "unit-16",
+      "unit-17",
+      "unit-18",
+      "unit-19",
+      "unit-20"
+    ]
+  },
+  "sections": [
+    {
+      "id": "listening",
+      "title": "PART 1. LISTENING (Nghe hiểu — 3.0 điểm)",
+      "points": 3.0,
+      "tasks": [
+        {
+          "id": "e5-ck2-de-03-t1",
+          "instructionEn": "Task 1. Listen and choose the correct picture (A, B or C).",
+          "instructionVi": "Nghe và chọn bức tranh đúng (Mỗi câu nghe tối đa 2 lần).",
+          "pointsPerQuestion": 0.25,
+          "questions": [
+            {
+              "id": "e5-ck2-de-03-l1-01",
+              "kind": "listen_choose_picture",
+              "tier": "standard",
+              "cognitiveLevel": "M1",
+              "unitRef": "unit-12",
+              "promptEn": "Question 1. Listen and choose the correct picture.",
+              "promptVi": "Câu 1: Nghe câu mẫu chuẩn SGK và chọn bức tranh đúng (A, B hoặc C).",
+              "audioUrl": "/media/e5/audio/patterns/unit-12/l1-p10.mp3",
+              "transcript": "No, I won't. I'll buy a branch of peach blossoms.",
+              "options": [
+                {
+                  "id": "a",
+                  "imageUrl": "/media/e5/vocab/unit-12/decorate-the-house.webp",
+                  "label": "decorate the house"
+                },
+                {
+                  "id": "b",
+                  "imageUrl": "/media/e5/vocab/unit-12/make-spring-rolls.webp",
+                  "label": "make spring rolls"
+                },
+                {
+                  "id": "c",
+                  "imageUrl": "/media/e5/vocab/unit-12/buy-a-branch-of-peach-blossoms.webp",
+                  "label": "buy roses → peach blossoms"
+                }
+              ],
+              "answerId": "c",
+              "explanationVi": "Lời băng: \"No, I won't. I'll buy a branch of peach blossoms.\" → khớp với tranh C (mua hoa hồng → hoa đào)."
+            },
+            {
+              "id": "e5-ck2-de-03-l1-02",
+              "kind": "listen_choose_picture",
+              "tier": "standard",
+              "cognitiveLevel": "M1",
+              "unitRef": "unit-14",
+              "promptEn": "Question 2. Listen and choose the correct picture.",
+              "promptVi": "Câu 2: Nghe câu mẫu chuẩn SGK và chọn bức tranh đúng (A, B hoặc C).",
+              "audioUrl": "/media/e5/audio/patterns/unit-14/l1-p08.mp3",
+              "transcript": "He eats healthy food.",
+              "options": [
+                {
+                  "id": "a",
+                  "imageUrl": "/media/e5/vocab/unit-14/drink-fresh-juice.webp",
+                  "label": "drink fresh juice"
+                },
+                {
+                  "id": "b",
+                  "imageUrl": "/media/e5/vocab/unit-14/eat-healthy-food.webp",
+                  "label": "he → eats healthy food"
+                },
+                {
+                  "id": "c",
+                  "imageUrl": "/media/e5/vocab/unit-14/do-morning-exercise.webp",
+                  "label": "do morning exercise"
+                }
+              ],
+              "answerId": "b",
+              "explanationVi": "Lời băng: \"He eats healthy food.\" → khớp với tranh B (ăn đồ ăn lành mạnh)."
+            },
+            {
+              "id": "e5-ck2-de-03-l1-03",
+              "kind": "listen_choose_picture",
+              "tier": "standard",
+              "cognitiveLevel": "M1",
+              "unitRef": "unit-18",
+              "promptEn": "Question 3. Listen and choose the correct picture.",
+              "promptVi": "Câu 3: Nghe câu mẫu chuẩn SGK và chọn bức tranh đúng (A, B hoặc C).",
+              "audioUrl": "/media/e5/audio/patterns/unit-18/l1-p06.mp3",
+              "transcript": "I want to visit Ngo Mon Square.",
+              "options": [
+                {
+                  "id": "a",
+                  "imageUrl": "/media/e5/vocab/unit-18/ngo-mon-square.webp",
+                  "label": "Ngo Mon Square"
+                },
+                {
+                  "id": "b",
+                  "imageUrl": "/media/e5/vocab/unit-18/ha-noi-opera-house.webp",
+                  "label": "Ha Noi Opera House"
+                },
+                {
+                  "id": "c",
+                  "imageUrl": "/media/e5/vocab/unit-18/dragon-bridge.webp",
+                  "label": "Dragon Bridge"
+                }
+              ],
+              "answerId": "a",
+              "explanationVi": "Lời băng: \"I want to visit Ngo Mon Square.\" → khớp với tranh A (Quảng trường Ngọ Môn)."
+            },
+            {
+              "id": "e5-ck2-de-03-l1-04",
+              "kind": "listen_choose_picture",
+              "tier": "standard",
+              "cognitiveLevel": "M1",
+              "unitRef": "unit-20",
+              "promptEn": "Question 4. Listen and choose the correct picture.",
+              "promptVi": "Câu 4: Nghe câu mẫu chuẩn SGK và chọn bức tranh đúng (A, B hoặc C).",
+              "audioUrl": "/media/e5/audio/patterns/unit-20/l1-p08.mp3",
+              "transcript": "I'm going to visit Dam Sen Aquarium.",
+              "options": [
+                {
+                  "id": "a",
+                  "imageUrl": "/media/e5/vocab/unit-20/huong-river.webp",
+                  "label": "Huong River"
+                },
+                {
+                  "id": "b",
+                  "imageUrl": "/media/e5/vocab/unit-20/phong-nha-cave.webp",
+                  "label": "Phong Nha Cave"
+                },
+                {
+                  "id": "c",
+                  "imageUrl": "/media/e5/vocab/unit-20/dam-sen-aquarium.webp",
+                  "label": "Dam Sen Aquarium"
+                }
+              ],
+              "answerId": "c",
+              "explanationVi": "Lời băng: \"I'm going to visit Dam Sen Aquarium.\" → khớp với tranh C (Thủy cung Đầm Sen)."
+            }
+          ]
+        },
+        {
+          "id": "e5-ck2-de-03-t2",
+          "instructionEn": "Task 2. Listen and tick (✓) or cross (✗).",
+          "instructionVi": "Nghe và chọn Đúng (✓) nếu khớp tranh hoặc Sai (✗) nếu không khớp.",
+          "pointsPerQuestion": 0.25,
+          "questions": [
+            {
+              "id": "e5-ck2-de-03-l2-01",
+              "kind": "listen_tick_cross",
+              "tier": "standard",
+              "cognitiveLevel": "M1",
+              "unitRef": "unit-11",
+              "promptEn": "Question 5. Listen and tick (✓) or cross (✗).",
+              "promptVi": "Câu 5: Nghe câu nói và xem có khớp với bức tranh không nhé!",
+              "audioUrl": "/media/e5/audio/patterns/unit-11/l1-p09.mp3",
+              "transcript": "Yes, I did. I collected seashells with my brother.",
+              "imageUrl": "/media/e5/vocab/unit-11/collect-seashells.webp",
+              "pictureLabel": "collect seashells → collected with my brother",
+              "expectedTick": true,
+              "explanationVi": "ĐÚNG (✓)! Trong băng nói \"Yes, I did. I collected seashells with my brother.\", hoàn toàn khớp với bức tranh."
+            },
+            {
+              "id": "e5-ck2-de-03-l2-02",
+              "kind": "listen_tick_cross",
+              "tier": "standard",
+              "cognitiveLevel": "M1",
+              "unitRef": "unit-13",
+              "promptEn": "Question 6. Listen and tick (✓) or cross (✗).",
+              "promptVi": "Câu 6: Nghe câu nói và xem có khớp với bức tranh không nhé!",
+              "audioUrl": "/media/e5/audio/patterns/unit-13/l2-p06.mp3",
+              "transcript": "We'll have milk tea.",
+              "imageUrl": "/media/e5/vocab/unit-13/apple-juice.webp",
+              "pictureLabel": "apple juice",
+              "expectedTick": false,
+              "explanationVi": "SAI (✗)! Trong băng nói \"We'll have milk tea.\" (đồ uống → trà sữa), nhưng tranh lại vẽ \"apple juice\" (nước ép táo)."
+            },
+            {
+              "id": "e5-ck2-de-03-l2-03",
+              "kind": "listen_tick_cross",
+              "tier": "standard",
+              "cognitiveLevel": "M2",
+              "unitRef": "unit-17",
+              "promptEn": "Question 7. Listen and tick (✓) or cross (✗).",
+              "promptVi": "Câu 7: Nghe câu nói và xem có khớp với bức tranh không nhé!",
+              "audioUrl": "/media/e5/audio/patterns/unit-17/l1-p02.mp3",
+              "transcript": "They're Snow White and the seven dwarfs.",
+              "imageUrl": "/media/e5/vocab/unit-17/snow-white-and-the-seven-dwarfs.webp",
+              "pictureLabel": "Snow White & 7 dwarfs",
+              "expectedTick": true,
+              "explanationVi": "ĐÚNG (✓)! Trong băng nói \"They're Snow White and the seven dwarfs.\", hoàn toàn khớp với bức tranh."
+            },
+            {
+              "id": "e5-ck2-de-03-l2-04",
+              "kind": "listen_tick_cross",
+              "tier": "standard",
+              "cognitiveLevel": "M2",
+              "unitRef": "unit-19",
+              "promptEn": "Question 8. Listen and tick (✓) or cross (✗).",
+              "promptVi": "Câu 8: Nghe câu nói và xem có khớp với bức tranh không nhé!",
+              "audioUrl": "/media/e5/audio/patterns/unit-19/l1-p08.mp3",
+              "transcript": "I think they're fantastic.",
+              "imageUrl": "/media/e5/vocab/unit-19/ban-gioc-waterfall.webp",
+              "pictureLabel": "Ban Gioc Waterfall",
+              "expectedTick": false,
+              "explanationVi": "SAI (✗)! Trong băng nói \"I think they're fantastic.\" (Tháp đôi Petronas → tuyệt vời), nhưng tranh lại vẽ \"Ban Gioc Waterfall\" (Thác Bản Giốc)."
+            }
+          ]
+        },
+        {
+          "id": "e5-ck2-de-03-t3",
+          "instructionEn": "Task 3. Listen and number the pictures (1–4).",
+          "instructionVi": "Nghe 4 câu liên tiếp và đánh số thứ tự 1, 2, 3, 4 cho 4 bức tranh.",
+          "pointsPerQuestion": 0.25,
+          "questions": [
+            {
+              "id": "e5-ck2-de-03-l3-01",
+              "kind": "listen_number",
+              "tier": "standard",
+              "cognitiveLevel": "M2",
+              "unitRef": "unit-12",
+              "promptEn": "Questions 9–12. Listen and number the pictures from 1 to 4.",
+              "promptVi": "Câu 9–12: Nghe băng đọc lần lượt 4 câu rồi chạm chọn thứ tự 1, 2, 3, 4 cho từng bức tranh nhé!",
+              "audioUrl": "/media/e5/audio/exams/e5-ck2-de-03-number.mp3",
+              "transcript": "1. I'll go to a flower festival. | 2. I have a sore throat. | 3. I wear jeans. | 4. I'm going to practise swimming.",
+              "items": [
+                {
+                  "id": "pic-3",
+                  "imageUrl": "/media/e5/vocab/unit-16/jeans.webp",
+                  "label": "autumn → jeans",
+                  "expectedOrder": 3
+                },
+                {
+                  "id": "pic-1",
+                  "imageUrl": "/media/e5/vocab/unit-12/flower-festival.webp",
+                  "label": "a flower festival",
+                  "expectedOrder": 1
+                },
+                {
+                  "id": "pic-4",
+                  "imageUrl": "/media/e5/vocab/unit-20/practise-swimming.webp",
+                  "label": "practise swimming",
+                  "expectedOrder": 4
+                },
+                {
+                  "id": "pic-2",
+                  "imageUrl": "/media/e5/vocab/unit-15/sore-throat.webp",
+                  "label": "a sore throat",
+                  "expectedOrder": 2
+                }
+              ],
+              "explanationVi": "Thứ tự đúng theo băng: 1. I'll go to a flower festival. → 2. I have a sore throat. → 3. I wear jeans. → 4. I'm going to practise swimming."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "title": "PART 2. READING (Đọc hiểu — 3.5 điểm)",
+      "points": 3.5,
+      "tasks": [
+        {
+          "id": "e5-ck2-de-03-t4",
+          "instructionEn": "Task 4. Find the odd one out.",
+          "instructionVi": "Chọn 1 từ khác loại với 3 từ còn lại.",
+          "pointsPerQuestion": 0.25,
+          "questions": [
+            {
+              "id": "e5-ck2-de-03-r4-01",
+              "kind": "multiple_choice",
+              "tier": "standard",
+              "cognitiveLevel": "M1",
+              "unitRef": "unit-11",
+              "promptEn": "Choose the best answer.",
+              "promptVi": "Chọn từ KHÁC LOẠI!",
+              "questionText": "Find the odd one out:",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "swam"
+                },
+                {
+                  "id": "b",
+                  "text": "took"
+                },
+                {
+                  "id": "c",
+                  "text": "bought"
+                },
+                {
+                  "id": "d",
+                  "text": "dentist"
+                }
+              ],
+              "answerId": "d",
+              "explanationVi": "\"dentist\" là danh từ nghề nghiệp; 3 từ kia là động từ quá khứ bất quy tắc."
+            },
+            {
+              "id": "e5-ck2-de-03-r4-02",
+              "kind": "multiple_choice",
+              "tier": "standard",
+              "cognitiveLevel": "M1",
+              "unitRef": "unit-12",
+              "promptEn": "Choose the best answer.",
+              "promptVi": "Chọn từ KHÁC LOẠI!",
+              "questionText": "Find the odd one out:",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "peach blossoms"
+                },
+                {
+                  "id": "b",
+                  "text": "banh chung"
+                },
+                {
+                  "id": "c",
+                  "text": "spring rolls"
+                },
+                {
+                  "id": "d",
+                  "text": "sore throat"
+                }
+              ],
+              "answerId": "d",
+              "explanationVi": "\"sore throat\" là triệu chứng bệnh; 3 cụm kia thuộc chủ đề Tết."
+            },
+            {
+              "id": "e5-ck2-de-03-r4-03",
+              "kind": "multiple_choice",
+              "tier": "standard",
+              "cognitiveLevel": "M1",
+              "unitRef": "unit-14",
+              "promptEn": "Choose the best answer.",
+              "promptVi": "Chọn từ KHÁC LOẠI!",
+              "questionText": "Find the odd one out:",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "once a week"
+                },
+                {
+                  "id": "b",
+                  "text": "twice a week"
+                },
+                {
+                  "id": "c",
+                  "text": "every day"
+                },
+                {
+                  "id": "d",
+                  "text": "Sydney Opera House"
+                }
+              ],
+              "answerId": "d",
+              "explanationVi": "\"Sydney Opera House\" là địa danh; 3 cụm kia chỉ tần suất."
+            },
+            {
+              "id": "e5-ck2-de-03-r4-04",
+              "kind": "multiple_choice",
+              "tier": "standard",
+              "cognitiveLevel": "M1",
+              "unitRef": "unit-20",
+              "promptEn": "Choose the best answer.",
+              "promptVi": "Chọn từ KHÁC LOẠI!",
+              "questionText": "Find the odd one out:",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Huong River"
+                },
+                {
+                  "id": "b",
+                  "text": "Phong Nha Cave"
+                },
+                {
+                  "id": "c",
+                  "text": "Phu Quoc Island"
+                },
+                {
+                  "id": "d",
+                  "text": "beautifully"
+                }
+              ],
+              "answerId": "d",
+              "explanationVi": "\"beautifully\" là trạng từ; 3 cụm kia là danh thắng Việt Nam."
+            }
+          ]
+        },
+        {
+          "id": "e5-ck2-de-03-t5",
+          "instructionEn": "Task 5. Read and choose the best answer.",
+          "instructionVi": "Chọn đáp án đúng nhất để hoàn thành câu / hội thoại.",
+          "pointsPerQuestion": 0.25,
+          "questions": [
+            {
+              "id": "e5-ck2-de-03-r5-01",
+              "kind": "multiple_choice",
+              "tier": "standard",
+              "cognitiveLevel": "M2",
+              "unitRef": "unit-12",
+              "promptEn": "Choose the best answer.",
+              "promptVi": "Chọn câu trả lời phủ định đúng với \"Will you\"!",
+              "questionText": "Will you buy roses for Tet? – No, I _____. I'll buy peach blossoms.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "don't"
+                },
+                {
+                  "id": "b",
+                  "text": "didn't"
+                },
+                {
+                  "id": "c",
+                  "text": "won't"
+                },
+                {
+                  "id": "d",
+                  "text": "aren't"
+                }
+              ],
+              "answerId": "c",
+              "explanationVi": "Phủ định của will là won't."
+            },
+            {
+              "id": "e5-ck2-de-03-r5-02",
+              "kind": "multiple_choice",
+              "tier": "standard",
+              "cognitiveLevel": "M2",
+              "unitRef": "unit-13",
+              "promptEn": "Choose the best answer.",
+              "promptVi": "Chọn câu hỏi đúng cho câu trả lời đồ uống!",
+              "questionText": "_____ will you have at the party? – We'll have apple juice and milk tea.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "What drinks"
+                },
+                {
+                  "id": "b",
+                  "text": "What food"
+                },
+                {
+                  "id": "c",
+                  "text": "Where"
+                },
+                {
+                  "id": "d",
+                  "text": "How far"
+                }
+              ],
+              "answerId": "a",
+              "explanationVi": "Apple juice và milk tea là đồ uống (What drinks)."
+            },
+            {
+              "id": "e5-ck2-de-03-r5-03",
+              "kind": "multiple_choice",
+              "tier": "standard",
+              "cognitiveLevel": "M2",
+              "unitRef": "unit-17",
+              "promptEn": "Choose the best answer.",
+              "promptVi": "Chọn câu có ngữ điệu LÊN GIỌNG (↗)!",
+              "questionText": "Which question has RISING intonation (↗) at the end?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Did the ant work hard?"
+                },
+                {
+                  "id": "b",
+                  "text": "How far is it from Hue to Da Nang?"
+                },
+                {
+                  "id": "c",
+                  "text": "What do you think of Hoi An?"
+                },
+                {
+                  "id": "d",
+                  "text": "Where are you going to visit?"
+                }
+              ],
+              "answerId": "a",
+              "explanationVi": "Câu hỏi Yes/No (Did the ant work hard?) lên giọng ở cuối câu (↗); 3 câu Wh- xuống giọng (↘)."
+            },
+            {
+              "id": "e5-ck2-de-03-r5-04",
+              "kind": "multiple_choice",
+              "tier": "standard",
+              "cognitiveLevel": "M2",
+              "unitRef": "unit-19",
+              "promptEn": "Choose the best answer.",
+              "promptVi": "Chọn số viết bằng chữ đúng cho 129!",
+              "questionText": "It's about 129 kilometres from Hue to Hoi An.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "one hundred and twenty-nine"
+                },
+                {
+                  "id": "b",
+                  "text": "one hundred and ninety-two"
+                },
+                {
+                  "id": "c",
+                  "text": "forty"
+                },
+                {
+                  "id": "d",
+                  "text": "twenty-nine"
+                }
+              ],
+              "answerId": "a",
+              "explanationVi": "129 = one hundred and twenty-nine."
+            }
+          ]
+        },
+        {
+          "id": "e5-ck2-de-03-t6",
+          "instructionEn": "Task 6. Read the passage and answer the questions (6 items).",
+          "instructionVi": "Đọc đoạn văn và trả lời 6 câu hỏi Đúng/Sai & Trắc nghiệm.",
+          "pointsPerQuestion": 0.25,
+          "questions": [
+            {
+              "id": "e5-ck2-de-03-r6-01",
+              "kind": "reading_comprehension",
+              "tier": "standard",
+              "cognitiveLevel": "M2",
+              "unitRef": "unit-14",
+              "promptEn": "Read the passage carefully and answer Questions 21–26.",
+              "promptVi": "Đọc kỹ đoạn văn ngắn và chọn đáp án đúng cho 6 câu hỏi bên dưới!",
+              "explanationVi": "Đọc gạch chân các từ khóa về nhân vật, địa điểm và thời gian trong đoạn văn sẽ giúp con chọn đúng 100%!",
+              "passageTitle": "Staying Healthy Every Day",
+              "passageEn": "Linh is a healthy girl in Class 5B. She does morning exercise every day and plays badminton twice a week. She eats healthy food like vegetables and fruit, and she drinks fresh orange juice three times a week. Last winter, her little brother Nam had a sore throat because he drank very cold water. The doctor said, 'You should drink warm water and have a rest.' Now Nam always stays warm in winter!",
+              "subQuestions": [
+                {
+                  "id": "q1",
+                  "question": "Linh does morning exercise every day.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "True (Đúng)"
+                    },
+                    {
+                      "id": "b",
+                      "text": "False (Sai)"
+                    }
+                  ],
+                  "answerId": "a",
+                  "explanationVi": "Đúng nguyên văn: \"She does morning exercise every day\"."
+                },
+                {
+                  "id": "q2",
+                  "question": "Linh plays badminton once a week.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "True (Đúng)"
+                    },
+                    {
+                      "id": "b",
+                      "text": "False (Sai)"
+                    }
+                  ],
+                  "answerId": "b",
+                  "explanationVi": "Sai! Linh chơi cầu lông 2 lần/tuần (\"twice a week\")."
+                },
+                {
+                  "id": "q3",
+                  "question": "Nam had a sore throat last winter.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "True (Đúng)"
+                    },
+                    {
+                      "id": "b",
+                      "text": "False (Sai)"
+                    }
+                  ],
+                  "answerId": "a",
+                  "explanationVi": "Đúng: \"her little brother Nam had a sore throat\"."
+                },
+                {
+                  "id": "q4",
+                  "question": "The doctor told Nam to drink cold water.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "True (Đúng)"
+                    },
+                    {
+                      "id": "b",
+                      "text": "False (Sai)"
+                    }
+                  ],
+                  "answerId": "b",
+                  "explanationVi": "Sai! Bác sĩ khuyên Nam uống nước ấm (\"drink warm water\")."
+                },
+                {
+                  "id": "q5",
+                  "question": "How often does Linh drink fresh orange juice?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Once a week"
+                    },
+                    {
+                      "id": "b",
+                      "text": "Twice a week"
+                    },
+                    {
+                      "id": "c",
+                      "text": "Three times a week"
+                    }
+                  ],
+                  "answerId": "c",
+                  "explanationVi": "Trong bài: \"drinks fresh orange juice three times a week\"."
+                },
+                {
+                  "id": "q6",
+                  "question": "What should Nam do when he has a sore throat?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Drink warm water and have a rest"
+                    },
+                    {
+                      "id": "b",
+                      "text": "Eat burgers and pizza"
+                    },
+                    {
+                      "id": "c",
+                      "text": "Go to a fireworks show"
+                    }
+                  ],
+                  "answerId": "a",
+                  "explanationVi": "Trong bài: \"You should drink warm water and have a rest.\""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "title": "PART 3. WRITING (Viết — 3.5 điểm)",
+      "points": 3.5,
+      "tasks": [
+        {
+          "id": "e5-ck2-de-03-t7",
+          "instructionEn": "Task 7. Choose the correct word to complete each sentence.",
+          "instructionVi": "Chọn từ trong khung để hoàn thành 5 câu sau.",
+          "pointsPerQuestion": 0.25,
+          "questions": [
+            {
+              "id": "e5-ck2-de-03-w7-01",
+              "kind": "fill_in_blank",
+              "tier": "standard",
+              "cognitiveLevel": "M1",
+              "unitRef": "unit-11",
+              "promptEn": "Complete the sentence.",
+              "promptVi": "Chọn động từ quá khứ đúng!",
+              "sentenceWithBlank": "In Sydney, we _____ some interesting places.",
+              "acceptedAnswers": [
+                "saw"
+              ],
+              "explanationVi": "Quá khứ bất quy tắc của see là saw.",
+              "wordBank": [
+                "saw",
+                "see",
+                "sees",
+                "seeing"
+              ]
+            },
+            {
+              "id": "e5-ck2-de-03-w7-02",
+              "kind": "fill_in_blank",
+              "tier": "standard",
+              "cognitiveLevel": "M1",
+              "unitRef": "unit-13",
+              "promptEn": "Complete the sentence.",
+              "promptVi": "Chọn giới từ đúng!",
+              "sentenceWithBlank": "We'll play badminton _____ Sports Day.",
+              "acceptedAnswers": [
+                "on"
+              ],
+              "explanationVi": "Ngày lễ có từ Day dùng giới từ \"on\".",
+              "wordBank": [
+                "on",
+                "at",
+                "in",
+                "by"
+              ]
+            },
+            {
+              "id": "e5-ck2-de-03-w7-03",
+              "kind": "fill_in_blank",
+              "tier": "standard",
+              "cognitiveLevel": "M2",
+              "unitRef": "unit-15",
+              "promptEn": "Complete the sentence.",
+              "promptVi": "Chọn động từ đúng!",
+              "sentenceWithBlank": "You should _____ some medicine and have a rest.",
+              "acceptedAnswers": [
+                "take"
+              ],
+              "explanationVi": "Uống thuốc dùng take some medicine.",
+              "wordBank": [
+                "take",
+                "eat",
+                "go",
+                "play"
+              ]
+            },
+            {
+              "id": "e5-ck2-de-03-w7-04",
+              "kind": "fill_in_blank",
+              "tier": "standard",
+              "cognitiveLevel": "M2",
+              "unitRef": "unit-17",
+              "promptEn": "Complete the sentence.",
+              "promptVi": "Chọn quá khứ của \"run\"!",
+              "sentenceWithBlank": "The hare _____ fast in the race.",
+              "acceptedAnswers": [
+                "ran"
+              ],
+              "explanationVi": "Quá khứ bất quy tắc của run là ran.",
+              "wordBank": [
+                "ran",
+                "run",
+                "running",
+                "runs"
+              ]
+            },
+            {
+              "id": "e5-ck2-de-03-w7-05",
+              "kind": "fill_in_blank",
+              "tier": "standard",
+              "cognitiveLevel": "M2",
+              "unitRef": "unit-19",
+              "promptEn": "Complete the sentence.",
+              "promptVi": "Chọn đơn vị chuẩn Anh–Anh!",
+              "sentenceWithBlank": "It's about 40 _____ from Can Tho to Vinh Long.",
+              "acceptedAnswers": [
+                "kilometres"
+              ],
+              "explanationVi": "Khoảng cách dùng kilometres.",
+              "wordBank": [
+                "kilometres",
+                "advice",
+                "seasons",
+                "souvenirs"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e5-ck2-de-03-t8",
+          "instructionEn": "Task 8. Reorder the words to make correct sentences.",
+          "instructionVi": "Chạm lần lượt các cụm từ để sắp xếp thành câu đúng.",
+          "pointsPerQuestion": 0.25,
+          "questions": [
+            {
+              "id": "e5-ck2-de-03-w8-01",
+              "kind": "reorder_words",
+              "tier": "standard",
+              "cognitiveLevel": "M2",
+              "unitRef": "unit-11",
+              "promptEn": "Reorder the words to make a correct sentence.",
+              "promptVi": "Chạm lần lượt các cụm từ để xếp thành câu hoàn chỉnh nhé!",
+              "hintVi": "Cậu có nhặt vỏ sò không?",
+              "chunks": [
+                "collect",
+                "Did",
+                "seashells?",
+                "you"
+              ],
+              "acceptedSentences": [
+                "Did you collect seashells?"
+              ],
+              "explanationVi": "Mẫu câu Unit 11: Did you collect seashells?"
+            },
+            {
+              "id": "e5-ck2-de-03-w8-02",
+              "kind": "reorder_words",
+              "tier": "standard",
+              "cognitiveLevel": "M2",
+              "unitRef": "unit-13",
+              "promptEn": "Reorder the words to make a correct sentence.",
+              "promptVi": "Chạm lần lượt các cụm từ để xếp thành câu hoàn chỉnh nhé!",
+              "hintVi": "Tiệc sẽ có những món ăn gì?",
+              "chunks": [
+                "will you have",
+                "What food",
+                "at the party?"
+              ],
+              "acceptedSentences": [
+                "What food will you have at the party?"
+              ],
+              "explanationVi": "Mẫu câu Unit 13: What food will you have at the party?"
+            },
+            {
+              "id": "e5-ck2-de-03-w8-03",
+              "kind": "reorder_words",
+              "tier": "standard",
+              "cognitiveLevel": "M2",
+              "unitRef": "unit-15",
+              "promptEn": "Reorder the words to make a correct sentence.",
+              "promptVi": "Chạm lần lượt các cụm từ để xếp thành câu hoàn chỉnh nhé!",
+              "hintVi": "Cậu bị làm sao thế? – Mình bị đau bụng.",
+              "chunks": [
+                "have",
+                "I",
+                "a stomach ache."
+              ],
+              "acceptedSentences": [
+                "I have a stomach ache."
+              ],
+              "explanationVi": "Mẫu câu Unit 15: I have a stomach ache."
+            },
+            {
+              "id": "e5-ck2-de-03-w8-04",
+              "kind": "reorder_words",
+              "tier": "standard",
+              "cognitiveLevel": "M3",
+              "unitRef": "unit-18",
+              "promptEn": "Reorder the words to make a correct sentence.",
+              "promptVi": "Chạm lần lượt các cụm từ để xếp thành câu hoàn chỉnh nhé!",
+              "hintVi": "Cậu muốn đi tham quan nơi nào?",
+              "chunks": [
+                "to visit?",
+                "Where",
+                "do you want"
+              ],
+              "acceptedSentences": [
+                "Where do you want to visit?"
+              ],
+              "explanationVi": "Mẫu câu Unit 18: Where do you want to visit?"
+            },
+            {
+              "id": "e5-ck2-de-03-w8-05",
+              "kind": "reorder_words",
+              "tier": "standard",
+              "cognitiveLevel": "M3",
+              "unitRef": "unit-19",
+              "promptEn": "Reorder the words to make a correct sentence.",
+              "promptVi": "Chạm lần lượt các cụm từ để xếp thành câu hoàn chỉnh nhé!",
+              "hintVi": "Từ Huế đến Hội An bao xa?",
+              "chunks": [
+                "from Hue",
+                "How far is it",
+                "to Hoi An?"
+              ],
+              "acceptedSentences": [
+                "How far is it from Hue to Hoi An?"
+              ],
+              "explanationVi": "Mẫu câu Unit 19: How far is it from Hue to Hoi An?"
+            }
+          ]
+        },
+        {
+          "id": "e5-ck2-de-03-t9",
+          "instructionEn": "Task 9. Type the missing word to complete each sentence.",
+          "instructionVi": "Vận dụng: Tự gõ từ còn thiếu để hoàn thành câu (chú ý ngữ pháp & chính tả Anh–Anh).",
+          "pointsPerQuestion": 0.25,
+          "questions": [
+            {
+              "id": "e5-ck2-de-03-w9-01",
+              "kind": "fill_in_blank",
+              "tier": "advance",
+              "cognitiveLevel": "M3",
+              "unitRef": "unit-12",
+              "promptEn": "Complete the sentence.",
+              "promptVi": "Tự gõ động từ đi với \"the shopping\"!",
+              "sentenceWithBlank": "Will you _____ the shopping for Tet? – Yes, I will.",
+              "acceptedAnswers": [
+                "do"
+              ],
+              "explanationVi": "Cụm chuẩn SGK: do the shopping."
+            },
+            {
+              "id": "e5-ck2-de-03-w9-02",
+              "kind": "fill_in_blank",
+              "tier": "advance",
+              "cognitiveLevel": "M3",
+              "unitRef": "unit-14",
+              "promptEn": "Complete the sentence.",
+              "promptVi": "Tự gõ từ chỉ tần suất \"2 lần một tuần\"!",
+              "sentenceWithBlank": "He plays sports _____ a week (2 lần/tuần).",
+              "acceptedAnswers": [
+                "twice"
+              ],
+              "explanationVi": "2 lần một tuần là twice a week."
+            },
+            {
+              "id": "e5-ck2-de-03-w9-03",
+              "kind": "fill_in_blank",
+              "tier": "advance",
+              "cognitiveLevel": "M3",
+              "unitRef": "unit-16",
+              "promptEn": "Complete the sentence.",
+              "promptVi": "Tự gõ động từ \"mặc\" vào chỗ trống!",
+              "sentenceWithBlank": "I usually _____ trousers in summer.",
+              "acceptedAnswers": [
+                "wear"
+              ],
+              "explanationVi": "Động từ mặc trang phục là wear."
+            },
+            {
+              "id": "e5-ck2-de-03-w9-04",
+              "kind": "fill_in_blank",
+              "tier": "advance",
+              "cognitiveLevel": "M3",
+              "unitRef": "unit-20",
+              "promptEn": "Complete the sentence.",
+              "promptVi": "Tự gõ từ còn thiếu cho cấu trúc \"be going to\"!",
+              "sentenceWithBlank": "We are _____ to visit Dam Sen Aquarium this summer.",
+              "acceptedAnswers": [
+                "going"
+              ],
+              "explanationVi": "Cấu trúc tương lai gần: be going to + V."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

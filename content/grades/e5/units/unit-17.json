@@ -1,0 +1,782 @@
+{
+  "id": "unit-17",
+  "grade": "e5",
+  "semester": "hk2",
+  "number": 17,
+  "titleEn": "Stories for children",
+  "titleVi": "Truyện dành cho thiếu nhi",
+  "summaryVi": "Hỏi đáp về nhân vật chính trong truyện cổ tích/ngụ ngôn và cách nhân vật hành động ở thì Quá khứ đơn kết hợp trạng từ (well, hard, fast, beautifully).",
+  "icon": "📖",
+  "themeColor": "#8B5CF6",
+  "posterUrl": "/media/e5/posters/unit-17.webp",
+  "vocab": [
+    {
+      "id": "e5-u17-snow-white-and-the-seven-dwarfs",
+      "word": "Snow White and the seven dwarfs",
+      "partOfSpeech": "n",
+      "ipa": "/snəʊ waɪt ənd ðə ˈsevn dwɔːfs/",
+      "meaningVi": "Bạch Tuyết và bảy chú lùn",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-17/snow-white-and-the-seven-dwarfs.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-17/snow-white.mp3",
+      "exampleEn": "They're Snow White and the seven dwarfs.",
+      "exampleVi": "Họ là Bạch Tuyết và bảy chú lùn.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-17/l1-p02.mp3",
+      "tags": [
+        "hk2",
+        "unit-17"
+      ]
+    },
+    {
+      "id": "e5-u17-the-ant-and-the-grasshopper",
+      "word": "the ant and the grasshopper",
+      "partOfSpeech": "n",
+      "ipa": "/ði ænt ənd ðə ˈɡrɑːshɒpə/",
+      "meaningVi": "chú kiến và châu chấu",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-17/the-ant-and-the-grasshopper.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-17/the-ant.mp3",
+      "exampleEn": "They're the ant and the grasshopper.",
+      "exampleVi": "Đó là kiến và châu chấu.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-17/l1-p04.mp3",
+      "tags": [
+        "hk2",
+        "unit-17"
+      ]
+    },
+    {
+      "id": "e5-u17-the-tortoise-and-the-hare",
+      "word": "the tortoise and the hare",
+      "partOfSpeech": "n",
+      "ipa": "/ðə ˈtɔːtəs ənd ðə heə/",
+      "meaningVi": "rùa và thỏ",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-17/the-tortoise-and-the-hare.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-17/the-tortoise.mp3",
+      "exampleEn": "They're the tortoise and the hare.",
+      "exampleVi": "Đó là rùa và thỏ.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-17/l1-p06.mp3",
+      "tags": [
+        "hk2",
+        "unit-17"
+      ]
+    },
+    {
+      "id": "e5-u17-the-fox-and-the-crow",
+      "word": "the fox and the crow",
+      "partOfSpeech": "n",
+      "ipa": "/ðə fɒks ənd ðə krəʊ/",
+      "meaningVi": "con cáo và con quạ",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-17/the-fox-and-the-crow.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-17/the-fox.mp3",
+      "exampleEn": "They're the fox and the crow.",
+      "exampleVi": "Đó là cáo và quạ.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-17/l1-p08.mp3",
+      "tags": [
+        "hk2",
+        "unit-17"
+      ]
+    },
+    {
+      "id": "e5-u17-cook-well",
+      "word": "cook well",
+      "partOfSpeech": "v",
+      "ipa": "/kʊk wel/",
+      "meaningVi": "nấu ăn ngon",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-17/cook-well.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-17/cook-well.mp3",
+      "exampleEn": "She cooked well.",
+      "exampleVi": "Cô ấy đã nấu ăn rất ngon.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-17/l2-p02.mp3",
+      "tags": [
+        "hk2",
+        "unit-17"
+      ]
+    },
+    {
+      "id": "e5-u17-work-hard",
+      "word": "work hard",
+      "partOfSpeech": "v",
+      "ipa": "/wɜːk hɑːd/",
+      "meaningVi": "làm việc chăm chỉ",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-17/work-hard.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-17/work-hard.mp3",
+      "exampleEn": "He worked hard.",
+      "exampleVi": "Chú ấy đã làm việc chăm chỉ.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-17/l2-p04.mp3",
+      "tags": [
+        "hk2",
+        "unit-17"
+      ]
+    },
+    {
+      "id": "e5-u17-run-fast",
+      "word": "run fast",
+      "partOfSpeech": "v",
+      "ipa": "/rʌn fɑːst/",
+      "meaningVi": "chạy nhanh",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-17/run-fast.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-17/run-fast.mp3",
+      "exampleEn": "He ran fast.",
+      "exampleVi": "Chú ấy đã chạy rất nhanh.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-17/l2-p06.mp3",
+      "tags": [
+        "hk2",
+        "unit-17"
+      ]
+    },
+    {
+      "id": "e5-u17-sing-beautifully",
+      "word": "sing beautifully",
+      "partOfSpeech": "v",
+      "ipa": "/sɪŋ ˈbjuːtɪfli/",
+      "meaningVi": "hát hay",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-17/sing-beautifully.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-17/sing-beautifully.mp3",
+      "exampleEn": "He sang beautifully.",
+      "exampleVi": "Chú ấy đã hát rất hay.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-17/l2-p08.mp3",
+      "tags": [
+        "hk2",
+        "unit-17"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e5-u17-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi đáp về các nhân vật chính trong truyện",
+      "questionTemplate": "Who are the main characters in the story?",
+      "answerTemplate": "They're ___.",
+      "grammarTipVi": "main characters = những nhân vật chính (số nhiều → Who are... / They're...).",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn mục minh họa",
+          "options": [
+            {
+              "id": "snow-white-and-the-seven-dwarfs",
+              "en": "Snow White & 7 dwarfs",
+              "vi": "Bạch Tuyết & 7 chú lùn",
+              "questionEn": "Who are the main characters in the story?",
+              "answerEn": "They're Snow White and the seven dwarfs.",
+              "imageUrl": "/media/e5/vocab/unit-17/snow-white-and-the-seven-dwarfs.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-17/l1-p01.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-17/l1-p02.mp3"
+            },
+            {
+              "id": "the-ant-and-the-grasshopper",
+              "en": "the ant & the grasshopper",
+              "vi": "kiến & châu chấu",
+              "questionEn": "Who are the main characters in the story?",
+              "answerEn": "They're the ant and the grasshopper.",
+              "imageUrl": "/media/e5/vocab/unit-17/the-ant-and-the-grasshopper.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-17/l1-p03.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-17/l1-p04.mp3"
+            },
+            {
+              "id": "the-tortoise-and-the-hare",
+              "en": "the tortoise & the hare",
+              "vi": "rùa & thỏ",
+              "questionEn": "Who are the main characters in the story?",
+              "answerEn": "They're the tortoise and the hare.",
+              "imageUrl": "/media/e5/vocab/unit-17/the-tortoise-and-the-hare.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-17/l1-p05.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-17/l1-p06.mp3"
+            },
+            {
+              "id": "the-fox-and-the-crow",
+              "en": "the fox & the crow",
+              "vi": "cáo & quạ",
+              "questionEn": "Who are the main characters in the story?",
+              "answerEn": "They're the fox and the crow.",
+              "imageUrl": "/media/e5/vocab/unit-17/the-fox-and-the-crow.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-17/l1-p07.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-17/l1-p08.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "Hi, Mai. What are you reading?",
+          "vi": "Chào Mai. Cậu đang đọc gì vậy?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-17/l1-d02.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "I'm reading a fairy tale.",
+          "vi": "Mình đang đọc truyện cổ tích.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-17/l1-d03.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "Who are the main characters in the fairy tale?",
+          "vi": "Các nhân vật chính trong truyện là ai?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-17/l1-d05.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "They're Snow White and the seven dwarfs.",
+          "vi": "Họ là Bạch Tuyết và bảy chú lùn.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-17/l1-d06.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e5-u17-p2",
+      "lesson": 2,
+      "titleVi": "Hỏi xem nhân vật đã hành động như thế nào (Quá khứ + Trạng từ)",
+      "questionTemplate": "How did he / she ___?",
+      "answerTemplate": "He / She ___.",
+      "grammarTipVi": "Chú ý quá khứ bất quy tắc: run → ran, sing → sang (và có quy tắc: cook → cooked, work → worked). Trạng từ: well, hard, fast, beautifully!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn mục minh họa",
+          "options": [
+            {
+              "id": "cook-well",
+              "en": "cook → cooked well",
+              "vi": "nấu ăn ngon",
+              "questionEn": "How did she cook?",
+              "answerEn": "She cooked well.",
+              "imageUrl": "/media/e5/vocab/unit-17/cook-well.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-17/l2-p01.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-17/l2-p02.mp3"
+            },
+            {
+              "id": "work-hard",
+              "en": "work → worked hard",
+              "vi": "làm việc chăm chỉ",
+              "questionEn": "How did he work?",
+              "answerEn": "He worked hard.",
+              "imageUrl": "/media/e5/vocab/unit-17/work-hard.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-17/l2-p03.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-17/l2-p04.mp3"
+            },
+            {
+              "id": "run-fast",
+              "en": "run → ran fast",
+              "vi": "chạy nhanh",
+              "questionEn": "How did he run?",
+              "answerEn": "He ran fast.",
+              "imageUrl": "/media/e5/vocab/unit-17/run-fast.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-17/l2-p05.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-17/l2-p06.mp3"
+            },
+            {
+              "id": "sing-beautifully",
+              "en": "sing → sang beautifully",
+              "vi": "hát hay",
+              "questionEn": "How did he sing?",
+              "answerEn": "He sang beautifully.",
+              "imageUrl": "/media/e5/vocab/unit-17/sing-beautifully.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-17/l2-p07.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-17/l2-p08.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "Do you like Snow White?",
+          "vi": "Cậu có thích Bạch Tuyết không?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-17/l2-d01.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "Yes, I do. She was kind.",
+          "vi": "Có chứ. Cô ấy rất tốt bụng.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-17/l2-d03.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "How did she cook?",
+          "vi": "Cô ấy nấu ăn thế nào?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-17/l2-d05.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "She cooked very well.",
+          "vi": "Cô ấy nấu ăn rất ngon.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-17/l2-d06.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [
+    {
+      "id": "e5-u17-ph1",
+      "type": "intonation",
+      "titleVi": "Ngữ điệu lên giọng (↗) ở cuối câu hỏi Yes/No",
+      "ruleVi": "Với các câu hỏi Yes/No (Is / Are / Did / Was / Do...), ta luôn nâng cao giọng ở cuối câu (↗)!",
+      "items": [
+        {
+          "text": "Is this your storybook?",
+          "highlight": "Is this your storybook? ↗",
+          "audioUrl": "/media/e5/audio/phonics/unit-17/ph-01.mp3"
+        },
+        {
+          "text": "Are you reading a story?",
+          "highlight": "Are you reading a story? ↗",
+          "audioUrl": "/media/e5/audio/phonics/unit-17/ph-02.mp3"
+        },
+        {
+          "text": "Did the hare run fast?",
+          "highlight": "Did the hare run fast? ↗",
+          "audioUrl": "/media/e5/audio/phonics/unit-17/ph-03.mp3"
+        },
+        {
+          "text": "Was the prince intelligent?",
+          "highlight": "Was the prince intelligent? ↗",
+          "audioUrl": "/media/e5/audio/phonics/unit-17/ph-04.mp3"
+        },
+        {
+          "text": "Did the ant work hard?",
+          "highlight": "Did the ant work hard? ↗",
+          "audioUrl": "/media/e5/audio/phonics/unit-17/ph-05.mp3"
+        },
+        {
+          "text": "Do you like the story?",
+          "highlight": "Do you like the story? ↗",
+          "audioUrl": "/media/e5/audio/phonics/unit-17/ph-06.mp3"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e5-u17-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-17",
+      "promptEn": "Listen and choose the right picture.",
+      "promptVi": "Nghe và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e5/audio/vocab/unit-17/the-tortoise.mp3",
+      "transcript": "the tortoise and the hare",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e5/vocab/unit-17/snow-white-and-the-seven-dwarfs.webp",
+          "label": "Snow White and the seven dwarfs"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e5/vocab/unit-17/the-tortoise-and-the-hare.webp",
+          "label": "the tortoise and the hare"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e5/vocab/unit-17/the-ant-and-the-grasshopper.webp",
+          "label": "the ant and the grasshopper"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"the tortoise and the hare\" nghĩa là \"rùa và thỏ\"."
+    },
+    {
+      "id": "e5-u17-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-17",
+      "promptEn": "Listen and choose the right picture.",
+      "promptVi": "Nghe thật kỹ và chọn bức tranh khớp nhé!",
+      "audioUrl": "/media/e5/audio/vocab/unit-17/run-fast.mp3",
+      "transcript": "run fast",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e5/vocab/unit-17/run-fast.webp",
+          "label": "run fast"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e5/vocab/unit-17/cook-well.webp",
+          "label": "cook well"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e5/vocab/unit-17/work-hard.webp",
+          "label": "work hard"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"run fast\" nghĩa là \"chạy nhanh\"."
+    },
+    {
+      "id": "e5-u17-std-03",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-17",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ/cụm từ tiếng Anh đúng!",
+      "imageUrl": "/media/e5/vocab/unit-17/the-fox-and-the-crow.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-17/the-fox.mp3",
+      "options": [
+        "Snow White and the seven dwarfs",
+        "the ant and the grasshopper",
+        "the fox and the crow",
+        "cook well"
+      ],
+      "answer": "the fox and the crow",
+      "explanationVi": "Bức tranh minh họa cho \"the fox and the crow\" (con cáo và con quạ)."
+    },
+    {
+      "id": "e5-u17-std-04",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-17",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Bức tranh này nói về từ/cụm từ nào nhỉ?",
+      "imageUrl": "/media/e5/vocab/unit-17/sing-beautifully.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-17/sing-beautifully.mp3",
+      "options": [
+        "work hard",
+        "sing beautifully",
+        "the tortoise and the hare",
+        "run fast"
+      ],
+      "answer": "sing beautifully",
+      "explanationVi": "Đáp án đúng là \"sing beautifully\" (hát hay)."
+    },
+    {
+      "id": "e5-u17-std-05",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-17",
+      "promptEn": "Match the English words with their Vietnamese meanings.",
+      "promptVi": "Nối từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Snow White and the seven dwarfs",
+          "right": "Bạch Tuyết và bảy chú lùn",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-17/snow-white.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "the ant and the grasshopper",
+          "right": "chú kiến và châu chấu",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-17/the-ant.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "cook well",
+          "right": "nấu ăn ngon",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-17/cook-well.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "work hard",
+          "right": "làm việc chăm chỉ",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-17/work-hard.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nhớ chính xác nghĩa của cả 4 từ vựng trọng tâm!"
+    },
+    {
+      "id": "e5-u17-std-06",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-17",
+      "promptEn": "Match each question with the best answer.",
+      "promptVi": "Nối câu hỏi với câu trả lời phù hợp nhất nhé!",
+      "pairs": [
+        {
+          "id": "qa1",
+          "left": "Who are the main characters in the story?",
+          "right": "They're Snow White and the seven dwarfs.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-17/l1-p01.mp3"
+        },
+        {
+          "id": "qa2",
+          "left": "(rùa & thỏ) Who are the main characters in the story?",
+          "right": "They're the tortoise and the hare.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-17/l1-p05.mp3"
+        },
+        {
+          "id": "qa3",
+          "left": "How did she cook?",
+          "right": "She cooked well.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-17/l2-p01.mp3"
+        },
+        {
+          "id": "qa4",
+          "left": "How did he sing?",
+          "right": "He sang beautifully.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-17/l2-p07.mp3"
+        }
+      ],
+      "explanationVi": "Chú ý từ để hỏi và thì của động từ (quá khứ / tương lai / hiện tại) để nối đúng nhé!"
+    },
+    {
+      "id": "e5-u17-std-07",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-17",
+      "promptEn": "Spell the word.",
+      "promptVi": "Ghép chữ cái tạo từ \"con rùa\" trong truyện Rùa và Thỏ!",
+      "imageUrl": "/media/e5/vocab/unit-17/the-tortoise-and-the-hare.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-17/the-tortoise.mp3",
+      "meaningVi": "con rùa",
+      "answer": "tortoise",
+      "explanationVi": "Con rùa trong truyện ngụ ngôn viết là t-o-r-t-o-i-s-e."
+    },
+    {
+      "id": "e5-u17-std-08",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-17",
+      "promptEn": "Spell the word.",
+      "promptVi": "Ghép chữ cái tạo từ \"một cách hay / đẹp đẽ\"!",
+      "imageUrl": "/media/e5/vocab/unit-17/sing-beautifully.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-17/sing-beautifully.mp3",
+      "meaningVi": "hay / đẹp đẽ (trạng từ)",
+      "answer": "beautifully",
+      "explanationVi": "Beautifully viết là b-e-a-u-t-i-f-u-l-l-y (có 2 chữ l)."
+    },
+    {
+      "id": "e5-u17-std-09",
+      "kind": "fill_in_blank",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-17",
+      "promptEn": "Complete the sentence.",
+      "promptVi": "Chọn động từ quá khứ đúng của \"sing\"!",
+      "sentenceWithBlank": "The crow _____ beautifully.",
+      "wordBank": [
+        "sang",
+        "sing",
+        "ran",
+        "cooked"
+      ],
+      "acceptedAnswers": [
+        "sang"
+      ],
+      "explanationVi": "Quá khứ của sing là sang: The crow sang beautifully."
+    },
+    {
+      "id": "e5-u17-std-10",
+      "kind": "reorder_words",
+      "tier": "standard",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-17",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp thành câu hỏi hoàn chỉnh!",
+      "hintVi": "Ai là những nhân vật chính trong truyện?",
+      "chunks": [
+        "the main characters",
+        "Who are",
+        "in the story?"
+      ],
+      "acceptedSentences": [
+        "Who are the main characters in the story?"
+      ],
+      "explanationVi": "Câu chuẩn: Who are the main characters in the story?"
+    },
+    {
+      "id": "e5-u17-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-17",
+      "promptEn": "Choose the correct answer.",
+      "promptVi": "Chọn trạng từ đúng đi sau động từ \"cooked\"!",
+      "questionText": "How did Snow White cook? – She cooked very _____.",
+      "options": [
+        {
+          "id": "a",
+          "text": "good"
+        },
+        {
+          "id": "b",
+          "text": "well"
+        },
+        {
+          "id": "c",
+          "text": "fastly"
+        },
+        {
+          "id": "d",
+          "text": "hardly"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trạng từ của good là well: cook well (nấu ăn ngon)."
+    },
+    {
+      "id": "e5-u17-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-17",
+      "promptEn": "Choose the correct answer.",
+      "promptVi": "Chọn quá khứ đúng của \"run\"!",
+      "questionText": "How did the hare run? – He _____ fast.",
+      "options": [
+        {
+          "id": "a",
+          "text": "run"
+        },
+        {
+          "id": "b",
+          "text": "ran"
+        },
+        {
+          "id": "c",
+          "text": "runned"
+        },
+        {
+          "id": "d",
+          "text": "runs"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Quá khứ bất quy tắc của run là ran."
+    },
+    {
+      "id": "e5-u17-adv-03",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-17",
+      "promptEn": "Choose the correct story character.",
+      "promptVi": "Nhân vật nào làm việc chăm chỉ (worked hard) suốt mùa hè?",
+      "questionText": "In 'The Ant and the Grasshopper', _____ worked hard.",
+      "options": [
+        {
+          "id": "a",
+          "text": "the ant"
+        },
+        {
+          "id": "b",
+          "text": "the crow"
+        },
+        {
+          "id": "c",
+          "text": "the fox"
+        },
+        {
+          "id": "d",
+          "text": "the hare"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong truyện Kiến và Châu chấu, chú kiến (the ant) làm việc rất chăm chỉ."
+    },
+    {
+      "id": "e5-u17-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-17",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Tự gõ trạng từ còn thiếu (làm việc chăm chỉ)!",
+      "sentenceWithBlank": "The ant worked _____ every day.",
+      "acceptedAnswers": [
+        "hard"
+      ],
+      "explanationVi": "work hard = làm việc chăm chỉ."
+    },
+    {
+      "id": "e5-u17-adv-05",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-17",
+      "promptEn": "Type the missing verb.",
+      "promptVi": "Tự gõ động từ nguyên thể vào câu hỏi!",
+      "sentenceWithBlank": "How did he _____? – He sang beautifully.",
+      "acceptedAnswers": [
+        "sing"
+      ],
+      "explanationVi": "Sau did dùng động từ nguyên thể: How did he sing?"
+    },
+    {
+      "id": "e5-u17-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-17",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp thành câu kể hoàn chỉnh!",
+      "hintVi": "Họ là Bạch Tuyết và bảy chú lùn.",
+      "chunks": [
+        "and the seven dwarfs.",
+        "Snow White",
+        "They're"
+      ],
+      "acceptedSentences": [
+        "They're Snow White and the seven dwarfs."
+      ],
+      "explanationVi": "Câu chuẩn: They're Snow White and the seven dwarfs."
+    },
+    {
+      "id": "e5-u17-adv-07",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-17",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp câu kể về chú thỏ!",
+      "hintVi": "Chú thỏ đã chạy rất nhanh.",
+      "chunks": [
+        "fast.",
+        "The hare",
+        "ran"
+      ],
+      "acceptedSentences": [
+        "The hare ran fast."
+      ],
+      "explanationVi": "Câu chuẩn: The hare ran fast."
+    },
+    {
+      "id": "e5-u17-adv-08",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-17",
+      "promptEn": "Listen and choose the intonation.",
+      "promptVi": "Nghe câu hỏi và chọn đúng ngữ điệu cuối câu (Lên ↗ hay Xuống ↘)!",
+      "audioUrl": "/media/e5/audio/phonics/unit-17/ph-03.mp3",
+      "questionText": "Did the hare run fast?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lên giọng (↗ Rising)"
+        },
+        {
+          "id": "b",
+          "text": "Xuống giọng (↘ Falling)"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Câu hỏi Yes/No (Did the hare run fast?) luôn lên giọng ở cuối câu (↗)."
+    }
+  ]
+}

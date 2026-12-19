@@ -3,10 +3,14 @@ import path from 'path';
 import {
   GradeIndexSchema,
   GradeMetaSchema,
+  MockExamDataSchema,
+  SpeakingPracticeSetSchema,
   UnitDataSchema,
   type GradeId,
   type GradeIndex,
   type GradeMeta,
+  type MockExamData,
+  type SpeakingPracticeSet,
   type UnitData,
 } from '@/types/schema';
 
@@ -43,4 +47,30 @@ export function getAllReadyUnits(grade: GradeId): UnitData[] {
     .filter((f) => f.endsWith('.json'))
     .sort();
   return files.map((f) => UnitDataSchema.parse(readJsonFile(path.join(unitsDir, f))));
+}
+
+export function getAllExams(grade: GradeId): MockExamData[] {
+  const examsDir = path.join(CONTENT_ROOT, grade, 'exams');
+  if (!fs.existsSync(examsDir)) return [];
+  const files = fs
+    .readdirSync(examsDir)
+    .filter((f) => f.endsWith('.json') && !f.startsWith('speaking-'))
+    .sort();
+  return files.map((f) => MockExamDataSchema.parse(readJsonFile(path.join(examsDir, f))));
+}
+
+export function getExamData(grade: GradeId, examId: string): MockExamData | null {
+  const filePath = path.join(CONTENT_ROOT, grade, 'exams', `${examId}.json`);
+  if (!fs.existsSync(filePath)) return null;
+  return MockExamDataSchema.parse(readJsonFile(filePath));
+}
+
+export function getSpeakingPracticeSets(grade: GradeId): SpeakingPracticeSet[] {
+  const examsDir = path.join(CONTENT_ROOT, grade, 'exams');
+  if (!fs.existsSync(examsDir)) return [];
+  const files = fs
+    .readdirSync(examsDir)
+    .filter((f) => f.startsWith('speaking-') && f.endsWith('.json'))
+    .sort();
+  return files.map((f) => SpeakingPracticeSetSchema.parse(readJsonFile(path.join(examsDir, f))));
 }

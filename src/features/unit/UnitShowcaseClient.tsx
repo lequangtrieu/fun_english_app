@@ -18,10 +18,10 @@ import { FlashcardDeck } from '@/features/vocab/FlashcardDeck';
 import { SentenceBuilder } from '@/features/patterns/SentenceBuilder';
 import { ExerciseRunner } from '@/features/exercises/ExerciseRunner';
 import { UnitCheatSheet } from '@/features/unit/UnitCheatSheet';
+import { PhonicsLab } from '@/features/phonics/PhonicsLab';
 import { SurfaceCard } from '@/components/ui/SurfaceCard';
 import { KidButton } from '@/components/ui/KidButton';
 import { StarRating } from '@/components/ui/StarRating';
-import { AudioPlayButton } from '@/components/audio/AudioPlayButton';
 import { cn } from '@/lib/cn';
 
 type TabId = 'vocab' | 'patterns' | 'practice' | 'phonics' | 'summary';
@@ -79,8 +79,13 @@ export function UnitShowcaseClient({ unit }: { unit: UnitData }) {
     },
     {
       id: 'phonics',
-      label: 'Trọng âm (L3)',
-      shortLabel: 'Trọng âm',
+      label:
+        unit.phonics[0]?.type === 'intonation'
+          ? 'Ngữ điệu (L3)'
+          : unit.phonics[0]?.type === 'sentence_stress'
+            ? 'Trọng âm câu (L3)'
+            : 'Trọng âm (L3)',
+      shortLabel: unit.phonics[0]?.type === 'intonation' ? 'Ngữ điệu' : 'Trọng âm',
       icon: <AudioLines className="w-5 h-5" />,
       done: uProg?.phonicsDone,
     },
@@ -209,45 +214,7 @@ export function UnitShowcaseClient({ unit }: { unit: UnitData }) {
         </div>
       )}
 
-      {tab === 'phonics' && (
-        <div className="space-y-4">
-          {unit.phonics.map((ph) => (
-            <SurfaceCard key={ph.id} className="space-y-4">
-              <div>
-                <span className="inline-block px-3 py-1 rounded-full bg-[#FEFCE8] text-[#B45309] font-bold text-sm mb-2">
-                  Lesson 3 • Trọng âm chuẩn SGK
-                </span>
-                <h3 className="font-display font-extrabold text-xl sm:text-2xl text-[#1E293B]">
-                  {ph.titleVi}
-                </h3>
-                <p className="text-base font-semibold text-[#64748B] mt-1">{ph.ruleVi}</p>
-              </div>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                {ph.items.map((item, idx) => (
-                  <div
-                    key={idx}
-                    className="rounded-2xl bg-[#F8FAFC] border-2 border-[#E6ECF5] p-3.5 sm:p-4 flex items-center justify-between gap-3"
-                  >
-                    <div className="min-w-0">
-                      <p className="font-display font-extrabold text-lg sm:text-xl text-[#1CB0F6]">
-                        {item.highlight}
-                      </p>
-                      <p className="text-sm sm:text-base font-semibold text-[#475569]">{item.text}</p>
-                    </div>
-                    <AudioPlayButton
-                      audioUrl={item.audioUrl}
-                      fallbackText={item.text}
-                      size="sm"
-                      showSlow={false}
-                      label="Nghe"
-                    />
-                  </div>
-                ))}
-              </div>
-            </SurfaceCard>
-          ))}
-        </div>
-      )}
+      {tab === 'phonics' && <PhonicsLab unitId={unit.id} phonicsList={unit.phonics} />}
 
       {tab === 'summary' && <UnitCheatSheet unit={unit} />}
 

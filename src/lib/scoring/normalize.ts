@@ -15,6 +15,7 @@ const CONTRACTION_MAP: Array<[RegExp, string]> = [
   [/\bweren't\b/g, 'were not'],
   [/\bwasn't\b/g, 'was not'],
   [/\bwon't\b/g, 'will not'],
+  [/\bshouldn't\b/g, 'should not'],
   [/\bi'd\b/g, 'i would'],
   [/\bi'll\b/g, 'i will'],
   [/\bwe'll\b/g, 'we will'],

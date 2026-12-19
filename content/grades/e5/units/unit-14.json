@@ -1,0 +1,790 @@
+{
+  "id": "unit-14",
+  "grade": "e5",
+  "semester": "hk2",
+  "number": 14,
+  "titleEn": "Staying healthy",
+  "titleVi": "Sống khỏe mạnh",
+  "summaryVi": "Hỏi đáp về thói quen giữ gìn sức khỏe và tần suất thực hiện (How does he/she stay healthy? / How often does he/she...?).",
+  "icon": "🥗",
+  "themeColor": "#22C55E",
+  "posterUrl": "/media/e5/posters/unit-14.webp",
+  "vocab": [
+    {
+      "id": "e5-u14-do-morning-exercise",
+      "word": "do morning exercise",
+      "partOfSpeech": "v",
+      "ipa": "/duː ˈmɔːnɪŋ ˈeksəsaɪz/",
+      "meaningVi": "tập thể dục buổi sáng",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-14/do-morning-exercise.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-14/do-morning-exercise.mp3",
+      "exampleEn": "She does morning exercise.",
+      "exampleVi": "Bạn ấy tập thể dục buổi sáng.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-14/l1-p02.mp3",
+      "tags": [
+        "hk2",
+        "unit-14"
+      ]
+    },
+    {
+      "id": "e5-u14-play-sports",
+      "word": "play sports",
+      "partOfSpeech": "v",
+      "ipa": "/pleɪ spɔːts/",
+      "meaningVi": "chơi thể thao",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-14/play-sports.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-14/play-sports.mp3",
+      "exampleEn": "He plays sports.",
+      "exampleVi": "Bạn ấy chơi thể thao.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-14/l1-p04.mp3",
+      "tags": [
+        "hk2",
+        "unit-14"
+      ]
+    },
+    {
+      "id": "e5-u14-drink-fresh-juice",
+      "word": "drink fresh juice",
+      "partOfSpeech": "v",
+      "ipa": "/drɪŋk freʃ dʒuːs/",
+      "meaningVi": "uống nước ép tươi",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-14/drink-fresh-juice.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-14/drink-fresh-juice.mp3",
+      "exampleEn": "She drinks fresh juice.",
+      "exampleVi": "Bạn ấy uống nước ép tươi.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-14/l1-p06.mp3",
+      "tags": [
+        "hk2",
+        "unit-14"
+      ]
+    },
+    {
+      "id": "e5-u14-eat-healthy-food",
+      "word": "eat healthy food",
+      "partOfSpeech": "v",
+      "ipa": "/iːt ˈhelθi fuːd/",
+      "meaningVi": "ăn thức ăn lành mạnh",
+      "lesson": 1,
+      "imageUrl": "/media/e5/vocab/unit-14/eat-healthy-food.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-14/eat-healthy-food.mp3",
+      "exampleEn": "He eats healthy food.",
+      "exampleVi": "Bạn ấy ăn thức ăn lành mạnh.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-14/l1-p08.mp3",
+      "tags": [
+        "hk2",
+        "unit-14"
+      ]
+    },
+    {
+      "id": "e5-u14-do-yoga",
+      "word": "do yoga",
+      "partOfSpeech": "v",
+      "ipa": "/duː ˈjəʊɡə/",
+      "meaningVi": "tập yoga",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-14/do-yoga.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-14/do-yoga.mp3",
+      "exampleEn": "How often does she do yoga? – Once a week.",
+      "exampleVi": "Bạn ấy tập yoga mấy lần? – Một lần một tuần.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-14/l2-p01.mp3",
+      "tags": [
+        "hk2",
+        "unit-14"
+      ]
+    },
+    {
+      "id": "e5-u14-play-badminton",
+      "word": "play badminton",
+      "partOfSpeech": "v",
+      "ipa": "/pleɪ ˈbædmɪntən/",
+      "meaningVi": "chơi cầu lông",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-14/play-badminton.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-14/play-badminton.mp3",
+      "exampleEn": "How often does he play badminton? – Twice a week.",
+      "exampleVi": "Bạn ấy chơi cầu lông mấy lần? – Hai lần một tuần.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-14/l2-p03.mp3",
+      "tags": [
+        "hk2",
+        "unit-14"
+      ]
+    },
+    {
+      "id": "e5-u14-drink-orange-juice",
+      "word": "drink orange juice",
+      "partOfSpeech": "v",
+      "ipa": "/drɪŋk ˈɒrɪndʒ dʒuːs/",
+      "meaningVi": "uống nước cam ép",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-14/drink-orange-juice.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-14/drink-orange-juice.mp3",
+      "exampleEn": "How often does he drink orange juice? – Three times a week.",
+      "exampleVi": "Bạn ấy uống nước cam mấy lần? – Ba lần một tuần.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-14/l2-p05.mp3",
+      "tags": [
+        "hk2",
+        "unit-14"
+      ]
+    },
+    {
+      "id": "e5-u14-eat-vegetables",
+      "word": "eat vegetables",
+      "partOfSpeech": "v",
+      "ipa": "/iːt ˈvedʒtəblz/",
+      "meaningVi": "ăn rau củ",
+      "lesson": 2,
+      "imageUrl": "/media/e5/vocab/unit-14/eat-vegetables.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-14/eat-vegetables.mp3",
+      "exampleEn": "How often does she eat vegetables? – Every day.",
+      "exampleVi": "Bạn ấy ăn rau củ mấy lần? – Hàng ngày.",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-14/l2-p07.mp3",
+      "tags": [
+        "hk2",
+        "unit-14"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e5-u14-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi xem ai đó giữ gìn sức khỏe bằng cách nào",
+      "questionTemplate": "How does he / she stay healthy?",
+      "answerTemplate": "He / She ___.",
+      "grammarTipVi": "Chú ý chia động từ số ít với He/She: do → does, play → plays, drink → drinks, eat → eats!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn mục minh họa",
+          "options": [
+            {
+              "id": "do-morning-exercise",
+              "en": "she → does morning exercise",
+              "vi": "tập thể dục buổi sáng",
+              "questionEn": "How does she stay healthy?",
+              "answerEn": "She does morning exercise.",
+              "imageUrl": "/media/e5/vocab/unit-14/do-morning-exercise.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-14/l1-p01.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-14/l1-p02.mp3"
+            },
+            {
+              "id": "play-sports",
+              "en": "he → plays sports",
+              "vi": "chơi thể thao",
+              "questionEn": "How does he stay healthy?",
+              "answerEn": "He plays sports.",
+              "imageUrl": "/media/e5/vocab/unit-14/play-sports.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-14/l1-p03.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-14/l1-p04.mp3"
+            },
+            {
+              "id": "drink-fresh-juice",
+              "en": "she → drinks fresh juice",
+              "vi": "uống nước ép tươi",
+              "questionEn": "How does she stay healthy?",
+              "answerEn": "She drinks fresh juice.",
+              "imageUrl": "/media/e5/vocab/unit-14/drink-fresh-juice.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-14/l1-p05.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-14/l1-p06.mp3"
+            },
+            {
+              "id": "eat-healthy-food",
+              "en": "he → eats healthy food",
+              "vi": "ăn đồ ăn lành mạnh",
+              "questionEn": "How does he stay healthy?",
+              "answerEn": "He eats healthy food.",
+              "imageUrl": "/media/e5/vocab/unit-14/eat-healthy-food.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-14/l1-p07.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-14/l1-p08.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "I want to stay healthy, Lucy.",
+          "vi": "Mình muốn giữ gìn sức khỏe, Lucy ạ.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-14/l1-d01.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "Yes, that's my brother, Tom. He also wants to stay healthy.",
+          "vi": "Đúng rồi, đó là anh Tom. Anh ấy cũng muốn sống khỏe.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-14/l1-d04.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "How does he stay healthy?",
+          "vi": "Anh ấy giữ sức khỏe thế nào?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-14/l1-d06.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "He does morning exercise every day.",
+          "vi": "Anh ấy tập thể dục buổi sáng mỗi ngày.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-14/l1-d07.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e5-u14-p2",
+      "lesson": 2,
+      "titleVi": "Hỏi mức độ thường xuyên (How often...?)",
+      "questionTemplate": "How often does he / she ___?",
+      "answerTemplate": "Once / Twice / Three times a week. / Every day.",
+      "grammarTipVi": "Ghi nhớ: 1 lần = once a week, 2 lần = twice a week, 3 lần trở lên = three times a week, hàng ngày = every day.",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn mục minh họa",
+          "options": [
+            {
+              "id": "do-yoga",
+              "en": "do yoga → Once a week",
+              "vi": "tập yoga → 1 lần/tuần",
+              "questionEn": "How often does she do yoga?",
+              "answerEn": "Once a week.",
+              "imageUrl": "/media/e5/vocab/unit-14/do-yoga.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-14/l2-p01.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-14/l2-p02.mp3"
+            },
+            {
+              "id": "play-badminton",
+              "en": "play badminton → Twice a week",
+              "vi": "chơi cầu lông → 2 lần/tuần",
+              "questionEn": "How often does he play badminton?",
+              "answerEn": "Twice a week.",
+              "imageUrl": "/media/e5/vocab/unit-14/play-badminton.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-14/l2-p03.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-14/l2-p04.mp3"
+            },
+            {
+              "id": "drink-orange-juice",
+              "en": "drink orange juice → Three times a week",
+              "vi": "uống nước cam → 3 lần/tuần",
+              "questionEn": "How often does he drink orange juice?",
+              "answerEn": "Three times a week.",
+              "imageUrl": "/media/e5/vocab/unit-14/drink-orange-juice.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-14/l2-p05.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-14/l2-p06.mp3"
+            },
+            {
+              "id": "eat-vegetables",
+              "en": "eat vegetables → Every day",
+              "vi": "ăn rau củ → Hàng ngày",
+              "questionEn": "How often does she eat vegetables?",
+              "answerEn": "Every day.",
+              "imageUrl": "/media/e5/vocab/unit-14/eat-vegetables.webp",
+              "questionAudioUrl": "/media/e5/audio/patterns/unit-14/l2-p07.mp3",
+              "audioUrl": "/media/e5/audio/patterns/unit-14/l2-p08.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "Your brother's a strong swimmer.",
+          "vi": "Anh trai cậu bơi khỏe quá.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-14/l2-d01.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "He wants to join the swimming team at his school.",
+          "vi": "Anh ấy muốn tham gia đội bơi ở trường.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-14/l2-d03.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "How often does he swim?",
+          "vi": "Anh ấy bơi thường xuyên thế nào?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-14/l2-d05.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "Every day, even at the weekend.",
+          "vi": "Hàng ngày luôn, kể cả cuối tuần.",
+          "audioUrl": "/media/e5/audio/dialogues/unit-14/l2-d06.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [
+    {
+      "id": "e5-u14-ph1",
+      "type": "sentence_stress",
+      "titleVi": "Trọng âm câu trong câu hỏi Yes/No",
+      "ruleVi": "Nhấn trọng âm vào các từ mang nghĩa chính (động từ, tính từ, danh từ) trong câu hỏi Yes/No.",
+      "items": [
+        {
+          "text": "Does she eat healthy food?",
+          "highlight": "Does she 'EAT 'HEALthy 'FOOD?",
+          "audioUrl": "/media/e5/audio/phonics/unit-14/ph-01.mp3"
+        },
+        {
+          "text": "Is your brother a strong swimmer?",
+          "highlight": "Is your 'BROther a 'STRONG 'SWIMmer?",
+          "audioUrl": "/media/e5/audio/phonics/unit-14/ph-02.mp3"
+        },
+        {
+          "text": "Does she swim once a week?",
+          "highlight": "Does she 'SWIM 'ONCE a 'WEEK?",
+          "audioUrl": "/media/e5/audio/phonics/unit-14/ph-03.mp3"
+        },
+        {
+          "text": "Does he cycle twice a week?",
+          "highlight": "Does he 'CYcle 'TWICE a 'WEEK?",
+          "audioUrl": "/media/e5/audio/phonics/unit-14/ph-04.mp3"
+        },
+        {
+          "text": "Did you have bread and milk?",
+          "highlight": "Did you 'HAVE 'BREAD and 'MILK?",
+          "audioUrl": "/media/e5/audio/phonics/unit-14/ph-05.mp3"
+        },
+        {
+          "text": "Will you eat fish and chips?",
+          "highlight": "Will you 'EAT 'FISH and 'CHIPS?",
+          "audioUrl": "/media/e5/audio/phonics/unit-14/ph-06.mp3"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e5-u14-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-14",
+      "promptEn": "Listen and choose the right picture.",
+      "promptVi": "Nghe và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e5/audio/vocab/unit-14/drink-fresh-juice.mp3",
+      "transcript": "drink fresh juice",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e5/vocab/unit-14/do-morning-exercise.webp",
+          "label": "do morning exercise"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e5/vocab/unit-14/drink-fresh-juice.webp",
+          "label": "drink fresh juice"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e5/vocab/unit-14/play-sports.webp",
+          "label": "play sports"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"drink fresh juice\" nghĩa là \"uống nước ép tươi\"."
+    },
+    {
+      "id": "e5-u14-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-14",
+      "promptEn": "Listen and choose the right picture.",
+      "promptVi": "Nghe thật kỹ và chọn bức tranh khớp nhé!",
+      "audioUrl": "/media/e5/audio/vocab/unit-14/drink-orange-juice.mp3",
+      "transcript": "drink orange juice",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e5/vocab/unit-14/drink-orange-juice.webp",
+          "label": "drink orange juice"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e5/vocab/unit-14/do-yoga.webp",
+          "label": "do yoga"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e5/vocab/unit-14/play-badminton.webp",
+          "label": "play badminton"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"drink orange juice\" nghĩa là \"uống nước cam ép\"."
+    },
+    {
+      "id": "e5-u14-std-03",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-14",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ/cụm từ tiếng Anh đúng!",
+      "imageUrl": "/media/e5/vocab/unit-14/eat-healthy-food.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-14/eat-healthy-food.mp3",
+      "options": [
+        "do morning exercise",
+        "play sports",
+        "eat healthy food",
+        "do yoga"
+      ],
+      "answer": "eat healthy food",
+      "explanationVi": "Bức tranh minh họa cho \"eat healthy food\" (ăn thức ăn lành mạnh)."
+    },
+    {
+      "id": "e5-u14-std-04",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-14",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Bức tranh này nói về từ/cụm từ nào nhỉ?",
+      "imageUrl": "/media/e5/vocab/unit-14/eat-vegetables.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-14/eat-vegetables.mp3",
+      "options": [
+        "play badminton",
+        "eat vegetables",
+        "drink fresh juice",
+        "drink orange juice"
+      ],
+      "answer": "eat vegetables",
+      "explanationVi": "Đáp án đúng là \"eat vegetables\" (ăn rau củ)."
+    },
+    {
+      "id": "e5-u14-std-05",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-14",
+      "promptEn": "Match the English words with their Vietnamese meanings.",
+      "promptVi": "Nối từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "do morning exercise",
+          "right": "tập thể dục buổi sáng",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-14/do-morning-exercise.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "play sports",
+          "right": "chơi thể thao",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-14/play-sports.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "do yoga",
+          "right": "tập yoga",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-14/do-yoga.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "play badminton",
+          "right": "chơi cầu lông",
+          "leftAudioUrl": "/media/e5/audio/vocab/unit-14/play-badminton.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nhớ chính xác nghĩa của cả 4 từ vựng trọng tâm!"
+    },
+    {
+      "id": "e5-u14-std-06",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-14",
+      "promptEn": "Match each question with the best answer.",
+      "promptVi": "Nối câu hỏi với câu trả lời phù hợp nhất nhé!",
+      "pairs": [
+        {
+          "id": "qa1",
+          "left": "How does she stay healthy?",
+          "right": "She does morning exercise.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-14/l1-p01.mp3"
+        },
+        {
+          "id": "qa2",
+          "left": "(uống nước ép tươi) How does she stay healthy?",
+          "right": "She drinks fresh juice.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-14/l1-p05.mp3"
+        },
+        {
+          "id": "qa3",
+          "left": "How often does she do yoga?",
+          "right": "Once a week.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-14/l2-p01.mp3"
+        },
+        {
+          "id": "qa4",
+          "left": "How often does she eat vegetables?",
+          "right": "Every day.",
+          "leftAudioUrl": "/media/e5/audio/patterns/unit-14/l2-p07.mp3"
+        }
+      ],
+      "explanationVi": "Chú ý từ để hỏi và thì của động từ (quá khứ / tương lai / hiện tại) để nối đúng nhé!"
+    },
+    {
+      "id": "e5-u14-std-07",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-14",
+      "promptEn": "Spell the word.",
+      "promptVi": "Ghép chữ cái tạo từ \"lành mạnh / khỏe mạnh\"!",
+      "imageUrl": "/media/e5/vocab/unit-14/eat-healthy-food.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-14/eat-healthy-food.mp3",
+      "meaningVi": "lành mạnh / khỏe mạnh",
+      "answer": "healthy",
+      "explanationVi": "Healthy viết là h-e-a-l-t-h-y."
+    },
+    {
+      "id": "e5-u14-std-08",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-14",
+      "promptEn": "Spell the word.",
+      "promptVi": "Ghép chữ cái tạo từ \"rau củ\"!",
+      "imageUrl": "/media/e5/vocab/unit-14/eat-vegetables.webp",
+      "audioUrl": "/media/e5/audio/vocab/unit-14/eat-vegetables.mp3",
+      "meaningVi": "rau củ",
+      "answer": "vegetables",
+      "explanationVi": "Vegetables viết là v-e-g-e-t-a-b-l-e-s."
+    },
+    {
+      "id": "e5-u14-std-09",
+      "kind": "fill_in_blank",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-14",
+      "promptEn": "Complete the sentence.",
+      "promptVi": "Chọn động từ chia đúng với chủ ngữ \"She\"!",
+      "sentenceWithBlank": "She _____ fresh juice every morning.",
+      "wordBank": [
+        "drinks",
+        "drink",
+        "eats",
+        "does"
+      ],
+      "acceptedAnswers": [
+        "drinks"
+      ],
+      "explanationVi": "Chủ ngữ She số ít nên thêm -s: She drinks fresh juice."
+    },
+    {
+      "id": "e5-u14-std-10",
+      "kind": "reorder_words",
+      "tier": "standard",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-14",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp thành câu hỏi tần suất hoàn chỉnh!",
+      "hintVi": "Bạn ấy tập yoga mấy lần một tuần?",
+      "chunks": [
+        "does she",
+        "How often",
+        "do yoga?"
+      ],
+      "acceptedSentences": [
+        "How often does she do yoga?"
+      ],
+      "explanationVi": "Câu chuẩn: How often does she do yoga?"
+    },
+    {
+      "id": "e5-u14-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-14",
+      "promptEn": "Choose the correct answer.",
+      "promptVi": "Chọn câu chia động từ đúng chuẩn ngữ pháp!",
+      "questionText": "How does your sister stay healthy? – She _____ morning exercise.",
+      "options": [
+        {
+          "id": "a",
+          "text": "do"
+        },
+        {
+          "id": "b",
+          "text": "does"
+        },
+        {
+          "id": "c",
+          "text": "doing"
+        },
+        {
+          "id": "d",
+          "text": "did"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Thói quen hiện tại với chủ ngữ She → She does morning exercise."
+    },
+    {
+      "id": "e5-u14-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-14",
+      "promptEn": "Choose the correct answer.",
+      "promptVi": "2 lần một tuần nói bằng tiếng Anh thế nào?",
+      "questionText": "He plays badminton on Tuesdays and Fridays. He plays _____.",
+      "options": [
+        {
+          "id": "a",
+          "text": "once a week"
+        },
+        {
+          "id": "b",
+          "text": "twice a week"
+        },
+        {
+          "id": "c",
+          "text": "three times a week"
+        },
+        {
+          "id": "d",
+          "text": "every day"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Thứ Ba và thứ Sáu là 2 lần một tuần = twice a week."
+    },
+    {
+      "id": "e5-u14-adv-03",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-14",
+      "promptEn": "Choose the correct question word.",
+      "promptVi": "Chọn từ để hỏi đúng cho câu trả lời \"Three times a week\"!",
+      "questionText": "_____ does he drink orange juice? – Three times a week.",
+      "options": [
+        {
+          "id": "a",
+          "text": "How far"
+        },
+        {
+          "id": "b",
+          "text": "How often"
+        },
+        {
+          "id": "c",
+          "text": "How many"
+        },
+        {
+          "id": "d",
+          "text": "What"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Hỏi mức độ thường xuyên luôn dùng \"How often\"."
+    },
+    {
+      "id": "e5-u14-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-14",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Tự gõ từ còn thiếu cho \"1 lần một tuần\"!",
+      "sentenceWithBlank": "She does yoga _____ a week.",
+      "acceptedAnswers": [
+        "once"
+      ],
+      "explanationVi": "1 lần một tuần là once a week."
+    },
+    {
+      "id": "e5-u14-adv-05",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-14",
+      "promptEn": "Type the missing verb.",
+      "promptVi": "Tự gõ động từ chia đúng với \"He\"!",
+      "sentenceWithBlank": "He _____ healthy food and plays sports.",
+      "acceptedAnswers": [
+        "eats"
+      ],
+      "explanationVi": "Chủ ngữ He số ít → eats healthy food."
+    },
+    {
+      "id": "e5-u14-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-14",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp thành câu hỏi hoàn chỉnh!",
+      "hintVi": "Bạn ấy giữ gìn sức khỏe bằng cách nào?",
+      "chunks": [
+        "stay healthy?",
+        "How",
+        "does he"
+      ],
+      "acceptedSentences": [
+        "How does he stay healthy?"
+      ],
+      "explanationVi": "Câu chuẩn: How does he stay healthy?"
+    },
+    {
+      "id": "e5-u14-adv-07",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-14",
+      "promptEn": "Reorder the words.",
+      "promptVi": "Sắp xếp câu kể về thói quen lành mạnh!",
+      "hintVi": "Bạn ấy uống nước cam ép ba lần một tuần.",
+      "chunks": [
+        "three times a week.",
+        "orange juice",
+        "He drinks"
+      ],
+      "acceptedSentences": [
+        "He drinks orange juice three times a week."
+      ],
+      "explanationVi": "Câu chuẩn: He drinks orange juice three times a week."
+    },
+    {
+      "id": "e5-u14-adv-08",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-14",
+      "promptEn": "Listen and choose the stressed words.",
+      "promptVi": "Nghe câu hỏi và chọn nhóm từ mang trọng âm câu!",
+      "audioUrl": "/media/e5/audio/phonics/unit-14/ph-01.mp3",
+      "questionText": "Does she eat healthy food?",
+      "options": [
+        {
+          "id": "a",
+          "text": "eat / healthy / food"
+        },
+        {
+          "id": "b",
+          "text": "Does / she"
+        },
+        {
+          "id": "c",
+          "text": "she / eat"
+        },
+        {
+          "id": "d",
+          "text": "Does / food"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trọng âm câu nhấn vào các từ mang nghĩa chính: eat, healthy, food."
+    }
+  ]
+}

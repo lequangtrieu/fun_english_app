@@ -1,0 +1,953 @@
+{
+  "id": "e5-ck1-de-01",
+  "grade": "e5",
+  "semester": "hk1",
+  "title": "Đề thi thử Cuối kỳ 1 — Đề số 1",
+  "subtitleVi": "Chuẩn Thông tư 27 • Đầy đủ 3 kỹ năng Nghe – Đọc – Viết (Thang 10.0đ)",
+  "difficultyLabel": "Chuẩn cơ bản",
+  "durationMinutes": 35,
+  "totalPoints": 10,
+  "maxAudioReplays": 2,
+  "matrixSummary": {
+    "m1Percent": 40,
+    "m2Percent": 40,
+    "m3Percent": 20,
+    "unitCoverage": [
+      "unit-01",
+      "unit-02",
+      "unit-03",
+      "unit-04",
+      "unit-05",
+      "unit-06",
+      "unit-07",
+      "unit-08",
+      "unit-09",
+      "unit-10"
+    ]
+  },
+  "sections": [
+    {
+      "id": "listening",
+      "title": "PART 1. LISTENING (Nghe hiểu — 3.0 điểm)",
+      "points": 3.0,
+      "tasks": [
+        {
+          "id": "e5-ck1-de-01-t1",
+          "instructionEn": "Task 1. Listen and choose the correct picture (A, B or C).",
+          "instructionVi": "Nghe và chọn bức tranh đúng (Mỗi câu nghe tối đa 2 lần).",
+          "pointsPerQuestion": 0.25,
+          "questions": [
+            {
+              "id": "e5-ck1-de-01-l1-01",
+              "kind": "listen_choose_picture",
+              "tier": "standard",
+              "cognitiveLevel": "M1",
+              "unitRef": "unit-06",
+              "promptEn": "Question 1. Listen and choose the correct picture.",
+              "promptVi": "Câu 1: Nghe câu mẫu chuẩn SGK và chọn bức tranh đúng (A, B hoặc C).",
+              "audioUrl": "/media/e5/audio/patterns/unit-06/l1-p04.mp3",
+              "transcript": "It's on the first floor.",
+              "options": [
+                {
+                  "id": "a",
+                  "imageUrl": "/media/e5/vocab/unit-06/third-floor.webp",
+                  "label": "third floor"
+                },
+                {
+                  "id": "b",
+                  "imageUrl": "/media/e5/vocab/unit-06/second-floor.webp",
+                  "label": "second floor"
+                },
+                {
+                  "id": "c",
+                  "imageUrl": "/media/e5/vocab/unit-06/first-floor.webp",
+                  "label": "library → first floor"
+                }
+              ],
+              "answerId": "c",
+              "explanationVi": "Lời băng: \"It's on the first floor.\" → khớp với tranh C (thư viện → tầng một)."
+            },
+            {
+              "id": "e5-ck1-de-01-l1-02",
+              "kind": "listen_choose_picture",
+              "tier": "standard",
+              "cognitiveLevel": "M1",
+              "unitRef": "unit-07",
+              "promptEn": "Question 2. Listen and choose the correct picture.",
+              "promptVi": "Câu 2: Nghe câu mẫu chuẩn SGK và chọn bức tranh đúng (A, B hoặc C).",
+              "audioUrl": "/media/e5/audio/patterns/unit-07/l1-p06.mp3",
+              "transcript": "She likes playing games.",
+              "options": [
+                {
+                  "id": "a",
+                  "imageUrl": "/media/e5/vocab/unit-07/solve-maths-problems.webp",
+                  "label": "solve maths problems"
+                },
+                {
+                  "id": "b",
+                  "imageUrl": "/media/e5/vocab/unit-07/play-games.webp",
+                  "label": "playing games"
+                },
+                {
+                  "id": "c",
+                  "imageUrl": "/media/e5/vocab/unit-07/do-projects.webp",
+                  "label": "do projects"
+                }
+              ],
+              "answerId": "b",
+              "explanationVi": "Lời băng: \"She likes playing games.\" → khớp với tranh B (chơi trò chơi)."
+            },
+            {
+              "id": "e5-ck1-de-01-l1-03",
+              "kind": "listen_choose_picture",
+              "tier": "standard",
+              "cognitiveLevel": "M1",
+              "unitRef": "unit-08",
+              "promptEn": "Question 3. Listen and choose the correct picture.",
+              "promptVi": "Câu 3: Nghe câu mẫu chuẩn SGK và chọn bức tranh đúng (A, B hoặc C).",
+              "audioUrl": "/media/e5/audio/patterns/unit-08/l2-p04.mp3",
+              "transcript": "It's Bill's.",
+              "options": [
+                {
+                  "id": "a",
+                  "imageUrl": "/media/e5/vocab/unit-08/crayon.webp",
+                  "label": "crayon → Bill's"
+                },
+                {
+                  "id": "b",
+                  "imageUrl": "/media/e5/vocab/unit-08/glue-stick.webp",
+                  "label": "glue stick"
+                },
+                {
+                  "id": "c",
+                  "imageUrl": "/media/e5/vocab/unit-08/set-square.webp",
+                  "label": "set square"
+                }
+              ],
+              "answerId": "a",
+              "explanationVi": "Lời băng: \"It's Bill's.\" → khớp với tranh A (bút sáp → của Bill)."
+            },
+            {
+              "id": "e5-ck1-de-01-l1-04",
+              "kind": "listen_choose_picture",
+              "tier": "standard",
+              "cognitiveLevel": "M1",
+              "unitRef": "unit-10",
+              "promptEn": "Question 4. Listen and choose the correct picture.",
+              "promptVi": "Câu 4: Nghe câu mẫu chuẩn SGK và chọn bức tranh đúng (A, B hoặc C).",
+              "audioUrl": "/media/e5/audio/patterns/unit-10/l1-p06.mp3",
+              "transcript": "No, they didn't.",
+              "options": [
+                {
+                  "id": "a",
+                  "imageUrl": "/media/e5/vocab/unit-10/ba-na-hills.webp",
+                  "label": "Ba Na Hills"
+                },
+                {
+                  "id": "b",
+                  "imageUrl": "/media/e5/vocab/unit-10/bai-dinh-pagoda.webp",
+                  "label": "Bai Dinh Pagoda"
+                },
+                {
+                  "id": "c",
+                  "imageUrl": "/media/e5/vocab/unit-10/suoi-tien-theme-park.webp",
+                  "label": "Suoi Tien Theme Park (Không)"
+                }
+              ],
+              "answerId": "c",
+              "explanationVi": "Lời băng: \"No, they didn't.\" → khớp với tranh C (Công viên Suối Tiên)."
+            }
+          ]
+        },
+        {
+          "id": "e5-ck1-de-01-t2",
+          "instructionEn": "Task 2. Listen and tick (✓) or cross (✗).",
+          "instructionVi": "Nghe và chọn Đúng (✓) nếu khớp tranh hoặc Sai (✗) nếu không khớp.",
+          "pointsPerQuestion": 0.25,
+          "questions": [
+            {
+              "id": "e5-ck1-de-01-l2-01",
+              "kind": "listen_tick_cross",
+              "tier": "standard",
+              "cognitiveLevel": "M1",
+              "unitRef": "unit-01",
+              "promptEn": "Question 5. Listen and tick (✓) or cross (✗).",
+              "promptVi": "Câu 5: Nghe câu nói và xem có khớp với bức tranh không nhé!",
+              "audioUrl": "/media/e5/audio/patterns/unit-01/l2-p06.mp3",
+              "transcript": "It's a dolphin.",
+              "imageUrl": "/media/e5/vocab/unit-01/dolphin.webp",
+              "pictureLabel": "animal → a dolphin",
+              "expectedTick": true,
+              "explanationVi": "ĐÚNG (✓)! Trong băng nói \"It's a dolphin.\", hoàn toàn khớp với bức tranh."
+            },
+            {
+              "id": "e5-ck1-de-01-l2-02",
+              "kind": "listen_tick_cross",
+              "tier": "standard",
+              "cognitiveLevel": "M1",
+              "unitRef": "unit-05",
+              "promptEn": "Question 6. Listen and tick (✓) or cross (✗).",
+              "promptVi": "Câu 6: Nghe câu nói và xem có khớp với bức tranh không nhé!",
+              "audioUrl": "/media/e5/audio/patterns/unit-05/l1-p02.mp3",
+              "transcript": "I'd like to be a firefighter.",
+              "imageUrl": "/media/e5/vocab/unit-05/gardener.webp",
+              "pictureLabel": "gardener",
+              "expectedTick": false,
+              "explanationVi": "SAI (✗)! Trong băng nói \"I'd like to be a firefighter.\" (lính cứu hỏa), nhưng tranh lại vẽ \"gardener\" (người làm vườn)."
+            },
+            {
+              "id": "e5-ck1-de-01-l2-03",
+              "kind": "listen_tick_cross",
+              "tier": "standard",
+              "cognitiveLevel": "M2",
+              "unitRef": "unit-09",
+              "promptEn": "Question 7. Listen and tick (✓) or cross (✗).",
+              "promptVi": "Câu 7: Nghe câu nói và xem có khớp với bức tranh không nhé!",
+              "audioUrl": "/media/e5/audio/patterns/unit-09/l1-p04.mp3",
+              "transcript": "Yes, we were.",
+              "imageUrl": "/media/e5/vocab/unit-09/aquarium.webp",
+              "pictureLabel": "the aquarium (Có)",
+              "expectedTick": true,
+              "explanationVi": "ĐÚNG (✓)! Trong băng nói \"Yes, we were.\", hoàn toàn khớp với bức tranh."
+            },
+            {
+              "id": "e5-ck1-de-01-l2-04",
+              "kind": "listen_tick_cross",
+              "tier": "standard",
+              "cognitiveLevel": "M2",
+              "unitRef": "unit-10",
+              "promptEn": "Question 8. Listen and tick (✓) or cross (✗).",
+              "promptVi": "Câu 8: Nghe câu nói và xem có khớp với bức tranh không nhé!",
+              "audioUrl": "/media/e5/audio/patterns/unit-10/l2-p02.mp3",
+              "transcript": "They visited the old buildings.",
+              "imageUrl": "/media/e5/vocab/unit-10/play-games.webp",
+              "pictureLabel": "play games",
+              "expectedTick": false,
+              "explanationVi": "SAI (✗)! Trong băng nói \"They visited the old buildings.\" (đã thăm các tòa nhà cổ), nhưng tranh lại vẽ \"play games\" (chơi trò chơi)."
+            }
+          ]
+        },
+        {
+          "id": "e5-ck1-de-01-t3",
+          "instructionEn": "Task 3. Listen and number the pictures (1–4).",
+          "instructionVi": "Nghe 4 câu liên tiếp và đánh số thứ tự 1, 2, 3, 4 cho 4 bức tranh.",
+          "pointsPerQuestion": 0.25,
+          "questions": [
+            {
+              "id": "e5-ck1-de-01-l3-01",
+              "kind": "listen_number",
+              "tier": "standard",
+              "cognitiveLevel": "M2",
+              "unitRef": "unit-04",
+              "promptEn": "Questions 9–12. Listen and number the pictures from 1 to 4.",
+              "promptVi": "Câu 9–12: Nghe băng đọc lần lượt 4 câu rồi chạm chọn thứ tự 1, 2, 3, 4 cho từng bức tranh nhé!",
+              "audioUrl": "/media/e5/audio/exams/e5-ck1-de-01-number.mp3",
+              "transcript": "1. I like surfing the Internet. | 2. Go upstairs. | 3. They're beside the book. | 4. We danced around the campfire.",
+              "items": [
+                {
+                  "id": "pic-3",
+                  "imageUrl": "/media/e5/vocab/unit-08/beside.webp",
+                  "label": "pencils → beside the book",
+                  "expectedOrder": 3
+                },
+                {
+                  "id": "pic-1",
+                  "imageUrl": "/media/e5/vocab/unit-04/surf-the-internet.webp",
+                  "label": "surfing the Internet",
+                  "expectedOrder": 1
+                },
+                {
+                  "id": "pic-4",
+                  "imageUrl": "/media/e5/vocab/unit-09/dance-around-the-campfire.webp",
+                  "label": "danced around the campfire",
+                  "expectedOrder": 4
+                },
+                {
+                  "id": "pic-2",
+                  "imageUrl": "/media/e5/vocab/unit-06/go-upstairs.webp",
+                  "label": "Go upstairs",
+                  "expectedOrder": 2
+                }
+              ],
+              "explanationVi": "Thứ tự đúng theo băng: 1. I like surfing the Internet. → 2. Go upstairs. → 3. They're beside the book. → 4. We danced around the campfire."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "title": "PART 2. READING (Đọc hiểu — 3.5 điểm)",
+      "points": 3.5,
+      "tasks": [
+        {
+          "id": "e5-ck1-de-01-t4",
+          "instructionEn": "Task 4. Find the odd one out.",
+          "instructionVi": "Chọn 1 từ khác loại với 3 từ còn lại.",
+          "pointsPerQuestion": 0.25,
+          "questions": [
+            {
+              "id": "e5-ck1-de-01-r4-01",
+              "kind": "multiple_choice",
+              "tier": "standard",
+              "cognitiveLevel": "M1",
+              "unitRef": "unit-03",
+              "promptEn": "Choose the best answer.",
+              "promptVi": "Chọn từ KHÁC LOẠI với 3 từ còn lại!",
+              "questionText": "Find the odd one out:",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "American"
+                },
+                {
+                  "id": "b",
+                  "text": "Japanese"
+                },
+                {
+                  "id": "c",
+                  "text": "Australian"
+                },
+                {
+                  "id": "d",
+                  "text": "friendly"
+                }
+              ],
+              "answerId": "d",
+              "explanationVi": "\"friendly\" là tính từ chỉ tính cách; 3 từ kia là quốc tịch."
+            },
+            {
+              "id": "e5-ck1-de-01-r4-02",
+              "kind": "multiple_choice",
+              "tier": "standard",
+              "cognitiveLevel": "M1",
+              "unitRef": "unit-05",
+              "promptEn": "Choose the best answer.",
+              "promptVi": "Chọn từ KHÁC LOẠI với 3 từ còn lại!",
+              "questionText": "Find the odd one out:",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "firefighter"
+                },
+                {
+                  "id": "b",
+                  "text": "gardener"
+                },
+                {
+                  "id": "c",
+                  "text": "reporter"
+                },
+                {
+                  "id": "d",
+                  "text": "countryside"
+                }
+              ],
+              "answerId": "d",
+              "explanationVi": "\"countryside\" là địa điểm; 3 từ kia là nghề nghiệp."
+            },
+            {
+              "id": "e5-ck1-de-01-r4-03",
+              "kind": "multiple_choice",
+              "tier": "standard",
+              "cognitiveLevel": "M1",
+              "unitRef": "unit-08",
+              "promptEn": "Choose the best answer.",
+              "promptVi": "Chọn từ KHÁC LOẠI với 3 từ còn lại!",
+              "questionText": "Find the odd one out:",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "crayon"
+                },
+                {
+                  "id": "b",
+                  "text": "glue stick"
+                },
+                {
+                  "id": "c",
+                  "text": "pencil sharpener"
+                },
+                {
+                  "id": "d",
+                  "text": "aquarium"
+                }
+              ],
+              "answerId": "d",
+              "explanationVi": "\"aquarium\" là địa điểm; 3 từ kia là đồ dùng học tập."
+            },
+            {
+              "id": "e5-ck1-de-01-r4-04",
+              "kind": "multiple_choice",
+              "tier": "standard",
+              "cognitiveLevel": "M1",
+              "unitRef": "unit-09",
+              "promptEn": "Choose the best answer.",
+              "promptVi": "Chọn từ KHÁC LOẠI với 3 từ còn lại!",
+              "questionText": "Find the odd one out:",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "theatre"
+                },
+                {
+                  "id": "b",
+                  "text": "campsite"
+                },
+                {
+                  "id": "c",
+                  "text": "funfair"
+                },
+                {
+                  "id": "d",
+                  "text": "useful"
+                }
+              ],
+              "answerId": "d",
+              "explanationVi": "\"useful\" là tính từ; 3 từ kia là địa điểm hoạt động ngoài trời."
+            }
+          ]
+        },
+        {
+          "id": "e5-ck1-de-01-t5",
+          "instructionEn": "Task 5. Read and choose the best answer.",
+          "instructionVi": "Chọn đáp án đúng nhất để hoàn thành câu / hội thoại.",
+          "pointsPerQuestion": 0.25,
+          "questions": [
+            {
+              "id": "e5-ck1-de-01-r5-01",
+              "kind": "multiple_choice",
+              "tier": "standard",
+              "cognitiveLevel": "M2",
+              "unitRef": "unit-06",
+              "promptEn": "Choose the best answer.",
+              "promptVi": "Chọn câu trả lời phù hợp nhất!",
+              "questionText": "Where's the music room? – _____",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "It's on the second floor."
+                },
+                {
+                  "id": "b",
+                  "text": "I like reading books."
+                },
+                {
+                  "id": "c",
+                  "text": "They're on the desk."
+                },
+                {
+                  "id": "d",
+                  "text": "Yes, we were."
+                }
+              ],
+              "answerId": "a",
+              "explanationVi": "Hỏi vị trí phòng học (Where's the ...?) → trả lời tầng (It's on the second floor.)."
+            },
+            {
+              "id": "e5-ck1-de-01-r5-02",
+              "kind": "multiple_choice",
+              "tier": "standard",
+              "cognitiveLevel": "M2",
+              "unitRef": "unit-07",
+              "promptEn": "Choose the best answer.",
+              "promptVi": "Chọn đáp án đúng hoàn thành câu!",
+              "questionText": "Why does she like solving maths problems? – Because she thinks it's _____.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "useful"
+                },
+                {
+                  "id": "b",
+                  "text": "crayon"
+                },
+                {
+                  "id": "c",
+                  "text": "upstairs"
+                },
+                {
+                  "id": "d",
+                  "text": "writer"
+                }
+              ],
+              "answerId": "a",
+              "explanationVi": "Giải thích lý do thích hoạt động dùng tính từ: useful (hữu ích)."
+            },
+            {
+              "id": "e5-ck1-de-01-r5-03",
+              "kind": "multiple_choice",
+              "tier": "standard",
+              "cognitiveLevel": "M2",
+              "unitRef": "unit-08",
+              "promptEn": "Choose the best answer.",
+              "promptVi": "Chọn từ để hỏi đúng!",
+              "questionText": "_____ glue stick is this? – It's Mary's.",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Who"
+                },
+                {
+                  "id": "b",
+                  "text": "Whose"
+                },
+                {
+                  "id": "c",
+                  "text": "Where"
+                },
+                {
+                  "id": "d",
+                  "text": "What"
+                }
+              ],
+              "answerId": "b",
+              "explanationVi": "Hỏi đồ vật thuộc về ai (có sở hữu cách Mary's) dùng \"Whose\"."
+            },
+            {
+              "id": "e5-ck1-de-01-r5-04",
+              "kind": "multiple_choice",
+              "tier": "standard",
+              "cognitiveLevel": "M2",
+              "unitRef": "unit-10",
+              "promptEn": "Choose the best answer.",
+              "promptVi": "Chọn đáp án đúng thì quá khứ!",
+              "questionText": "Did they go to Ba Na Hills last weekend? – _____",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Yes, they do."
+                },
+                {
+                  "id": "b",
+                  "text": "Yes, they did."
+                },
+                {
+                  "id": "c",
+                  "text": "No, they weren't."
+                },
+                {
+                  "id": "d",
+                  "text": "Yes, I am."
+                }
+              ],
+              "answerId": "b",
+              "explanationVi": "Câu hỏi Did they...? trả lời Yes, they did. / No, they didn't."
+            }
+          ]
+        },
+        {
+          "id": "e5-ck1-de-01-t6",
+          "instructionEn": "Task 6. Read the passage and answer the questions (6 items).",
+          "instructionVi": "Đọc đoạn văn và trả lời 6 câu hỏi Đúng/Sai & Trắc nghiệm.",
+          "pointsPerQuestion": 0.25,
+          "questions": [
+            {
+              "id": "e5-ck1-de-01-r6-01",
+              "kind": "reading_comprehension",
+              "tier": "standard",
+              "cognitiveLevel": "M2",
+              "unitRef": "unit-10",
+              "promptEn": "Read the passage carefully and answer Questions 21–26.",
+              "promptVi": "Đọc kỹ đoạn văn ngắn và chọn đáp án đúng cho 6 câu hỏi bên dưới!",
+              "explanationVi": "Đọc gạch chân các từ khóa về nhân vật, địa điểm và thời gian trong đoạn văn sẽ giúp con chọn đúng 100%!",
+              "passageTitle": "Nam's School Trip to Ba Na Hills",
+              "passageEn": "My name is Nam. I am in Class 5A and I live in the city. Last Sunday, my class had a school trip to Ba Na Hills. It was sunny and cool. In the morning, we visited the old buildings and took many photos. In the afternoon, we planted trees and played games together. My friend Mai likes reading books, so she bought a storybook at the souvenir shop. We were very happy!",
+              "subQuestions": [
+                {
+                  "id": "q1",
+                  "question": "Nam is in Class 5A.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "True (Đúng)"
+                    },
+                    {
+                      "id": "b",
+                      "text": "False (Sai)"
+                    }
+                  ],
+                  "answerId": "a",
+                  "explanationVi": "Đoạn văn viết rõ: \"I am in Class 5A\"."
+                },
+                {
+                  "id": "q2",
+                  "question": "Nam lives in the countryside.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "True (Đúng)"
+                    },
+                    {
+                      "id": "b",
+                      "text": "False (Sai)"
+                    }
+                  ],
+                  "answerId": "b",
+                  "explanationVi": "Sai! Nam sống ở thành phố: \"I live in the city\"."
+                },
+                {
+                  "id": "q3",
+                  "question": "His class went to Ba Na Hills last Sunday.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "True (Đúng)"
+                    },
+                    {
+                      "id": "b",
+                      "text": "False (Sai)"
+                    }
+                  ],
+                  "answerId": "a",
+                  "explanationVi": "Đúng: \"Last Sunday, my class had a school trip to Ba Na Hills.\""
+                },
+                {
+                  "id": "q4",
+                  "question": "In the morning, they planted trees.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "True (Đúng)"
+                    },
+                    {
+                      "id": "b",
+                      "text": "False (Sai)"
+                    }
+                  ],
+                  "answerId": "b",
+                  "explanationVi": "Sai! Buổi sáng họ thăm các tòa nhà cổ; buổi chiều mới trồng cây."
+                },
+                {
+                  "id": "q5",
+                  "question": "What did they do in the afternoon?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "They went to the theatre."
+                    },
+                    {
+                      "id": "b",
+                      "text": "They planted trees and played games."
+                    },
+                    {
+                      "id": "c",
+                      "text": "They watched the fish."
+                    }
+                  ],
+                  "answerId": "b",
+                  "explanationVi": "Trong bài: \"In the afternoon, we planted trees and played games together.\""
+                },
+                {
+                  "id": "q6",
+                  "question": "What does Mai like doing?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Playing table tennis"
+                    },
+                    {
+                      "id": "b",
+                      "text": "Surfing the Internet"
+                    },
+                    {
+                      "id": "c",
+                      "text": "Reading books"
+                    }
+                  ],
+                  "answerId": "c",
+                  "explanationVi": "Trong bài: \"My friend Mai likes reading books\"."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "title": "PART 3. WRITING (Viết — 3.5 điểm)",
+      "points": 3.5,
+      "tasks": [
+        {
+          "id": "e5-ck1-de-01-t7",
+          "instructionEn": "Task 7. Choose the correct word to complete each sentence.",
+          "instructionVi": "Chọn từ trong khung để hoàn thành 5 câu sau.",
+          "pointsPerQuestion": 0.25,
+          "questions": [
+            {
+              "id": "e5-ck1-de-01-w7-01",
+              "kind": "fill_in_blank",
+              "tier": "standard",
+              "cognitiveLevel": "M1",
+              "unitRef": "unit-02",
+              "promptEn": "Complete the sentence.",
+              "promptVi": "Chọn từ điền vào chỗ trống!",
+              "sentenceWithBlank": "I live in a big _____ in the city.",
+              "acceptedAnswers": [
+                "building"
+              ],
+              "explanationVi": "Sống trong một tòa nhà lớn: live in a big building.",
+              "wordBank": [
+                "building",
+                "dolphin",
+                "useful",
+                "yesterday"
+              ]
+            },
+            {
+              "id": "e5-ck1-de-01-w7-02",
+              "kind": "fill_in_blank",
+              "tier": "standard",
+              "cognitiveLevel": "M1",
+              "unitRef": "unit-04",
+              "promptEn": "Complete the sentence.",
+              "promptVi": "Chọn từ điền vào chỗ trống!",
+              "sentenceWithBlank": "In my free time, I like _____ the flowers.",
+              "acceptedAnswers": [
+                "watering"
+              ],
+              "explanationVi": "Sau \"like\" dùng động từ thêm -ing: like watering the flowers.",
+              "wordBank": [
+                "watering",
+                "water",
+                "waters",
+                "watered"
+              ]
+            },
+            {
+              "id": "e5-ck1-de-01-w7-03",
+              "kind": "fill_in_blank",
+              "tier": "standard",
+              "cognitiveLevel": "M1",
+              "unitRef": "unit-06",
+              "promptEn": "Complete the sentence.",
+              "promptVi": "Chọn từ điền vào chỗ trống!",
+              "sentenceWithBlank": "Go _____ the corridor and turn left.",
+              "acceptedAnswers": [
+                "along"
+              ],
+              "explanationVi": "Chỉ đường dọc hành lang: Go along the corridor.",
+              "wordBank": [
+                "along",
+                "under",
+                "above",
+                "in front"
+              ]
+            },
+            {
+              "id": "e5-ck1-de-01-w7-04",
+              "kind": "fill_in_blank",
+              "tier": "standard",
+              "cognitiveLevel": "M2",
+              "unitRef": "unit-08",
+              "promptEn": "Complete the sentence.",
+              "promptVi": "Chọn từ điền vào chỗ trống!",
+              "sentenceWithBlank": "The crayons are _____ the pencil case.",
+              "acceptedAnswers": [
+                "beside"
+              ],
+              "explanationVi": "Giới từ chỉ vị trí bên cạnh: beside the pencil case.",
+              "wordBank": [
+                "beside",
+                "helpful",
+                "third",
+                "always"
+              ]
+            },
+            {
+              "id": "e5-ck1-de-01-w7-05",
+              "kind": "fill_in_blank",
+              "tier": "standard",
+              "cognitiveLevel": "M2",
+              "unitRef": "unit-09",
+              "promptEn": "Complete the sentence.",
+              "promptVi": "Chọn từ điền vào chỗ trống!",
+              "sentenceWithBlank": "We _____ around the campfire last night.",
+              "acceptedAnswers": [
+                "danced"
+              ],
+              "explanationVi": "Có \"last night\" (quá khứ) nên chia danced.",
+              "wordBank": [
+                "danced",
+                "dance",
+                "dancing",
+                "dances"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e5-ck1-de-01-t8",
+          "instructionEn": "Task 8. Reorder the words to make correct sentences.",
+          "instructionVi": "Chạm lần lượt các cụm từ để sắp xếp thành câu đúng.",
+          "pointsPerQuestion": 0.25,
+          "questions": [
+            {
+              "id": "e5-ck1-de-01-w8-01",
+              "kind": "reorder_words",
+              "tier": "standard",
+              "cognitiveLevel": "M2",
+              "unitRef": "unit-01",
+              "promptEn": "Reorder the words to make a correct sentence.",
+              "promptVi": "Chạm lần lượt các cụm từ để xếp thành câu hoàn chỉnh nhé!",
+              "hintVi": "Màu sắc yêu thích của cậu là gì?",
+              "chunks": [
+                "favourite",
+                "What's",
+                "colour?",
+                "your"
+              ],
+              "acceptedSentences": [
+                "What's your favourite colour?",
+                "What is your favourite colour?"
+              ],
+              "explanationVi": "Mẫu câu Unit 1: What's your favourite colour?"
+            },
+            {
+              "id": "e5-ck1-de-01-w8-02",
+              "kind": "reorder_words",
+              "tier": "standard",
+              "cognitiveLevel": "M2",
+              "unitRef": "unit-05",
+              "promptEn": "Reorder the words to make a correct sentence.",
+              "promptVi": "Chạm lần lượt các cụm từ để xếp thành câu hoàn chỉnh nhé!",
+              "hintVi": "Bạn muốn làm nghề gì trong tương lai?",
+              "chunks": [
+                "to be",
+                "What would you",
+                "in the future?",
+                "like"
+              ],
+              "acceptedSentences": [
+                "What would you like to be in the future?"
+              ],
+              "explanationVi": "Mẫu câu Unit 5: What would you like to be in the future?"
+            },
+            {
+              "id": "e5-ck1-de-01-w8-03",
+              "kind": "reorder_words",
+              "tier": "standard",
+              "cognitiveLevel": "M2",
+              "unitRef": "unit-06",
+              "promptEn": "Reorder the words to make a correct sentence.",
+              "promptVi": "Chạm lần lượt các cụm từ để xếp thành câu hoàn chỉnh nhé!",
+              "hintVi": "Bạn có thể chỉ đường đến phòng tin học không?",
+              "chunks": [
+                "the way to",
+                "Could you tell me",
+                "the computer room?"
+              ],
+              "acceptedSentences": [
+                "Could you tell me the way to the computer room?"
+              ],
+              "explanationVi": "Mẫu câu Unit 6: Could you tell me the way to the computer room?"
+            },
+            {
+              "id": "e5-ck1-de-01-w8-04",
+              "kind": "reorder_words",
+              "tier": "standard",
+              "cognitiveLevel": "M3",
+              "unitRef": "unit-08",
+              "promptEn": "Reorder the words to make a correct sentence.",
+              "promptVi": "Chạm lần lượt các cụm từ để xếp thành câu hoàn chỉnh nhé!",
+              "hintVi": "Những cây bút sáp màu ở đâu?",
+              "chunks": [
+                "the crayons?",
+                "are",
+                "Where"
+              ],
+              "acceptedSentences": [
+                "Where are the crayons?"
+              ],
+              "explanationVi": "Mẫu câu Unit 8: Where are the crayons?"
+            },
+            {
+              "id": "e5-ck1-de-01-w8-05",
+              "kind": "reorder_words",
+              "tier": "standard",
+              "cognitiveLevel": "M3",
+              "unitRef": "unit-10",
+              "promptEn": "Reorder the words to make a correct sentence.",
+              "promptVi": "Chạm lần lượt các cụm từ để xếp thành câu hoàn chỉnh nhé!",
+              "hintVi": "Họ đã làm gì ở Hồ Hoàn Kiếm?",
+              "chunks": [
+                "do",
+                "What did they",
+                "at Hoan Kiem Lake?"
+              ],
+              "acceptedSentences": [
+                "What did they do at Hoan Kiem Lake?"
+              ],
+              "explanationVi": "Mẫu câu Unit 10: What did they do at Hoan Kiem Lake?"
+            }
+          ]
+        },
+        {
+          "id": "e5-ck1-de-01-t9",
+          "instructionEn": "Task 9. Type the missing word to complete each sentence.",
+          "instructionVi": "Vận dụng: Tự gõ từ còn thiếu để hoàn thành câu (chú ý ngữ pháp & chính tả Anh–Anh).",
+          "pointsPerQuestion": 0.25,
+          "questions": [
+            {
+              "id": "e5-ck1-de-01-w9-01",
+              "kind": "fill_in_blank",
+              "tier": "advance",
+              "cognitiveLevel": "M3",
+              "unitRef": "unit-03",
+              "promptEn": "Complete the sentence.",
+              "promptVi": "Tự gõ 1 từ còn thiếu (chú ý ngữ pháp)!",
+              "sentenceWithBlank": "What's your new friend like? – He's clever and _____ (tốt bụng/hay giúp đỡ).",
+              "acceptedAnswers": [
+                "helpful"
+              ],
+              "explanationVi": "Tốt bụng/hay giúp đỡ trong Unit 3 là helpful."
+            },
+            {
+              "id": "e5-ck1-de-01-w9-02",
+              "kind": "fill_in_blank",
+              "tier": "advance",
+              "cognitiveLevel": "M3",
+              "unitRef": "unit-07",
+              "promptEn": "Complete the sentence.",
+              "promptVi": "Tự gõ động từ chia đúng với chủ ngữ số ít \"He\"!",
+              "sentenceWithBlank": "He _____ (like) playing games at school.",
+              "acceptedAnswers": [
+                "likes"
+              ],
+              "explanationVi": "Chủ ngữ He số ít → likes."
+            },
+            {
+              "id": "e5-ck1-de-01-w9-03",
+              "kind": "fill_in_blank",
+              "tier": "advance",
+              "cognitiveLevel": "M3",
+              "unitRef": "unit-09",
+              "promptEn": "Complete the sentence.",
+              "promptVi": "Tự gõ động từ to be quá khứ (were / was)!",
+              "sentenceWithBlank": "_____ you at the funfair yesterday? – Yes, we were.",
+              "acceptedAnswers": [
+                "Were"
+              ],
+              "explanationVi": "Đi với chủ ngữ \"you\" ở quá khứ dùng Were."
+            },
+            {
+              "id": "e5-ck1-de-01-w9-04",
+              "kind": "fill_in_blank",
+              "tier": "advance",
+              "cognitiveLevel": "M3",
+              "unitRef": "unit-10",
+              "promptEn": "Complete the sentence.",
+              "promptVi": "Tự gõ động từ quá khứ của \"walk\"!",
+              "sentenceWithBlank": "They _____ (walk) around Hoan Kiem Lake last Sunday.",
+              "acceptedAnswers": [
+                "walked"
+              ],
+              "explanationVi": "Quá khứ có quy tắc của walk là walked."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
