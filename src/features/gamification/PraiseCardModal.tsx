@@ -3,6 +3,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Copy, Check, Download, X } from 'lucide-react';
 import { useProgressStore } from '@/lib/storage/useProgressStore';
+import { getAvatarById, getFrameById } from '@/lib/gamification/catalog';
 import { KidButton } from '@/components/ui/KidButton';
 
 interface PraiseCardModalProps {
@@ -50,6 +51,10 @@ export function PraiseCardModal({
   const [copied, setCopied] = useState(false);
 
   const todayVi = new Date().toLocaleDateString('vi-VN');
+  const avatar = getAvatarById(progress.profile.avatarId);
+  const frame = getFrameById(progress.gamification.equippedFrame);
+  const streakDays = progress.gamification.streakDays;
+  const badgeCount = progress.gamification.unlockedBadges.length;
 
   useEffect(() => {
     const canvas = canvasRef.current;
@@ -70,10 +75,10 @@ export function PraiseCardModal({
     ctx.fillStyle = bg;
     ctx.fillRect(0, 0, W, H);
 
-    // Outer white certificate card
+    // Outer white certificate card using Student's Equipped Frame Color!
     ctx.fillStyle = '#FFFFFF';
-    ctx.strokeStyle = '#1CB0F6';
-    ctx.lineWidth = 10;
+    ctx.strokeStyle = frame.cardAccentHex;
+    ctx.lineWidth = 12;
     drawRoundedRect(ctx, 48, 48, W - 96, H - 96, 44);
     ctx.fill();
     ctx.stroke();
@@ -89,64 +94,101 @@ export function PraiseCardModal({
     // Brand Header
     ctx.textAlign = 'center';
     ctx.fillStyle = '#1CB0F6';
-    ctx.font = '800 54px "Baloo 2", sans-serif';
-    ctx.fillText('FunEnglish', W / 2, 165);
+    ctx.font = '800 52px "Baloo 2", sans-serif';
+    ctx.fillText('FunEnglish', W / 2, 150);
 
     ctx.fillStyle = '#64748B';
-    ctx.font = '700 24px "Nunito", sans-serif';
-    ctx.fillText('PHIẾU KHEN TỰ HỌC TIẾNG ANH TIỂU HỌC • GLOBAL SUCCESS', W / 2, 208);
+    ctx.font = '700 22px "Nunito", sans-serif';
+    ctx.fillText('PHIẾU KHEN TỰ HỌC TIẾNG ANH TIỂU HỌC • GLOBAL SUCCESS', W / 2, 190);
 
     // Big badge pill
     ctx.fillStyle = '#ECFDDF';
-    drawRoundedRect(ctx, W / 2 - 220, 240, 440, 62, 31);
+    drawRoundedRect(ctx, W / 2 - 230, 214, 460, 58, 29);
     ctx.fill();
     ctx.fillStyle = '#166534';
-    ctx.font = '800 30px "Baloo 2", sans-serif';
-    ctx.fillText(`🏆 ${badgeLabel.toUpperCase()}`, W / 2, 282);
+    ctx.font = '800 28px "Baloo 2", sans-serif';
+    ctx.fillText(`🏆 ${badgeLabel.toUpperCase()}`, W / 2, 253);
+
+    // Equipped Student Avatar Circle
+    ctx.fillStyle = '#F8FAFC';
+    ctx.strokeStyle = frame.cardAccentHex;
+    ctx.lineWidth = 6;
+    ctx.beginPath();
+    ctx.arc(W / 2, 338, 48, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.stroke();
+    ctx.font = '56px sans-serif';
+    ctx.fillText(avatar.emoji, W / 2, 358);
 
     // Student Name & Class
-    ctx.fillStyle = '#475569';
-    ctx.font = '700 28px "Nunito", sans-serif';
-    ctx.fillText('Chúc mừng học sinh', W / 2, 365);
-
     ctx.fillStyle = '#1E293B';
-    ctx.font = '800 58px "Baloo 2", sans-serif';
-    ctx.fillText(studentName.trim() || 'Bạn nhỏ chăm chỉ', W / 2, 435);
+    ctx.font = '800 54px "Baloo 2", sans-serif';
+    ctx.fillText(studentName.trim() || 'Bạn nhỏ chăm chỉ', W / 2, 442);
 
     ctx.fillStyle = '#FF8A3D';
-    ctx.font = '800 32px "Baloo 2", sans-serif';
-    ctx.fillText(`Lớp ${className.trim() || '5'}`, W / 2, 485);
+    ctx.font = '800 30px "Baloo 2", sans-serif';
+    ctx.fillText(`Lớp ${className.trim() || '5'}  •  ${frame.badgeEmoji} ${frame.nameVi}`, W / 2, 486);
 
     // Stars row
-    ctx.font = '76px sans-serif';
+    ctx.font = '72px sans-serif';
     const starStr = `${'⭐'.repeat(stars)}${'☆'.repeat(3 - stars)}`;
-    ctx.fillText(starStr, W / 2, 585);
+    ctx.fillText(starStr, W / 2, 574);
 
     // Activity & Score Box
     ctx.fillStyle = '#F8FAFC';
     ctx.strokeStyle = '#E2E8F0';
     ctx.lineWidth = 3;
-    drawRoundedRect(ctx, 115, 635, W - 230, 200, 28);
+    drawRoundedRect(ctx, 115, 614, W - 230, 190, 28);
     ctx.fill();
     ctx.stroke();
 
     ctx.fillStyle = '#0369A1';
-    ctx.font = '800 34px "Baloo 2", sans-serif';
-    ctx.fillText(activityTitle, W / 2, 700);
+    ctx.font = '800 32px "Baloo 2", sans-serif';
+    ctx.fillText(activityTitle, W / 2, 672);
 
     ctx.fillStyle = '#64748B';
-    ctx.font = '700 26px "Nunito", sans-serif';
-    ctx.fillText(modeLabel, W / 2, 745);
+    ctx.font = '700 24px "Nunito", sans-serif';
+    ctx.fillText(modeLabel, W / 2, 715);
 
     ctx.fillStyle = '#58CC02';
-    ctx.font = '800 40px "Baloo 2", sans-serif';
-    ctx.fillText(scoreText, W / 2, 805);
+    ctx.font = '800 38px "Baloo 2", sans-serif';
+    ctx.fillText(scoreText, W / 2, 774);
+
+    // Streak & Badges Achievement Strip
+    ctx.fillStyle = '#FFF7ED';
+    ctx.strokeStyle = '#FED7AA';
+    ctx.lineWidth = 2;
+    drawRoundedRect(ctx, 175, 826, W - 350, 56, 28);
+    ctx.fill();
+    ctx.stroke();
+    ctx.fillStyle = '#C2410C';
+    ctx.font = '800 25px "Baloo 2", sans-serif';
+    ctx.fillText(
+      `🔥 Chuỗi chăm chỉ: ${streakDays} ngày   •   🏅 Huy hiệu: ${badgeCount}/16`,
+      W / 2,
+      863
+    );
 
     // Footer Date
     ctx.fillStyle = '#64748B';
-    ctx.font = '700 24px "Nunito", sans-serif';
-    ctx.fillText(`Ngày hoàn thành: ${todayVi}  •  FunEnglish Lớp 5`, W / 2, 915);
-  }, [activityTitle, badgeLabel, className, modeLabel, scoreText, stars, studentName, todayVi]);
+    ctx.font = '700 23px "Nunito", sans-serif';
+    ctx.fillText(`Ngày hoàn thành: ${todayVi}  •  FunEnglish Lớp 5`, W / 2, 932);
+  }, [
+    activityTitle,
+    avatar.emoji,
+    badgeCount,
+    badgeLabel,
+    className,
+    frame.badgeEmoji,
+    frame.cardAccentHex,
+    frame.nameVi,
+    modeLabel,
+    scoreText,
+    stars,
+    streakDays,
+    studentName,
+    todayVi,
+  ]);
 
   const handleDownload = () => {
     updateProfile(studentName, className);

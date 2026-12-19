@@ -3,10 +3,14 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import {
+  Award,
   CheckCircle2,
   ClipboardCheck,
+  Gamepad2,
   Layers,
   Lock,
+  Mic,
+  Music,
   NotebookPen,
   Play,
   Sparkles,
@@ -92,6 +96,71 @@ export function LearningPathMap({ meta }: { meta: GradeMeta }) {
               {unresolvedMistakes}
             </span>
           )}
+        </Link>
+      </div>
+
+      {/* Phase 3 Fun & Motivation Hub Strip */}
+      <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
+        <Link
+          href={`/${meta.id}/games`}
+          className="rounded-2xl bg-white border-2 border-[#E6ECF5] hover:border-[#1CB0F6] px-3 py-2.5 flex items-center gap-2 transition-all active:scale-[0.98]"
+        >
+          <span className="w-9 h-9 rounded-xl bg-[#EFF6FF] text-[#1CB0F6] flex items-center justify-center shrink-0">
+            <Gamepad2 className="w-5 h-5" />
+          </span>
+          <div className="min-w-0">
+            <p className="font-display font-extrabold text-xs sm:text-sm text-[#1E293B] truncate">
+              Mini-Games
+            </p>
+            <p className="text-[11px] font-semibold text-[#64748B] truncate">Lật thẻ &amp; Bóng</p>
+          </div>
+        </Link>
+
+        <Link
+          href={`/${meta.id}/speaking`}
+          className="rounded-2xl bg-white border-2 border-[#E6ECF5] hover:border-[#7C3AED] px-3 py-2.5 flex items-center gap-2 transition-all active:scale-[0.98]"
+        >
+          <span className="w-9 h-9 rounded-xl bg-[#F5F3FF] text-[#7C3AED] flex items-center justify-center shrink-0">
+            <Mic className="w-5 h-5" />
+          </span>
+          <div className="min-w-0">
+            <p className="font-display font-extrabold text-xs sm:text-sm text-[#1E293B] truncate">
+              Luyện Nói
+            </p>
+            <p className="text-[11px] font-semibold text-[#64748B] truncate">Ghi âm &amp; Đọc to</p>
+          </div>
+        </Link>
+
+        <Link
+          href={`/${meta.id}/songs`}
+          className="rounded-2xl bg-white border-2 border-[#E6ECF5] hover:border-[#EC4899] px-3 py-2.5 flex items-center gap-2 transition-all active:scale-[0.98]"
+        >
+          <span className="w-9 h-9 rounded-xl bg-[#FDF2F8] text-[#EC4899] flex items-center justify-center shrink-0">
+            <Music className="w-5 h-5" />
+          </span>
+          <div className="min-w-0">
+            <p className="font-display font-extrabold text-xs sm:text-sm text-[#1E293B] truncate">
+              Nhạc &amp; Vè
+            </p>
+            <p className="text-[11px] font-semibold text-[#64748B] truncate">40 bài hát SGK</p>
+          </div>
+        </Link>
+
+        <Link
+          href={`/${meta.id}/rewards`}
+          className="rounded-2xl bg-gradient-to-r from-[#FEFCE8] to-white border-2 border-[#FDE047] hover:border-[#EAB308] px-3 py-2.5 flex items-center gap-2 transition-all active:scale-[0.98]"
+        >
+          <span className="w-9 h-9 rounded-xl bg-[#FEF08A] text-[#B45309] flex items-center justify-center shrink-0">
+            <Award className="w-5 h-5" />
+          </span>
+          <div className="min-w-0">
+            <p className="font-display font-extrabold text-xs sm:text-sm text-[#1E293B] truncate">
+              Huy hiệu &amp; Quà
+            </p>
+            <p className="text-[11px] font-semibold text-[#B45309] truncate">
+              {progress.gamification.rewardCoins} Xu • {progress.gamification.unlockedBadges.length}/16
+            </p>
+          </div>
         </Link>
       </div>
 

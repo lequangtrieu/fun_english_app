@@ -6,6 +6,7 @@ import type { SpeakingPracticeSet } from '@/types/schema';
 import { getMediaUrl } from '@/lib/media/mediaUrl';
 import { SurfaceCard } from '@/components/ui/SurfaceCard';
 import { AudioPlayButton } from '@/components/audio/AudioPlayButton';
+import { LocalVoiceRecorder } from '@/features/speaking/LocalVoiceRecorder';
 import { cn } from '@/lib/cn';
 
 export function SpeakingPracticeClient({ sets }: { sets: SpeakingPracticeSet[] }) {
@@ -205,8 +206,11 @@ export function SpeakingPracticeClient({ sets }: { sets: SpeakingPracticeSet[] }
                     </button>
                   </div>
                   {open && (
-                    <div className="rounded-xl bg-[#F7FEE7] border border-[#86EFAC] p-3 font-display font-bold text-base text-[#166534]">
-                      💬 {card.sampleAnswerEn}
+                    <div className="space-y-2">
+                      <div className="rounded-xl bg-[#F7FEE7] border border-[#86EFAC] p-3 font-display font-bold text-base text-[#166534]">
+                        💬 {card.sampleAnswerEn}
+                      </div>
+                      <LocalVoiceRecorder targetSentence={card.sampleAnswerEn} />
                     </div>
                   )}
                 </div>

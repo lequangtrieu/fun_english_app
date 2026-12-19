@@ -12,7 +12,7 @@ import {
   CheckCircle2,
   Presentation,
 } from 'lucide-react';
-import type { UnitData } from '@/types/schema';
+import type { SongChantItem, UnitData } from '@/types/schema';
 import { audioManager } from '@/lib/audio/AudioManager';
 import { useProgressStore } from '@/lib/storage/useProgressStore';
 import { FlashcardDeck } from '@/features/vocab/FlashcardDeck';
@@ -21,6 +21,8 @@ import { ExerciseRunner } from '@/features/exercises/ExerciseRunner';
 import { UnitCheatSheet } from '@/features/unit/UnitCheatSheet';
 import { PhonicsLab } from '@/features/phonics/PhonicsLab';
 import { ClassroomModeStage } from '@/features/classroom/ClassroomModeStage';
+import { UnitMiniGamesHub } from '@/features/games/UnitMiniGamesHub';
+import { SongsChantsPlayer } from '@/features/songs/SongsChantsPlayer';
 import { SurfaceCard } from '@/components/ui/SurfaceCard';
 import { KidButton } from '@/components/ui/KidButton';
 import { StarRating } from '@/components/ui/StarRating';
@@ -28,7 +30,13 @@ import { cn } from '@/lib/cn';
 
 type TabId = 'vocab' | 'patterns' | 'practice' | 'phonics' | 'summary';
 
-export function UnitShowcaseClient({ unit }: { unit: UnitData }) {
+export function UnitShowcaseClient({
+  unit,
+  songs = [],
+}: {
+  unit: UnitData;
+  songs?: SongChantItem[];
+}) {
   const [tab, setTab] = useState<TabId>('vocab');
   const [activeTier, setActiveTier] = useState<null | 'standard' | 'advance'>(null);
   const [classroomOpen, setClassroomOpen] = useState(false);
@@ -179,55 +187,75 @@ export function UnitShowcaseClient({ unit }: { unit: UnitData }) {
       {tab === 'patterns' && <SentenceBuilder patterns={unit.patterns} />}
 
       {tab === 'practice' && (
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
-          <SurfaceCard className="border-[#58CC02]/60 bg-gradient-to-b from-white to-[#F7FEE7] flex flex-col justify-between gap-4">
-            <div className="space-y-2.5">
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#ECFDDF] text-[#166534] font-display font-bold text-sm">
-                <Sparkles className="w-4 h-4" /> Khuyên dùng đầu tiên
-              </span>
-              <h3 className="font-display font-extrabold text-2xl text-[#1E293B]">
-                🎯 Luyện tập Cơ bản
-              </h3>
-              <p className="text-base font-semibold text-[#475569]">
-                <strong>{standardExercises.length} câu hỏi</strong> dễ → khó: Nghe chọn tranh, Nhìn
-                tranh chọn từ, Nối cặp, Đánh vần, Điền từ & Sắp xếp câu.
-              </p>
-              <p className="text-sm font-bold text-[#64748B]">⏱️ 4–5 phút • Đạt ≥70% nhận ⭐⭐</p>
-            </div>
-            <KidButton
-              variant="success"
-              size="lg"
-              className="w-full"
-              onClick={() => setActiveTier('standard')}
-            >
-              Bắt đầu Cơ bản ({standardExercises.length} câu)
-            </KidButton>
-          </SurfaceCard>
+        <div className="space-y-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
+            <SurfaceCard className="border-[#58CC02]/60 bg-gradient-to-b from-white to-[#F7FEE7] flex flex-col justify-between gap-4">
+              <div className="space-y-2.5">
+                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#ECFDDF] text-[#166534] font-display font-bold text-sm">
+                  <Sparkles className="w-4 h-4" /> Khuyên dùng đầu tiên
+                </span>
+                <h3 className="font-display font-extrabold text-2xl text-[#1E293B]">
+                  🎯 Luyện tập Cơ bản
+                </h3>
+                <p className="text-base font-semibold text-[#475569]">
+                  <strong>{standardExercises.length} câu hỏi</strong> dễ → khó: Nghe chọn tranh, Nhìn
+                  tranh chọn từ, Nối cặp, Đánh vần, Điền từ & Sắp xếp câu.
+                </p>
+                <p className="text-sm font-bold text-[#64748B]">⏱️ 4–5 phút • Đạt ≥70% nhận ⭐⭐</p>
+              </div>
+              <KidButton
+                variant="success"
+                size="lg"
+                className="w-full"
+                onClick={() => setActiveTier('standard')}
+              >
+                Bắt đầu Cơ bản ({standardExercises.length} câu)
+              </KidButton>
+            </SurfaceCard>
 
-          <SurfaceCard className="border-[#FF8A3D]/60 bg-gradient-to-b from-white to-[#FFF7ED] flex flex-col justify-between gap-4">
-            <div className="space-y-2.5">
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FFF7ED] text-[#C2410C] font-display font-bold text-sm">
-                <Trophy className="w-4 h-4" /> Chinh phục 3 Sao vàng
-              </span>
-              <h3 className="font-display font-extrabold text-2xl text-[#1E293B]">
-                🚀 Thử thách Nâng cao
+            <SurfaceCard className="border-[#FF8A3D]/60 bg-gradient-to-b from-white to-[#FFF7ED] flex flex-col justify-between gap-4">
+              <div className="space-y-2.5">
+                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FFF7ED] text-[#C2410C] font-display font-bold text-sm">
+                  <Trophy className="w-4 h-4" /> Chinh phục 3 Sao vàng
+                </span>
+                <h3 className="font-display font-extrabold text-2xl text-[#1E293B]">
+                  🚀 Thử thách Nâng cao
+                </h3>
+                <p className="text-base font-semibold text-[#475569]">
+                  <strong>{advanceExercises.length} câu hỏi</strong> vận dụng ngữ pháp tình huống,
+                  trọng âm chuẩn SGK, tự gõ từ và sắp xếp câu dài.
+                </p>
+                <p className="text-sm font-bold text-[#64748B]">⏱️ 4–5 phút • Đạt ≥80% nhận ⭐⭐⭐</p>
+              </div>
+              <KidButton
+                variant="coral"
+                size="lg"
+                className="w-full"
+                disabled={advanceExercises.length === 0}
+                onClick={() => setActiveTier('advance')}
+              >
+                Chinh phục Thử thách ({advanceExercises.length} câu)
+              </KidButton>
+            </SurfaceCard>
+          </div>
+
+          {/* Phase 3: 2 Unit Mini-Games */}
+          <div className="space-y-3">
+            <h3 className="font-display font-extrabold text-xl text-[#1E293B]">
+              🎮 Mini-Games ôn từ vựng Unit {unit.number}
+            </h3>
+            <UnitMiniGamesHub items={unit.vocab} unitLabel={`Unit ${unit.number}: ${unit.titleEn}`} />
+          </div>
+
+          {/* Phase 3: Official SGK Songs & Chants of this Unit */}
+          {songs.length > 0 && (
+            <div className="space-y-3">
+              <h3 className="font-display font-extrabold text-xl text-[#1E293B]">
+                🎵 Thư giãn với Bài hát &amp; Bài vè SGK Unit {unit.number}
               </h3>
-              <p className="text-base font-semibold text-[#475569]">
-                <strong>{advanceExercises.length} câu hỏi</strong> vận dụng ngữ pháp tình huống,
-                trọng âm chuẩn SGK, tự gõ từ và sắp xếp câu dài.
-              </p>
-              <p className="text-sm font-bold text-[#64748B]">⏱️ 4–5 phút • Đạt ≥80% nhận ⭐⭐⭐</p>
+              <SongsChantsPlayer items={songs} compact />
             </div>
-            <KidButton
-              variant="coral"
-              size="lg"
-              className="w-full"
-              disabled={advanceExercises.length === 0}
-              onClick={() => setActiveTier('advance')}
-            >
-              Chinh phục Thử thách ({advanceExercises.length} câu)
-            </KidButton>
-          </SurfaceCard>
+          )}
         </div>
       )}
 

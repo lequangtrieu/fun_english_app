@@ -381,6 +381,29 @@ export const SpeakingPracticeSetSchema = z.object({
 });
 export type SpeakingPracticeSet = z.infer<typeof SpeakingPracticeSetSchema>;
 
+export const SongChantItemSchema = z.object({
+  id: z.string().min(1),
+  unitRef: z.string().min(1),
+  unitNumber: z.number().int().min(1).max(20),
+  semester: SemesterIdSchema,
+  kind: z.enum(['song', 'chant']),
+  lesson: z.number().int().min(1).max(3),
+  titleEn: z.string().min(1),
+  titleVi: z.string().min(1),
+  icon: z.string().default('🎵'),
+  themeColor: z.string().default('#1CB0F6'),
+  audioUrl: z.string().min(1),
+  durationSeconds: z.number().int().positive(),
+  lyrics: z.array(z.string().min(1)).min(1),
+});
+export type SongChantItem = z.infer<typeof SongChantItemSchema>;
+
+export const SongsCatalogSchema = z.object({
+  grade: GradeIdSchema,
+  items: z.array(SongChantItemSchema).min(1),
+});
+export type SongsCatalog = z.infer<typeof SongsCatalogSchema>;
+
 // ============================================================================
 // 5. STUDENT PROGRESS (LOCALSTORAGE NOW -> SUPABASE PHASE 4)
 // ============================================================================
@@ -399,9 +422,19 @@ export const StudentProgressSchema = z.object({
   gamification: z.object({
     totalStars: z.number().int().min(0).default(0),
     xp: z.number().int().min(0).default(0),
+    rewardCoins: z.number().int().min(0).default(30),
     streakDays: z.number().int().min(0).default(0),
     lastActiveDate: z.string().default(''),
+    weekendShieldActive: z.boolean().default(true),
     unlockedBadges: z.array(z.string()).default([]),
+    unlockedAvatars: z.array(z.string()).default(['owl']),
+    unlockedFrames: z.array(z.string()).default(['classic']),
+    equippedFrame: z.string().default('classic'),
+    gamesPlayed: z.number().int().min(0).default(0),
+    memoryWins: z.number().int().min(0).default(0),
+    wordPopWins: z.number().int().min(0).default(0),
+    speakingPracticed: z.number().int().min(0).default(0),
+    songsListened: z.number().int().min(0).default(0),
   }),
   vocabMastery: z
     .record(
@@ -464,7 +497,23 @@ export function createDefaultProgress(): StudentProgress {
     version: 1,
     profile: { displayName: '', className: '', avatarId: 'owl', grade: 'e5' },
     preferences: { sfxEnabled: true },
-    gamification: { totalStars: 0, xp: 0, streakDays: 0, lastActiveDate: '', unlockedBadges: [] },
+    gamification: {
+      totalStars: 0,
+      xp: 0,
+      rewardCoins: 30,
+      streakDays: 0,
+      lastActiveDate: '',
+      weekendShieldActive: true,
+      unlockedBadges: [],
+      unlockedAvatars: ['owl'],
+      unlockedFrames: ['classic'],
+      equippedFrame: 'classic',
+      gamesPlayed: 0,
+      memoryWins: 0,
+      wordPopWins: 0,
+      speakingPracticed: 0,
+      songsListened: 0,
+    },
     vocabMastery: {},
     unitProgress: {},
     mistakesBank: [],

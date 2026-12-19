@@ -4,6 +4,11 @@ import { create } from 'zustand';
 import { createDefaultProgress, type StudentProgress } from '@/types/schema';
 import { progressRepository } from './LocalProgressRepository';
 import { audioManager } from '@/lib/audio/AudioManager';
+import {
+  AVATAR_CATALOG,
+  FRAME_CATALOG,
+  evaluateUnlockedBadges,
+} from '@/lib/gamification/catalog';
 
 interface ProgressState {
   progress: StudentProgress;
@@ -23,6 +28,11 @@ interface ProgressState {
     scoreBySkill: { listening: number; reading: number; writing: number };
     weakUnits: string[];
   }) => void;
+  recordMiniGameWin: (game: 'memory' | 'wordpop', coinsEarned?: number) => void;
+  recordSpeakingPractice: () => void;
+  recordSongPlayed: () => void;
+  buyOrEquipAvatar: (avatarId: string) => boolean;
+  buyOrEquipFrame: (frameId: string) => boolean;
   resetAll: () => Promise<void>;
 }
 
@@ -30,19 +40,54 @@ function getTodayIso(): string {
   return new Date().toISOString().slice(0, 10);
 }
 
+/**
+ * Updates daily streak with Weekend Shield protection:
+ * If the student studied on Friday (or Saturday) and comes back on Monday,
+ * the Weekend Shield protects the streak so kids aren't punished for weekend family trips!
+ */
 function withUpdatedStreak(progress: StudentProgress): StudentProgress['gamification'] {
-  const today = getTodayIso();
-  const prev = progress.gamification.lastActiveDate;
-  if (prev === today) {
+  const todayStr = getTodayIso();
+  const prevStr = progress.gamification.lastActiveDate;
+  if (prevStr === todayStr) {
     return progress.gamification;
   }
-  const yesterday = new Date(Date.now() - 86400000).toISOString().slice(0, 10);
-  const nextStreak = prev === yesterday ? progress.gamification.streakDays + 1 : 1;
+
+  let nextStreak = 1;
+  if (prevStr) {
+    const prevDate = new Date(`${prevStr}T00:00:00Z`);
+    const todayDate = new Date(`${todayStr}T00:00:00Z`);
+    const diffDays = Math.round((todayDate.getTime() - prevDate.getTime()) / 86400000);
+    const todayDow = todayDate.getUTCDay(); // 0=Sun, 1=Mon, 6=Sat
+
+    if (diffDays === 1) {
+      nextStreak = progress.gamification.streakDays + 1;
+    } else if (
+      progress.gamification.weekendShieldActive &&
+      ((diffDays === 2 && (todayDow === 0 || todayDow === 1)) || (diffDays === 3 && todayDow === 1))
+    ) {
+      // Weekend Shield saved the streak across Saturday/Sunday!
+      nextStreak = progress.gamification.streakDays + 1;
+    }
+  }
+
   return {
     ...progress.gamification,
     streakDays: nextStreak,
-    lastActiveDate: today,
+    lastActiveDate: todayStr,
   };
+}
+
+function finalizeAndSave(next: StudentProgress, set: (partial: Partial<ProgressState>) => void) {
+  const badges = evaluateUnlockedBadges(next);
+  const finalized: StudentProgress = {
+    ...next,
+    gamification: {
+      ...next.gamification,
+      unlockedBadges: badges,
+    },
+  };
+  set({ progress: finalized });
+  void progressRepository.save(finalized);
 }
 
 export const useProgressStore = create<ProgressState>((set, get) => ({
@@ -53,7 +98,16 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
     if (get().hydrated) return;
     const loaded = await progressRepository.load();
     audioManager.setSfxEnabled(loaded.preferences.sfxEnabled);
-    set({ progress: loaded, hydrated: true });
+    // Re-evaluate badges cleanly on load for existing Phase 1-2 students
+    const badges = evaluateUnlockedBadges(loaded);
+    const hydratedProgress: StudentProgress = {
+      ...loaded,
+      gamification: {
+        ...loaded.gamification,
+        unlockedBadges: badges,
+      },
+    };
+    set({ progress: hydratedProgress, hydrated: true });
   },
 
   updateProfile: (displayName, className) => {
@@ -65,8 +119,7 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
         className: className.trim(),
       },
     };
-    set({ progress: next });
-    void progressRepository.save(next);
+    finalizeAndSave(next, set);
   },
 
   toggleSfx: () => {
@@ -76,8 +129,7 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
       ...get().progress,
       preferences: { ...get().progress.preferences, sfxEnabled: enabled },
     };
-    set({ progress: next });
-    void progressRepository.save(next);
+    finalizeAndSave(next, set);
   },
 
   markVocabStatus: (vocabId, status) => {
@@ -91,6 +143,7 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
       gamification: {
         ...withUpdatedStreak(current),
         xp: current.gamification.xp + (isNewlyMastered ? 10 : 2),
+        rewardCoins: current.gamification.rewardCoins + (isNewlyMastered ? 3 : 0),
       },
       vocabMastery: {
         ...current.vocabMastery,
@@ -102,8 +155,7 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
         },
       },
     };
-    set({ progress: next });
-    void progressRepository.save(next);
+    finalizeAndSave(next, set);
   },
 
   recordUnitStation: (unitId, station) => {
@@ -115,6 +167,7 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
       practiceBestScore: 0,
       starsEarned: 0 as const,
     };
+    const isNewStation = !prevUnit[station];
     const updatedUnit = { ...prevUnit, [station]: true };
     const nextStars =
       updatedUnit.practiceBestScore >= 90
@@ -131,7 +184,8 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
       gamification: {
         ...withUpdatedStreak(current),
         totalStars: current.gamification.totalStars + starDiff,
-        xp: current.gamification.xp + 20,
+        xp: current.gamification.xp + (isNewStation ? 20 : 5),
+        rewardCoins: current.gamification.rewardCoins + (isNewStation ? 8 : 1),
       },
       unitProgress: {
         ...current.unitProgress,
@@ -141,8 +195,7 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
         },
       },
     };
-    set({ progress: next });
-    void progressRepository.save(next);
+    finalizeAndSave(next, set);
   },
 
   recordPracticeResult: (unitId, tier, scorePercent) => {
@@ -165,6 +218,7 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
     const nextStars = Math.max(prevUnit.starsEarned, sessionStars) as 0 | 1 | 2 | 3;
     const starDiff = Math.max(0, nextStars - prevUnit.starsEarned);
     const xpGain = Math.round(25 + (rounded / 100) * 35);
+    const coinGain = Math.round(10 + sessionStars * 5);
 
     const next: StudentProgress = {
       ...current,
@@ -172,6 +226,7 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
         ...withUpdatedStreak(current),
         totalStars: current.gamification.totalStars + starDiff,
         xp: current.gamification.xp + xpGain,
+        rewardCoins: current.gamification.rewardCoins + coinGain,
       },
       unitProgress: {
         ...current.unitProgress,
@@ -183,8 +238,7 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
         },
       },
     };
-    set({ progress: next });
-    void progressRepository.save(next);
+    finalizeAndSave(next, set);
     return sessionStars;
   },
 
@@ -202,9 +256,7 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
           ...current.mistakesBank,
           { questionId, unitId, wrongCount: 1, lastWrongAt: now, resolved: false },
         ];
-    const next: StudentProgress = { ...current, mistakesBank: nextBank };
-    set({ progress: next });
-    void progressRepository.save(next);
+    finalizeAndSave({ ...current, mistakesBank: nextBank }, set);
   },
 
   resolveMistake: (questionId) => {
@@ -214,12 +266,15 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
     }
     const next: StudentProgress = {
       ...current,
+      gamification: {
+        ...current.gamification,
+        rewardCoins: current.gamification.rewardCoins + 2,
+      },
       mistakesBank: current.mistakesBank.map((m) =>
         m.questionId === questionId ? { ...m, resolved: true } : m
       ),
     };
-    set({ progress: next });
-    void progressRepository.save(next);
+    finalizeAndSave(next, set);
   },
 
   recordExamAttempt: (attempt) => {
@@ -252,11 +307,133 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
         ...withUpdatedStreak(current),
         totalStars: current.gamification.totalStars + starDiff,
         xp: current.gamification.xp + Math.round(40 + attempt.score * 6),
+        rewardCoins: current.gamification.rewardCoins + Math.round(15 + attempt.score * 2),
       },
       examHistory: [newEntry, ...current.examHistory].slice(0, 30),
     };
-    set({ progress: next });
-    void progressRepository.save(next);
+    finalizeAndSave(next, set);
+  },
+
+  recordMiniGameWin: (game, coinsEarned = 15) => {
+    const current = get().progress;
+    const next: StudentProgress = {
+      ...current,
+      gamification: {
+        ...withUpdatedStreak(current),
+        xp: current.gamification.xp + 25,
+        rewardCoins: current.gamification.rewardCoins + coinsEarned,
+        gamesPlayed: current.gamification.gamesPlayed + 1,
+        memoryWins: current.gamification.memoryWins + (game === 'memory' ? 1 : 0),
+        wordPopWins: current.gamification.wordPopWins + (game === 'wordpop' ? 1 : 0),
+      },
+    };
+    finalizeAndSave(next, set);
+  },
+
+  recordSpeakingPractice: () => {
+    const current = get().progress;
+    const next: StudentProgress = {
+      ...current,
+      gamification: {
+        ...withUpdatedStreak(current),
+        xp: current.gamification.xp + 12,
+        rewardCoins: current.gamification.rewardCoins + 5,
+        speakingPracticed: current.gamification.speakingPracticed + 1,
+      },
+    };
+    finalizeAndSave(next, set);
+  },
+
+  recordSongPlayed: () => {
+    const current = get().progress;
+    const next: StudentProgress = {
+      ...current,
+      gamification: {
+        ...withUpdatedStreak(current),
+        xp: current.gamification.xp + 8,
+        rewardCoins: current.gamification.rewardCoins + 3,
+        songsListened: current.gamification.songsListened + 1,
+      },
+    };
+    finalizeAndSave(next, set);
+  },
+
+  buyOrEquipAvatar: (avatarId) => {
+    const item = AVATAR_CATALOG.find((a) => a.id === avatarId);
+    if (!item) return false;
+    const current = get().progress;
+    const owned = current.gamification.unlockedAvatars.includes(avatarId);
+
+    if (owned) {
+      audioManager.playSfx('pop');
+      finalizeAndSave(
+        {
+          ...current,
+          profile: { ...current.profile, avatarId },
+        },
+        set
+      );
+      return true;
+    }
+
+    if (current.gamification.rewardCoins < item.cost) {
+      audioManager.playSfx('wrong');
+      return false;
+    }
+
+    audioManager.playSfx('celebrate');
+    finalizeAndSave(
+      {
+        ...current,
+        profile: { ...current.profile, avatarId },
+        gamification: {
+          ...current.gamification,
+          rewardCoins: current.gamification.rewardCoins - item.cost,
+          unlockedAvatars: [...current.gamification.unlockedAvatars, avatarId],
+        },
+      },
+      set
+    );
+    return true;
+  },
+
+  buyOrEquipFrame: (frameId) => {
+    const item = FRAME_CATALOG.find((f) => f.id === frameId);
+    if (!item) return false;
+    const current = get().progress;
+    const owned = current.gamification.unlockedFrames.includes(frameId);
+
+    if (owned) {
+      audioManager.playSfx('pop');
+      finalizeAndSave(
+        {
+          ...current,
+          gamification: { ...current.gamification, equippedFrame: frameId },
+        },
+        set
+      );
+      return true;
+    }
+
+    if (current.gamification.rewardCoins < item.cost) {
+      audioManager.playSfx('wrong');
+      return false;
+    }
+
+    audioManager.playSfx('celebrate');
+    finalizeAndSave(
+      {
+        ...current,
+        gamification: {
+          ...current.gamification,
+          rewardCoins: current.gamification.rewardCoins - item.cost,
+          unlockedFrames: [...current.gamification.unlockedFrames, frameId],
+          equippedFrame: frameId,
+        },
+      },
+      set
+    );
+    return true;
   },
 
   resetAll: async () => {
