@@ -10,6 +10,7 @@ import {
   Sparkles,
   Trophy,
   CheckCircle2,
+  Presentation,
 } from 'lucide-react';
 import type { UnitData } from '@/types/schema';
 import { audioManager } from '@/lib/audio/AudioManager';
@@ -19,6 +20,7 @@ import { SentenceBuilder } from '@/features/patterns/SentenceBuilder';
 import { ExerciseRunner } from '@/features/exercises/ExerciseRunner';
 import { UnitCheatSheet } from '@/features/unit/UnitCheatSheet';
 import { PhonicsLab } from '@/features/phonics/PhonicsLab';
+import { ClassroomModeStage } from '@/features/classroom/ClassroomModeStage';
 import { SurfaceCard } from '@/components/ui/SurfaceCard';
 import { KidButton } from '@/components/ui/KidButton';
 import { StarRating } from '@/components/ui/StarRating';
@@ -29,6 +31,7 @@ type TabId = 'vocab' | 'patterns' | 'practice' | 'phonics' | 'summary';
 export function UnitShowcaseClient({ unit }: { unit: UnitData }) {
   const [tab, setTab] = useState<TabId>('vocab');
   const [activeTier, setActiveTier] = useState<null | 'standard' | 'advance'>(null);
+  const [classroomOpen, setClassroomOpen] = useState(false);
   const { progress, recordUnitStation } = useProgressStore();
 
   const uProg = progress.unitProgress[unit.id];
@@ -109,7 +112,7 @@ export function UnitShowcaseClient({ unit }: { unit: UnitData }) {
 
   return (
     <div className="space-y-4 sm:space-y-6 pb-24 md:pb-6">
-      {/* Compact Star Status Strip */}
+      {/* Compact Star Status Strip + Classroom Mode Trigger */}
       <div className="flex items-center justify-between gap-2 rounded-2xl bg-white border-2 border-[#E6ECF5] px-3.5 py-2.5">
         <div className="flex items-center gap-2.5 min-w-0">
           <StarRating earned={uProg?.starsEarned ?? 0} size="sm" />
@@ -119,16 +122,30 @@ export function UnitShowcaseClient({ unit }: { unit: UnitData }) {
               : 'Học & làm bài nhận 3 sao!'}
           </span>
         </div>
-        {tab !== 'practice' && (
-          <KidButton
-            variant="success"
-            size="sm"
-            onClick={() => handleSelectTab('practice')}
-            className="shrink-0 min-h-[38px] px-3 py-1.5 text-sm"
+        <div className="flex items-center gap-2 shrink-0">
+          <button
+            type="button"
+            onClick={() => {
+              audioManager.playSfx('pop');
+              setClassroomOpen(true);
+            }}
+            title="Phóng to toàn màn hình giảng dạy trên Tivi / Máy chiếu (ẩn điểm cá nhân)"
+            className="min-h-[38px] px-3 py-1.5 rounded-xl bg-[#F5F3FF] hover:bg-[#EDE9FE] border-2 border-[#DDD6FE] text-[#6D28D9] font-display font-extrabold text-xs sm:text-sm inline-flex items-center gap-1.5 cursor-pointer transition-all"
           >
-            <PencilLine className="w-4 h-4" /> Làm bài
-          </KidButton>
-        )}
+            <Presentation className="w-4 h-4 shrink-0" />
+            <span>Chiếu lớp</span>
+          </button>
+          {tab !== 'practice' && (
+            <KidButton
+              variant="success"
+              size="sm"
+              onClick={() => handleSelectTab('practice')}
+              className="shrink-0 min-h-[38px] px-3 py-1.5 text-sm"
+            >
+              <PencilLine className="w-4 h-4" /> Làm bài
+            </KidButton>
+          )}
+        </div>
       </div>
 
       {/* Desktop Top Tabs (Hidden on Mobile — Mobile uses Fixed Bottom Tab Bar) */}
@@ -217,6 +234,14 @@ export function UnitShowcaseClient({ unit }: { unit: UnitData }) {
       {tab === 'phonics' && <PhonicsLab unitId={unit.id} phonicsList={unit.phonics} />}
 
       {tab === 'summary' && <UnitCheatSheet unit={unit} />}
+
+      {classroomOpen && (
+        <ClassroomModeStage
+          unit={unit}
+          initialMode={tab === 'patterns' ? 'patterns' : 'vocab'}
+          onClose={() => setClassroomOpen(false)}
+        />
+      )}
 
       {/* Mobile Fixed Bottom Tab Bar (Thumb-Friendly Native App Experience) */}
       <nav

@@ -580,3 +580,4 @@ export function SemesterReviewHub({ grade, semester, units }: SemesterReviewHubP
     </div>
   );
 }
+
