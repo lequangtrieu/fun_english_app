@@ -4,6 +4,7 @@ import { getGradeIndex } from '@/lib/content/loader';
 import { SurfaceCard } from '@/components/ui/SurfaceCard';
 import { QuickStudentBadge } from '@/features/profile/QuickStudentBadge';
 import { HomePrimaryCta } from '@/features/profile/HomePrimaryCta';
+import { PwaInstallCard } from '@/components/pwa/PwaInstallCard';
 
 export default function HomePage() {
   const { grades } = getGradeIndex();
@@ -156,6 +157,9 @@ export default function HomePage() {
           ))}
         </div>
       </section>
+
+      {/* PWA Install Shortcut Card (E5) */}
+      <PwaInstallCard />
     </div>
   );
 }

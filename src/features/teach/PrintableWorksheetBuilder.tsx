@@ -309,7 +309,7 @@ export function PrintableWorksheetBuilder({ units }: { units: UnitData[] }) {
                   <div className="space-y-1.5 pl-2">
                     {ex.wordBank && ex.wordBank.length > 0 && (
                       <p className="text-xs font-bold bg-[#F8FAFC] border border-[#CBD5E1] rounded px-2.5 py-1 inline-block">
-                        Word bank: {ex.wordBank.join('  /  ')}
+                        Word bank: {[...ex.wordBank].sort((a, b) => a.localeCompare(b)).join('  /  ')}
                       </p>
                     )}
                     <p className="font-bold text-sm sm:text-base">

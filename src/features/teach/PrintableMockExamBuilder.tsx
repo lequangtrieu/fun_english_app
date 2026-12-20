@@ -378,7 +378,7 @@ export function PrintableMockExamBuilder({ exams }: { exams: MockExamData[] }) {
                           <div className="space-y-1.5">
                             {q.wordBank && q.wordBank.length > 0 && (
                               <p className="text-xs font-bold bg-[#F8FAFC] border border-[#CBD5E1] rounded px-2.5 py-1 inline-block">
-                                Word bank: {q.wordBank.join('  /  ')}
+                                Word bank: {[...q.wordBank].sort((a, b) => a.localeCompare(b)).join('  /  ')}
                               </p>
                             )}
                             <p className="text-sm font-bold">

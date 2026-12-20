@@ -17,7 +17,19 @@ interface Props {
   onSubmit: (isCorrect: boolean, correctAnswerText: string) => void;
 }
 
+function shuffleWords(words: string[]): string[] {
+  const copy = [...words];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
 export function FillInBlankView({ item, disabled, onSubmit }: Props) {
+  const [shuffledWordBank] = useState(() =>
+    item.wordBank && item.wordBank.length > 0 ? shuffleWords(item.wordBank) : []
+  );
   const [value, setValue] = useState('');
   const parts = item.sentenceWithBlank.split('_____');
 
@@ -61,9 +73,9 @@ export function FillInBlankView({ item, disabled, onSubmit }: Props) {
       </div>
 
       {/* Word Bank OR Text Input */}
-      {item.wordBank && item.wordBank.length > 0 ? (
+      {shuffledWordBank.length > 0 ? (
         <div className="flex flex-wrap items-center justify-center gap-3">
-          {item.wordBank.map((word) => {
+          {shuffledWordBank.map((word) => {
             const isSelected = value === word;
             return (
               <button
@@ -96,6 +108,12 @@ export function FillInBlankView({ item, disabled, onSubmit }: Props) {
             onKeyDown={(e) => {
               if (e.key === 'Enter' && value.trim()) handleCheck();
             }}
+            autoComplete="off"
+            autoCorrect="off"
+            autoCapitalize="none"
+            spellCheck={false}
+            inputMode="text"
+            lang="en"
             placeholder="Gõ từ tiếng Anh vào đây..."
             className="w-full min-h-[56px] px-5 py-3 rounded-2xl border-2 border-[#CBD5E1] bg-white font-display font-bold text-xl text-center focus:outline-none focus:border-[#1CB0F6] focus:ring-4 focus:ring-[#1CB0F6]/20"
           />

@@ -705,7 +705,7 @@ export function ExamRunner({ grade, exam, unitTitles }: ExamRunnerProps) {
 
             {q.wordBank && q.wordBank.length > 0 ? (
               <div className="flex flex-wrap gap-2.5">
-                {q.wordBank.map((word) => {
+                {[...q.wordBank].sort((a, b) => a.localeCompare(b)).map((word) => {
                   const selected = rawAns === word;
                   return (
                     <button
@@ -737,9 +737,12 @@ export function ExamRunner({ grade, exam, unitTitles }: ExamRunnerProps) {
                   value={typeof rawAns === 'string' ? rawAns : ''}
                   onChange={(e) => setAnswerFor(q.id, e.target.value)}
                   placeholder="Nhập câu trả lời..."
+                  autoComplete="off"
                   autoCapitalize="none"
                   autoCorrect="off"
                   spellCheck={false}
+                  inputMode="text"
+                  lang="en"
                   className="w-full min-h-[54px] px-4 rounded-2xl border-2 border-[#CBD5E1] focus:border-[#1CB0F6] focus:outline-none font-display font-extrabold text-xl text-[#1E293B] bg-white"
                 />
               </div>

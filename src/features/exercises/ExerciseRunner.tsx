@@ -14,6 +14,7 @@ import { StarRating } from '@/components/ui/StarRating';
 import { BottomFeedbackSheet } from '@/components/feedback/BottomFeedbackSheet';
 import { PraiseCardModal } from '@/features/gamification/PraiseCardModal';
 import { ListenChoosePictureView } from './types/ListenChoosePictureView';
+import { ListenTickCrossView } from './types/ListenTickCrossView';
 import { PictureToWordView } from './types/PictureToWordView';
 import { MatchPairsView } from './types/MatchPairsView';
 import { WordSpellingView } from './types/WordSpellingView';
@@ -294,6 +295,9 @@ export function ExerciseRunner({
         <div key={instanceKey}>
           {item.kind === 'listen_choose_picture' && (
             <ListenChoosePictureView item={item} disabled={Boolean(feedback)} onSubmit={handleAnswer} />
+          )}
+          {item.kind === 'listen_tick_cross' && (
+            <ListenTickCrossView item={item} disabled={Boolean(feedback)} onSubmit={handleAnswer} />
           )}
           {item.kind === 'picture_to_word' && (
             <PictureToWordView item={item} disabled={Boolean(feedback)} onSubmit={handleAnswer} />

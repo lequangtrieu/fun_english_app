@@ -40,6 +40,9 @@ export default async function MistakesPage({
         for (const q of task.questions) {
           if (
             q.kind === 'listen_choose_picture' ||
+            q.kind === 'listen_tick_cross' ||
+            q.kind === 'picture_to_word' ||
+            q.kind === 'word_spelling' ||
             q.kind === 'multiple_choice' ||
             q.kind === 'fill_in_blank' ||
             q.kind === 'reorder_words'
