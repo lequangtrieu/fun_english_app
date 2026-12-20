@@ -8,7 +8,6 @@
   "summaryVi": "Hỏi đáp về thói quen giữ gìn sức khỏe và tần suất thực hiện (How does he/she stay healthy? / How often does he/she...?).",
   "icon": "🥗",
   "themeColor": "#22C55E",
-  "posterUrl": "/media/e5/posters/unit-14.webp",
   "vocab": [
     {
       "id": "e5-u14-do-morning-exercise",
@@ -89,7 +88,7 @@
       "audioUrl": "/media/e5/audio/vocab/unit-14/do-yoga.mp3",
       "exampleEn": "How often does she do yoga? – Once a week.",
       "exampleVi": "Bạn ấy tập yoga mấy lần? – Một lần một tuần.",
-      "exampleAudioUrl": "/media/e5/audio/patterns/unit-14/l2-p01.mp3",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-14/l2-qa01.mp3",
       "tags": [
         "hk2",
         "unit-14"
@@ -106,7 +105,7 @@
       "audioUrl": "/media/e5/audio/vocab/unit-14/play-badminton.mp3",
       "exampleEn": "How often does he play badminton? – Twice a week.",
       "exampleVi": "Bạn ấy chơi cầu lông mấy lần? – Hai lần một tuần.",
-      "exampleAudioUrl": "/media/e5/audio/patterns/unit-14/l2-p03.mp3",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-14/l2-qa03.mp3",
       "tags": [
         "hk2",
         "unit-14"
@@ -123,7 +122,7 @@
       "audioUrl": "/media/e5/audio/vocab/unit-14/drink-orange-juice.mp3",
       "exampleEn": "How often does he drink orange juice? – Three times a week.",
       "exampleVi": "Bạn ấy uống nước cam mấy lần? – Ba lần một tuần.",
-      "exampleAudioUrl": "/media/e5/audio/patterns/unit-14/l2-p05.mp3",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-14/l2-qa05.mp3",
       "tags": [
         "hk2",
         "unit-14"
@@ -140,7 +139,7 @@
       "audioUrl": "/media/e5/audio/vocab/unit-14/eat-vegetables.mp3",
       "exampleEn": "How often does she eat vegetables? – Every day.",
       "exampleVi": "Bạn ấy ăn rau củ mấy lần? – Hàng ngày.",
-      "exampleAudioUrl": "/media/e5/audio/patterns/unit-14/l2-p07.mp3",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-14/l2-qa07.mp3",
       "tags": [
         "hk2",
         "unit-14"

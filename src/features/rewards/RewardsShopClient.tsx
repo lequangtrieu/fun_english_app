@@ -13,6 +13,7 @@ import {
 } from '@/lib/gamification/catalog';
 import { SurfaceCard } from '@/components/ui/SurfaceCard';
 import { MascotCompanion } from '@/components/gamification/MascotCompanion';
+import { ProgressBackupCard } from '@/features/rewards/ProgressBackupCard';
 import { cn } from '@/lib/cn';
 
 export function RewardsShopClient() {
@@ -335,6 +336,9 @@ export function RewardsShopClient() {
           })}
         </div>
       )}
+
+      {/* Backup & Restore Progress (C6) */}
+      <ProgressBackupCard onFeedback={triggerToast} />
     </div>
   );
 }

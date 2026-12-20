@@ -1,7 +1,7 @@
 'use client';
 
 import { create } from 'zustand';
-import { createDefaultProgress, type StudentProgress } from '@/types/schema';
+import { createDefaultProgress, StudentProgressSchema, type StudentProgress } from '@/types/schema';
 import { progressRepository } from './LocalProgressRepository';
 import { audioManager } from '@/lib/audio/AudioManager';
 import {
@@ -33,11 +33,16 @@ interface ProgressState {
   recordSongPlayed: () => void;
   buyOrEquipAvatar: (avatarId: string) => boolean;
   buyOrEquipFrame: (frameId: string) => boolean;
+  importProgress: (rawInput: string) => { ok: boolean; message: string };
   resetAll: () => Promise<void>;
 }
 
 function getTodayIso(): string {
-  return new Date().toISOString().slice(0, 10);
+  const now = new Date();
+  const y = now.getFullYear();
+  const m = String(now.getMonth() + 1).padStart(2, '0');
+  const d = String(now.getDate()).padStart(2, '0');
+  return `${y}-${m}-${d}`;
 }
 
 /**
@@ -434,6 +439,41 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
       set
     );
     return true;
+  },
+
+  importProgress: (rawInput) => {
+    const trimmed = rawInput.trim();
+    if (!trimmed) {
+      return { ok: false, message: 'Vui lòng dán mã sao lưu hoặc chọn file .json trước nhé!' };
+    }
+    try {
+      let jsonStr = trimmed;
+      if (trimmed.startsWith('FE1:')) {
+        const b64 = trimmed.slice(4).trim();
+        const binStr = atob(b64);
+        const bytes = Uint8Array.from(binStr, (ch) => ch.charCodeAt(0));
+        jsonStr = new TextDecoder().decode(bytes);
+      }
+      const parsedRaw = JSON.parse(jsonStr);
+      const parsed = StudentProgressSchema.safeParse(parsedRaw);
+      if (!parsed.success) {
+        return {
+          ok: false,
+          message: 'Mã sao lưu hoặc file không đúng định dạng FunEnglish. Bé kiểm tra lại nhé!',
+        };
+      }
+      audioManager.playSfx('celebrate');
+      finalizeAndSave(parsed.data, set);
+      return {
+        ok: true,
+        message: `🎉 Đã khôi phục thành công (${parsed.data.gamification.totalStars} ⭐, ${parsed.data.gamification.streakDays} ngày Streak)!`,
+      };
+    } catch {
+      return {
+        ok: false,
+        message: 'Không thể giải mã dữ liệu sao lưu. Hãy chắc chắn đã copy đủ toàn bộ mã nhé!',
+      };
+    }
   },
 
   resetAll: async () => {

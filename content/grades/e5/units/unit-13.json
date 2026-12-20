@@ -8,7 +8,6 @@
   "summaryVi": "Hỏi đáp về kế hoạch hoạt động và đồ ăn/thức uống trong những ngày lễ đặc biệt (Children's Day, Teachers' Day, Sports Day, Mid-Autumn Festival).",
   "icon": "🎉",
   "themeColor": "#EC4899",
-  "posterUrl": "/media/e5/posters/unit-13.webp",
   "vocab": [
     {
       "id": "e5-u13-childrens-day",
@@ -21,7 +20,7 @@
       "audioUrl": "/media/e5/audio/vocab/unit-13/on-children-s-day.mp3",
       "exampleEn": "What will you do on Children's Day? – We'll dance.",
       "exampleVi": "Các cậu sẽ làm gì vào ngày Thiếu nhi? – Chúng mình sẽ nhảy múa.",
-      "exampleAudioUrl": "/media/e5/audio/patterns/unit-13/l1-p01.mp3",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-13/l1-qa01.mp3",
       "tags": [
         "hk2",
         "unit-13"
@@ -38,7 +37,7 @@
       "audioUrl": "/media/e5/audio/vocab/unit-13/on-teachers-day.mp3",
       "exampleEn": "What will you do on Teachers' Day? – We'll sing.",
       "exampleVi": "Các cậu sẽ làm gì vào ngày Nhà giáo? – Chúng mình sẽ hát.",
-      "exampleAudioUrl": "/media/e5/audio/patterns/unit-13/l1-p03.mp3",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-13/l1-qa03.mp3",
       "tags": [
         "hk2",
         "unit-13"
@@ -55,7 +54,7 @@
       "audioUrl": "/media/e5/audio/vocab/unit-13/on-sports-day.mp3",
       "exampleEn": "What will you do on Sports Day? – We'll play badminton.",
       "exampleVi": "Các cậu sẽ làm gì vào ngày Thể thao? – Chúng mình sẽ chơi cầu lông.",
-      "exampleAudioUrl": "/media/e5/audio/patterns/unit-13/l1-p05.mp3",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-13/l1-qa05.mp3",
       "tags": [
         "hk2",
         "unit-13"
@@ -72,7 +71,7 @@
       "audioUrl": "/media/e5/audio/vocab/unit-13/at-mid-autumn-festival.mp3",
       "exampleEn": "What will you do at Mid-Autumn Festival? – We'll have a party.",
       "exampleVi": "Các cậu sẽ làm gì vào Tết Trung thu? – Chúng mình sẽ tổ chức tiệc.",
-      "exampleAudioUrl": "/media/e5/audio/patterns/unit-13/l1-p07.mp3",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-13/l1-qa07.mp3",
       "tags": [
         "hk2",
         "unit-13"

@@ -12,9 +12,12 @@ export interface PlayAudioOptions {
   onError?: () => void;
 }
 
+const MAX_AUDIO_CACHE = 48;
+
 /**
  * Singleton Audio Manager for FunEnglish:
  * - Guarantees only 1 SGK audio clip plays at a time.
+ * - Caches preloaded/played HTMLAudioElement instances (bounded LRU) for 0ms repeat taps on 4G.
  * - Supports 1.0x (normal) and 0.8x (slow-learners) playback rate.
  * - Falls back gracefully to Web Speech API (en-GB) if a clip is missing.
  * - Synthesizes crisp, kid-friendly UI SFX via Web Audio API (0 KB download, 0ms latency).
@@ -23,21 +26,41 @@ class FunEnglishAudioManager {
   private currentAudio: HTMLAudioElement | null = null;
   private audioCtx: AudioContext | null = null;
   private sfxEnabled = true;
-  private preloadedUrls = new Set<string>();
+  private audioCache = new Map<string, HTMLAudioElement>();
 
   public setSfxEnabled(enabled: boolean) {
     this.sfxEnabled = enabled;
   }
 
+  private getOrCreateAudio(resolvedUrl: string): HTMLAudioElement {
+    const existing = this.audioCache.get(resolvedUrl);
+    if (existing) {
+      // Refresh LRU position
+      this.audioCache.delete(resolvedUrl);
+      this.audioCache.set(resolvedUrl, existing);
+      return existing;
+    }
+
+    const audio = new Audio(resolvedUrl);
+    audio.preload = 'auto';
+
+    if (this.audioCache.size >= MAX_AUDIO_CACHE) {
+      const oldestKey = this.audioCache.keys().next().value;
+      if (oldestKey && this.audioCache.get(oldestKey) !== this.currentAudio) {
+        this.audioCache.delete(oldestKey);
+      }
+    }
+    this.audioCache.set(resolvedUrl, audio);
+    return audio;
+  }
+
   public preload(url?: string) {
     if (typeof window === 'undefined' || !url) return;
     const resolved = getMediaUrl(url);
-    if (!resolved || this.preloadedUrls.has(resolved)) return;
-    this.preloadedUrls.add(resolved);
+    if (!resolved || this.audioCache.has(resolved)) return;
     try {
-      const a = new Audio();
-      a.preload = 'auto';
-      a.src = resolved;
+      const audio = this.getOrCreateAudio(resolved);
+      audio.load();
     } catch {
       // Ignore preload errors silently
     }
@@ -46,7 +69,14 @@ class FunEnglishAudioManager {
   public stop() {
     if (this.currentAudio) {
       this.currentAudio.pause();
-      this.currentAudio.currentTime = 0;
+      try {
+        this.currentAudio.currentTime = 0;
+      } catch {
+        // Ignore seek error before metadata loads
+      }
+      this.currentAudio.onplay = null;
+      this.currentAudio.onended = null;
+      this.currentAudio.onerror = null;
       this.currentAudio = null;
     }
     if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
@@ -68,7 +98,12 @@ class FunEnglishAudioManager {
       return;
     }
 
-    const audio = new Audio(resolved);
+    const audio = this.getOrCreateAudio(resolved);
+    try {
+      audio.currentTime = 0;
+    } catch {
+      // Ignore seek before ready
+    }
     audio.playbackRate = rate;
     this.currentAudio = audio;
 
@@ -83,6 +118,7 @@ class FunEnglishAudioManager {
       if (this.currentAudio === audio) {
         this.currentAudio = null;
       }
+      this.audioCache.delete(resolved);
       if (options.fallbackText) {
         this.speakFallback(options.fallbackText, rate, options);
       } else {

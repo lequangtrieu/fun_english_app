@@ -8,7 +8,6 @@
   "summaryVi": "Hỏi đáp về các hoạt động chuẩn bị Tết và những nơi sẽ đi vào dịp Tết bằng thì Tương lai đơn (Will you...? / Where will you go...?).",
   "icon": "🧧",
   "themeColor": "#EF4444",
-  "posterUrl": "/media/e5/posters/unit-12.webp",
   "vocab": [
     {
       "id": "e5-u12-decorate-the-house",
@@ -21,7 +20,7 @@
       "audioUrl": "/media/e5/audio/vocab/unit-12/decorate-the-house.mp3",
       "exampleEn": "Will you decorate the house for Tet? – Yes, I will.",
       "exampleVi": "Cậu sẽ trang trí nhà đón Tết chứ? – Có chứ.",
-      "exampleAudioUrl": "/media/e5/audio/patterns/unit-12/l1-p01.mp3",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-12/l1-qa01.mp3",
       "tags": [
         "hk2",
         "unit-12"
@@ -38,7 +37,7 @@
       "audioUrl": "/media/e5/audio/vocab/unit-12/do-the-shopping.mp3",
       "exampleEn": "Will you do the shopping for Tet? – Yes, I will.",
       "exampleVi": "Cậu sẽ đi mua sắm Tết chứ? – Có chứ.",
-      "exampleAudioUrl": "/media/e5/audio/patterns/unit-12/l1-p03.mp3",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-12/l1-qa03.mp3",
       "tags": [
         "hk2",
         "unit-12"

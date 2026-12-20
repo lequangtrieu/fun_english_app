@@ -8,7 +8,6 @@
   "summaryVi": "Hỏi vị trí các phòng học theo tầng (ground/first/second/third floor) và hỏi/chỉ đường lịch sự trong trường (Could you tell me the way to...?).",
   "icon": "🏫",
   "themeColor": "#0EA5E9",
-  "posterUrl": "/media/e5/posters/unit-06.webp",
   "vocab": [
     {
       "id": "e5-u06-ground-floor",

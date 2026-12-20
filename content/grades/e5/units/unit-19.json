@@ -8,7 +8,6 @@
   "summaryVi": "Nêu cảm nhận về các danh lam thắng cảnh (What do you think of...?) và hỏi đáp khoảng cách bằng km (How far is it from... to...?).",
   "icon": "🏞️",
   "themeColor": "#06B6D4",
-  "posterUrl": "/media/e5/posters/unit-19.webp",
   "vocab": [
     {
       "id": "e5-u19-ban-gioc-waterfall",
@@ -21,7 +20,7 @@
       "audioUrl": "/media/e5/audio/vocab/unit-19/ban-gioc-waterfall.mp3",
       "exampleEn": "What do you think of Ban Gioc Waterfall? – I think it's peaceful.",
       "exampleVi": "Cậu thấy Thác Bản Giốc thế nào? – Mình thấy nó yên bình.",
-      "exampleAudioUrl": "/media/e5/audio/patterns/unit-19/l1-p01.mp3",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-19/l1-qa01.mp3",
       "tags": [
         "hk2",
         "unit-19"
@@ -38,7 +37,7 @@
       "audioUrl": "/media/e5/audio/vocab/unit-19/hoi-an-old-town.mp3",
       "exampleEn": "What do you think of Hoi An Old Town? – I think it's exciting.",
       "exampleVi": "Cậu thấy Phố cổ Hội An thế nào? – Mình thấy nó sôi động.",
-      "exampleAudioUrl": "/media/e5/audio/patterns/unit-19/l1-p03.mp3",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-19/l1-qa03.mp3",
       "tags": [
         "hk2",
         "unit-19"
@@ -55,7 +54,7 @@
       "audioUrl": "/media/e5/audio/vocab/unit-19/sydney-opera-house.mp3",
       "exampleEn": "What do you think of Sydney Opera House? – I think it's beautiful.",
       "exampleVi": "Cậu thấy Nhà hát Opera Sydney thế nào? – Mình thấy nó đẹp.",
-      "exampleAudioUrl": "/media/e5/audio/patterns/unit-19/l1-p05.mp3",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-19/l1-qa05.mp3",
       "tags": [
         "hk2",
         "unit-19"

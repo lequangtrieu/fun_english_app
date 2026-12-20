@@ -16,6 +16,7 @@ import type { UnitData } from '@/types/schema';
 import { audioManager } from '@/lib/audio/AudioManager';
 import { useProgressStore } from '@/lib/storage/useProgressStore';
 import { FlashcardDeck } from '@/features/vocab/FlashcardDeck';
+import { VocabDictationSprint } from '@/features/vocab/VocabDictationSprint';
 import { SentenceBuilder } from '@/features/patterns/SentenceBuilder';
 import { ExerciseRunner } from '@/features/exercises/ExerciseRunner';
 import { UnitCheatSheet } from '@/features/unit/UnitCheatSheet';
@@ -31,6 +32,7 @@ type TabId = 'vocab' | 'patterns' | 'practice' | 'phonics' | 'summary';
 
 export function UnitShowcaseClient({ unit }: { unit: UnitData }) {
   const [tab, setTab] = useState<TabId>('vocab');
+  const [vocabMode, setVocabMode] = useState<'flashcards' | 'dictation'>('flashcards');
   const [activeTier, setActiveTier] = useState<null | 'standard' | 'advance'>(null);
   const [classroomOpen, setClassroomOpen] = useState(false);
   const { progress, recordUnitStation } = useProgressStore();
@@ -175,7 +177,48 @@ export function UnitShowcaseClient({ unit }: { unit: UnitData }) {
       </div>
 
       {/* Active Tab Content */}
-      {tab === 'vocab' && <FlashcardDeck unitId={unit.id} items={unit.vocab} />}
+      {tab === 'vocab' && (
+        <div className="space-y-4">
+          <div className="grid grid-cols-2 gap-2 bg-white p-1.5 rounded-2xl border-2 border-[#E6ECF5] max-w-md mx-auto">
+            <button
+              type="button"
+              onClick={() => {
+                audioManager.playSfx('pop');
+                setVocabMode('flashcards');
+              }}
+              className={cn(
+                'min-h-[42px] px-3 py-1.5 rounded-xl font-display font-extrabold text-sm cursor-pointer transition-all',
+                vocabMode === 'flashcards'
+                  ? 'bg-[#1CB0F6] text-white shadow-xs'
+                  : 'text-[#64748B] hover:text-[#1E293B]'
+              )}
+            >
+              🃏 Thẻ từ Flashcards
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                audioManager.playSfx('pop');
+                setVocabMode('dictation');
+              }}
+              className={cn(
+                'min-h-[42px] px-3 py-1.5 rounded-xl font-display font-extrabold text-sm cursor-pointer transition-all',
+                vocabMode === 'dictation'
+                  ? 'bg-[#FF8A3D] text-white shadow-xs'
+                  : 'text-[#64748B] hover:text-[#1E293B]'
+              )}
+            >
+              ⌨️ Nghe – Ghép chính tả
+            </button>
+          </div>
+
+          {vocabMode === 'flashcards' ? (
+            <FlashcardDeck unitId={unit.id} items={unit.vocab} />
+          ) : (
+            <VocabDictationSprint unitId={unit.id} items={unit.vocab} />
+          )}
+        </div>
+      )}
 
       {tab === 'patterns' && <SentenceBuilder patterns={unit.patterns} />}
 

@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import React from 'react';
 import { notFound } from 'next/navigation';
 import { getAllExams, getExamData, getGradeMeta } from '@/lib/content/loader';
@@ -7,6 +8,29 @@ import { ExamRunner } from '@/features/exams/ExamRunner';
 export function generateStaticParams() {
   const exams = getAllExams('e5');
   return exams.map((e) => ({ grade: 'e5', examId: e.id }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ grade: string; examId: string }>;
+}): Promise<Metadata> {
+  const { grade, examId } = await params;
+  const parsed = GradeIdSchema.safeParse(grade);
+  if (!parsed.success || parsed.data !== 'e5') return {};
+  const exam = getExamData(parsed.data, examId);
+  if (!exam) return {};
+
+  const description = `${exam.subtitleVi ?? 'Đề thi thử Tiếng Anh 5 chuẩn Thông tư 27'} • Chấm tự động thang 10.0 điểm kèm bài chữa & audio phòng thu SGK.`;
+  return {
+    title: exam.title,
+    description,
+    openGraph: {
+      title: `📝 ${exam.title} — FunEnglish`,
+      description,
+      images: ['/icon-512.png'],
+    },
+  };
 }
 
 export default async function TakeExamPage({

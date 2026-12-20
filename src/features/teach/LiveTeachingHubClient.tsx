@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import { Gift, Presentation, Printer, Sparkles, Timer, Users } from 'lucide-react';
-import type { UnitData } from '@/types/schema';
+import type { MockExamData, UnitData } from '@/types/schema';
 import { SurfaceCard } from '@/components/ui/SurfaceCard';
 import { KidButton } from '@/components/ui/KidButton';
 import { ClassroomModeStage } from '@/features/classroom/ClassroomModeStage';
@@ -11,12 +11,20 @@ import { LuckyWheelGame } from './LuckyWheelGame';
 import { MysteryBoxGame } from './MysteryBoxGame';
 import { RandomNamePicker } from './RandomNamePicker';
 import { PrintableWorksheetBuilder } from './PrintableWorksheetBuilder';
+import { PrintableMockExamBuilder } from './PrintableMockExamBuilder';
 import { cn } from '@/lib/cn';
 
 type TeachTab = 'wheel' | 'mystery' | 'picker' | 'print';
 
-export function LiveTeachingHubClient({ units }: { units: UnitData[] }) {
+export function LiveTeachingHubClient({
+  units,
+  exams = [],
+}: {
+  units: UnitData[];
+  exams?: MockExamData[];
+}) {
   const [tab, setTab] = useState<TeachTab>('wheel');
+  const [printMode, setPrintMode] = useState<'worksheet' | 'exam'>('worksheet');
   const [selectedUnitId, setSelectedUnitId] = useState(units[0]?.id ?? 'unit-01');
   const [showClassroomPro, setShowClassroomPro] = useState(false);
   const [showTimer, setShowTimer] = useState(false);
@@ -118,7 +126,42 @@ export function LiveTeachingHubClient({ units }: { units: UnitData[] }) {
       {tab === 'wheel' && <LuckyWheelGame key={`wheel-${activeUnit.id}`} unit={activeUnit} />}
       {tab === 'mystery' && <MysteryBoxGame key={`box-${activeUnit.id}`} unit={activeUnit} />}
       {tab === 'picker' && <RandomNamePicker />}
-      {tab === 'print' && <PrintableWorksheetBuilder units={units} />}
+      {tab === 'print' && (
+        <div className="space-y-4">
+          <div className="no-print grid grid-cols-2 gap-2 bg-white p-1.5 rounded-2xl border-2 border-[#E6ECF5] max-w-xl">
+            <button
+              type="button"
+              onClick={() => setPrintMode('worksheet')}
+              className={cn(
+                'min-h-[42px] px-3 py-1.5 rounded-xl font-display font-extrabold text-xs sm:text-sm cursor-pointer transition-all',
+                printMode === 'worksheet'
+                  ? 'bg-[#58CC02] text-white shadow-xs'
+                  : 'text-[#64748B] hover:text-[#1E293B]'
+              )}
+            >
+              📄 Phiếu bài tập trộn Unit
+            </button>
+            <button
+              type="button"
+              onClick={() => setPrintMode('exam')}
+              className={cn(
+                'min-h-[42px] px-3 py-1.5 rounded-xl font-display font-extrabold text-xs sm:text-sm cursor-pointer transition-all',
+                printMode === 'exam'
+                  ? 'bg-[#1CB0F6] text-white shadow-xs'
+                  : 'text-[#64748B] hover:text-[#1E293B]'
+              )}
+            >
+              📝 6 Đề thi thử TT27 (10đ)
+            </button>
+          </div>
+
+          {printMode === 'worksheet' ? (
+            <PrintableWorksheetBuilder units={units} />
+          ) : (
+            <PrintableMockExamBuilder exams={exams} />
+          )}
+        </div>
+      )}
 
       {/* Fullscreen Classroom Mode Pro Overlay */}
       {showClassroomPro && (

@@ -18,12 +18,39 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: 'FunEnglish — Tiếng Anh Tiểu học Global Success',
+  metadataBase: new URL('https://fun-english-app.vercel.app'),
+  title: {
+    default: 'FunEnglish — Tiếng Anh Tiểu học Global Success',
+    template: '%s | FunEnglish',
+  },
   description:
     'Webapp tự học từ vựng, mẫu câu, ôn tập học kỳ và luyện thi Tiếng Anh Tiểu học bám sát SGK Global Success & chuẩn Thông tư 27.',
   icons: {
     icon: '/icon-192.png',
     apple: '/apple-touch-icon.png',
+  },
+  openGraph: {
+    type: 'website',
+    locale: 'vi_VN',
+    siteName: 'FunEnglish',
+    title: 'FunEnglish — Tiếng Anh Tiểu học Global Success',
+    description:
+      'Học từ vựng, ghép mẫu câu, luyện trọng âm và làm đề thi thử 10 điểm chuẩn SGK Global Success — miễn phí, vào học ngay không cần tài khoản.',
+    images: [
+      {
+        url: '/icon-512.png',
+        width: 512,
+        height: 512,
+        alt: 'FunEnglish — Tiếng Anh Tiểu học Global Success',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary',
+    title: 'FunEnglish — Tiếng Anh Tiểu học Global Success',
+    description:
+      'Tự học từ vựng, mẫu câu và luyện thi thử Tiếng Anh Tiểu học bám sát SGK Global Success.',
+    images: ['/icon-512.png'],
   },
   appleWebApp: {
     capable: true,

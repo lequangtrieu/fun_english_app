@@ -1,14 +1,27 @@
+import type { Metadata } from 'next';
 import React from 'react';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ArrowLeft } from 'lucide-react';
-import { getAllReadyUnits } from '@/lib/content/loader';
+import { getAllExams, getAllReadyUnits } from '@/lib/content/loader';
 import { GradeIdSchema } from '@/types/schema';
 import { LiveTeachingHubClient } from '@/features/teach/LiveTeachingHubClient';
 
 export function generateStaticParams() {
   return [{ grade: 'e5' }];
 }
+
+export const metadata: Metadata = {
+  title: 'Góc Dạy học Trên lớp (Teacher Toolkit)',
+  description:
+    'Bộ công cụ dạy học trực tiếp trên lớp 0đ cho giáo viên Tiếng Anh 5 Global Success: Chiếu bảng Pro, Vòng quay 4 Tổ, 12 Ô số Bí mật, Quay tên HS & In Phiếu/Đề thi A4.',
+  openGraph: {
+    title: '👩‍🏫 Góc Giáo viên FunEnglish — Teacher Toolkit',
+    description:
+      'Chiếu bảng Pro, Game 4 Tổ, Quay tên học sinh & In nhanh Phiếu bài tập / Đề thi thử TT27 ra giấy A4.',
+    images: ['/icon-512.png'],
+  },
+};
 
 export default async function LiveTeachingPage({
   params,
@@ -22,6 +35,7 @@ export default async function LiveTeachingPage({
   }
 
   const units = getAllReadyUnits(parsed.data);
+  const exams = getAllExams(parsed.data);
 
   return (
     <div className="space-y-4 sm:space-y-6">
@@ -38,12 +52,12 @@ export default async function LiveTeachingPage({
             👩‍🏫 Góc Dạy học Trên lớp (Teacher Toolkit)
           </h1>
           <p className="text-sm font-semibold text-[#64748B]">
-            Chiếu bảng Pro, Game 4 Tổ (Vòng quay &amp; Ô số Bí mật), Quay tên HS &amp; In nhanh Phiếu A4 PDF
+            Chiếu bảng Pro, Game 4 Tổ (Vòng quay &amp; Ô số Bí mật), Quay tên HS &amp; In nhanh Phiếu/Đề thi A4
           </p>
         </div>
       </div>
 
-      <LiveTeachingHubClient units={units} />
+      <LiveTeachingHubClient units={units} exams={exams} />
     </div>
   );
 }

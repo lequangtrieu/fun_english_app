@@ -8,7 +8,6 @@
   "summaryVi": "Hỏi đáp về thời tiết các mùa (How's the weather in...?) và trang phục thường mặc theo mùa (What do you usually wear in...?).",
   "icon": "🌦️",
   "themeColor": "#F59E0B",
-  "posterUrl": "/media/e5/posters/unit-16.webp",
   "vocab": [
     {
       "id": "e5-u16-summer",
@@ -21,7 +20,7 @@
       "audioUrl": "/media/e5/audio/vocab/unit-16/summer.mp3",
       "exampleEn": "How's the weather in Ha Noi in summer? – It's hot.",
       "exampleVi": "Thời tiết Hà Nội mùa hè thế nào? – Trời nóng.",
-      "exampleAudioUrl": "/media/e5/audio/patterns/unit-16/l1-p01.mp3",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-16/l1-qa01.mp3",
       "tags": [
         "hk2",
         "unit-16"
@@ -38,7 +37,7 @@
       "audioUrl": "/media/e5/audio/vocab/unit-16/autumn.mp3",
       "exampleEn": "How's the weather in Ha Noi in autumn? – It's cool.",
       "exampleVi": "Thời tiết Hà Nội mùa thu thế nào? – Trời mát.",
-      "exampleAudioUrl": "/media/e5/audio/patterns/unit-16/l1-p03.mp3",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-16/l1-qa03.mp3",
       "tags": [
         "hk2",
         "unit-16"
@@ -55,7 +54,7 @@
       "audioUrl": "/media/e5/audio/vocab/unit-16/winter.mp3",
       "exampleEn": "How's the weather in Ha Noi in winter? – It's cold.",
       "exampleVi": "Thời tiết Hà Nội mùa đông thế nào? – Trời lạnh.",
-      "exampleAudioUrl": "/media/e5/audio/patterns/unit-16/l1-p05.mp3",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-16/l1-qa05.mp3",
       "tags": [
         "hk2",
         "unit-16"
@@ -72,7 +71,7 @@
       "audioUrl": "/media/e5/audio/vocab/unit-16/spring.mp3",
       "exampleEn": "How's the weather in Ha Noi in spring? – It's warm.",
       "exampleVi": "Thời tiết Hà Nội mùa xuân thế nào? – Trời ấm áp.",
-      "exampleAudioUrl": "/media/e5/audio/patterns/unit-16/l1-p07.mp3",
+      "exampleAudioUrl": "/media/e5/audio/patterns/unit-16/l1-qa07.mp3",
       "tags": [
         "hk2",
         "unit-16"

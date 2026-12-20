@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ArrowLeft } from 'lucide-react';
@@ -7,6 +8,28 @@ import { LearningPathMap } from '@/features/map/LearningPathMap';
 
 export function generateStaticParams() {
   return [{ grade: 'e5' }];
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ grade: string }>;
+}): Promise<Metadata> {
+  const { grade } = await params;
+  const parsed = GradeIdSchema.safeParse(grade);
+  if (!parsed.success || parsed.data !== 'e5') return {};
+  const meta = getGradeMeta(parsed.data);
+  const title = `Bản đồ ${meta.nameVi} (Unit 1–20)`;
+  const description = `Trọn bộ 20 Unit ${meta.bookTitle}: Từ vựng chuẩn giọng SGK, Mẫu câu tương tác, Ôn Học kỳ & 6 Đề thi thử TT27.`;
+  return {
+    title,
+    description,
+    openGraph: {
+      title: `${title} — FunEnglish`,
+      description,
+      images: ['/icon-512.png'],
+    },
+  };
 }
 
 export default async function GradeMapPage({
@@ -38,7 +61,7 @@ export default async function GradeMapPage({
           <p className="text-base font-semibold text-[#64748B] mt-1">{meta.bookTitle}</p>
         </div>
         <span className="px-4 py-2 rounded-2xl bg-[#ECFDDF] border-2 border-[#BBF7D0] font-display font-bold text-sm text-[#166534]">
-          ✅ Trọn bộ Học kỳ 1 (Unit 1–10) đã sẵn sàng!
+          ✅ Trọn bộ cả năm (Unit 1–20) đã sẵn sàng!
         </span>
       </div>
 

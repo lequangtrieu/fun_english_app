@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ArrowLeft } from 'lucide-react';
@@ -8,6 +9,37 @@ import { UnitShowcaseClient } from '@/features/unit/UnitShowcaseClient';
 export function generateStaticParams() {
   const units = getAllReadyUnits('e5');
   return units.map((u) => ({ grade: 'e5', unitSlug: u.id }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ grade: string; unitSlug: string }>;
+}): Promise<Metadata> {
+  const { grade, unitSlug } = await params;
+  const parsed = GradeIdSchema.safeParse(grade);
+  if (!parsed.success) return {};
+  const unit = getUnitData(parsed.data, unitSlug);
+  if (!unit) return {};
+
+  const title = `Unit ${unit.number}: ${unit.titleEn} (${unit.titleVi})`;
+  const description = `${unit.summaryVi} Gồm ${unit.vocab.length} thẻ từ giọng SGK, ${unit.patterns.length} mẫu câu & ${unit.exercises.length} bài tập tương tác.`;
+  const previewImage = unit.vocab[0]?.imageUrl || '/icon-512.png';
+
+  return {
+    title,
+    description,
+    openGraph: {
+      title: `${unit.icon} ${title} — FunEnglish`,
+      description,
+      images: [
+        {
+          url: previewImage,
+          alt: title,
+        },
+      ],
+    },
+  };
 }
 
 export default async function UnitPage({

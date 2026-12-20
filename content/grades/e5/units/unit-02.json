@@ -8,7 +8,6 @@
   "summaryVi": "Hỏi đáp về loại nhà ở (house, flat, building, tower) và địa chỉ nhà (số nhà + tên đường).",
   "icon": "🏠",
   "themeColor": "#FF8A3D",
-  "posterUrl": "/media/e5/posters/unit-02.webp",
   "vocab": [
     {
       "id": "e5-u02-house",
