@@ -2,17 +2,22 @@
 
 import React, { useCallback, useEffect, useState } from 'react';
 import {
+  ArrowDownRight,
+  ArrowUpRight,
+  AudioLines,
   BookOpen,
   ChevronLeft,
   ChevronRight,
   Eye,
   EyeOff,
   Maximize2,
+  MessageCircle,
   MessageSquareText,
   Minimize2,
   Plus,
   RotateCcw,
   Shuffle,
+  Timer,
   Trophy,
   Volume2,
   X,
@@ -21,20 +26,30 @@ import type { UnitData, VocabItem } from '@/types/schema';
 import { getMediaUrl } from '@/lib/media/mediaUrl';
 import { audioManager } from '@/lib/audio/AudioManager';
 import { AudioPlayButton } from '@/components/audio/AudioPlayButton';
+import { ClassroomTimerBar } from './ClassroomTimerBar';
 import { cn } from '@/lib/cn';
+
+type StageMode = 'vocab' | 'patterns' | 'roleplay' | 'phonics';
 
 interface ClassroomModeStageProps {
   unit: UnitData;
-  initialMode?: 'vocab' | 'patterns';
+  initialMode?: StageMode;
   onClose: () => void;
 }
+
+const TEAM_CONFIGS = [
+  { id: 0, name: 'Tổ 1', emoji: '🔵', border: 'border-[#BAE6FD]', text: 'text-[#0284C7]', btn: 'bg-[#1CB0F6]' },
+  { id: 1, name: 'Tổ 2', emoji: '🟠', border: 'border-[#FED7AA]', text: 'text-[#EA580C]', btn: 'bg-[#FF8A3D]' },
+  { id: 2, name: 'Tổ 3', emoji: '🟢', border: 'border-[#BBF7D0]', text: 'text-[#15803D]', btn: 'bg-[#58CC02]' },
+  { id: 3, name: 'Tổ 4', emoji: '🟣', border: 'border-[#DDD6FE]', text: 'text-[#6D28D9]', btn: 'bg-[#8B5CF6]' },
+];
 
 export function ClassroomModeStage({
   unit,
   initialMode = 'vocab',
   onClose,
 }: ClassroomModeStageProps) {
-  const [stageMode, setStageMode] = useState<'vocab' | 'patterns'>(initialMode);
+  const [stageMode, setStageMode] = useState<StageMode>(initialMode);
   const [isBrowserFullscreen, setIsBrowserFullscreen] = useState(false);
 
   // Flashcard classroom state
@@ -50,15 +65,24 @@ export function ClassroomModeStage({
   const [slotIdx, setSlotIdx] = useState(0);
   const [hideAnswer, setHideAnswer] = useState(false);
 
-  // Optional 2-Team Quick Scoreboard for class warm-up games
+  // Role-play dialogue state
+  const [rpLessonIdx, setRpLessonIdx] = useState(0);
+  const [rpVisibleCount, setRpVisibleCount] = useState(1);
+  const [rpMutedSide, setRpMutedSide] = useState<'none' | 'A' | 'B'>('none');
+  const [rpShowVi, setRpShowVi] = useState(true);
+
+  // Optional Classroom Tools: Timer + 2 or 4 Team Scoreboard
+  const [showTimer, setShowTimer] = useState(false);
   const [showScoreboard, setShowScoreboard] = useState(false);
-  const [teamAScore, setTeamAScore] = useState(0);
-  const [teamBScore, setTeamBScore] = useState(0);
+  const [teamCount, setTeamCount] = useState<2 | 4>(2);
+  const [teamScores, setTeamScores] = useState<[number, number, number, number]>([0, 0, 0, 0]);
 
   const currentCard = deck[cardIdx] ?? deck[0];
   const currentPattern = unit.patterns[patternIdx] ?? unit.patterns[0];
   const primarySlot = currentPattern?.slots[0];
   const currentOption = primarySlot?.options[slotIdx] ?? primarySlot?.options[0];
+  const rpPattern = unit.patterns[rpLessonIdx] ?? unit.patterns[0];
+  const rpDialogues = rpPattern?.dialogues ?? [];
 
   // Lock background body scroll while Classroom Mode is open
   useEffect(() => {
@@ -73,7 +97,6 @@ export function ClassroomModeStage({
     };
   }, []);
 
-  // Track browser fullscreen state
   useEffect(() => {
     const onFsChange = () => {
       setIsBrowserFullscreen(Boolean(document.fullscreenElement));
@@ -82,7 +105,6 @@ export function ClassroomModeStage({
     return () => document.removeEventListener('fullscreenchange', onFsChange);
   }, []);
 
-  // Preload current & next vocab card audio
   useEffect(() => {
     if (!currentCard) return;
     audioManager.preload(currentCard.audioUrl);
@@ -128,12 +150,7 @@ export function ClassroomModeStage({
     }
   };
 
-  // Keyboard / Presenter Remote shortcuts:
-  // ArrowLeft / ArrowRight: prev/next card or pattern option
-  // Space: toggle reveal word / reveal answer
-  // KeyA: play current SGK audio
-  // Digit 1..4 (in patterns mode): jump to option 1..4
-  // Escape: close Classroom Mode (if not exiting native fullscreen first)
+  // Keyboard / Presenter Remote shortcuts
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
@@ -157,7 +174,7 @@ export function ClassroomModeStage({
           e.preventDefault();
           void audioManager.playClip(currentCard.audioUrl, { fallbackText: currentCard.word });
         }
-      } else {
+      } else if (stageMode === 'patterns') {
         const optCount = primarySlot?.options.length ?? 0;
         if (e.key === 'ArrowRight' && optCount > 0) {
           e.preventDefault();
@@ -183,32 +200,51 @@ export function ClassroomModeStage({
             fallbackText: currentOption.answerEn ?? currentOption.en,
           });
         }
+      } else if (stageMode === 'roleplay') {
+        if (e.key === 'ArrowRight' || e.code === 'Space') {
+          e.preventDefault();
+          setRpVisibleCount((c) => Math.min(rpDialogues.length, c + 1));
+        } else if (e.key === 'ArrowLeft') {
+          e.preventDefault();
+          setRpVisibleCount((c) => Math.max(1, c - 1));
+        }
       }
     };
 
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [stageMode, handleNextCard, handlePrevCard, currentCard, primarySlot, currentOption, onClose]);
+  }, [
+    stageMode,
+    handleNextCard,
+    handlePrevCard,
+    currentCard,
+    primarySlot,
+    currentOption,
+    rpDialogues.length,
+    onClose,
+  ]);
 
-  const addTeamPoint = (team: 'A' | 'B') => {
+  const addTeamPoint = (idx: number) => {
     audioManager.playSfx('correct');
-    if (team === 'A') setTeamAScore((s) => s + 1);
-    else setTeamBScore((s) => s + 1);
+    setTeamScores((prev) => {
+      const next = [...prev] as [number, number, number, number];
+      next[idx] += 1;
+      return next;
+    });
   };
 
   return (
     <div
       role="dialog"
       aria-modal="true"
-      aria-label="Chế độ Chiếu bảng lớp FunEnglish"
+      aria-label="Chế độ Chiếu bảng lớp Pro FunEnglish"
       className="fixed inset-0 z-50 bg-[#FFFDF7] flex flex-col overflow-hidden select-none"
     >
       {/* Top Projector Toolbar — Clean, Zero Student Personal Info */}
-      <header className="shrink-0 bg-white border-b-2 border-[#E6ECF5] px-3 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-2">
-        {/* Left: Unit Identity */}
-        <div className="flex items-center gap-2.5 min-w-0">
+      <header className="shrink-0 bg-white border-b-2 border-[#E6ECF5] px-3 sm:px-5 py-2.5 flex flex-wrap items-center justify-between gap-2">
+        <div className="flex items-center gap-2 min-w-0">
           <span
-            className="w-10 h-10 rounded-2xl flex items-center justify-center text-xl shrink-0 border-b-2"
+            className="w-9 h-9 rounded-2xl flex items-center justify-center text-lg shrink-0 border-b-2"
             style={{
               backgroundColor: `${unit.themeColor}22`,
               borderColor: `${unit.themeColor}66`,
@@ -216,140 +252,153 @@ export function ClassroomModeStage({
           >
             {unit.icon}
           </span>
-          <div className="min-w-0">
-            <div className="flex items-center gap-2">
-              <span className="px-2 py-0.5 rounded-lg bg-[#EFF6FF] text-[#1D4ED8] font-display font-extrabold text-xs">
-                📺 CHIẾU LỚP
-              </span>
-              <span className="font-display font-extrabold text-base sm:text-xl text-[#1E293B] truncate">
-                Unit {unit.number}: {unit.titleEn}
-              </span>
-            </div>
+          <div className="min-w-0 flex items-center gap-1.5">
+            <span className="px-2 py-0.5 rounded-lg bg-[#EFF6FF] text-[#1D4ED8] font-display font-extrabold text-[11px] shrink-0">
+              📺 PRO
+            </span>
+            <span className="font-display font-extrabold text-sm sm:text-lg text-[#1E293B] truncate">
+              U{unit.number}: {unit.titleEn}
+            </span>
           </div>
         </div>
 
-        {/* Center: Mode Switcher */}
-        <div className="inline-flex bg-[#F1F5F9] p-1 rounded-2xl border border-[#E2E8F0]">
-          <button
-            type="button"
-            onClick={() => {
-              audioManager.playSfx('pop');
-              setStageMode('vocab');
-            }}
-            className={cn(
-              'min-h-[40px] px-3.5 sm:px-5 rounded-xl font-display font-extrabold text-sm sm:text-base inline-flex items-center gap-1.5 cursor-pointer transition-all',
-              stageMode === 'vocab'
-                ? 'bg-[#1CB0F6] text-white shadow-xs'
-                : 'text-[#475569] hover:text-[#1E293B]'
-            )}
-          >
-            <BookOpen className="w-4 h-4" />
-            <span>Từ vựng ({deck.length})</span>
-          </button>
-          <button
-            type="button"
-            onClick={() => {
-              audioManager.playSfx('pop');
-              setStageMode('patterns');
-            }}
-            className={cn(
-              'min-h-[40px] px-3.5 sm:px-5 rounded-xl font-display font-extrabold text-sm sm:text-base inline-flex items-center gap-1.5 cursor-pointer transition-all',
-              stageMode === 'patterns'
-                ? 'bg-[#FF8A3D] text-white shadow-xs'
-                : 'text-[#475569] hover:text-[#1E293B]'
-            )}
-          >
-            <MessageSquareText className="w-4 h-4" />
-            <span>Mẫu câu</span>
-          </button>
+        {/* Center: 4 Projector Mode Tabs */}
+        <div className="inline-flex bg-[#F1F5F9] p-1 rounded-2xl border border-[#E2E8F0] overflow-x-auto max-w-full">
+          {(
+            [
+              { id: 'vocab', label: 'Từ vựng', icon: BookOpen, activeBg: 'bg-[#1CB0F6]' },
+              { id: 'patterns', label: 'Mẫu câu', icon: MessageSquareText, activeBg: 'bg-[#FF8A3D]' },
+              { id: 'roleplay', label: 'Hội thoại', icon: MessageCircle, activeBg: 'bg-[#58CC02]' },
+              { id: 'phonics', label: 'Phonics', icon: AudioLines, activeBg: 'bg-[#7C3AED]' },
+            ] as const
+          ).map((m) => {
+            const Icon = m.icon;
+            return (
+              <button
+                key={m.id}
+                type="button"
+                onClick={() => {
+                  audioManager.playSfx('pop');
+                  setStageMode(m.id);
+                }}
+                className={cn(
+                  'min-h-[38px] px-3 sm:px-4 rounded-xl font-display font-extrabold text-xs sm:text-sm inline-flex items-center gap-1.5 cursor-pointer transition-all shrink-0',
+                  stageMode === m.id
+                    ? `${m.activeBg} text-white shadow-xs`
+                    : 'text-[#475569] hover:text-[#1E293B]'
+                )}
+              >
+                <Icon className="w-4 h-4" />
+                <span>{m.label}</span>
+              </button>
+            );
+          })}
         </div>
 
-        {/* Right: Team Scoreboard Toggle, Native Fullscreen, Exit */}
-        <div className="flex items-center gap-2">
+        {/* Right: Timer, Team Scoreboard, Fullscreen, Exit */}
+        <div className="flex items-center gap-1.5">
+          <button
+            type="button"
+            onClick={() => setShowTimer((v) => !v)}
+            title="Bật/tắt đồng hồ bấm giờ thảo luận nhóm"
+            className={cn(
+              'min-h-[38px] px-2.5 sm:px-3 rounded-xl border-2 font-display font-bold text-xs sm:text-sm inline-flex items-center gap-1 cursor-pointer',
+              showTimer
+                ? 'bg-[#EFF6FF] border-[#1CB0F6] text-[#0369A1]'
+                : 'bg-white border-[#E6ECF5] text-[#475569] hover:border-[#1CB0F6]'
+            )}
+          >
+            <Timer className="w-4 h-4" />
+            <span className="hidden md:inline">Bấm giờ</span>
+          </button>
+
           <button
             type="button"
             onClick={() => setShowScoreboard((v) => !v)}
-            title="Bật/tắt bảng điểm 2 đội chơi trên lớp"
+            title="Bật/tắt bảng điểm 2–4 tổ"
             className={cn(
-              'min-h-[40px] px-3 rounded-xl border-2 font-display font-bold text-xs sm:text-sm inline-flex items-center gap-1.5 cursor-pointer transition-all',
+              'min-h-[38px] px-2.5 sm:px-3 rounded-xl border-2 font-display font-bold text-xs sm:text-sm inline-flex items-center gap-1 cursor-pointer',
               showScoreboard
                 ? 'bg-[#FEFCE8] border-[#FDE047] text-[#B45309]'
                 : 'bg-white border-[#E6ECF5] text-[#475569] hover:border-[#FDE047]'
             )}
           >
             <Trophy className="w-4 h-4" />
-            <span className="hidden sm:inline">2 Đội</span>
+            <span className="hidden md:inline">Bảng điểm</span>
           </button>
 
           <button
             type="button"
             onClick={toggleFullscreen}
-            title={isBrowserFullscreen ? 'Thu nhỏ màn hình' : 'Phóng toàn màn hình Tivi/Máy chiếu'}
-            className="hidden sm:inline-flex min-h-[40px] px-3 rounded-xl border-2 border-[#E6ECF5] bg-white hover:border-[#1CB0F6] text-[#475569] font-display font-bold text-sm items-center gap-1.5 cursor-pointer"
+            title={isBrowserFullscreen ? 'Thu nhỏ' : 'Toàn màn hình Tivi/Máy chiếu'}
+            className="hidden sm:inline-flex min-h-[38px] px-2.5 rounded-xl border-2 border-[#E6ECF5] bg-white hover:border-[#1CB0F6] text-[#475569] items-center cursor-pointer"
           >
-            {isBrowserFullscreen ? (
-              <>
-                <Minimize2 className="w-4 h-4" /> Thu nhỏ
-              </>
-            ) : (
-              <>
-                <Maximize2 className="w-4 h-4" /> Toàn màn hình
-              </>
-            )}
+            {isBrowserFullscreen ? <Minimize2 className="w-4 h-4" /> : <Maximize2 className="w-4 h-4" />}
           </button>
 
           <button
             type="button"
             onClick={onClose}
-            className="min-h-[40px] px-3.5 rounded-xl bg-[#FFF1F2] border-2 border-[#FECDD3] hover:bg-[#FFE4E6] text-[#BE123C] font-display font-extrabold text-sm inline-flex items-center gap-1.5 cursor-pointer"
+            className="min-h-[38px] px-3 rounded-xl bg-[#FFF1F2] border-2 border-[#FECDD3] hover:bg-[#FFE4E6] text-[#BE123C] font-display font-extrabold text-xs sm:text-sm inline-flex items-center gap-1 cursor-pointer"
           >
             <X className="w-4 h-4" /> Thoát
           </button>
         </div>
       </header>
 
-      {/* Optional Compact 2-Team Classroom Scoreboard Strip */}
+      {/* Optional Classroom Timer Strip */}
+      {showTimer && <ClassroomTimerBar />}
+
+      {/* Optional 2-Team or 4-Team Scoreboard Strip */}
       {showScoreboard && (
-        <div className="shrink-0 bg-[#FEFCE8] border-b-2 border-[#FEF08A] px-4 py-2 flex flex-wrap items-center justify-center gap-3 sm:gap-6">
-          <div className="flex items-center gap-2.5 bg-white px-3.5 py-1.5 rounded-2xl border-2 border-[#BAE6FD]">
-            <span className="font-display font-extrabold text-base text-[#0284C7]">🔵 Team A</span>
-            <span className="font-display font-extrabold text-2xl text-[#1E293B] min-w-[28px] text-center">
-              {teamAScore}
-            </span>
-            <button
-              type="button"
-              onClick={() => addTeamPoint('A')}
-              className="w-8 h-8 rounded-xl bg-[#1CB0F6] text-white flex items-center justify-center cursor-pointer active:scale-95"
-              aria-label="Cộng 1 điểm cho Team A"
-            >
-              <Plus className="w-5 h-5" />
-            </button>
+        <div className="shrink-0 bg-[#FEFCE8] border-b-2 border-[#FEF08A] px-3 py-2 flex flex-wrap items-center justify-center gap-2 sm:gap-3">
+          <div className="inline-flex bg-white p-0.5 rounded-xl border border-[#FDE68A]">
+            {([2, 4] as const).map((cnt) => (
+              <button
+                key={cnt}
+                type="button"
+                onClick={() => setTeamCount(cnt)}
+                className={cn(
+                  'px-2.5 py-1 rounded-lg font-display font-extrabold text-xs cursor-pointer',
+                  teamCount === cnt ? 'bg-[#EAB308] text-white' : 'text-[#854D0E]'
+                )}
+              >
+                {cnt} Tổ
+              </button>
+            ))}
           </div>
 
-          <div className="flex items-center gap-2.5 bg-white px-3.5 py-1.5 rounded-2xl border-2 border-[#FED7AA]">
-            <span className="font-display font-extrabold text-base text-[#EA580C]">🟠 Team B</span>
-            <span className="font-display font-extrabold text-2xl text-[#1E293B] min-w-[28px] text-center">
-              {teamBScore}
-            </span>
-            <button
-              type="button"
-              onClick={() => addTeamPoint('B')}
-              className="w-8 h-8 rounded-xl bg-[#FF8A3D] text-white flex items-center justify-center cursor-pointer active:scale-95"
-              aria-label="Cộng 1 điểm cho Team B"
+          {TEAM_CONFIGS.slice(0, teamCount).map((t) => (
+            <div
+              key={t.id}
+              className={cn('flex items-center gap-2 bg-white px-3 py-1 rounded-2xl border-2', t.border)}
             >
-              <Plus className="w-5 h-5" />
-            </button>
-          </div>
+              <span className={cn('font-display font-extrabold text-sm sm:text-base', t.text)}>
+                {t.emoji} {t.name}
+              </span>
+              <span className="font-display font-extrabold text-xl sm:text-2xl text-[#1E293B] min-w-[24px] text-center">
+                {teamScores[t.id]}
+              </span>
+              <button
+                type="button"
+                onClick={() => addTeamPoint(t.id)}
+                className={cn(
+                  'w-8 h-8 rounded-xl text-white flex items-center justify-center cursor-pointer active:scale-95',
+                  t.btn
+                )}
+                aria-label={`Cộng 1 điểm cho ${t.name}`}
+              >
+                <Plus className="w-4 h-4" />
+              </button>
+            </div>
+          ))}
 
           <button
             type="button"
-            onClick={() => {
-              setTeamAScore(0);
-              setTeamBScore(0);
-            }}
+            onClick={() => setTeamScores([0, 0, 0, 0])}
             className="text-xs font-extrabold text-[#64748B] hover:text-[#1E293B] inline-flex items-center gap-1 cursor-pointer"
           >
-            <RotateCcw className="w-3.5 h-3.5" /> Đặt lại điểm
+            <RotateCcw className="w-3.5 h-3.5" /> 0 điểm
           </button>
         </div>
       )}
@@ -358,29 +407,28 @@ export function ClassroomModeStage({
       <main className="flex-1 overflow-y-auto px-3 sm:px-8 py-4 sm:py-6 flex flex-col justify-center">
         {/* ================= MODE 1: GIANT FLASHCARD STAGE ================= */}
         {stageMode === 'vocab' && currentCard && (
-          <div className="max-w-6xl w-full mx-auto space-y-4 sm:space-y-5">
-            {/* Teacher Quick Controls */}
+          <div className="max-w-6xl w-full mx-auto space-y-4">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div className="flex flex-wrap items-center gap-2">
                 <button
                   type="button"
                   onClick={() => setShowWord((v) => !v)}
                   className={cn(
-                    'min-h-[42px] px-3.5 rounded-xl border-2 font-display font-bold text-sm inline-flex items-center gap-1.5 cursor-pointer',
+                    'min-h-[40px] px-3.5 rounded-xl border-2 font-display font-bold text-sm inline-flex items-center gap-1.5 cursor-pointer',
                     showWord
                       ? 'bg-white border-[#1CB0F6] text-[#0369A1]'
                       : 'bg-[#1CB0F6] border-[#1492CE] text-white'
                   )}
                 >
                   {showWord ? <Eye className="w-4 h-4" /> : <EyeOff className="w-4 h-4" />}
-                  {showWord ? 'Đang hiện chữ Anh' : 'Đang ẩn chữ (Đố lớp)'}
+                  {showWord ? 'Hiện chữ Anh' : 'Đang ẩn chữ (Đố lớp)'}
                 </button>
 
                 <button
                   type="button"
                   onClick={() => setShowVi((v) => !v)}
                   className={cn(
-                    'min-h-[42px] px-3.5 rounded-xl border-2 font-display font-bold text-sm inline-flex items-center gap-1.5 cursor-pointer',
+                    'min-h-[40px] px-3.5 rounded-xl border-2 font-display font-bold text-sm inline-flex items-center gap-1.5 cursor-pointer',
                     showVi
                       ? 'bg-white border-[#58CC02] text-[#15803D]'
                       : 'bg-[#F1F5F9] border-[#CBD5E1] text-[#64748B]'
@@ -393,42 +441,38 @@ export function ClassroomModeStage({
                   type="button"
                   onClick={() => setShowExample((v) => !v)}
                   className={cn(
-                    'min-h-[42px] px-3.5 rounded-xl border-2 font-display font-bold text-sm inline-flex items-center gap-1.5 cursor-pointer',
+                    'min-h-[40px] px-3.5 rounded-xl border-2 font-display font-bold text-sm inline-flex items-center gap-1.5 cursor-pointer',
                     showExample
                       ? 'bg-[#FFF7ED] border-[#FF8A3D] text-[#C2410C]'
                       : 'bg-white border-[#E6ECF5] text-[#475569]'
                   )}
                 >
-                  💬 {showExample ? 'Đang hiện ví dụ' : 'Hiện câu ví dụ'}
+                  💬 {showExample ? 'Hiện ví dụ' : 'Ẩn ví dụ'}
                 </button>
 
                 <button
                   type="button"
                   onClick={handleToggleShuffle}
                   className={cn(
-                    'min-h-[42px] px-3.5 rounded-xl border-2 font-display font-bold text-sm inline-flex items-center gap-1.5 cursor-pointer',
+                    'min-h-[40px] px-3.5 rounded-xl border-2 font-display font-bold text-sm inline-flex items-center gap-1.5 cursor-pointer',
                     isShuffled
                       ? 'bg-[#F5F3FF] border-[#8B5CF6] text-[#6D28D9]'
                       : 'bg-white border-[#E6ECF5] text-[#475569]'
                   )}
                 >
-                  <Shuffle className="w-4 h-4" /> {isShuffled ? 'Đã trộn ngẫu nhiên' : 'Trộn thẻ'}
+                  <Shuffle className="w-4 h-4" /> {isShuffled ? 'Đã trộn' : 'Trộn thẻ'}
                 </button>
               </div>
 
-              <span className="font-display font-extrabold text-base sm:text-lg text-[#64748B]">
+              <span className="font-display font-extrabold text-base text-[#64748B]">
                 Thẻ {cardIdx + 1} / {deck.length} • Lesson {currentCard.lesson}
               </span>
             </div>
 
-            {/* Giant High-Contrast Classroom Card */}
             <div className="rounded-3xl bg-white border-4 border-[#E6ECF5] shadow-md p-5 sm:p-8 lg:p-10 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
-              {/* Left: Crisp Giant Illustration */}
               <div
                 onClick={() =>
-                  void audioManager.playClip(currentCard.audioUrl, {
-                    fallbackText: currentCard.word,
-                  })
+                  void audioManager.playClip(currentCard.audioUrl, { fallbackText: currentCard.word })
                 }
                 title="Chạm vào tranh để phát âm chuẩn SGK"
                 className="lg:col-span-6 aspect-[4/3] w-full rounded-3xl bg-[#F8FAFC] border-2 border-[#E6ECF5] p-3 flex items-center justify-center cursor-pointer hover:border-[#1CB0F6] transition-all"
@@ -440,8 +484,7 @@ export function ClassroomModeStage({
                 />
               </div>
 
-              {/* Right: Giant Typography for Back-of-Classroom Readability */}
-              <div className="lg:col-span-6 flex flex-col items-center lg:items-start text-center lg:text-left space-y-4 sm:space-y-5">
+              <div className="lg:col-span-6 flex flex-col items-center lg:items-start text-center lg:text-left space-y-4">
                 {showWord ? (
                   <>
                     <h2 className="font-display font-extrabold text-4xl sm:text-6xl lg:text-7xl text-[#1E293B] leading-tight break-words">
@@ -463,13 +506,13 @@ export function ClassroomModeStage({
                       ❓ Đố cả lớp: Đây là từ gì?
                     </p>
                     <p className="text-sm sm:text-base font-bold text-[#64748B] mt-1">
-                      Bấm vào đây hoặc nhấn phím Space để hiện chữ!
+                      Bấm vào đây hoặc nhấn Space để hiện chữ!
                     </p>
                   </button>
                 )}
 
                 {showVi && (
-                  <div className="px-5 py-2.5 rounded-2xl bg-[#ECFDDF] border-2 border-[#86EFAC]">
+                  <div className="px-5 py-2 rounded-2xl bg-[#ECFDDF] border-2 border-[#86EFAC]">
                     <p className="font-display font-extrabold text-2xl sm:text-3xl text-[#166534]">
                       {currentCard.meaningVi}
                     </p>
@@ -505,36 +548,31 @@ export function ClassroomModeStage({
                   </div>
                 )}
 
-                <div className="pt-1">
-                  <AudioPlayButton
-                    audioUrl={currentCard.audioUrl}
-                    fallbackText={currentCard.word}
-                    size="md"
-                    showSlow={true}
-                    label="Nghe giọng SGK"
-                  />
-                </div>
+                <AudioPlayButton
+                  audioUrl={currentCard.audioUrl}
+                  fallbackText={currentCard.word}
+                  size="md"
+                  showSlow={true}
+                  label="Nghe giọng SGK"
+                />
               </div>
             </div>
 
-            {/* Bottom Navigation Controls + Presenter Hint */}
             <div className="flex items-center justify-between gap-3">
               <button
                 type="button"
                 onClick={handlePrevCard}
-                className="min-h-[56px] px-5 sm:px-7 rounded-2xl bg-white border-2 border-b-4 border-[#CBD5E1] hover:border-[#1CB0F6] font-display font-extrabold text-lg text-[#1E293B] inline-flex items-center gap-2 cursor-pointer active:translate-y-[2px]"
+                className="min-h-[54px] px-5 sm:px-7 rounded-2xl bg-white border-2 border-b-4 border-[#CBD5E1] hover:border-[#1CB0F6] font-display font-extrabold text-lg text-[#1E293B] inline-flex items-center gap-2 cursor-pointer"
               >
                 <ChevronLeft className="w-6 h-6" /> Thẻ trước
               </button>
-
               <p className="hidden md:block text-xs font-bold text-[#94A3B8]">
-                Phím tắt trình chiếu: ← / → chuyển thẻ • Space ẩn/hiện chữ • A nghe phát âm • ESC thoát
+                Phím bút trình chiếu: ← / → chuyển thẻ • Space ẩn/hiện chữ • A nghe audio • ESC thoát
               </p>
-
               <button
                 type="button"
                 onClick={handleNextCard}
-                className="min-h-[56px] px-5 sm:px-7 rounded-2xl bg-[#1CB0F6] border-b-4 border-[#1492CE] hover:bg-[#29B9FF] font-display font-extrabold text-lg text-white inline-flex items-center gap-2 cursor-pointer active:translate-y-[2px]"
+                className="min-h-[54px] px-5 sm:px-7 rounded-2xl bg-[#1CB0F6] border-b-4 border-[#1492CE] hover:bg-[#29B9FF] font-display font-extrabold text-lg text-white inline-flex items-center gap-2 cursor-pointer"
               >
                 Thẻ tiếp <ChevronRight className="w-6 h-6" />
               </button>
@@ -544,9 +582,8 @@ export function ClassroomModeStage({
 
         {/* ================= MODE 2: GIANT SENTENCE BUILDER STAGE ================= */}
         {stageMode === 'patterns' && currentPattern && currentOption && (
-          <div className="max-w-6xl w-full mx-auto space-y-4 sm:space-y-5">
-            {/* Lesson Switcher + Hide Answer Toggle */}
-            <div className="flex flex-wrap items-center justify-between gap-2.5">
+          <div className="max-w-6xl w-full mx-auto space-y-4">
+            <div className="flex flex-wrap items-center justify-between gap-2">
               <div className="inline-flex bg-[#FFF7ED] p-1 rounded-2xl border-2 border-[#FED7AA]">
                 {unit.patterns.map((p, idx) => (
                   <button
@@ -558,10 +595,8 @@ export function ClassroomModeStage({
                       setSlotIdx(0);
                     }}
                     className={cn(
-                      'min-h-[42px] px-5 rounded-xl font-display font-extrabold text-base sm:text-lg cursor-pointer transition-all',
-                      idx === patternIdx
-                        ? 'bg-[#FF8A3D] text-white shadow-xs'
-                        : 'text-[#9A3412] hover:bg-white/60'
+                      'min-h-[40px] px-5 rounded-xl font-display font-extrabold text-base cursor-pointer transition-all',
+                      idx === patternIdx ? 'bg-[#FF8A3D] text-white shadow-xs' : 'text-[#9A3412]'
                     )}
                   >
                     Lesson {p.lesson}
@@ -573,7 +608,7 @@ export function ClassroomModeStage({
                 type="button"
                 onClick={() => setHideAnswer((v) => !v)}
                 className={cn(
-                  'min-h-[42px] px-4 rounded-xl border-2 font-display font-bold text-sm sm:text-base inline-flex items-center gap-1.5 cursor-pointer',
+                  'min-h-[40px] px-4 rounded-xl border-2 font-display font-bold text-sm inline-flex items-center gap-1.5 cursor-pointer',
                   hideAnswer
                     ? 'bg-[#58CC02] border-[#46A302] text-white'
                     : 'bg-white border-[#58CC02] text-[#15803D]'
@@ -584,7 +619,6 @@ export function ClassroomModeStage({
               </button>
             </div>
 
-            {/* 4 Picture Prompt Cards */}
             {primarySlot && (
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
                 {primarySlot.options.map((opt, idx) => {
@@ -603,9 +637,9 @@ export function ClassroomModeStage({
                         }
                       }}
                       className={cn(
-                        'rounded-2xl border-3 border-b-4 p-2.5 bg-white transition-all cursor-pointer flex flex-col items-center gap-2',
+                        'rounded-2xl border-2 border-b-4 p-2 bg-white transition-all cursor-pointer flex flex-col items-center gap-1.5',
                         active
-                          ? 'border-[#1CB0F6] bg-[#EFF6FF] ring-2 ring-[#1CB0F6]/30 -translate-y-0.5'
+                          ? 'border-[#1CB0F6] bg-[#EFF6FF] ring-2 ring-[#1CB0F6]/30'
                           : 'border-[#E6ECF5] hover:border-[#94A3B8]'
                       )}
                     >
@@ -626,7 +660,7 @@ export function ClassroomModeStage({
                           </span>
                         </div>
                       )}
-                      <span className="font-display font-extrabold text-sm sm:text-base text-[#1E293B] line-clamp-1">
+                      <span className="font-display font-extrabold text-sm text-[#1E293B] line-clamp-1">
                         {opt.en}
                       </span>
                     </button>
@@ -635,12 +669,10 @@ export function ClassroomModeStage({
               </div>
             )}
 
-            {/* Giant Q&A Projector Box */}
-            <div className="rounded-3xl bg-white border-4 border-[#E6ECF5] shadow-md p-5 sm:p-8 space-y-5">
-              {/* Question Line */}
+            <div className="rounded-3xl bg-white border-4 border-[#E6ECF5] shadow-md p-5 sm:p-8 space-y-4">
               <div className="rounded-2xl bg-[#F0F9FF] border-2 border-[#BAE6FD] p-4 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                 <div className="space-y-1">
-                  <span className="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-[#0284C7]">
+                  <span className="text-xs sm:text-sm font-extrabold uppercase text-[#0284C7]">
                     ❓ CÂU HỎI (QUESTION)
                   </span>
                   <p className="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-[#0369A1] leading-tight">
@@ -648,22 +680,19 @@ export function ClassroomModeStage({
                   </p>
                 </div>
                 {currentOption.questionAudioUrl && (
-                  <div className="shrink-0">
-                    <AudioPlayButton
-                      audioUrl={currentOption.questionAudioUrl}
-                      fallbackText={currentOption.questionEn ?? currentPattern.questionTemplate}
-                      size="md"
-                      showSlow={false}
-                      label="Nghe câu hỏi"
-                    />
-                  </div>
+                  <AudioPlayButton
+                    audioUrl={currentOption.questionAudioUrl}
+                    fallbackText={currentOption.questionEn ?? currentPattern.questionTemplate}
+                    size="md"
+                    showSlow={false}
+                    label="Nghe câu hỏi"
+                  />
                 )}
               </div>
 
-              {/* Answer Line */}
               <div className="rounded-2xl bg-[#F7FEE7] border-2 border-[#BBF7D0] p-4 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                 <div className="space-y-1 flex-1">
-                  <span className="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-[#15803D]">
+                  <span className="text-xs sm:text-sm font-extrabold uppercase text-[#15803D]">
                     💬 CÂU TRẢ LỜI (ANSWER)
                   </span>
                   {hideAnswer ? (
@@ -681,28 +710,240 @@ export function ClassroomModeStage({
                   )}
                 </div>
                 {currentOption.audioUrl && (
-                  <div className="shrink-0">
-                    <AudioPlayButton
-                      audioUrl={currentOption.audioUrl}
-                      fallbackText={currentOption.answerEn ?? currentPattern.answerTemplate}
-                      size="md"
-                      showSlow={true}
-                      label="Nghe đáp án"
-                    />
-                  </div>
+                  <AudioPlayButton
+                    audioUrl={currentOption.audioUrl}
+                    fallbackText={currentOption.answerEn ?? currentPattern.answerTemplate}
+                    size="md"
+                    showSlow={true}
+                    label="Nghe đáp án"
+                  />
                 )}
               </div>
 
-              {/* Grammar Tip Footer */}
-              <div className="rounded-2xl bg-[#FEFCE8] border-2 border-[#FEF08A] px-4 py-3 flex items-center justify-between gap-3">
-                <p className="text-sm sm:text-base font-bold text-[#854D0E]">
-                  💡 <strong>Ghi nhớ:</strong> {currentPattern.grammarTipVi}
-                </p>
-                <span className="hidden lg:block text-xs font-bold text-[#A16207] shrink-0">
-                  Phím 1–4 đổi tranh • Space ẩn/hiện đáp án
-                </span>
+              <div className="rounded-2xl bg-[#FEFCE8] border-2 border-[#FEF08A] px-4 py-3 text-sm sm:text-base font-bold text-[#854D0E]">
+                💡 <strong>Ghi nhớ:</strong> {currentPattern.grammarTipVi}
               </div>
             </div>
+          </div>
+        )}
+
+        {/* ================= MODE 3: DIALOGUE ROLE-PLAY PROJECTOR ================= */}
+        {stageMode === 'roleplay' && rpPattern && (
+          <div className="max-w-5xl w-full mx-auto space-y-4">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="inline-flex bg-[#ECFDDF] p-1 rounded-2xl border-2 border-[#86EFAC]">
+                {unit.patterns.map((p, idx) => (
+                  <button
+                    key={p.id}
+                    type="button"
+                    onClick={() => {
+                      audioManager.playSfx('pop');
+                      setRpLessonIdx(idx);
+                      setRpVisibleCount(1);
+                    }}
+                    className={cn(
+                      'min-h-[40px] px-4 rounded-xl font-display font-extrabold text-sm sm:text-base cursor-pointer',
+                      idx === rpLessonIdx ? 'bg-[#58CC02] text-white shadow-xs' : 'text-[#166534]'
+                    )}
+                  >
+                    Hội thoại Lesson {p.lesson}
+                  </button>
+                ))}
+              </div>
+
+              <div className="flex flex-wrap items-center gap-2">
+                <div className="inline-flex bg-white p-1 rounded-xl border-2 border-[#E6ECF5] text-xs sm:text-sm font-extrabold">
+                  {(
+                    [
+                      { id: 'none', label: 'Đủ 2 vai' },
+                      { id: 'A', label: '🎤 Tắt chữ Vai Trái' },
+                      { id: 'B', label: '🎤 Tắt chữ Vai Phải' },
+                    ] as const
+                  ).map((opt) => (
+                    <button
+                      key={opt.id}
+                      type="button"
+                      onClick={() => setRpMutedSide(opt.id)}
+                      className={cn(
+                        'px-2.5 py-1.5 rounded-lg cursor-pointer',
+                        rpMutedSide === opt.id ? 'bg-[#7C3AED] text-white' : 'text-[#475569]'
+                      )}
+                    >
+                      {opt.label}
+                    </button>
+                  ))}
+                </div>
+
+                <button
+                  type="button"
+                  onClick={() => setRpShowVi((v) => !v)}
+                  className="min-h-[38px] px-3 rounded-xl bg-white border-2 border-[#E6ECF5] font-display font-bold text-xs sm:text-sm text-[#475569] cursor-pointer"
+                >
+                  🇻🇳 {rpShowVi ? 'Ẩn dịch' : 'Hiện dịch'}
+                </button>
+              </div>
+            </div>
+
+            <div className="rounded-3xl bg-white border-4 border-[#E6ECF5] shadow-md p-5 sm:p-8 space-y-4">
+              {rpDialogues.slice(0, rpVisibleCount).map((line, i) => {
+                const isRight = i % 2 === 1;
+                const side: 'A' | 'B' = isRight ? 'B' : 'A';
+                const isMuted = rpMutedSide === side;
+                return (
+                  <div
+                    key={i}
+                    className={cn('flex items-start gap-3', isRight ? 'justify-end' : 'justify-start')}
+                  >
+                    <div
+                      onClick={() =>
+                        void audioManager.playClip(line.audioUrl, { fallbackText: line.en })
+                      }
+                      className={cn(
+                        'max-w-[88%] rounded-3xl border-2 p-4 sm:p-5 cursor-pointer transition-all hover:scale-[1.01]',
+                        isRight
+                          ? 'bg-[#F7FEE7] border-[#86EFAC] rounded-tr-sm'
+                          : 'bg-[#F0F9FF] border-[#BAE6FD] rounded-tl-sm'
+                      )}
+                    >
+                      <div className="flex items-center justify-between gap-4 mb-1">
+                        <span
+                          className={cn(
+                            'font-display font-extrabold text-sm uppercase',
+                            isRight ? 'text-[#15803D]' : 'text-[#0284C7]'
+                          )}
+                        >
+                          {line.speaker} ({side === 'A' ? 'Vai Trái' : 'Vai Phải'})
+                        </span>
+                        <span className="inline-flex items-center gap-1 text-xs font-extrabold text-[#64748B]">
+                          <Volume2 className="w-4 h-4 text-[#1CB0F6]" /> Chạm để nghe
+                        </span>
+                      </div>
+
+                      {isMuted ? (
+                        <p className="font-display font-extrabold text-2xl sm:text-3xl text-[#7C3AED] italic">
+                          🎤 [Cả lớp / Học sinh đọc to vai này!]
+                        </p>
+                      ) : (
+                        <p className="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl text-[#1E293B] leading-snug">
+                          {line.en}
+                        </p>
+                      )}
+
+                      {rpShowVi && (
+                        <p className="text-base sm:text-lg font-bold text-[#64748B] mt-1">
+                          {line.vi}
+                        </p>
+                      )}
+                    </div>
+                  </div>
+                );
+              })}
+
+              <div className="flex flex-wrap items-center justify-between gap-3 pt-3 border-t-2 border-[#F1F5F9]">
+                <button
+                  type="button"
+                  onClick={() => setRpVisibleCount(1)}
+                  className="min-h-[46px] px-4 rounded-2xl bg-[#F8FAFC] border-2 border-[#E6ECF5] font-display font-bold text-sm text-[#475569] cursor-pointer"
+                >
+                  ↺ Từ câu đầu
+                </button>
+                <div className="flex items-center gap-2">
+                  <button
+                    type="button"
+                    onClick={() => setRpVisibleCount(rpDialogues.length)}
+                    className="min-h-[46px] px-4 rounded-2xl bg-white border-2 border-[#1CB0F6] font-display font-extrabold text-sm sm:text-base text-[#0284C7] cursor-pointer"
+                  >
+                    Hiện tất cả ({rpDialogues.length} câu)
+                  </button>
+                  {rpVisibleCount < rpDialogues.length && (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        const nextIdx = rpVisibleCount;
+                        setRpVisibleCount(nextIdx + 1);
+                        const nextLine = rpDialogues[nextIdx];
+                        if (nextLine) {
+                          void audioManager.playClip(nextLine.audioUrl, { fallbackText: nextLine.en });
+                        }
+                      }}
+                      className="min-h-[46px] px-5 rounded-2xl bg-[#58CC02] border-b-4 border-[#46A302] font-display font-extrabold text-base text-white cursor-pointer"
+                    >
+                      Hiện câu tiếp →
+                    </button>
+                  )}
+                </div>
+              </div>
+            </div>
+          </div>
+        )}
+
+        {/* ================= MODE 4: PHONICS PROJECTOR (WORD/SENTENCE STRESS & INTONATION) ================= */}
+        {stageMode === 'phonics' && (
+          <div className="max-w-5xl w-full mx-auto space-y-4">
+            {unit.phonics.map((ph) => (
+              <div
+                key={ph.id}
+                className="rounded-3xl bg-white border-4 border-[#DDD6FE] shadow-md p-5 sm:p-8 space-y-5"
+              >
+                <div>
+                  <span className="inline-block px-3.5 py-1 rounded-full bg-[#F5F3FF] text-[#6D28D9] font-display font-extrabold text-sm mb-2">
+                    🔊 Lesson 3 • Chiếu bảng Trọng âm / Ngữ điệu
+                  </span>
+                  <h2 className="font-display font-extrabold text-2xl sm:text-4xl text-[#1E293B]">
+                    {ph.titleVi}
+                  </h2>
+                  <p className="text-base sm:text-xl font-bold text-[#64748B] mt-1">{ph.ruleVi}</p>
+                </div>
+
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+                  {ph.items.map((item, idx) => {
+                    const isRising = item.highlight.includes('↗');
+                    const isFalling = item.highlight.includes('↘');
+                    return (
+                      <div
+                        key={idx}
+                        onClick={() =>
+                          void audioManager.playClip(item.audioUrl, { fallbackText: item.text })
+                        }
+                        className="rounded-2xl bg-[#F8FAFC] hover:bg-[#F5F3FF] border-2 border-[#E6ECF5] hover:border-[#8B5CF6] p-4 sm:p-5 flex items-center justify-between gap-3 cursor-pointer transition-all"
+                      >
+                        <div className="space-y-1 min-w-0">
+                          <div className="flex items-center gap-2 flex-wrap">
+                            <p className="font-display font-extrabold text-2xl sm:text-3xl text-[#6D28D9] leading-snug">
+                              {item.highlight.replace(/[↗↘]/g, '').trim()}
+                            </p>
+                            {isRising && (
+                              <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-[#ECFDDF] text-[#15803D] font-display font-extrabold text-sm">
+                                <ArrowUpRight className="w-5 h-5" /> Lên ↗
+                              </span>
+                            )}
+                            {isFalling && (
+                              <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-[#FFF7ED] text-[#C2410C] font-display font-extrabold text-sm">
+                                <ArrowDownRight className="w-5 h-5" /> Xuống ↘
+                              </span>
+                            )}
+                          </div>
+                          {ph.type !== 'intonation' && (
+                            <p className="text-base sm:text-lg font-bold text-[#475569]">
+                              {item.text}
+                            </p>
+                          )}
+                        </div>
+                        <div onClick={(e) => e.stopPropagation()} className="shrink-0">
+                          <AudioPlayButton
+                            audioUrl={item.audioUrl}
+                            fallbackText={item.text}
+                            size="sm"
+                            showSlow={true}
+                            label="Nghe"
+                          />
+                        </div>
+                      </div>
+                    );
+                  })}
+                </div>
+              </div>
+            ))}
           </div>
         )}
       </main>

@@ -12,6 +12,7 @@ import {
   Mic,
   NotebookPen,
   Play,
+  Presentation,
   Sparkles,
 } from 'lucide-react';
 import type { GradeMeta } from '@/types/schema';
@@ -98,52 +99,67 @@ export function LearningPathMap({ meta }: { meta: GradeMeta }) {
         </Link>
       </div>
 
-      {/* Phase 3 Fun & Motivation Hub Strip */}
-      <div className="grid grid-cols-3 gap-2 sm:gap-3">
+      {/* Phase 3 & 3.5 Fun & Live Teaching Strip */}
+      <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
         <Link
           href={`/${meta.id}/games`}
-          className="rounded-2xl bg-white border-2 border-[#E6ECF5] hover:border-[#1CB0F6] p-2.5 sm:px-3.5 sm:py-2.5 flex flex-col sm:flex-row items-center gap-1.5 sm:gap-2.5 transition-all active:scale-[0.98]"
+          className="rounded-2xl bg-white border-2 border-[#E6ECF5] hover:border-[#1CB0F6] p-2.5 sm:px-3 flex items-center gap-2 transition-all active:scale-[0.98]"
         >
           <span className="w-9 h-9 rounded-xl bg-[#EFF6FF] text-[#1CB0F6] flex items-center justify-center shrink-0">
             <Gamepad2 className="w-5 h-5" />
           </span>
-          <div className="text-center sm:text-left min-w-0">
+          <div className="min-w-0">
             <p className="font-display font-extrabold text-xs sm:text-sm text-[#1E293B] truncate">
               Mini-Games
             </p>
-            <p className="text-[11px] font-semibold text-[#64748B] hidden sm:block">Lật thẻ &amp; Bóng</p>
+            <p className="text-[11px] font-semibold text-[#64748B] truncate">Lật thẻ &amp; Bóng</p>
           </div>
         </Link>
 
         <Link
           href={`/${meta.id}/speaking`}
-          className="rounded-2xl bg-white border-2 border-[#E6ECF5] hover:border-[#7C3AED] p-2.5 sm:px-3.5 sm:py-2.5 flex flex-col sm:flex-row items-center gap-1.5 sm:gap-2.5 transition-all active:scale-[0.98]"
+          className="rounded-2xl bg-white border-2 border-[#E6ECF5] hover:border-[#7C3AED] p-2.5 sm:px-3 flex items-center gap-2 transition-all active:scale-[0.98]"
         >
           <span className="w-9 h-9 rounded-xl bg-[#F5F3FF] text-[#7C3AED] flex items-center justify-center shrink-0">
             <Mic className="w-5 h-5" />
           </span>
-          <div className="text-center sm:text-left min-w-0">
+          <div className="min-w-0">
             <p className="font-display font-extrabold text-xs sm:text-sm text-[#1E293B] truncate">
               Luyện Nói
             </p>
-            <p className="text-[11px] font-semibold text-[#64748B] hidden sm:block">Ghi âm &amp; Đọc to</p>
+            <p className="text-[11px] font-semibold text-[#64748B] truncate">Ghi âm &amp; Đọc to</p>
           </div>
         </Link>
 
         <Link
           href={`/${meta.id}/rewards`}
-          className="rounded-2xl bg-gradient-to-r from-[#FEFCE8] to-white border-2 border-[#FDE047] hover:border-[#EAB308] p-2.5 sm:px-3.5 sm:py-2.5 flex flex-col sm:flex-row items-center gap-1.5 sm:gap-2.5 transition-all active:scale-[0.98]"
+          className="rounded-2xl bg-gradient-to-r from-[#FEFCE8] to-white border-2 border-[#FDE047] hover:border-[#EAB308] p-2.5 sm:px-3 flex items-center gap-2 transition-all active:scale-[0.98]"
         >
           <span className="w-9 h-9 rounded-xl bg-[#FEF08A] text-[#B45309] flex items-center justify-center shrink-0">
             <Award className="w-5 h-5" />
           </span>
-          <div className="text-center sm:text-left min-w-0">
+          <div className="min-w-0">
             <p className="font-display font-extrabold text-xs sm:text-sm text-[#1E293B] truncate">
               Huy hiệu &amp; Quà
             </p>
-            <p className="text-[11px] font-semibold text-[#B45309] hidden sm:block">
+            <p className="text-[11px] font-semibold text-[#B45309] truncate">
               {progress.gamification.rewardCoins} Xu • {progress.gamification.unlockedBadges.length}/15
             </p>
+          </div>
+        </Link>
+
+        <Link
+          href={`/${meta.id}/teach`}
+          className="rounded-2xl bg-gradient-to-r from-[#F5F3FF] to-white border-2 border-[#DDD6FE] hover:border-[#7C3AED] p-2.5 sm:px-3 flex items-center gap-2 transition-all active:scale-[0.98]"
+        >
+          <span className="w-9 h-9 rounded-xl bg-[#EDE9FE] text-[#6D28D9] flex items-center justify-center shrink-0">
+            <Presentation className="w-5 h-5" />
+          </span>
+          <div className="min-w-0">
+            <p className="font-display font-extrabold text-xs sm:text-sm text-[#6D28D9] truncate">
+              Góc Giáo viên
+            </p>
+            <p className="text-[11px] font-semibold text-[#64748B] truncate">Chiếu lớp &amp; In A4</p>
           </div>
         </Link>
       </div>

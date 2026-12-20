@@ -116,7 +116,7 @@ export default function HomePage() {
         </div>
 
         {/* Quick Access Bar for Grade 5 */}
-        <div className="grid grid-cols-3 gap-2 sm:gap-3">
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-3">
           <Link
             href="/e5/semester/hk1"
             className="rounded-2xl bg-white border-2 border-[#BFDBFE] hover:border-[#1CB0F6] p-3 text-center font-display font-extrabold text-xs sm:text-base text-[#1D4ED8] transition-all"
@@ -134,6 +134,12 @@ export default function HomePage() {
             className="rounded-2xl bg-[#FEFCE8] border-2 border-[#FDE047] hover:border-[#F59E0B] p-3 text-center font-display font-extrabold text-xs sm:text-base text-[#B45309] transition-all"
           >
             🏆 Thi thử 10đ
+          </Link>
+          <Link
+            href="/e5/teach"
+            className="rounded-2xl bg-[#F5F3FF] border-2 border-[#DDD6FE] hover:border-[#7C3AED] p-3 text-center font-display font-extrabold text-xs sm:text-base text-[#6D28D9] transition-all"
+          >
+            👩‍🏫 Góc Giáo viên
           </Link>
         </div>
 

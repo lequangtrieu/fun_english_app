@@ -249,7 +249,9 @@ export function UnitShowcaseClient({ unit }: { unit: UnitData }) {
       {classroomOpen && (
         <ClassroomModeStage
           unit={unit}
-          initialMode={tab === 'patterns' ? 'patterns' : 'vocab'}
+          initialMode={
+            tab === 'patterns' ? 'patterns' : tab === 'phonics' ? 'phonics' : 'vocab'
+          }
           onClose={() => setClassroomOpen(false)}
         />
       )}
