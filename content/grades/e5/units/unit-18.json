@@ -207,8 +207,15 @@
         {
           "speaker": "Girl",
           "gender": "girl",
-          "en": "Is it time for a trip? Let's go somewhere.",
-          "vi": "Đến lúc đi chơi rồi phải không? Mình đi đâu đó nhé.",
+          "en": "Is it time for a trip?",
+          "vi": "Đến lúc đi chơi rồi phải không?",
+          "audioUrl": "/media/e5/audio/dialogues/unit-18/l1-d01.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "That's a great idea. Let's go somewhere.",
+          "vi": "Ý kiến hay đấy. Mình đi đâu đó nhé.",
           "audioUrl": "/media/e5/audio/dialogues/unit-18/l1-d03.mp3"
         },
         {
