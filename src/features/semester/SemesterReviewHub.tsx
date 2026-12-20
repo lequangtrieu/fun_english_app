@@ -3,6 +3,7 @@
 import React, { useMemo, useState } from 'react';
 import Link from 'next/link';
 import {
+  BookMarked,
   BookOpen,
   ClipboardCheck,
   Layers,
@@ -20,6 +21,7 @@ import { getMediaUrl } from '@/lib/media/mediaUrl';
 import { SurfaceCard } from '@/components/ui/SurfaceCard';
 import { KidButton } from '@/components/ui/KidButton';
 import { ExerciseRunner } from '@/features/exercises/ExerciseRunner';
+import { GrammarCheatSheetCard } from './GrammarCheatSheetCard';
 import { cn } from '@/lib/cn';
 
 interface SemesterReviewHubProps {
@@ -28,7 +30,7 @@ interface SemesterReviewHubProps {
   units: UnitData[];
 }
 
-type HubTab = 'practice' | 'custom' | 'reference';
+type HubTab = 'practice' | 'custom' | 'reference' | 'grammar';
 
 function pickBalancedExercises(units: UnitData[], count: number): ExerciseItem[] {
   const buckets = units.map((u) => [...u.exercises]);
@@ -179,7 +181,7 @@ export function SemesterReviewHub({ grade, semester, units }: SemesterReviewHubP
       </div>
 
       {/* Mode Tabs */}
-      <div className="grid grid-cols-3 gap-2 bg-white p-1.5 rounded-2xl border-2 border-[#E6ECF5]">
+      <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 bg-white p-1.5 rounded-2xl border-2 border-[#E6ECF5]">
         <button
           type="button"
           onClick={() => {
@@ -227,6 +229,22 @@ export function SemesterReviewHub({ grade, semester, units }: SemesterReviewHubP
         >
           <Search className="w-4 h-4 shrink-0" />
           <span>Tra cứu</span>
+        </button>
+        <button
+          type="button"
+          onClick={() => {
+            audioManager.playSfx('pop');
+            setActiveTab('grammar');
+          }}
+          className={cn(
+            'min-h-[46px] px-2.5 py-2 rounded-xl font-display font-extrabold text-xs sm:text-base inline-flex items-center justify-center gap-1.5 cursor-pointer transition-all',
+            activeTab === 'grammar'
+              ? 'bg-[#FF8A3D] text-white shadow-sm'
+              : 'text-[#64748B] hover:text-[#1E293B]'
+          )}
+        >
+          <BookMarked className="w-4 h-4 shrink-0" />
+          <span>Ôn tủ V1→V2</span>
         </button>
       </div>
 
@@ -577,6 +595,9 @@ export function SemesterReviewHub({ grade, semester, units }: SemesterReviewHubP
           )}
         </div>
       )}
+
+      {/* TAB 4: QUICK GRAMMAR & IRREGULAR VERBS CHEAT SHEET (D7) */}
+      {activeTab === 'grammar' && <GrammarCheatSheetCard />}
     </div>
   );
 }

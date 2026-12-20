@@ -17,7 +17,17 @@ interface Props {
   onSubmit: (isCorrect: boolean, correctAnswerText: string) => void;
 }
 
+function shuffleOptions<T>(arr: T[]): T[] {
+  const copy = [...arr];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
 export function PictureToWordView({ item, disabled, onSubmit }: Props) {
+  const [shuffledOptions] = useState(() => shuffleOptions(item.options));
   const [selected, setSelected] = useState<string | null>(null);
 
   return (
@@ -42,7 +52,7 @@ export function PictureToWordView({ item, disabled, onSubmit }: Props) {
       </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 max-w-2xl mx-auto">
-        {item.options.map((opt) => {
+        {shuffledOptions.map((opt) => {
           const isSelected = selected === opt;
           return (
             <button

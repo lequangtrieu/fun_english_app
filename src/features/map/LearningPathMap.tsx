@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useMemo, useState } from 'react';
 import Link from 'next/link';
 import {
   Award,
@@ -13,18 +13,53 @@ import {
   NotebookPen,
   Play,
   Presentation,
+  Search,
   Sparkles,
+  Volume2,
+  X,
 } from 'lucide-react';
 import type { GradeMeta } from '@/types/schema';
+import { audioManager } from '@/lib/audio/AudioManager';
 import { useProgressStore } from '@/lib/storage/useProgressStore';
 import { SurfaceCard } from '@/components/ui/SurfaceCard';
 import { ProgressBar } from '@/components/ui/ProgressBar';
 import { StarRating } from '@/components/ui/StarRating';
 import { cn } from '@/lib/cn';
 
-export function LearningPathMap({ meta }: { meta: GradeMeta }) {
+export interface PocketVocabEntry {
+  id: string;
+  word: string;
+  ipa: string;
+  meaningVi: string;
+  audioUrl: string;
+  unitNumber: number;
+  unitSlug: string;
+  unitIcon: string;
+}
+
+export function LearningPathMap({
+  meta,
+  vocabIndex = [],
+}: {
+  meta: GradeMeta;
+  vocabIndex?: PocketVocabEntry[];
+}) {
   const [semesterTab, setSemesterTab] = useState<'hk1' | 'hk2'>('hk1');
+  const [searchQuery, setSearchQuery] = useState('');
   const { progress } = useProgressStore();
+
+  const searchResults = useMemo(() => {
+    const q = searchQuery.trim().toLowerCase();
+    if (!q) return [];
+    return vocabIndex
+      .filter(
+        (v) =>
+          v.word.toLowerCase().includes(q) ||
+          v.meaningVi.toLowerCase().includes(q) ||
+          `unit ${v.unitNumber}`.includes(q)
+      )
+      .slice(0, 8);
+  }, [searchQuery, vocabIndex]);
 
   const hk1Units = meta.units.filter((u) => u.semester === 'hk1');
   const hk2Units = meta.units.filter((u) => u.semester === 'hk2');
@@ -40,6 +75,73 @@ export function LearningPathMap({ meta }: { meta: GradeMeta }) {
 
   return (
     <div className="space-y-4 sm:space-y-6">
+      {/* Pocket Dictionary Search Bar across all 160 words (D6) */}
+      {vocabIndex.length > 0 && (
+        <div className="relative">
+          <div className="flex items-center gap-2 rounded-2xl bg-white border-2 border-[#E6ECF5] focus-within:border-[#1CB0F6] px-3.5 py-2 transition-colors">
+            <Search className="w-5 h-5 text-[#64748B] shrink-0" />
+            <input
+              type="text"
+              value={searchQuery}
+              onChange={(e) => setSearchQuery(e.target.value)}
+              placeholder={`Từ điển bỏ túi Lớp 5: gõ tiếng Anh hoặc tiếng Việt trong ${vocabIndex.length} từ SGK (VD: toothache, đau răng)...`}
+              className="w-full bg-transparent text-sm sm:text-base font-semibold text-[#1E293B] placeholder:text-[#94A3B8] focus:outline-none"
+            />
+            {searchQuery && (
+              <button
+                type="button"
+                onClick={() => setSearchQuery('')}
+                aria-label="Xóa tìm kiếm"
+                className="w-7 h-7 rounded-lg bg-[#F1F5F9] text-[#64748B] flex items-center justify-center cursor-pointer shrink-0"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            )}
+          </div>
+
+          {searchQuery.trim() && (
+            <div className="mt-2 rounded-2xl bg-white border-2 border-[#BFDBFE] shadow-md p-2.5 space-y-1.5">
+              {searchResults.length === 0 ? (
+                <p className="text-sm font-bold text-[#64748B] text-center py-3">
+                  Không tìm thấy từ khớp với &ldquo;{searchQuery}&rdquo; trong 20 Unit Lớp 5.
+                </p>
+              ) : (
+                searchResults.map((v) => (
+                  <div
+                    key={v.id}
+                    className="flex items-center justify-between gap-2 rounded-xl hover:bg-[#F8FAFC] px-2.5 py-2 border border-transparent hover:border-[#E2E8F0]"
+                  >
+                    <div className="flex items-center gap-2.5 min-w-0">
+                      <button
+                        type="button"
+                        onClick={() => void audioManager.playClip(v.audioUrl, { fallbackText: v.word })}
+                        aria-label={`Nghe ${v.word}`}
+                        className="w-9 h-9 rounded-xl bg-[#E0F2FE] hover:bg-[#BAE6FD] text-[#0284C7] flex items-center justify-center shrink-0 cursor-pointer"
+                      >
+                        <Volume2 className="w-4 h-4" />
+                      </button>
+                      <div className="min-w-0">
+                        <p className="font-display font-extrabold text-sm sm:text-base text-[#1E293B] truncate">
+                          {v.word}{' '}
+                          {v.ipa && <span className="text-xs font-semibold text-[#0284C7]">{v.ipa}</span>}
+                        </p>
+                        <p className="text-xs font-bold text-[#64748B] truncate">{v.meaningVi}</p>
+                      </div>
+                    </div>
+                    <Link
+                      href={`/${meta.id}/unit/${v.unitSlug}`}
+                      className="px-2.5 py-1.5 rounded-xl bg-[#EFF6FF] hover:bg-[#1CB0F6] text-[#0369A1] hover:text-white font-display font-extrabold text-xs shrink-0 transition-colors"
+                    >
+                      {v.unitIcon} U{v.unitNumber} →
+                    </Link>
+                  </div>
+                ))
+              )}
+            </div>
+          )}
+        </div>
+      )}
+
       {/* Quick Hub Actions (Semester Review, Mock Exams, Mistakes Notebook) */}
       <div className="grid grid-cols-3 gap-2 sm:gap-3">
         <Link

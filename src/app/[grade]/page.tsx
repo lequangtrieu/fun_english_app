@@ -2,9 +2,9 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ArrowLeft } from 'lucide-react';
-import { getGradeMeta } from '@/lib/content/loader';
+import { getAllReadyUnits, getGradeMeta } from '@/lib/content/loader';
 import { GradeIdSchema } from '@/types/schema';
-import { LearningPathMap } from '@/features/map/LearningPathMap';
+import { LearningPathMap, type PocketVocabEntry } from '@/features/map/LearningPathMap';
 
 export function generateStaticParams() {
   return [{ grade: 'e5' }];
@@ -44,6 +44,19 @@ export default async function GradeMapPage({
   }
 
   const meta = getGradeMeta(parsed.data);
+  const allUnits = getAllReadyUnits(parsed.data);
+  const vocabIndex: PocketVocabEntry[] = allUnits.flatMap((u) =>
+    u.vocab.map((v) => ({
+      id: v.id,
+      word: v.word,
+      ipa: v.ipa,
+      meaningVi: v.meaningVi,
+      audioUrl: v.audioUrl,
+      unitNumber: u.number,
+      unitSlug: u.id,
+      unitIcon: u.icon,
+    }))
+  );
 
   return (
     <div className="space-y-6">
@@ -65,7 +78,7 @@ export default async function GradeMapPage({
         </span>
       </div>
 
-      <LearningPathMap meta={meta} />
+      <LearningPathMap meta={meta} vocabIndex={vocabIndex} />
     </div>
   );
 }

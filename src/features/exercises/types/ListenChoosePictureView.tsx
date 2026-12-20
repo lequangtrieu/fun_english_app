@@ -17,7 +17,17 @@ interface Props {
   onSubmit: (isCorrect: boolean, correctAnswerText: string) => void;
 }
 
+function shuffleOptions<T>(arr: T[]): T[] {
+  const copy = [...arr];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
 export function ListenChoosePictureView({ item, disabled, onSubmit }: Props) {
+  const [shuffledOptions] = useState(() => shuffleOptions(item.options));
   const [selectedId, setSelectedId] = useState<string | null>(null);
 
   const handleCheck = () => {
@@ -41,10 +51,10 @@ export function ListenChoosePictureView({ item, disabled, onSubmit }: Props) {
 
       {/* Compact 2-Column Mobile Grid -> All 3 Pictures Fit Above Thumb CTA */}
       <div className="grid grid-cols-2 sm:grid-cols-3 gap-2.5 sm:gap-4">
-        {item.options.map((opt, idx) => {
+        {shuffledOptions.map((opt, idx) => {
           const isSelected = selectedId === opt.id;
           const letter = String.fromCharCode(65 + idx);
-          const isThirdOdd = item.options.length === 3 && idx === 2;
+          const isThirdOdd = shuffledOptions.length === 3 && idx === 2;
           return (
             <button
               key={opt.id}

@@ -72,6 +72,8 @@ export function ExamRunner({ grade, exam, unitTitles }: ExamRunnerProps) {
     return arr;
   }, [exam]);
 
+  const draftKey = `funenglish_exam_draft_${exam.id}`;
+
   const [currentIdx, setCurrentIdx] = useState(0);
   const [answers, setAnswers] = useState<ExamAnswersMap>({});
   const [audioPlays, setAudioPlays] = useState<Record<string, number>>({});
@@ -82,15 +84,76 @@ export function ExamRunner({ grade, exam, unitTitles }: ExamRunnerProps) {
   const [showExitConfirm, setShowExitConfirm] = useState(false);
   const [result, setResult] = useState<ExamGradingResult | null>(null);
   const [durationUsed, setDurationUsed] = useState(0);
+  const [pendingDraft, setPendingDraft] = useState<{
+    answers: ExamAnswersMap;
+    audioPlays: Record<string, number>;
+    secondsLeft: number;
+    currentIdx: number;
+    answeredCount: number;
+  } | null>(null);
+
+  // Check for saved draft on mount (valid within 24 hours)
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    try {
+      const raw = window.localStorage.getItem(draftKey);
+      if (!raw) return;
+      const parsed = JSON.parse(raw) as {
+        answers?: ExamAnswersMap;
+        audioPlays?: Record<string, number>;
+        secondsLeft?: number;
+        currentIdx?: number;
+        savedAt?: number;
+      };
+      if (!parsed || !parsed.answers || !parsed.savedAt) return;
+      if (Date.now() - parsed.savedAt > 24 * 60 * 60 * 1000) {
+        window.localStorage.removeItem(draftKey);
+        return;
+      }
+      const stats = countAnsweredUnits(exam, parsed.answers);
+      if (stats.answered > 0) {
+        setPendingDraft({
+          answers: parsed.answers,
+          audioPlays: parsed.audioPlays ?? {},
+          secondsLeft: Math.max(30, Math.min(exam.durationMinutes * 60, parsed.secondsLeft ?? exam.durationMinutes * 60)),
+          currentIdx: Math.max(0, Math.min(flatQuestions.length - 1, parsed.currentIdx ?? 0)),
+          answeredCount: stats.answered,
+        });
+      }
+    } catch {
+      // Ignore corrupt draft
+    }
+  }, [draftKey, exam, flatQuestions.length]);
+
+  // Auto-save draft whenever answers, audio plays, or current question changes
+  useEffect(() => {
+    if (typeof window === 'undefined' || result || pendingDraft) return;
+    const stats = countAnsweredUnits(exam, answers);
+    if (stats.answered === 0) return;
+    try {
+      window.localStorage.setItem(
+        draftKey,
+        JSON.stringify({
+          answers,
+          audioPlays,
+          secondsLeft,
+          currentIdx,
+          savedAt: Date.now(),
+        })
+      );
+    } catch {
+      // Ignore storage quota errors
+    }
+  }, [answers, audioPlays, currentIdx, draftKey, exam, pendingDraft, result, secondsLeft]);
 
   // Stop any active audio when switching question or unmounting
   useEffect(() => {
     audioManager.stop();
   }, [currentIdx]);
 
-  // Countdown timer
+  // Countdown timer (paused while viewing resume-draft banner or after submit)
   useEffect(() => {
-    if (result) return;
+    if (result || pendingDraft) return;
     const id = window.setInterval(() => {
       setSecondsLeft((prev) => {
         if (prev <= 1) {
@@ -101,7 +164,7 @@ export function ExamRunner({ grade, exam, unitTitles }: ExamRunnerProps) {
       });
     }, 1000);
     return () => window.clearInterval(id);
-  }, [result]);
+  }, [pendingDraft, result]);
 
   // Auto-submit when timer hits 0
   useEffect(() => {
@@ -116,8 +179,19 @@ export function ExamRunner({ grade, exam, unitTitles }: ExamRunnerProps) {
     [exam, answers]
   );
 
+  const clearSavedDraft = () => {
+    if (typeof window !== 'undefined') {
+      try {
+        window.localStorage.removeItem(draftKey);
+      } catch {
+        // ignore
+      }
+    }
+  };
+
   const handleSubmitExam = () => {
     audioManager.stop();
+    clearSavedDraft();
     const used = Math.max(1, exam.durationMinutes * 60 - secondsLeft);
     const graded = gradeMockExam(exam, answers);
     setDurationUsed(used);
@@ -150,6 +224,8 @@ export function ExamRunner({ grade, exam, unitTitles }: ExamRunnerProps) {
   };
 
   const handleRetake = () => {
+    clearSavedDraft();
+    setPendingDraft(null);
     setAnswers({});
     setAudioPlays({});
     setCurrentIdx(0);
@@ -192,6 +268,45 @@ export function ExamRunner({ grade, exam, unitTitles }: ExamRunnerProps) {
 
   return (
     <div className="space-y-4 pb-28">
+      {/* Resume Saved Draft Banner (D3) */}
+      {pendingDraft && (
+        <SurfaceCard className="border-[#1CB0F6] bg-[#EFF6FF] flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <p className="font-display font-extrabold text-base text-[#0369A1]">
+              📝 Bé có bài thi đang làm dở ({pendingDraft.answeredCount}/{total} ý)!
+            </p>
+            <p className="text-xs sm:text-sm font-bold text-[#475569]">
+              Hệ thống đã tự động giữ lại bài làm của bé. Con muốn làm tiếp hay làm mới từ đầu?
+            </p>
+          </div>
+          <div className="flex flex-wrap items-center gap-2">
+            <KidButton
+              variant="primary"
+              size="sm"
+              onClick={() => {
+                setAnswers(pendingDraft.answers);
+                setAudioPlays(pendingDraft.audioPlays);
+                setSecondsLeft(pendingDraft.secondsLeft);
+                setCurrentIdx(pendingDraft.currentIdx);
+                setPendingDraft(null);
+              }}
+            >
+              Tiếp tục làm bài
+            </KidButton>
+            <KidButton
+              variant="secondary"
+              size="sm"
+              onClick={() => {
+                clearSavedDraft();
+                setPendingDraft(null);
+              }}
+            >
+              Làm lại từ đầu
+            </KidButton>
+          </div>
+        </SurfaceCard>
+      )}
+
       {/* Compact Sticky Exam Top Bar */}
       <div className="sticky top-[68px] sm:top-[76px] z-30 rounded-2xl bg-white/95 backdrop-blur border-2 border-[#E6ECF5] shadow-xs px-3 py-2.5 flex items-center justify-between gap-2">
         <button

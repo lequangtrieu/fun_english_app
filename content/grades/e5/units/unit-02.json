@@ -489,14 +489,14 @@
       "pairs": [
         {
           "id": "qa1",
-          "left": "Do you live in this house?",
+          "left": "(Có ✓) Do you live in this house?",
           "right": "Yes, I do.",
           "leftAudioUrl": "/media/e5/audio/patterns/unit-02/l1-p01.mp3"
         },
         {
           "id": "qa2",
-          "left": "Do you live in that building?",
-          "right": "Yes, I do.",
+          "left": "(Không ✗) Do you live in that building?",
+          "right": "No, I don't.",
           "leftAudioUrl": "/media/e5/audio/patterns/unit-02/l1-p05.mp3"
         },
         {

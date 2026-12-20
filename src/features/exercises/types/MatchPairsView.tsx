@@ -35,21 +35,30 @@ export function MatchPairsView({ item, disabled, onSubmit }: Props) {
   );
 
   const [selectedLeft, setSelectedLeft] = useState<string | null>(null);
-  const [matchedIds, setMatchedIds] = useState<string[]>([]);
+  const [matchedLeftIds, setMatchedLeftIds] = useState<string[]>([]);
+  const [matchedRightIds, setMatchedRightIds] = useState<string[]>([]);
   const [wrongFlash, setWrongFlash] = useState<{ left: string; right: string } | null>(null);
   const [hadMistake, setHadMistake] = useState(false);
 
   const handleRightTap = (rightPairId: string) => {
-    if (disabled || !selectedLeft || matchedIds.includes(rightPairId)) return;
+    if (disabled || !selectedLeft || matchedRightIds.includes(rightPairId)) return;
 
-    if (selectedLeft === rightPairId) {
+    const leftPair = item.pairs.find((p) => p.id === selectedLeft);
+    const rightPair = item.pairs.find((p) => p.id === rightPairId);
+    const isExactMatch =
+      selectedLeft === rightPairId ||
+      (leftPair && rightPair && leftPair.right.trim().toLowerCase() === rightPair.right.trim().toLowerCase());
+
+    if (isExactMatch) {
       audioManager.playSfx('correct');
-      const nextMatched = [...matchedIds, rightPairId];
-      setMatchedIds(nextMatched);
+      const nextLeft = [...matchedLeftIds, selectedLeft];
+      const nextRight = [...matchedRightIds, rightPairId];
+      setMatchedLeftIds(nextLeft);
+      setMatchedRightIds(nextRight);
       setSelectedLeft(null);
       setWrongFlash(null);
 
-      if (nextMatched.length === item.pairs.length) {
+      if (nextLeft.length === item.pairs.length) {
         onSubmit(
           !hadMistake,
           item.pairs.map((p) => `${p.left} = ${p.right}`).join(' • ')
@@ -69,7 +78,7 @@ export function MatchPairsView({ item, disabled, onSubmit }: Props) {
   return (
     <div className="space-y-3 sm:space-y-4">
       <p className="text-center text-sm sm:text-base font-bold text-[#64748B]">
-        Chạm 1 ô bên trái → chạm ô khớp bên phải ({matchedIds.length}/{item.pairs.length})
+        Chạm 1 ô bên trái → chạm ô khớp bên phải ({matchedLeftIds.length}/{item.pairs.length})
       </p>
 
       {/* Always 2 Parallel Columns Even on Mobile — Zero Up/Down Scrolling! */}
@@ -77,7 +86,7 @@ export function MatchPairsView({ item, disabled, onSubmit }: Props) {
         {/* Left Column */}
         <div className="space-y-2.5 sm:space-y-3">
           {item.pairs.map((p) => {
-            const isMatched = matchedIds.includes(p.id);
+            const isMatched = matchedLeftIds.includes(p.id);
             const isSelected = selectedLeft === p.id;
             const isWrong = wrongFlash?.left === p.id;
             return (
@@ -110,7 +119,7 @@ export function MatchPairsView({ item, disabled, onSubmit }: Props) {
         {/* Right Column */}
         <div className="space-y-2.5 sm:space-y-3">
           {rightOrder.map((p) => {
-            const isMatched = matchedIds.includes(p.id);
+            const isMatched = matchedRightIds.includes(p.id);
             const isWrong = wrongFlash?.right === p.id;
             return (
               <button

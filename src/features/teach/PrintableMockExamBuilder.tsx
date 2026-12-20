@@ -6,6 +6,7 @@ import type { ExerciseItem, MockExamData } from '@/types/schema';
 import { getMediaUrl } from '@/lib/media/mediaUrl';
 import { SurfaceCard } from '@/components/ui/SurfaceCard';
 import { KidButton } from '@/components/ui/KidButton';
+import { ProctorAudioConsole } from './ProctorAudioConsole';
 import { cn } from '@/lib/cn';
 
 function getOptionAnswerText(q: ExerciseItem): string {
@@ -149,6 +150,9 @@ export function PrintableMockExamBuilder({ exams }: { exams: MockExamData[] }) {
           Kèm trang Đáp án, Biểu điểm (0.25đ/ý) &amp; Audio Script GV (tự động tách sang trang mới)
         </label>
       </SurfaceCard>
+
+      {/* Proctor Listening Audio Console for Classroom Paper Exams (D4 — Hidden on Print!) */}
+      <ProctorAudioConsole exam={exam} />
 
       {/* Printable Official A4 Exam Paper */}
       <div className="print-sheet bg-white rounded-3xl border-2 border-[#E6ECF5] print:border-0 print:rounded-none p-5 sm:p-8 print:p-0 space-y-5 text-[#0F172A]">

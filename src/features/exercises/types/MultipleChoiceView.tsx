@@ -17,7 +17,17 @@ interface Props {
   onSubmit: (isCorrect: boolean, correctAnswerText: string) => void;
 }
 
+function shuffleOptions<T>(arr: T[]): T[] {
+  const copy = [...arr];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
 export function MultipleChoiceView({ item, disabled, onSubmit }: Props) {
+  const [shuffledOptions] = useState(() => shuffleOptions(item.options));
   const [selectedId, setSelectedId] = useState<string | null>(null);
 
   const handleCheck = () => {
@@ -54,7 +64,7 @@ export function MultipleChoiceView({ item, disabled, onSubmit }: Props) {
       </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
-        {item.options.map((opt, idx) => {
+        {shuffledOptions.map((opt, idx) => {
           const isSelected = selectedId === opt.id;
           const letter = String.fromCharCode(65 + idx);
           return (
