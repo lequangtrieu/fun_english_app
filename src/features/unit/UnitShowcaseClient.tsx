@@ -12,7 +12,7 @@ import {
   CheckCircle2,
   Presentation,
 } from 'lucide-react';
-import type { SongChantItem, UnitData } from '@/types/schema';
+import type { UnitData } from '@/types/schema';
 import { audioManager } from '@/lib/audio/AudioManager';
 import { useProgressStore } from '@/lib/storage/useProgressStore';
 import { FlashcardDeck } from '@/features/vocab/FlashcardDeck';
@@ -22,7 +22,6 @@ import { UnitCheatSheet } from '@/features/unit/UnitCheatSheet';
 import { PhonicsLab } from '@/features/phonics/PhonicsLab';
 import { ClassroomModeStage } from '@/features/classroom/ClassroomModeStage';
 import { UnitMiniGamesHub } from '@/features/games/UnitMiniGamesHub';
-import { SongsChantsPlayer } from '@/features/songs/SongsChantsPlayer';
 import { SurfaceCard } from '@/components/ui/SurfaceCard';
 import { KidButton } from '@/components/ui/KidButton';
 import { StarRating } from '@/components/ui/StarRating';
@@ -30,13 +29,7 @@ import { cn } from '@/lib/cn';
 
 type TabId = 'vocab' | 'patterns' | 'practice' | 'phonics' | 'summary';
 
-export function UnitShowcaseClient({
-  unit,
-  songs = [],
-}: {
-  unit: UnitData;
-  songs?: SongChantItem[];
-}) {
+export function UnitShowcaseClient({ unit }: { unit: UnitData }) {
   const [tab, setTab] = useState<TabId>('vocab');
   const [activeTier, setActiveTier] = useState<null | 'standard' | 'advance'>(null);
   const [classroomOpen, setClassroomOpen] = useState(false);
@@ -246,16 +239,6 @@ export function UnitShowcaseClient({
             </h3>
             <UnitMiniGamesHub items={unit.vocab} unitLabel={`Unit ${unit.number}: ${unit.titleEn}`} />
           </div>
-
-          {/* Phase 3: Official SGK Songs & Chants of this Unit */}
-          {songs.length > 0 && (
-            <div className="space-y-3">
-              <h3 className="font-display font-extrabold text-xl text-[#1E293B]">
-                🎵 Thư giãn với Bài hát &amp; Bài vè SGK Unit {unit.number}
-              </h3>
-              <SongsChantsPlayer items={songs} compact />
-            </div>
-          )}
         </div>
       )}
 

@@ -164,7 +164,7 @@ export function PraiseCardModal({
     ctx.fillStyle = '#C2410C';
     ctx.font = '800 25px "Baloo 2", sans-serif';
     ctx.fillText(
-      `🔥 Chuỗi chăm chỉ: ${streakDays} ngày   •   🏅 Huy hiệu: ${badgeCount}/16`,
+      `🔥 Chuỗi chăm chỉ: ${streakDays} ngày   •   🏅 Huy hiệu: ${badgeCount}/15`,
       W / 2,
       863
     );

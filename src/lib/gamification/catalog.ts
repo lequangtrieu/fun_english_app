@@ -208,13 +208,6 @@ export const BADGE_CATALOG: BadgeDef[] = [
     descVi: 'Luyện đọc & ghi âm ít nhất 3 câu ở Góc Luyện Nói.',
     check: (p) => p.gamification.speakingPracticed >= 3,
   },
-  {
-    id: 'little-singer',
-    icon: '🎵',
-    titleVi: 'Ca Sĩ Nhí SGK',
-    descVi: 'Nghe & hát theo ít nhất 3 bài hát / bài vè SGK.',
-    check: (p) => p.gamification.songsListened >= 3,
-  },
 ];
 
 export function evaluateUnlockedBadges(progress: StudentProgress): string[] {

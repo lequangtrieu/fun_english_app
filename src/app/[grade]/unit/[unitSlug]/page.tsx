@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ArrowLeft } from 'lucide-react';
-import { getAllReadyUnits, getUnitData, getUnitSongs } from '@/lib/content/loader';
+import { getAllReadyUnits, getUnitData } from '@/lib/content/loader';
 import { GradeIdSchema } from '@/types/schema';
 import { UnitShowcaseClient } from '@/features/unit/UnitShowcaseClient';
 
@@ -21,7 +21,6 @@ export default async function UnitPage({
 
   const unit = getUnitData(parsed.data, unitSlug);
   if (!unit) notFound();
-  const unitSongs = getUnitSongs(parsed.data, unitSlug);
 
   return (
     <div className="space-y-4 sm:space-y-6">
@@ -53,7 +52,7 @@ export default async function UnitPage({
         </div>
       </div>
 
-      <UnitShowcaseClient unit={unit} songs={unitSongs} />
+      <UnitShowcaseClient unit={unit} />
     </div>
   );
 }

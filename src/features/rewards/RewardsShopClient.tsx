@@ -97,7 +97,7 @@ export function RewardsShopClient() {
             message={
               rewardCoins >= 20
                 ? `Con đang có ${rewardCoins} Xu Đổi Quà! Vào chọn Avatar mới thật ngầu nhé!`
-                : 'Học bài, chơi Mini-game hoặc hát bài hát SGK để nhận thêm Xu Đổi Quà nha!'
+                : 'Học bài, chơi Mini-game hoặc luyện nói để nhận thêm Xu Đổi Quà nha!'
             }
           />
           <div className="inline-flex items-center gap-2 px-3.5 py-2 rounded-2xl bg-[#EFF6FF] border border-[#BFDBFE] text-xs sm:text-sm font-bold text-[#1D4ED8] shrink-0">

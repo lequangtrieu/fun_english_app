@@ -4,14 +4,12 @@ import {
   GradeIndexSchema,
   GradeMetaSchema,
   MockExamDataSchema,
-  SongsCatalogSchema,
   SpeakingPracticeSetSchema,
   UnitDataSchema,
   type GradeId,
   type GradeIndex,
   type GradeMeta,
   type MockExamData,
-  type SongChantItem,
   type SpeakingPracticeSet,
   type UnitData,
 } from '@/types/schema';
@@ -75,14 +73,4 @@ export function getSpeakingPracticeSets(grade: GradeId): SpeakingPracticeSet[] {
     .filter((f) => f.startsWith('speaking-') && f.endsWith('.json'))
     .sort();
   return files.map((f) => SpeakingPracticeSetSchema.parse(readJsonFile(path.join(examsDir, f))));
-}
-
-export function getSongsCatalog(grade: GradeId): SongChantItem[] {
-  const filePath = path.join(CONTENT_ROOT, grade, 'songs.json');
-  if (!fs.existsSync(filePath)) return [];
-  return SongsCatalogSchema.parse(readJsonFile(filePath)).items;
-}
-
-export function getUnitSongs(grade: GradeId, unitSlug: string): SongChantItem[] {
-  return getSongsCatalog(grade).filter((s) => s.unitRef === unitSlug);
 }
