@@ -1,0 +1,308 @@
+'use client';
+
+import React, { useEffect, useMemo, useState } from 'react';
+import QRCode from 'qrcode';
+import { Check, Copy, Download, ExternalLink, MessageSquareShare, QrCode, Sparkles } from 'lucide-react';
+import type { UnitData } from '@/types/schema';
+import { SurfaceCard } from '@/components/ui/SurfaceCard';
+import { KidButton } from '@/components/ui/KidButton';
+import { cn } from '@/lib/cn';
+
+type AssignTarget = 'vocab' | 'patterns' | 'practice' | 'all';
+
+const PRODUCTION_BASE_URL = 'https://fun-english-app.vercel.app';
+
+const TARGET_OPTIONS: Array<{
+  id: AssignTarget;
+  label: string;
+  desc: string;
+  zaloTask: string;
+}> = [
+  {
+    id: 'vocab',
+    label: '🃏 Học Từ vựng',
+    desc: 'Mở thẳng Thẻ từ 3D + nghe giọng chuẩn SGK',
+    zaloTask: 'ôn Từ vựng (nghe và đọc theo thẻ từ)',
+  },
+  {
+    id: 'patterns',
+    label: '💬 Học Mẫu câu',
+    desc: 'Mở thẳng bảng Ghép mẫu câu & Hội thoại SGK',
+    zaloTask: 'ôn Mẫu câu và đọc hội thoại theo giọng SGK',
+  },
+  {
+    id: 'practice',
+    label: '✏️ Luyện tập Unit',
+    desc: 'Mở thẳng bài tập tự chấm (Cơ bản → Thử thách)',
+    zaloTask: 'làm bài tập Luyện tập Unit',
+  },
+  {
+    id: 'all',
+    label: '📘 Toàn bộ Unit',
+    desc: 'Học trọn vẹn 3 chặng: Từ vựng → Mẫu câu → Bài tập',
+    zaloTask: 'ôn trọn bộ Từ vựng, Mẫu câu và làm Bài tập',
+  },
+];
+
+export function TeacherAssignQrPanel({ unit }: { unit: UnitData }) {
+  const [target, setTarget] = useState<AssignTarget>('vocab');
+  const [focusMode, setFocusMode] = useState(true);
+  const [useProdUrl, setUseProdUrl] = useState(true);
+  const [origin, setOrigin] = useState(PRODUCTION_BASE_URL);
+  const [qrDataUrl, setQrDataUrl] = useState('');
+  const [copiedType, setCopiedType] = useState<'none' | 'link' | 'zalo' | 'present'>('none');
+
+  useEffect(() => {
+    if (typeof window !== 'undefined' && window.location.origin) {
+      setOrigin(window.location.origin);
+    }
+  }, []);
+
+  const baseUrl = useProdUrl ? PRODUCTION_BASE_URL : origin;
+
+  const studentUrl = useMemo(() => {
+    const params = new URLSearchParams();
+    if (target !== 'all') params.set('tab', target);
+    if (focusMode) params.set('focus', '1');
+    const qs = params.toString();
+    return `${baseUrl}/${unit.grade}/unit/${unit.id}${qs ? `?${qs}` : ''}`;
+  }, [baseUrl, unit.grade, unit.id, target, focusMode]);
+
+  const teacherPresentUrl = useMemo(
+    () => `${baseUrl}/teacher/present/${unit.grade}/${unit.id}?mode=${target === 'patterns' ? 'patterns' : 'vocab'}`,
+    [baseUrl, unit.grade, unit.id, target]
+  );
+
+  const selectedOption = TARGET_OPTIONS.find((o) => o.id === target) ?? TARGET_OPTIONS[0];
+
+  const zaloMessage = useMemo(() => {
+    return [
+      `📌 BÀI ÔN TẬP TIẾNG ANH 5 — Unit ${unit.number}: ${unit.titleEn} (${unit.titleVi})`,
+      `👉 Phụ huynh cho con bấm link dưới đây để ${selectedOption.zaloTask} (mở học ngay, không cần mật khẩu):`,
+      studentUrl,
+      `⭐ Học khoảng 5–10 phút để nhớ bài vững hơn nhé các con!`,
+    ].join('\n');
+  }, [unit.number, unit.titleEn, unit.titleVi, selectedOption.zaloTask, studentUrl]);
+
+  useEffect(() => {
+    let active = true;
+    QRCode.toDataURL(studentUrl, {
+      width: 320,
+      margin: 2,
+      errorCorrectionLevel: 'M',
+      color: { dark: '#0F172A', light: '#FFFFFF' },
+    })
+      .then((url) => {
+        if (active) setQrDataUrl(url);
+      })
+      .catch(() => {
+        if (active) setQrDataUrl('');
+      });
+    return () => {
+      active = false;
+    };
+  }, [studentUrl]);
+
+  const copyText = async (text: string, kind: 'link' | 'zalo' | 'present') => {
+    try {
+      await navigator.clipboard.writeText(text);
+      setCopiedType(kind);
+      window.setTimeout(() => setCopiedType('none'), 2000);
+    } catch {
+      // Fallback không làm crash nếu trình duyệt chặn clipboard
+    }
+  };
+
+  const handleDownloadQr = () => {
+    if (!qrDataUrl) return;
+    const a = document.createElement('a');
+    a.href = qrDataUrl;
+    a.download = `FunEnglish_${unit.grade.toUpperCase()}_${unit.id}_${target}.png`;
+    a.click();
+  };
+
+  return (
+    <div className="grid grid-cols-1 lg:grid-cols-5 gap-4">
+      {/* Cột trái: Cấu hình bài giao */}
+      <SurfaceCard className="lg:col-span-3 p-5 space-y-4">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 className="font-display font-extrabold text-xl text-[#1E293B]">
+              📲 Tạo Link &amp; Mã QR Giao bài về nhà (Zalo)
+            </h2>
+            <p className="text-sm font-semibold text-[#64748B]">
+              Đang chọn: <strong>Unit {unit.number}: {unit.titleEn}</strong> ({unit.titleVi})
+            </p>
+          </div>
+          <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-[#ECFDDF] text-[#15803D] font-display font-bold text-xs">
+            <Sparkles className="w-3.5 h-3.5" /> Mở thẳng trên ĐT phụ huynh
+          </span>
+        </div>
+
+        {/* Chọn chặng bài giao */}
+        <div className="space-y-2">
+          <p className="font-display font-bold text-sm text-[#334155]">
+            1. Chọn nội dung cần giao cho học sinh:
+          </p>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            {TARGET_OPTIONS.map((opt) => (
+              <button
+                key={opt.id}
+                type="button"
+                onClick={() => setTarget(opt.id)}
+                className={cn(
+                  'p-3.5 rounded-2xl border-2 text-left transition-all cursor-pointer',
+                  target === opt.id
+                    ? 'bg-[#EFF6FF] border-[#1CB0F6] ring-2 ring-[#1CB0F6]/20'
+                    : 'bg-white border-[#E6ECF5] hover:border-[#CBD5E1]'
+                )}
+              >
+                <p className="font-display font-extrabold text-base text-[#1E293B]">{opt.label}</p>
+                <p className="text-xs font-semibold text-[#64748B] mt-0.5">{opt.desc}</p>
+              </button>
+            ))}
+          </div>
+        </div>
+
+        {/* Tùy chọn Focus Mode & Domain */}
+        <div className="flex flex-wrap gap-3 pt-1">
+          <label className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] cursor-pointer text-sm font-bold text-[#334155]">
+            <input
+              type="checkbox"
+              checked={focusMode}
+              onChange={(e) => setFocusMode(e.target.checked)}
+              className="w-4 h-4 accent-[#7C3AED]"
+            />
+            Bật Chế độ Tập trung (Focus Mode — ẩn nút thừa)
+          </label>
+
+          <label className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] cursor-pointer text-sm font-bold text-[#334155]">
+            <input
+              type="checkbox"
+              checked={useProdUrl}
+              onChange={(e) => setUseProdUrl(e.target.checked)}
+              className="w-4 h-4 accent-[#1CB0F6]"
+            />
+            Dùng link Production (fun-english-app.vercel.app)
+          </label>
+        </div>
+
+        {/* Link Học sinh */}
+        <div className="space-y-1.5">
+          <p className="font-display font-bold text-sm text-[#334155]">2. Đường dẫn giao cho Học sinh:</p>
+          <div className="flex flex-col sm:flex-row gap-2">
+            <input
+              type="text"
+              readOnly
+              value={studentUrl}
+              className="flex-1 px-3.5 py-2.5 rounded-xl bg-[#F8FAFC] border-2 border-[#E2E8F0] text-sm font-bold text-[#0F172A] select-all"
+            />
+            <KidButton
+              variant="primary"
+              size="sm"
+              onClick={() => void copyText(studentUrl, 'link')}
+              className="shrink-0"
+            >
+              {copiedType === 'link' ? <Check className="w-4 h-4" /> : <Copy className="w-4 h-4" />}
+              {copiedType === 'link' ? 'Đã chép Link!' : 'Chép Link'}
+            </KidButton>
+            <a
+              href={studentUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="min-h-[42px] px-3.5 rounded-2xl bg-white border-2 border-[#E6ECF5] hover:border-[#1CB0F6] font-display font-bold text-sm text-[#475569] inline-flex items-center justify-center gap-1.5 shrink-0"
+            >
+              <ExternalLink className="w-4 h-4" /> Mở thử
+            </a>
+          </div>
+        </div>
+
+        {/* Mẫu tin nhắn Zalo */}
+        <div className="space-y-2">
+          <div className="flex items-center justify-between gap-2">
+            <p className="font-display font-bold text-sm text-[#334155]">
+              3. Mẫu tin nhắn gửi nhóm Zalo Phụ huynh:
+            </p>
+            <button
+              type="button"
+              onClick={() => void copyText(zaloMessage, 'zalo')}
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[#58CC02] hover:bg-[#46A302] text-white font-display font-bold text-xs cursor-pointer"
+            >
+              {copiedType === 'zalo' ? <Check className="w-3.5 h-3.5" /> : <MessageSquareShare className="w-3.5 h-3.5" />}
+              {copiedType === 'zalo' ? 'Đã chép tin Zalo!' : 'Chép toàn bộ tin Zalo'}
+            </button>
+          </div>
+          <pre className="whitespace-pre-wrap rounded-2xl bg-[#FFFDF7] border-2 border-[#FDE68A] p-3.5 text-sm font-sans font-semibold text-[#334155] leading-relaxed">
+            {zaloMessage}
+          </pre>
+        </div>
+
+        {/* Link Chiếu bảng cho Giáo án CV 2345 */}
+        <div className="pt-2 border-t border-[#E2E8F0] space-y-1.5">
+          <p className="font-display font-bold text-xs uppercase tracking-wider text-[#6D28D9]">
+            🔗 Link Chiếu bảng dành riêng cho Giáo án CV 2345 (Chỉ Giáo viên mở được):
+          </p>
+          <div className="flex flex-col sm:flex-row gap-2">
+            <input
+              type="text"
+              readOnly
+              value={teacherPresentUrl}
+              className="flex-1 px-3 py-2 rounded-xl bg-[#F5F3FF] border border-[#DDD6FE] text-xs font-bold text-[#5B21B6] select-all"
+            />
+            <button
+              type="button"
+              onClick={() => void copyText(teacherPresentUrl, 'present')}
+              className="px-3.5 py-2 rounded-xl bg-[#7C3AED] hover:bg-[#6D28D9] text-white font-display font-bold text-xs inline-flex items-center justify-center gap-1.5 cursor-pointer shrink-0"
+            >
+              {copiedType === 'present' ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
+              {copiedType === 'present' ? 'Đã chép!' : 'Chép Link Chiếu bảng'}
+            </button>
+          </div>
+        </div>
+      </SurfaceCard>
+
+      {/* Cột phải: Mã QR tải PNG */}
+      <SurfaceCard className="lg:col-span-2 p-5 flex flex-col items-center justify-between gap-4 bg-gradient-to-b from-white to-[#F5F3FF]/50 border-[#DDD6FE]">
+        <div className="text-center space-y-1">
+          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#F5F3FF] border border-[#DDD6FE] font-display font-bold text-xs text-[#6D28D9]">
+            <QrCode className="w-3.5 h-3.5" /> Mã QR Quét là Học
+          </span>
+          <h3 className="font-display font-extrabold text-lg text-[#1E293B]">
+            Unit {unit.number}: {unit.titleEn}
+          </h3>
+          <p className="text-xs font-bold text-[#64748B]">{selectedOption.label}</p>
+        </div>
+
+        <div className="p-3 bg-white rounded-3xl border-2 border-[#E2E8F0] shadow-sm">
+          {qrDataUrl ? (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img
+              src={qrDataUrl}
+              alt={`QR Code ${unit.titleEn}`}
+              className="w-56 h-56 sm:w-64 sm:h-64 rounded-xl"
+            />
+          ) : (
+            <div className="w-56 h-56 flex items-center justify-center text-sm font-bold text-[#94A3B8]">
+              Đang tạo mã QR...
+            </div>
+          )}
+        </div>
+
+        <div className="w-full space-y-2 text-center">
+          <KidButton
+            variant="success"
+            size="md"
+            onClick={handleDownloadQr}
+            disabled={!qrDataUrl}
+            className="w-full"
+          >
+            <Download className="w-4 h-4" /> Tải ảnh QR (.png) dán Phiếu / Slide
+          </KidButton>
+          <p className="text-xs font-semibold text-[#64748B]">
+            Đồng bộ chuẩn với mã QR sinh tự động từ các phiếu Word trong <code>.agents/</code>.
+          </p>
+        </div>
+      </SurfaceCard>
+    </div>
+  );
+}

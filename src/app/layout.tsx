@@ -7,7 +7,6 @@ import '@fontsource/nunito/600.css';
 import '@fontsource/nunito/700.css';
 import '@fontsource/nunito/800.css';
 import { AppProviders } from '@/components/layout/AppProviders';
-import { TopNav } from '@/components/layout/TopNav';
 import './globals.css';
 
 export const viewport: Viewport = {
@@ -35,7 +34,7 @@ export const metadata: Metadata = {
     siteName: 'FunEnglish',
     title: 'FunEnglish — Tiếng Anh Tiểu học Global Success',
     description:
-      'Học từ vựng, ghép mẫu câu, luyện trọng âm và làm đề thi thử 10 điểm chuẩn SGK Global Success — miễn phí, vào học ngay không cần tài khoản.',
+      'Học từ vựng, ghép mẫu câu, luyện trọng âm và làm bài tập Tiếng Anh Tiểu học chuẩn SGK Global Success — miễn phí, vào học ngay không cần mật khẩu.',
     images: [
       {
         url: '/icon-512.png',
@@ -49,7 +48,7 @@ export const metadata: Metadata = {
     card: 'summary',
     title: 'FunEnglish — Tiếng Anh Tiểu học Global Success',
     description:
-      'Tự học từ vựng, mẫu câu và luyện thi thử Tiếng Anh Tiểu học bám sát SGK Global Success.',
+      'Tự học từ vựng, mẫu câu và luyện tập Tiếng Anh Tiểu học bám sát SGK Global Success.',
     images: ['/icon-512.png'],
   },
   appleWebApp: {
@@ -67,15 +66,7 @@ export default function RootLayout({
   return (
     <html lang="vi">
       <body className="min-h-screen flex flex-col bg-[#FFFDF7] text-[#1E293B]">
-        <AppProviders>
-          <TopNav />
-          <main className="flex-1 w-full max-w-5xl mx-auto px-4 py-6 sm:py-8">
-            {children}
-          </main>
-          <footer className="border-t-2 border-[#E6ECF5] bg-white/70 py-4 text-center text-sm font-semibold text-[#64748B]">
-            FunEnglish • Bám sát SGK Tiếng Anh Global Success & Thông tư 27
-          </footer>
-        </AppProviders>
+        <AppProviders>{children}</AppProviders>
       </body>
     </html>
   );

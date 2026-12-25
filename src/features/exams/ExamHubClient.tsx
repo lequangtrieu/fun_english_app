@@ -14,6 +14,7 @@ import {
   History,
 } from 'lucide-react';
 import type { GradeId, MockExamData, SpeakingPracticeSet } from '@/types/schema';
+import { FEATURE_FLAGS } from '@/config/featureFlags';
 import { useProgressStore } from '@/lib/storage/useProgressStore';
 import { SurfaceCard } from '@/components/ui/SurfaceCard';
 import { KidButton } from '@/components/ui/KidButton';
@@ -67,8 +68,13 @@ export function ExamHubClient({ grade, exams, speakingSets }: ExamHubClientProps
         </div>
       </SurfaceCard>
 
-      {/* 3-Tab Switcher: CK1 | CK2 | Speaking */}
-      <div className="grid grid-cols-3 gap-1.5 bg-white p-1.5 rounded-2xl border-2 border-[#E6ECF5]">
+      {/* Tab Switcher: CK1 | CK2 (+ Speaking nếu bật flag) */}
+      <div
+        className={cn(
+          'grid gap-1.5 bg-white p-1.5 rounded-2xl border-2 border-[#E6ECF5]',
+          FEATURE_FLAGS.student.standaloneSpeakingHub ? 'grid-cols-3' : 'grid-cols-2'
+        )}
+      >
         <button
           type="button"
           onClick={() => setTab('ck1')}
@@ -89,23 +95,25 @@ export function ExamHubClient({ grade, exams, speakingSets }: ExamHubClientProps
         >
           📙 Đề CK2 ({ck2Exams.length})
         </button>
-        <button
-          type="button"
-          onClick={() => setTab('speaking')}
-          className={cn(
-            'min-h-[46px] px-2 py-2 rounded-xl font-display font-extrabold text-xs sm:text-base inline-flex items-center justify-center gap-1 cursor-pointer transition-all',
-            tab === 'speaking'
-              ? 'bg-[#7C3AED] text-white shadow-sm'
-              : 'text-[#64748B] hover:text-[#1E293B]'
-          )}
-        >
-          <Mic className="w-4 h-4 shrink-0" />
-          <span>Speaking</span>
-        </button>
+        {FEATURE_FLAGS.student.standaloneSpeakingHub && (
+          <button
+            type="button"
+            onClick={() => setTab('speaking')}
+            className={cn(
+              'min-h-[46px] px-2 py-2 rounded-xl font-display font-extrabold text-xs sm:text-base inline-flex items-center justify-center gap-1 cursor-pointer transition-all',
+              tab === 'speaking'
+                ? 'bg-[#7C3AED] text-white shadow-sm'
+                : 'text-[#64748B] hover:text-[#1E293B]'
+            )}
+          >
+            <Mic className="w-4 h-4 shrink-0" />
+            <span>Speaking</span>
+          </button>
+        )}
       </div>
 
       {/* Exam List or Speaking Practice */}
-      {tab === 'speaking' ? (
+      {tab === 'speaking' && FEATURE_FLAGS.student.standaloneSpeakingHub ? (
         <SpeakingPracticeClient sets={speakingSets} />
       ) : (
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">

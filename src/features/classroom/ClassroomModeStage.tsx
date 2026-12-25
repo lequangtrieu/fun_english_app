@@ -19,14 +19,17 @@ import {
   Shuffle,
   Timer,
   Trophy,
+  Users,
   Volume2,
   X,
 } from 'lucide-react';
 import type { UnitData, VocabItem } from '@/types/schema';
+import { FEATURE_FLAGS } from '@/config/featureFlags';
 import { getMediaUrl } from '@/lib/media/mediaUrl';
 import { audioManager } from '@/lib/audio/AudioManager';
 import { AudioPlayButton } from '@/components/audio/AudioPlayButton';
 import { ClassroomTimerBar } from './ClassroomTimerBar';
+import { RandomNamePicker } from '@/features/teacher/RandomNamePicker';
 import { cn } from '@/lib/cn';
 
 type StageMode = 'vocab' | 'patterns' | 'roleplay' | 'phonics';
@@ -71,9 +74,10 @@ export function ClassroomModeStage({
   const [rpMutedSide, setRpMutedSide] = useState<'none' | 'A' | 'B'>('none');
   const [rpShowVi, setRpShowVi] = useState(true);
 
-  // Optional Classroom Tools: Timer + 2 or 4 Team Scoreboard
+  // Optional Classroom Tools: Timer + 2 or 4 Team Scoreboard + In-Stage Random Name Picker
   const [showTimer, setShowTimer] = useState(false);
   const [showScoreboard, setShowScoreboard] = useState(false);
+  const [showNamePicker, setShowNamePicker] = useState(false);
   const [teamCount, setTeamCount] = useState<2 | 4>(2);
   const [teamScores, setTeamScores] = useState<[number, number, number, number]>([0, 0, 0, 0]);
 
@@ -153,10 +157,36 @@ export function ClassroomModeStage({
   // Keyboard / Presenter Remote shortcuts
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
+      const targetTag = (e.target as HTMLElement | null)?.tagName;
+      const isTyping = targetTag === 'INPUT' || targetTag === 'TEXTAREA' || targetTag === 'SELECT';
+
       if (e.key === 'Escape') {
+        if (showNamePicker) {
+          setShowNamePicker(false);
+          return;
+        }
         if (!document.fullscreenElement) {
           onClose();
         }
+        return;
+      }
+
+      if (isTyping || showNamePicker) return;
+
+      const lower = e.key.toLowerCase();
+      if (lower === 'r' && FEATURE_FLAGS.teacher.randomNamePicker) {
+        e.preventDefault();
+        setShowNamePicker((v) => !v);
+        return;
+      }
+      if (lower === 't') {
+        e.preventDefault();
+        setShowTimer((v) => !v);
+        return;
+      }
+      if (lower === 'f') {
+        e.preventDefault();
+        toggleFullscreen();
         return;
       }
 
@@ -222,6 +252,7 @@ export function ClassroomModeStage({
     currentOption,
     rpDialogues.length,
     onClose,
+    showNamePicker,
   ]);
 
   const addTeamPoint = (idx: number) => {
@@ -295,12 +326,29 @@ export function ClassroomModeStage({
           })}
         </div>
 
-        {/* Right: Timer, Team Scoreboard, Fullscreen, Exit */}
+        {/* Right: Name Picker, Timer, Team Scoreboard, Fullscreen, Exit */}
         <div className="flex items-center gap-1.5">
+          {FEATURE_FLAGS.teacher.randomNamePicker && (
+            <button
+              type="button"
+              onClick={() => setShowNamePicker((v) => !v)}
+              title="Quay gọi tên học sinh ngay trên màn hình chiếu (Phím tắt: R)"
+              className={cn(
+                'min-h-[38px] px-2.5 sm:px-3 rounded-xl border-2 font-display font-bold text-xs sm:text-sm inline-flex items-center gap-1 cursor-pointer',
+                showNamePicker
+                  ? 'bg-[#EDE9FE] border-[#7C3AED] text-[#5B21B6]'
+                  : 'bg-white border-[#E6ECF5] text-[#475569] hover:border-[#7C3AED]'
+              )}
+            >
+              <Users className="w-4 h-4" />
+              <span className="hidden md:inline">Gọi tên (R)</span>
+            </button>
+          )}
+
           <button
             type="button"
             onClick={() => setShowTimer((v) => !v)}
-            title="Bật/tắt đồng hồ bấm giờ thảo luận nhóm"
+            title="Bật/tắt đồng hồ bấm giờ thảo luận nhóm (Phím tắt: T)"
             className={cn(
               'min-h-[38px] px-2.5 sm:px-3 rounded-xl border-2 font-display font-bold text-xs sm:text-sm inline-flex items-center gap-1 cursor-pointer',
               showTimer
@@ -947,6 +995,38 @@ export function ClassroomModeStage({
           </div>
         )}
       </main>
+
+      {/* In-Stage Random Name Picker Overlay (không cần thoát toàn màn hình Tivi/Máy chiếu!) */}
+      {showNamePicker && FEATURE_FLAGS.teacher.randomNamePicker && (
+        <div
+          className="fixed inset-0 z-[70] bg-slate-900/65 backdrop-blur-xs flex items-center justify-center p-3 sm:p-6 overflow-y-auto"
+          role="dialog"
+          aria-modal="true"
+          aria-label="Quay gọi tên học sinh ngay khi chiếu bảng"
+        >
+          <div className="w-full max-w-3xl bg-[#FFFDF7] rounded-3xl border-2 border-[#CBD5E1] shadow-2xl overflow-hidden max-h-[90vh] flex flex-col">
+            <div className="px-5 py-3.5 bg-[#1E1B4B] text-white flex items-center justify-between">
+              <div className="flex items-center gap-2">
+                <Users className="w-5 h-5 text-[#93C5FD]" />
+                <span className="font-display font-extrabold text-lg">
+                  Quay gọi tên Học sinh (Nhấn Esc để quay lại bài chiếu)
+                </span>
+              </div>
+              <button
+                type="button"
+                onClick={() => setShowNamePicker(false)}
+                aria-label="Đóng gọi tên"
+                className="w-9 h-9 rounded-xl bg-white/15 hover:bg-white/25 flex items-center justify-center cursor-pointer"
+              >
+                <X className="w-5 h-5" />
+              </button>
+            </div>
+            <div className="p-4 sm:p-5 overflow-y-auto">
+              <RandomNamePicker />
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 }

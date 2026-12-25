@@ -9,9 +9,6 @@ import {
   ChevronRight,
   CheckCircle2,
   RefreshCcw,
-  Eye,
-  EyeOff,
-  Volume2,
 } from 'lucide-react';
 import type { VocabItem } from '@/types/schema';
 import { getMediaUrl } from '@/lib/media/mediaUrl';
@@ -32,16 +29,8 @@ export function FlashcardDeck({ unitId, items }: FlashcardDeckProps) {
   const [mode, setMode] = useState<'deck' | 'grid'>('deck');
   const [index, setIndex] = useState(0);
   const [flipped, setFlipped] = useState(false);
-  const [hideWord, setHideWord] = useState(false);
-  const [autoRead, setAutoRead] = useState(false);
-
-  // Restore auto-read preference gently on client (E6)
-  useEffect(() => {
-    if (typeof window === 'undefined') return;
-    if (window.localStorage.getItem('funenglish_flashcard_autoread') === '1') {
-      setAutoRead(true);
-    }
-  }, []);
+  const hideWord = false;
+  const autoRead = true;
 
   const touchStartX = useRef<number | null>(null);
   const touchStartY = useRef<number | null>(null);
@@ -72,19 +61,6 @@ export function FlashcardDeck({ unitId, items }: FlashcardDeckProps) {
     if (autoRead && items[wrapped]) {
       const target = items[wrapped];
       void audioManager.playClip(target.audioUrl, { fallbackText: target.word });
-    }
-  };
-
-  const toggleAutoRead = () => {
-    const next = !autoRead;
-    setAutoRead(next);
-    if (typeof window !== 'undefined') {
-      window.localStorage.setItem('funenglish_flashcard_autoread', next ? '1' : '0');
-    }
-    if (next && current) {
-      void audioManager.playClip(current.audioUrl, { fallbackText: current.word });
-    } else {
-      audioManager.playSfx('pop');
     }
   };
 
@@ -135,44 +111,7 @@ export function FlashcardDeck({ unitId, items }: FlashcardDeckProps) {
           />
         </div>
 
-        <div className="flex flex-wrap items-center gap-2">
-          {mode === 'deck' && (
-            <>
-              <button
-                type="button"
-                onClick={toggleAutoRead}
-                className={cn(
-                  'inline-flex items-center gap-1.5 px-3 py-2 rounded-2xl border-2 font-display font-bold text-xs sm:text-sm cursor-pointer transition-colors min-h-[42px]',
-                  autoRead
-                    ? 'bg-[#EFF6FF] border-[#1CB0F6] text-[#0369A1]'
-                    : 'bg-white border-[#E6ECF5] text-[#64748B] hover:text-[#1E293B]'
-                )}
-                title="Tự động phát giọng SGK mỗi khi chuyển sang thẻ mới"
-              >
-                <Volume2 className="w-4 h-4" />
-                <span>{autoRead ? 'Tự đọc: Bật' : 'Tự đọc'}</span>
-              </button>
-
-              <button
-                type="button"
-                onClick={() => {
-                  audioManager.playSfx('pop');
-                  setHideWord((h) => !h);
-                }}
-                className={cn(
-                  'inline-flex items-center gap-1.5 px-3 py-2 rounded-2xl border-2 font-display font-bold text-xs sm:text-sm cursor-pointer transition-colors min-h-[42px]',
-                  hideWord
-                    ? 'bg-[#FFF7ED] border-[#FF8A3D] text-[#C2410C]'
-                    : 'bg-white border-[#E6ECF5] text-[#64748B] hover:text-[#1E293B]'
-                )}
-                title="Ẩn chữ mặt trước để tự nhớ từ"
-              >
-                {hideWord ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
-                <span>{hideWord ? 'Đang ẩn chữ' : 'Ẩn chữ'}</span>
-              </button>
-            </>
-          )}
-
+        <div className="flex items-center gap-2">
           <div className="inline-flex rounded-2xl bg-[#EFF6FF] p-1 border-2 border-[#DBEAFE]">
             <button
               type="button"

@@ -1,6 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import {
+  GradeIdSchema,
   GradeIndexSchema,
   GradeMetaSchema,
   MockExamDataSchema,
@@ -24,6 +25,18 @@ function readJsonFile(filePath: string): unknown {
 export function getGradeIndex(): GradeIndex {
   const filePath = path.join(CONTENT_ROOT, 'index.json');
   return GradeIndexSchema.parse(readJsonFile(filePath));
+}
+
+export function getActiveGradeIds(): GradeId[] {
+  return getGradeIndex()
+    .grades.filter((g) => g.status === 'active')
+    .map((g) => g.id);
+}
+
+export function isGradeActive(grade: string): grade is GradeId {
+  const parsed = GradeIdSchema.safeParse(grade);
+  if (!parsed.success) return false;
+  return getActiveGradeIds().includes(parsed.data);
 }
 
 export function getGradeMeta(grade: GradeId): GradeMeta {

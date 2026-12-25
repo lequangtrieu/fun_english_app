@@ -16,6 +16,7 @@ import {
   Volume2,
 } from 'lucide-react';
 import type { ExerciseItem, GradeId, SemesterId, UnitData } from '@/types/schema';
+import { FEATURE_FLAGS } from '@/config/featureFlags';
 import { audioManager } from '@/lib/audio/AudioManager';
 import { getMediaUrl } from '@/lib/media/mediaUrl';
 import { SurfaceCard } from '@/components/ui/SurfaceCard';
@@ -167,11 +168,13 @@ export function SemesterReviewHub({ grade, semester, units }: SemesterReviewHubP
         </div>
 
         <div className="flex items-center gap-2">
-          <Link href={`/${grade}/mistakes`}>
-            <KidButton variant="ghost" size="sm" className="min-h-[42px] px-3 text-sm">
-              <NotebookPen className="w-4 h-4 text-[#FF5C6C]" /> Sổ Lỗi Sai
-            </KidButton>
-          </Link>
+          {FEATURE_FLAGS.student.mistakesHubCard && (
+            <Link href={`/${grade}/mistakes`}>
+              <KidButton variant="ghost" size="sm" className="min-h-[42px] px-3 text-sm">
+                <NotebookPen className="w-4 h-4 text-[#FF5C6C]" /> Sổ Lỗi Sai
+              </KidButton>
+            </Link>
+          )}
           <Link href={`/${grade}/exams`}>
             <KidButton variant="gold" size="sm" className="min-h-[42px] px-3 text-sm">
               <ClipboardCheck className="w-4 h-4" /> Phòng Thi 10đ
