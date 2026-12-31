@@ -28,6 +28,82 @@ function Emphasis({ text, phrase }: { text: string; phrase?: string }) {
   );
 }
 
+function isSlotToken(raw: string): boolean {
+  const s = raw.trim();
+  if (!s) return false;
+  if (/^\[.+\]$/.test(s)) return true;
+  if (/[^\x00-\x7F]/.test(s)) return true;
+  return /^(V|V-ing|V-ed|V1|V2|N|Adj|Adv)\b/i.test(s);
+}
+
+function StructureFormula({ text, role }: { text: string; role: 'question' | 'answer' }) {
+  const parts = text.split(/\s*\+\s*/);
+  const pillClass =
+    role === 'question'
+      ? 'bg-sky-100 text-sky-900 border-sky-200'
+      : 'bg-orange-100 text-orange-900 border-orange-200';
+  return (
+    <p
+      className={cn(
+        'font-display text-lg font-bold leading-relaxed flex flex-wrap items-baseline gap-y-1',
+        role === 'question' ? 'text-sky-900' : 'text-orange-900'
+      )}
+    >
+      {parts.map((part, idx) => {
+        if (idx === 0) return <span key={idx}>{part}</span>;
+        const match = part.match(/^(.+?)([?.…\s]*)$/);
+        const core = (match?.[1] ?? part).trim();
+        const trail = match?.[2] ?? '';
+        const cleanCore = core.replace(/^\[|\]$/g, '');
+        return (
+          <span key={idx} className="inline-flex items-baseline flex-wrap">
+            <span className="mx-1 font-normal text-slate-400" aria-hidden="true">
+              +
+            </span>
+            {isSlotToken(core) ? (
+              <span
+                className={cn(
+                  'inline-block rounded-lg border px-2 py-0.5 text-[16px] leading-snug font-bold',
+                  pillClass
+                )}
+              >
+                {cleanCore}
+              </span>
+            ) : (
+              <span>{core}</span>
+            )}
+            {trail && <span>{trail}</span>}
+          </span>
+        );
+      })}
+    </p>
+  );
+}
+
+const TIP_KEYWORD_REGEX =
+  /([A-Za-z][A-Za-z' -]{0,20}\s*→\s*[A-Za-z][A-Za-z' -]{0,24}|(?<![\p{L}\p{N}_])(?:Thanks for your advice|main characters|a stomach ache|a sore throat|a toothache|a headache|116 Hoa Binh Street|Yes, I don't|No, I don't|Yes, I didn't|No, I didn't|Yes, we weren't|No, we weren't|Yes, I do|Yes, I did|Yes, we were|Did you|Will you|Were you|How did|How often|How far|Who are|Where are|Where's|What's|They're|It's|He's|She's|I'm|I'd like|I'll|We'll|shouldn't|should|doesn't|didn't|don't|won't|would like|going to|Whose|this|that|does|did|do|was|were|will|We|with)(?![\p{L}\p{N}_]))/gu;
+
+function StructureTip({ text }: { text: string }) {
+  const nodes: React.ReactNode[] = [];
+  let lastIndex = 0;
+  for (const m of text.matchAll(TIP_KEYWORD_REGEX)) {
+    const start = m.index ?? 0;
+    if (start > lastIndex) {
+      nodes.push(text.slice(lastIndex, start));
+    }
+    nodes.push(
+      <strong key={start} className="font-bold text-slate-900" lang="en-GB">
+        {m[0]}
+      </strong>
+    );
+    lastIndex = start + m[0].length;
+  }
+  if (lastIndex < text.length) {
+    nodes.push(text.slice(lastIndex));
+  }
+  return <p className="pt-1 text-[17px] leading-snug text-slate-700">{nodes}</p>;
+}
+
 function Speech({
   answer = false,
   text,
@@ -42,10 +118,15 @@ function Speech({
   url: string;
 }) {
   return (
-    <div
+    <button
+      type="button"
+      aria-label={(answer ? 'Nghe câu đáp: ' : 'Nghe câu mở đầu: ') + text}
+      onClick={() => void audioManager.playClip(url)}
       className={cn(
-        'flex items-center gap-2 rounded-2xl px-3 py-2.5 sm:px-4',
-        answer ? 'bg-orange-50 text-orange-900' : 'bg-sky-50 text-sky-900'
+        'w-full text-left flex items-center gap-2.5 rounded-2xl px-3.5 py-2.5 sm:px-4 cursor-pointer transition-all active:scale-[0.99] focus-visible:outline-2 focus-visible:outline-blue-700',
+        answer
+          ? 'bg-orange-50 hover:bg-orange-100/70 text-orange-900'
+          : 'bg-sky-50 hover:bg-sky-100/70 text-sky-900'
       )}
     >
       <div className="flex-1 min-w-0">
@@ -54,15 +135,13 @@ function Speech({
         </p>
         <p className="text-lg leading-snug text-slate-700">{translation}</p>
       </div>
-      <button
-        type="button"
-        className={cn(button, 'w-12 shrink-0 bg-white shadow-sm hover:shadow-md')}
-        aria-label={answer ? 'Nghe câu đáp' : 'Nghe câu mở đầu'}
-        onClick={() => void audioManager.playClip(url)}
+      <span
+        aria-hidden="true"
+        className="inline-flex items-center justify-center w-12 h-12 shrink-0 rounded-2xl bg-white shadow-sm"
       >
-        <Volume2 aria-hidden="true" />
-      </button>
-    </div>
+        <Volume2 />
+      </span>
+    </button>
   );
 }
 
@@ -72,7 +151,7 @@ const speakingLabel = 'Luyện nói';
 export function GuidedPatterns({ unit, guide }: { unit: UnitData; guide: GuidedUnit }) {
   const [lesson, setLesson] = useState(0);
   const [selected, setSelected] = useState(0);
-  const [structureOpen, setStructureOpen] = useState(false);
+  const [structureOpen, setStructureOpen] = useState(true);
   const [verbsOpen, setVerbsOpen] = useState(false);
   const [attempt, setAttempt] = useState<Attempt | null>(null);
   const [speakingQueue, setSpeakingQueue] = useState<number[]>([]);
@@ -99,6 +178,14 @@ export function GuidedPatterns({ unit, guide }: { unit: UnitData; guide: GuidedU
   }
   const hasVerbs = lessonVerbs.length > 0;
 
+  // Tải trước audio 4 tranh của Lesson hiện tại để phản hồi tức thì trên 4G
+  useEffect(() => {
+    for (const opt of options) {
+      audioManager.preload(opt.questionAudioUrl);
+      audioManager.preload(opt.audioUrl);
+    }
+  }, [options]);
+
   useEffect(() => () => audioManager.stop(), []);
 
   function markPatternsDoneOnce() {
@@ -111,7 +198,7 @@ export function GuidedPatterns({ unit, guide }: { unit: UnitData; guide: GuidedU
     audioManager.stop();
     setAttempt(null);
     setSpeakingQueue([]);
-    setStructureOpen(false);
+    setStructureOpen(true);
     setVerbsOpen(false);
     setSelected(0);
     setLesson(i);
@@ -175,14 +262,14 @@ export function GuidedPatterns({ unit, guide }: { unit: UnitData; guide: GuidedU
         ref={stage}
         className="scroll-mt-24 rounded-3xl border-2 border-slate-200 bg-white p-3.5 sm:p-5 shadow-sm"
       >
-        <div className="flex flex-wrap items-center justify-between gap-1 mb-3">
-          <h2 className="font-display text-[22px] font-bold text-slate-800 leading-tight">
+        <div className="flex items-center justify-between gap-2 mb-3">
+          <h2 className="font-display text-lg sm:text-[22px] font-bold text-slate-800 leading-snug min-w-0">
             {attempt ? speakingLabel : info.title}
           </h2>
           {attempt ? (
             <button
               type="button"
-              className={cn(button, 'text-sky-800 bg-sky-50')}
+              className={cn(button, 'shrink-0 text-sm sm:text-base text-sky-800 bg-sky-50 px-2.5')}
               onClick={() => {
                 audioManager.stop();
                 setAttempt(null);
@@ -194,24 +281,29 @@ export function GuidedPatterns({ unit, guide }: { unit: UnitData; guide: GuidedU
           ) : (
             <button
               type="button"
-              className={cn(button, 'text-sky-800 bg-sky-50')}
+              className={cn(button, 'shrink-0 text-sm sm:text-base text-sky-800 bg-sky-50 px-2.5')}
               aria-expanded={structureOpen}
               onClick={() => setStructureOpen(!structureOpen)}
             >
-              {structureOpen ? 'Thu cấu trúc' : 'Xem cấu trúc'}{' '}
-              <ChevronDown size={18} className={structureOpen ? 'rotate-180' : ''} />
+              {structureOpen ? 'Thu gọn' : 'Cấu trúc'}
+              <ChevronDown
+                size={18}
+                className={cn('transition-transform', structureOpen && 'rotate-180')}
+              />
             </button>
           )}
         </div>
 
         {!attempt && structureOpen && (
-          <div className="mb-4 space-y-1 rounded-2xl bg-amber-50 p-4 text-lg leading-snug">
-            <p className="font-bold text-sky-900">{info.question}</p>
-            <p className="font-bold text-orange-900">{info.answer}</p>
-            <p className="pt-1 text-slate-700">{info.tip}</p>
+          <div className="mb-3.5 space-y-1.5 rounded-2xl border border-amber-200/80 bg-amber-50/90 p-3.5 sm:p-4">
+            <StructureFormula text={info.question} role="question" />
+            <StructureFormula text={info.answer} role="answer" />
+            <StructureTip text={info.tip} />
             {detail.verb && (
-              <p className="font-bold text-teal-800" lang="en-GB">
-                {detail.verb.base} → {detail.verb.past}
+              <p className="pt-0.5 text-lg font-bold text-teal-800" lang="en-GB">
+                <span className="inline-flex items-center gap-1.5 rounded-lg bg-teal-100/80 px-2 py-0.5">
+                  {detail.verb.base} <span aria-hidden="true">→</span> {detail.verb.past}
+                </span>
               </p>
             )}
           </div>
@@ -292,9 +384,14 @@ export function GuidedPatterns({ unit, guide }: { unit: UnitData; guide: GuidedU
                   type="button"
                   className={cn(primary, 'w-full')}
                   onClick={() => {
+                    const revealUrl =
+                      speakRole === 'question' ? item.questionAudioUrl : item.audioUrl;
                     audioManager.stop();
                     setAttempt({ ...attempt, shown: true });
                     markPatternsDoneOnce();
+                    if (revealUrl) {
+                      void audioManager.playClip(revealUrl);
+                    }
                   }}
                 >
                   <Eye size={21} /> Xem mẫu
