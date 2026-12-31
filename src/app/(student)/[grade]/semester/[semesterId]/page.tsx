@@ -5,6 +5,7 @@ import { ArrowLeft } from 'lucide-react';
 import { getActiveGradeIds, getAllReadyUnits, getGradeMeta, isGradeActive } from '@/lib/content/loader';
 import { SemesterIdSchema } from '@/types/schema';
 import { SemesterReviewHub } from '@/features/semester/SemesterReviewHub';
+import { deduplicateVerbs, type VerbListEntry } from '@/features/patterns/VerbList';
 
 export function generateStaticParams() {
   return getActiveGradeIds().flatMap((grade) => [
@@ -28,7 +29,13 @@ export default async function SemesterReviewPage({
   const meta = getGradeMeta(grade);
   const year = getAllReadyUnits(grade);
   const units = year.filter((u) => u.semester === semester);
-  const verbs = year.flatMap(u => Object.values(u.guided?.lessons ?? {}).flatMap(l => Object.values(l.choices)));
+  const verbs: VerbListEntry[] = deduplicateVerbs(
+    year.flatMap((u) =>
+      Object.values(u.guided?.lessons ?? {}).flatMap((l) =>
+        Object.values(l.choices).flatMap((c) => (c.verb ? [{ ...c.verb, unitNumber: u.number }] : []))
+      )
+    )
+  );
   const isHk1 = semester === 'hk1';
 
   return (

@@ -243,24 +243,36 @@ export type ExerciseItem = z.infer<typeof ExerciseItemSchema>;
 // 3. UNIT & GRADE METADATA
 // ============================================================================
 
-const GuidedChoiceSchema = z.object({
-  questionVi: z.string().min(1),
-  answerVi: z.string().min(1),
-  cue: z.string().min(1),
+export const GuidedVerbSchema = z.object({
   base: z.string().min(1),
   past: z.string().min(1),
   meaning: z.string().min(1),
 });
+export type GuidedVerb = z.infer<typeof GuidedVerbSchema>;
+
+export const GuidedChoiceSchema = z.object({
+  questionVi: z.string().min(1),
+  answerVi: z.string().min(1),
+  labelVi: z.string().min(1),
+  questionHighlight: z.string().min(1).optional(),
+  answerHighlight: z.string().min(1).optional(),
+  speakingCueVi: z.string().min(1),
+  verb: GuidedVerbSchema.optional(),
+});
 export type GuidedChoice = z.infer<typeof GuidedChoiceSchema>;
 
+export const GuidedLessonSchema = z.object({
+  title: z.string().min(1),
+  question: z.string().min(1),
+  answer: z.string().min(1),
+  tip: z.string().min(1),
+  speakRole: z.enum(['answer', 'question']).default('answer'),
+  choices: z.record(z.string(), GuidedChoiceSchema),
+});
+export type GuidedLesson = z.infer<typeof GuidedLessonSchema>;
+
 export const GuidedUnitSchema = z.object({
-  lessons: z.record(z.string(), z.object({
-    title: z.string().min(1),
-    question: z.string().min(1),
-    answer: z.string().min(1),
-    tip: z.string().min(1),
-    choices: z.record(z.string(), GuidedChoiceSchema),
-  })),
+  lessons: z.record(z.string(), GuidedLessonSchema),
   replaces: z.string().min(1),
   challenge: ExerciseItemSchema,
 });

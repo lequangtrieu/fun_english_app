@@ -8,16 +8,14 @@ import {
   ClipboardCheck,
   Layers,
   MessageSquareText,
-  NotebookPen,
   Search,
   Shuffle,
   Sparkles,
   Check,
   Volume2,
 } from 'lucide-react';
-import type { ExerciseItem, GradeId, GuidedChoice, SemesterId, UnitData } from '@/types/schema';
-import { VerbList } from '@/features/patterns/VerbList';
-import { FEATURE_FLAGS } from '@/config/featureFlags';
+import type { ExerciseItem, GradeId, SemesterId, UnitData } from '@/types/schema';
+import { VerbList, type VerbListEntry } from '@/features/patterns/VerbList';
 import { audioManager } from '@/lib/audio/AudioManager';
 import { getMediaUrl } from '@/lib/media/mediaUrl';
 import { SurfaceCard } from '@/components/ui/SurfaceCard';
@@ -30,7 +28,7 @@ interface SemesterReviewHubProps {
   grade: GradeId;
   semester: SemesterId;
   units: UnitData[];
-  verbs: GuidedChoice[];
+  verbs: VerbListEntry[];
 }
 
 type HubTab = 'practice' | 'custom' | 'reference' | 'grammar';
@@ -170,13 +168,6 @@ export function SemesterReviewHub({ grade, semester, units, verbs }: SemesterRev
         </div>
 
         <div className="flex items-center gap-2">
-          {FEATURE_FLAGS.student.mistakesHubCard && (
-            <Link href={`/${grade}/mistakes`}>
-              <KidButton variant="ghost" size="sm" className="min-h-[42px] px-3 text-sm">
-                <NotebookPen className="w-4 h-4 text-[#FF5C6C]" /> Sổ Lỗi Sai
-              </KidButton>
-            </Link>
-          )}
           <Link href={`/${grade}/exams`}>
             <KidButton variant="gold" size="sm" className="min-h-[42px] px-3 text-sm">
               <ClipboardCheck className="w-4 h-4" /> Phòng Thi 10đ
@@ -541,7 +532,9 @@ export function SemesterReviewHub({ grade, semester, units, verbs }: SemesterRev
 
           {refMode === 'verbs' ? (
             <SurfaceCard className="p-5">
-              <h2 className="font-display text-xl font-bold text-teal-800">Sổ tay động từ · Unit 11</h2>
+              <h2 className="font-display text-xl font-bold text-teal-800">
+                Sổ tay động từ quá khứ ({verbs.length})
+              </h2>
               <p className="text-lg text-slate-600">Động từ gốc → Dạng quá khứ</p>
               <VerbList entries={verbs} query={searchQuery} />
             </SurfaceCard>

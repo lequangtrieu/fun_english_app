@@ -1,0 +1,113 @@
+{
+  "lessons": {
+    "e5-u02-l1-p1": {
+      "title": "Hỏi xem bạn có sống ở ngôi nhà / tòa nhà nào không",
+      "question": "Do you live in this / that + ngôi nhà / tòa nhà?",
+      "answer": "Yes, I do. / No, I don't.",
+      "tip": "Dùng this cho nơi ở gần và that cho nơi ở xa. Trả lời ngắn: Yes, I do. (Có) hoặc No, I don't. (Không).",
+      "speakRole": "answer",
+      "choices": {
+        "house": {
+          "questionVi": "Bạn có sống trong ngôi nhà này không?",
+          "answerVi": "Có, mình sống ở đây.",
+          "labelVi": "ngôi nhà này (Có)",
+          "questionHighlight": "this house",
+          "answerHighlight": "Yes, I do.",
+          "speakingCueVi": "Gợi ý: Có (em sống ở ngôi nhà này). Em thử nói hoặc nhẩm câu trả lời nhé!"
+        },
+        "flat": {
+          "questionVi": "Bạn có sống trong căn hộ này không?",
+          "answerVi": "Không, mình không sống ở đây.",
+          "labelVi": "căn hộ này (Không)",
+          "questionHighlight": "this flat",
+          "answerHighlight": "No, I don't.",
+          "speakingCueVi": "Gợi ý: Không (em không sống ở căn hộ này). Em thử nói hoặc nhẩm câu trả lời nhé!"
+        },
+        "building": {
+          "questionVi": "Bạn có sống trong tòa nhà kia không?",
+          "answerVi": "Có, mình sống ở đó.",
+          "labelVi": "tòa nhà kia (Có)",
+          "questionHighlight": "that building",
+          "answerHighlight": "Yes, I do.",
+          "speakingCueVi": "Gợi ý: Có (em sống ở tòa nhà kia). Em thử nói hoặc nhẩm câu trả lời nhé!"
+        },
+        "tower": {
+          "questionVi": "Bạn có sống trong tòa tháp kia không?",
+          "answerVi": "Không, mình không sống ở đó.",
+          "labelVi": "tòa tháp kia (Không)",
+          "questionHighlight": "that tower",
+          "answerHighlight": "No, I don't.",
+          "speakingCueVi": "Gợi ý: Không (em không sống ở tòa tháp kia). Em thử nói hoặc nhẩm câu trả lời nhé!"
+        }
+      }
+    },
+    "e5-u02-l2-p1": {
+      "title": "Hỏi và trả lời về địa chỉ nhà",
+      "question": "What's your address?",
+      "answer": "It's + số nhà + tên đường.",
+      "tip": "Tiếng Anh viết số nhà trước, tên đường sau (vd: 116 Hoa Binh Street). Dùng It's để trả lời.",
+      "speakRole": "answer",
+      "choices": {
+        "116-hoa-binh-street": {
+          "questionVi": "Địa chỉ nhà bạn ở đâu?",
+          "answerVi": "Ở số 116 đường Hòa Bình.",
+          "labelVi": "số 116 đường Hòa Bình",
+          "answerHighlight": "116 Hoa Binh Street",
+          "speakingCueVi": "Nhìn số nhà và tên đường trong tranh. Em thử nói hoặc nhẩm địa chỉ nhé!"
+        },
+        "38-dien-bien-street": {
+          "questionVi": "Địa chỉ nhà bạn ở đâu?",
+          "answerVi": "Ở số 38 đường Điện Biên.",
+          "labelVi": "số 38 đường Điện Biên",
+          "answerHighlight": "38 Dien Bien Street",
+          "speakingCueVi": "Nhìn số nhà và tên đường trong tranh. Em thử nói hoặc nhẩm địa chỉ nhé!"
+        },
+        "93-oxford-street": {
+          "questionVi": "Địa chỉ nhà bạn ở đâu?",
+          "answerVi": "Ở số 93 đường Oxford.",
+          "labelVi": "số 93 đường Oxford",
+          "answerHighlight": "93 Oxford Street",
+          "speakingCueVi": "Nhìn số nhà và tên đường trong tranh. Em thử nói hoặc nhẩm địa chỉ nhé!"
+        },
+        "23-queen-street": {
+          "questionVi": "Địa chỉ nhà bạn ở đâu?",
+          "answerVi": "Ở số 23 đường Queen.",
+          "labelVi": "số 23 đường Queen",
+          "answerHighlight": "23 Queen Street",
+          "speakingCueVi": "Nhìn số nhà và tên đường trong tranh. Em thử nói hoặc nhẩm địa chỉ nhé!"
+        }
+      }
+    }
+  },
+  "replaces": "e5-u02-adv-01",
+  "challenge": {
+    "id": "e5-u02-adv-address-detail",
+    "kind": "multiple_choice",
+    "tier": "advance",
+    "cognitiveLevel": "M2",
+    "unitRef": "unit-02",
+    "promptEn": "Read the dialogue and choose the correct answer.",
+    "promptVi": "Đọc đoạn hội thoại và chọn đúng địa chỉ nhà của Nam.",
+    "questionText": "Lucy: Do you live in that building, Nam?\nNam: No, I don't. I live in a flat at 93 Oxford Street.\n→ What's Nam's address?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It's 38 Dien Bien Street."
+      },
+      {
+        "id": "b",
+        "text": "It's 93 Oxford Street."
+      },
+      {
+        "id": "c",
+        "text": "It's 23 Queen Street."
+      },
+      {
+        "id": "d",
+        "text": "It's 116 Hoa Binh Street."
+      }
+    ],
+    "answerId": "b",
+    "explanationVi": "Nam nói \"I live in a flat at 93 Oxford Street\", nên địa chỉ nhà bạn ấy là 93 Oxford Street nhé!"
+  }
+}

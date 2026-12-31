@@ -9,7 +9,6 @@ import {
   Award,
   BookOpen,
   CheckCircle2,
-  ClipboardList,
   LayoutGrid,
   MessageSquareText,
   PencilLine,
@@ -21,28 +20,24 @@ import { FEATURE_FLAGS } from '@/config/featureFlags';
 import { audioManager } from '@/lib/audio/AudioManager';
 import { useProgressStore } from '@/lib/storage/useProgressStore';
 import { FlashcardDeck } from '@/features/vocab/FlashcardDeck';
-import { VocabDictationSprint } from '@/features/vocab/VocabDictationSprint';
 import { SentenceBuilder } from '@/features/patterns/SentenceBuilder';
 import { GuidedPatterns } from '@/features/patterns/GuidedPatterns';
 import { ExerciseRunner } from '@/features/exercises/ExerciseRunner';
-import { UnitCheatSheet } from '@/features/unit/UnitCheatSheet';
 import { PhonicsLab } from '@/features/phonics/PhonicsLab';
-import { UnitMiniGamesHub } from '@/features/games/UnitMiniGamesHub';
 import { PraiseCardModal } from '@/features/gamification/PraiseCardModal';
 import { SurfaceCard } from '@/components/ui/SurfaceCard';
 import { KidButton } from '@/components/ui/KidButton';
 import { StarRating } from '@/components/ui/StarRating';
 import { cn } from '@/lib/cn';
 
-type TabId = 'vocab' | 'patterns' | 'practice' | 'phonics' | 'summary';
-const VALID_TABS: readonly TabId[] = ['vocab', 'patterns', 'practice', 'phonics', 'summary'];
+type TabId = 'vocab' | 'patterns' | 'practice' | 'phonics';
+const VALID_TABS: readonly TabId[] = ['vocab', 'patterns', 'practice', 'phonics'];
 
 const TAB_LABELS_FOCUS: Record<TabId, string> = {
   vocab: 'Học Từ vựng',
   patterns: 'Học Mẫu câu',
   practice: 'Làm Bài tập',
   phonics: 'Luyện Trọng âm',
-  summary: 'Tổng hợp',
 };
 
 function UnitShowcaseInner({ unit }: { unit: UnitData }) {
@@ -52,17 +47,16 @@ function UnitShowcaseInner({ unit }: { unit: UnitData }) {
     FEATURE_FLAGS.student.focusModeSupport && searchParams.get('focus') === '1';
 
   const [tab, setTab] = useState<TabId>('vocab');
-  const [vocabMode, setVocabMode] = useState<'flashcards' | 'dictation'>('flashcards');
   const [activeTier, setActiveTier] = useState<null | 'standard' | 'advance'>(null);
   const [showPraiseModal, setShowPraiseModal] = useState(false);
   const { progress, recordUnitStation } = useProgressStore();
 
   useEffect(() => {
-    if (qTab && (VALID_TABS as readonly string[]).includes(qTab)) {
+    if (qTab === 'summary') {
+      setTab('vocab');
+    } else if (qTab && (VALID_TABS as readonly string[]).includes(qTab)) {
       if (qTab === 'phonics' && unit.guided) {
         setTab('patterns');
-      } else if (qTab === 'summary' && !FEATURE_FLAGS.student.unitSummaryTab) {
-        setTab('vocab');
       } else {
         setTab(qTab as TabId);
       }
@@ -128,15 +122,6 @@ function UnitShowcaseInner({ unit }: { unit: UnitData }) {
       shortLabel: unit.phonics[0]?.type === 'intonation' ? 'Ngữ điệu' : 'Trọng âm',
       icon: <AudioLines className="w-5 h-5" />,
       done: uProg?.phonicsDone,
-    });
-  }
-
-  if (FEATURE_FLAGS.student.unitSummaryTab) {
-    tabs.push({
-      id: 'summary',
-      label: 'Tổng hợp',
-      shortLabel: 'Tổng hợp',
-      icon: <ClipboardList className="w-5 h-5" />,
     });
   }
 
@@ -239,46 +224,7 @@ function UnitShowcaseInner({ unit }: { unit: UnitData }) {
       {/* Chặng 1: Học Từ vựng */}
       {tab === 'vocab' && (
         <div className="space-y-4">
-          {FEATURE_FLAGS.student.vocabDictationMode && (
-            <div className="grid grid-cols-2 gap-2 bg-white p-1.5 rounded-2xl border-2 border-[#E6ECF5] max-w-md mx-auto">
-              <button
-                type="button"
-                onClick={() => {
-                  audioManager.playSfx('pop');
-                  setVocabMode('flashcards');
-                }}
-                className={cn(
-                  'min-h-[42px] px-3 py-1.5 rounded-xl font-display font-extrabold text-sm cursor-pointer transition-all',
-                  vocabMode === 'flashcards'
-                    ? 'bg-[#1CB0F6] text-white shadow-xs'
-                    : 'text-[#64748B] hover:text-[#1E293B]'
-                )}
-              >
-                🃏 Thẻ từ Flashcards
-              </button>
-              <button
-                type="button"
-                onClick={() => {
-                  audioManager.playSfx('pop');
-                  setVocabMode('dictation');
-                }}
-                className={cn(
-                  'min-h-[42px] px-3 py-1.5 rounded-xl font-display font-extrabold text-sm cursor-pointer transition-all',
-                  vocabMode === 'dictation'
-                    ? 'bg-[#FF8A3D] text-white shadow-xs'
-                    : 'text-[#64748B] hover:text-[#1E293B]'
-                )}
-              >
-                ⌨️ Nghe – Ghép chính tả
-              </button>
-            </div>
-          )}
-
-          {FEATURE_FLAGS.student.vocabDictationMode && vocabMode === 'dictation' ? (
-            <VocabDictationSprint unitId={unit.id} items={unit.vocab} />
-          ) : (
-            <FlashcardDeck unitId={unit.id} items={unit.vocab} />
-          )}
+          <FlashcardDeck unitId={unit.id} items={unit.vocab} />
 
           {/* Dẫn dắt tuyến tính sang Bước 2 */}
           {!focusMode && (
@@ -378,15 +324,6 @@ function UnitShowcaseInner({ unit }: { unit: UnitData }) {
               </KidButton>
             </SurfaceCard>
           </div>
-
-          {FEATURE_FLAGS.student.unitMiniGamesInPractice && (
-            <div className="space-y-3">
-              <h3 className="font-display font-extrabold text-xl text-[#1E293B]">
-                🎮 Mini-Games ôn từ vựng Unit {unit.number}
-              </h3>
-              <UnitMiniGamesHub items={unit.vocab} unitLabel={`Unit ${unit.number}: ${unit.titleEn}`} />
-            </div>
-          )}
         </div>
       )}
 
@@ -411,8 +348,6 @@ function UnitShowcaseInner({ unit }: { unit: UnitData }) {
           )}
         </div>
       )}
-
-      {tab === 'summary' && FEATURE_FLAGS.student.unitSummaryTab && <UnitCheatSheet unit={unit} />}
 
       {/* Nút tạo Phiếu khen Zalo ngay trong Focus Mode để báo cáo Cô & Ba Mẹ */}
       {focusMode && (

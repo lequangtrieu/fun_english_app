@@ -2,7 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ArrowLeft } from 'lucide-react';
-import { getActiveGradeIds, getAllExams, getGradeMeta, getSpeakingPracticeSets, isGradeActive } from '@/lib/content/loader';
+import { getActiveGradeIds, getAllExams, getGradeMeta, isGradeActive } from '@/lib/content/loader';
 import { ExamHubClient } from '@/features/exams/ExamHubClient';
 
 export function generateStaticParams() {
@@ -21,7 +21,6 @@ export default async function ExamsHubPage({
 
   const meta = getGradeMeta(grade);
   const exams = getAllExams(grade);
-  const speakingSets = getSpeakingPracticeSets(grade);
 
   return (
     <div className="space-y-4 sm:space-y-6">
@@ -38,12 +37,12 @@ export default async function ExamsHubPage({
             🏆 Phòng Thi thử Học kỳ — {meta.nameVi}
           </h1>
           <p className="text-sm font-semibold text-[#64748B]">
-            6 Đề thi thử Cuối kỳ 1 &amp; Cuối kỳ 2 chuẩn Thông tư 27 + Góc Tự luyện Speaking
+            6 Đề thi thử Cuối kỳ 1 &amp; Cuối kỳ 2 chuẩn Thông tư 27
           </p>
         </div>
       </div>
 
-      <ExamHubClient grade={grade} exams={exams} speakingSets={speakingSets} />
+      <ExamHubClient grade={grade} exams={exams} />
     </div>
   );
 }

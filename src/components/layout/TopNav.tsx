@@ -3,7 +3,6 @@
 import React from 'react';
 import Link from 'next/link';
 import { Star, Volume2, VolumeX, Sparkles } from 'lucide-react';
-import { FEATURE_FLAGS } from '@/config/featureFlags';
 import { useProgressStore } from '@/lib/storage/useProgressStore';
 import { getAvatarById } from '@/lib/gamification/catalog';
 import { cn } from '@/lib/cn';
@@ -53,15 +52,9 @@ export function TopNav() {
         </Link>
 
         <div className="flex items-center gap-1.5 sm:gap-2">
-          {FEATURE_FLAGS.student.rewardsShop ? (
-            <Link href="/e5/rewards" title="Hồ sơ & Huy hiệu">
-              {profileChip}
-            </Link>
-          ) : (
-            <Link href="/" title="Đổi tên / lớp của bé">
-              {profileChip}
-            </Link>
-          )}
+          <Link href="/" title="Đổi tên / lớp của bé">
+            {profileChip}
+          </Link>
 
           <span
             className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full bg-[#FEFCE8] border-2 border-[#FDE047] font-display font-bold text-sm sm:text-base text-[#B45309]"

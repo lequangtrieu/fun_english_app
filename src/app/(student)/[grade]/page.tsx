@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ArrowLeft } from 'lucide-react';
-import { getActiveGradeIds, getAllReadyUnits, getGradeMeta, isGradeActive } from '@/lib/content/loader';
-import { LearningPathMap, type PocketVocabEntry } from '@/features/map/LearningPathMap';
+import { getActiveGradeIds, getGradeMeta, isGradeActive } from '@/lib/content/loader';
+import { LearningPathMap } from '@/features/map/LearningPathMap';
 
 export function generateStaticParams() {
   return getActiveGradeIds().map((grade) => ({ grade }));
@@ -41,19 +41,6 @@ export default async function GradeMapPage({
   }
 
   const meta = getGradeMeta(grade);
-  const allUnits = getAllReadyUnits(grade);
-  const vocabIndex: PocketVocabEntry[] = allUnits.flatMap((u) =>
-    u.vocab.map((v) => ({
-      id: v.id,
-      word: v.word,
-      ipa: v.ipa,
-      meaningVi: v.meaningVi,
-      audioUrl: v.audioUrl,
-      unitNumber: u.number,
-      unitSlug: u.id,
-      unitIcon: u.icon,
-    }))
-  );
 
   return (
     <div className="space-y-6">
@@ -75,7 +62,7 @@ export default async function GradeMapPage({
         </span>
       </div>
 
-      <LearningPathMap meta={meta} vocabIndex={vocabIndex} />
+      <LearningPathMap meta={meta} />
     </div>
   );
 }

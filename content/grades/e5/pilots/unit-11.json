@@ -5,38 +5,59 @@
       "question": "Did you + động từ nguyên mẫu …?",
       "answer": "Yes, I did. I + động từ quá khứ … + with + người đi cùng.",
       "tip": "Sau Did you, dùng động từ gốc. Khi kể lại, đổi sang dạng quá khứ.",
+      "speakRole": "answer",
       "choices": {
         "swim": {
           "questionVi": "Hôm đó bạn có bơi không?",
           "answerVi": "Có. Mình đã bơi cùng mẹ.",
-          "cue": "cùng mẹ",
-          "base": "swim",
-          "past": "swam",
-          "meaning": "bơi"
+          "labelVi": "bơi",
+          "questionHighlight": "swim",
+          "answerHighlight": "swam",
+          "speakingCueVi": "Em đã làm gì cùng mẹ? Em thử nói hoặc nhẩm câu trả lời nhé!",
+          "verb": {
+            "base": "swim",
+            "past": "swam",
+            "meaning": "bơi"
+          }
         },
         "take-photos": {
           "questionVi": "Hôm đó bạn có chụp ảnh không?",
           "answerVi": "Có. Mình đã chụp ảnh cùng bố.",
-          "cue": "cùng bố",
-          "base": "take photos",
-          "past": "took photos",
-          "meaning": "chụp ảnh"
+          "labelVi": "chụp ảnh",
+          "questionHighlight": "take photos",
+          "answerHighlight": "took photos",
+          "speakingCueVi": "Em đã làm gì cùng bố? Em thử nói hoặc nhẩm câu trả lời nhé!",
+          "verb": {
+            "base": "take photos",
+            "past": "took photos",
+            "meaning": "chụp ảnh"
+          }
         },
         "collect-seashells": {
           "questionVi": "Hôm đó bạn có nhặt vỏ sò không?",
           "answerVi": "Có. Mình đã nhặt vỏ sò cùng anh trai.",
-          "cue": "cùng anh trai",
-          "base": "collect seashells",
-          "past": "collected seashells",
-          "meaning": "nhặt vỏ sò"
+          "labelVi": "nhặt vỏ sò",
+          "questionHighlight": "collect seashells",
+          "answerHighlight": "collected seashells",
+          "speakingCueVi": "Em đã làm gì cùng anh trai? Em thử nói hoặc nhẩm câu trả lời nhé!",
+          "verb": {
+            "base": "collect seashells",
+            "past": "collected seashells",
+            "meaning": "nhặt vỏ sò"
+          }
         },
         "walk-on-the-beach": {
           "questionVi": "Hôm đó bạn có đi dạo trên bãi biển không?",
           "answerVi": "Có. Mình đã đi dạo trên bãi biển cùng gia đình.",
-          "cue": "cùng gia đình",
-          "base": "walk on the beach",
-          "past": "walked on the beach",
-          "meaning": "đi dạo trên bãi biển"
+          "labelVi": "đi dạo trên bãi biển",
+          "questionHighlight": "walk on the beach",
+          "answerHighlight": "walked on the beach",
+          "speakingCueVi": "Em đã làm gì cùng gia đình? Em thử nói hoặc nhẩm câu trả lời nhé!",
+          "verb": {
+            "base": "walk on the beach",
+            "past": "walked on the beach",
+            "meaning": "đi dạo trên bãi biển"
+          }
         }
       }
     },
@@ -45,38 +66,59 @@
       "question": "What did your family do in + địa điểm?",
       "answer": "We + động từ quá khứ …",
       "tip": "Dùng do trong câu hỏi. Khi kể về cả nhà, bắt đầu bằng We.",
+      "speakRole": "answer",
       "choices": {
         "take-a-boat-trip-around-the-bay": {
           "questionVi": "Gia đình bạn đã làm gì ở Hạ Long?",
           "answerVi": "Gia đình mình đã đi thuyền quanh vịnh.",
-          "cue": "Ha Long",
-          "base": "take a boat trip around the bay",
-          "past": "took a boat trip around the bay",
-          "meaning": "đi thuyền quanh vịnh"
+          "labelVi": "đi thuyền quanh vịnh",
+          "questionHighlight": "Ha Long",
+          "answerHighlight": "took a boat trip around the bay",
+          "speakingCueVi": "Gia đình em đã làm gì ở đó? Em thử nói hoặc nhẩm câu trả lời nhé!",
+          "verb": {
+            "base": "take a boat trip around the bay",
+            "past": "took a boat trip around the bay",
+            "meaning": "đi thuyền quanh vịnh"
+          }
         },
         "eat-seafood": {
           "questionVi": "Gia đình bạn đã làm gì ở Nha Trang?",
           "answerVi": "Gia đình mình đã ăn hải sản.",
-          "cue": "Nha Trang",
-          "base": "eat seafood",
-          "past": "ate seafood",
-          "meaning": "ăn hải sản"
+          "labelVi": "ăn hải sản",
+          "questionHighlight": "Nha Trang",
+          "answerHighlight": "ate seafood",
+          "speakingCueVi": "Gia đình em đã làm gì ở đó? Em thử nói hoặc nhẩm câu trả lời nhé!",
+          "verb": {
+            "base": "eat seafood",
+            "past": "ate seafood",
+            "meaning": "ăn hải sản"
+          }
         },
         "see-some-interesting-places": {
           "questionVi": "Gia đình bạn đã làm gì ở Sydney?",
           "answerVi": "Gia đình mình đã tham quan một số địa điểm thú vị.",
-          "cue": "Sydney",
-          "base": "see some interesting places",
-          "past": "saw some interesting places",
-          "meaning": "tham quan một số địa điểm thú vị"
+          "labelVi": "tham quan một số địa điểm thú vị",
+          "questionHighlight": "Sydney",
+          "answerHighlight": "saw some interesting places",
+          "speakingCueVi": "Gia đình em đã làm gì ở đó? Em thử nói hoặc nhẩm câu trả lời nhé!",
+          "verb": {
+            "base": "see some interesting places",
+            "past": "saw some interesting places",
+            "meaning": "tham quan một số địa điểm thú vị"
+          }
         },
         "buy-souvenirs": {
           "questionVi": "Gia đình bạn đã làm gì ở Singapore?",
           "answerVi": "Gia đình mình đã mua quà lưu niệm.",
-          "cue": "Singapore",
-          "base": "buy souvenirs",
-          "past": "bought souvenirs",
-          "meaning": "mua quà lưu niệm"
+          "labelVi": "mua quà lưu niệm",
+          "questionHighlight": "Singapore",
+          "answerHighlight": "bought souvenirs",
+          "speakingCueVi": "Gia đình em đã làm gì ở đó? Em thử nói hoặc nhẩm câu trả lời nhé!",
+          "verb": {
+            "base": "buy souvenirs",
+            "past": "bought souvenirs",
+            "meaning": "mua quà lưu niệm"
+          }
         }
       }
     }
