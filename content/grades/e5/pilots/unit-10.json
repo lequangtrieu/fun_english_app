@@ -1,0 +1,133 @@
+{
+  "lessons": {
+    "e5-u10-l1-p1": {
+      "title": "Hỏi xem các bạn ấy có đi đến địa điểm nào không",
+      "question": "Did they go to + địa điểm?",
+      "answer": "Yes, they did. / No, they didn't.",
+      "tip": "Trong câu hỏi có did, động từ go giữ nguyên mẫu (không dùng went). Trả lời: Yes, they did. hoặc No, they didn't.",
+      "speakRole": "answer",
+      "choices": {
+        "ba-na-hills": {
+          "questionVi": "Các bạn ấy có đi Bà Nà Hills không?",
+          "answerVi": "Có, các bạn ấy có đi.",
+          "labelVi": "Bà Nà Hills (Có)",
+          "questionHighlight": "Ba Na Hills",
+          "answerHighlight": "Yes, they did.",
+          "speakingCueVi": "Gợi ý: Có (các bạn ấy có đi Bà Nà Hills). Em thử nói hoặc nhẩm câu trả lời nhé!"
+        },
+        "hoan-kiem-lake": {
+          "questionVi": "Các bạn ấy có đi Hồ Hoàn Kiếm không?",
+          "answerVi": "Có, các bạn ấy có đi.",
+          "labelVi": "Hồ Hoàn Kiếm (Có)",
+          "questionHighlight": "Hoan Kiem Lake",
+          "answerHighlight": "Yes, they did.",
+          "speakingCueVi": "Gợi ý: Có (các bạn ấy có đi Hồ Hoàn Kiếm). Em thử nói hoặc nhẩm câu trả lời nhé!"
+        },
+        "suoi-tien-theme-park": {
+          "questionVi": "Các bạn ấy có đi Công viên Suối Tiên không?",
+          "answerVi": "Không, các bạn ấy không đi.",
+          "labelVi": "Công viên Suối Tiên (Không)",
+          "questionHighlight": "Suoi Tien Theme Park",
+          "answerHighlight": "No, they didn't.",
+          "speakingCueVi": "Gợi ý: Không (các bạn ấy không đi Suối Tiên). Em thử nói hoặc nhẩm câu trả lời nhé!"
+        },
+        "bai-dinh-pagoda": {
+          "questionVi": "Các bạn ấy có đi Chùa Bái Đính không?",
+          "answerVi": "Không, các bạn ấy không đi.",
+          "labelVi": "Chùa Bái Đính (Không)",
+          "questionHighlight": "Bai Dinh Pagoda",
+          "answerHighlight": "No, they didn't.",
+          "speakingCueVi": "Gợi ý: Không (các bạn ấy không đi Chùa Bái Đính). Em thử nói hoặc nhẩm câu trả lời nhé!"
+        }
+      }
+    },
+    "e5-u10-l2-p1": {
+      "title": "Hỏi xem các bạn ấy đã làm gì ở đó",
+      "question": "What did they do there?",
+      "answer": "They + động từ quá khứ (V-ed).",
+      "tip": "Kể lại chuyến tham quan, dùng thì quá khứ đơn (visit → visited, plant → planted, play → played, walk → walked).",
+      "speakRole": "answer",
+      "choices": {
+        "visit-the-old-buildings": {
+          "questionVi": "Các bạn ấy đã làm gì ở đó?",
+          "answerVi": "Các bạn ấy đã thăm các tòa nhà cổ.",
+          "labelVi": "thăm các tòa nhà cổ",
+          "answerHighlight": "visited the old buildings",
+          "speakingCueVi": "Nhìn tranh và kể các bạn ấy đã làm gì ở đó (thăm các tòa nhà cổ). Em thử nói hoặc nhẩm nhé!",
+          "verb": {
+            "base": "visit the old buildings",
+            "past": "visited the old buildings",
+            "meaning": "thăm các tòa nhà cổ"
+          }
+        },
+        "plant-trees": {
+          "questionVi": "Các bạn ấy đã làm gì ở đó?",
+          "answerVi": "Các bạn ấy đã trồng cây.",
+          "labelVi": "trồng cây",
+          "answerHighlight": "planted trees",
+          "speakingCueVi": "Nhìn tranh và kể các bạn ấy đã làm gì ở đó (trồng cây). Em thử nói hoặc nhẩm nhé!",
+          "verb": {
+            "base": "plant trees",
+            "past": "planted trees",
+            "meaning": "trồng cây"
+          }
+        },
+        "play-games": {
+          "questionVi": "Các bạn ấy đã làm gì ở đó?",
+          "answerVi": "Các bạn ấy đã chơi trò chơi.",
+          "labelVi": "chơi trò chơi",
+          "answerHighlight": "played games",
+          "speakingCueVi": "Nhìn tranh và kể các bạn ấy đã làm gì ở đó (chơi trò chơi). Em thử nói hoặc nhẩm nhé!",
+          "verb": {
+            "base": "play games",
+            "past": "played games",
+            "meaning": "chơi trò chơi"
+          }
+        },
+        "walk-around-the-lake": {
+          "questionVi": "Các bạn ấy đã làm gì ở đó?",
+          "answerVi": "Các bạn ấy đã đi bộ quanh hồ.",
+          "labelVi": "đi bộ quanh hồ",
+          "answerHighlight": "walked around the lake",
+          "speakingCueVi": "Nhìn tranh và kể các bạn ấy đã làm gì ở đó (đi bộ quanh hồ). Em thử nói hoặc nhẩm nhé!",
+          "verb": {
+            "base": "walk around the lake",
+            "past": "walked around the lake",
+            "meaning": "đi bộ quanh hồ"
+          }
+        }
+      }
+    }
+  },
+  "replaces": "e5-u10-adv-01",
+  "challenge": {
+    "id": "e5-u10-adv-school-trip",
+    "kind": "multiple_choice",
+    "tier": "advance",
+    "cognitiveLevel": "M2",
+    "unitRef": "unit-10",
+    "promptEn": "Read the dialogue and choose the best answer.",
+    "promptVi": "Đọc đoạn hội thoại và chọn đúng hoạt động lớp của Linh đã làm ở Chùa Bái Đính.",
+    "questionText": "Bill: Did your class go to Bai Dinh Pagoda last weekend, Linh?\nLinh: Yes, we did. We planted trees there.\n→ What did Linh's class do at Bai Dinh Pagoda?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They walked around the lake."
+      },
+      {
+        "id": "b",
+        "text": "They played games."
+      },
+      {
+        "id": "c",
+        "text": "They planted trees."
+      },
+      {
+        "id": "d",
+        "text": "They visited the old buildings."
+      }
+    ],
+    "answerId": "c",
+    "explanationVi": "Linh nói \"We planted trees there\" (chúng mình đã trồng cây ở đó) nhé!"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "lessons": {
+    "e5-u04-l1-p1": {
+      "title": "Hỏi đáp về sở thích lúc rảnh rỗi",
+      "question": "What do you like doing in your free time?",
+      "answer": "I like + V-ing.",
+      "tip": "Sau like, động từ thêm đuôi -ing (V-ing): playing, surfing, going, watering.",
+      "speakRole": "answer",
+      "choices": {
+        "play-the-violin": {
+          "questionVi": "Bạn thích làm gì vào thời gian rảnh?",
+          "answerVi": "Mình thích chơi đàn vi-ô-lông.",
+          "labelVi": "chơi đàn vi-ô-lông",
+          "answerHighlight": "playing the violin",
+          "speakingCueVi": "Nhìn tranh và nói hoạt động em thích làm lúc rảnh. Em thử nói hoặc nhẩm nhé!"
+        },
+        "surf-the-internet": {
+          "questionVi": "Bạn thích làm gì vào thời gian rảnh?",
+          "answerVi": "Mình thích lướt mạng Internet.",
+          "labelVi": "lướt mạng Internet",
+          "answerHighlight": "surfing the Internet",
+          "speakingCueVi": "Nhìn tranh và nói hoạt động em thích làm lúc rảnh. Em thử nói hoặc nhẩm nhé!"
+        },
+        "go-for-a-walk": {
+          "questionVi": "Bạn thích làm gì vào thời gian rảnh?",
+          "answerVi": "Mình thích đi dạo bộ.",
+          "labelVi": "đi dạo bộ",
+          "answerHighlight": "going for a walk",
+          "speakingCueVi": "Nhìn tranh và nói hoạt động em thích làm lúc rảnh. Em thử nói hoặc nhẩm nhé!"
+        },
+        "water-the-flowers": {
+          "questionVi": "Bạn thích làm gì vào thời gian rảnh?",
+          "answerVi": "Mình thích tưới hoa.",
+          "labelVi": "tưới hoa",
+          "answerHighlight": "watering the flowers",
+          "speakingCueVi": "Nhìn tranh và nói hoạt động em thích làm lúc rảnh. Em thử nói hoặc nhẩm nhé!"
+        }
+      }
+    },
+    "e5-u04-l2-p1": {
+      "title": "Hỏi đáp về hoạt động cuối tuần",
+      "question": "What do you do at the weekend?",
+      "answer": "I + [always / usually / often / sometimes] + [hoạt động].",
+      "tip": "Các từ chỉ mức độ thường xuyên (always, usually, often, sometimes) luôn đứng trước động từ thường.",
+      "speakRole": "answer",
+      "choices": {
+        "always": {
+          "questionVi": "Bạn làm gì vào cuối tuần?",
+          "answerVi": "Mình luôn luôn đọc truyện.",
+          "labelVi": "luôn luôn đọc truyện",
+          "answerHighlight": "always read stories",
+          "speakingCueVi": "Gợi ý: luôn luôn đọc truyện. Em thử nói hoặc nhẩm câu trả lời nhé!"
+        },
+        "usually": {
+          "questionVi": "Bạn làm gì vào cuối tuần?",
+          "answerVi": "Mình thường xuyên tưới hoa.",
+          "labelVi": "thường xuyên tưới hoa",
+          "answerHighlight": "usually water the flowers",
+          "speakingCueVi": "Gợi ý: thường xuyên tưới hoa. Em thử nói hoặc nhẩm câu trả lời nhé!"
+        },
+        "often": {
+          "questionVi": "Bạn làm gì vào cuối tuần?",
+          "answerVi": "Mình thường đi xe đạp.",
+          "labelVi": "thường đi xe đạp",
+          "answerHighlight": "often ride my bike",
+          "speakingCueVi": "Gợi ý: thường đi xe đạp. Em thử nói hoặc nhẩm câu trả lời nhé!"
+        },
+        "sometimes": {
+          "questionVi": "Bạn làm gì vào cuối tuần?",
+          "answerVi": "Mình thỉnh thoảng lướt mạng Internet.",
+          "labelVi": "thỉnh thoảng lướt mạng",
+          "answerHighlight": "sometimes surf the Internet",
+          "speakingCueVi": "Gợi ý: thỉnh thoảng lướt mạng Internet. Em thử nói hoặc nhẩm câu trả lời nhé!"
+        }
+      }
+    }
+  },
+  "replaces": "e5-u04-adv-01",
+  "challenge": {
+    "id": "e5-u04-adv-weekend-routine",
+    "kind": "multiple_choice",
+    "tier": "advance",
+    "cognitiveLevel": "M2",
+    "unitRef": "unit-04",
+    "promptEn": "Read the dialogue and choose the best answer.",
+    "promptVi": "Đọc đoạn hội thoại và chọn đúng hoạt động cuối tuần của Minh.",
+    "questionText": "Lucy: What do you do at the weekend, Minh?\nMinh: I usually water the flowers in the garden.\n→ What does Minh usually do at the weekend?",
+    "options": [
+      {
+        "id": "a",
+        "text": "He reads stories."
+      },
+      {
+        "id": "b",
+        "text": "He waters the flowers."
+      },
+      {
+        "id": "c",
+        "text": "He surfs the Internet."
+      },
+      {
+        "id": "d",
+        "text": "He plays the violin."
+      }
+    ],
+    "answerId": "b",
+    "explanationVi": "Minh nói \"I usually water the flowers\", nên cuối tuần bạn ấy thường tưới hoa (waters the flowers) nhé!"
+  }
+}

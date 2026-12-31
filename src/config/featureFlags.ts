@@ -2,7 +2,21 @@
  * Feature Flags tập trung cho FunEnglish.
  * Tách rõ phần Học sinh đang hoạt động và phần Giáo viên đóng băng.
  */
-export const GUIDED_E5_UNITS = ['unit-02', 'unit-11', 'unit-15', 'unit-17'] as const;
+export const GUIDED_E5_UNITS = [
+  'unit-01',
+  'unit-02',
+  'unit-03',
+  'unit-04',
+  'unit-05',
+  'unit-06',
+  'unit-07',
+  'unit-08',
+  'unit-09',
+  'unit-10',
+  'unit-11',
+  'unit-15',
+  'unit-17',
+] as const;
 
 export const FEATURE_FLAGS = {
   student: {

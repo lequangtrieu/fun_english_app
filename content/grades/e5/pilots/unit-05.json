@@ -1,0 +1,113 @@
+{
+  "lessons": {
+    "e5-u05-l1-p1": {
+      "title": "Hỏi đáp về nghề nghiệp tương lai",
+      "question": "What would you like to be in the future?",
+      "answer": "I'd like to be a + nghề nghiệp.",
+      "tip": "Dùng I'd like (= I would like) to be a + tên nghề nghiệp để nói ước mơ tương lai.",
+      "speakRole": "answer",
+      "choices": {
+        "firefighter": {
+          "questionVi": "Bạn muốn làm nghề gì trong tương lai?",
+          "answerVi": "Mình muốn trở thành lính cứu hỏa.",
+          "labelVi": "lính cứu hỏa",
+          "answerHighlight": "firefighter",
+          "speakingCueVi": "Nhìn tranh và nói nghề em muốn làm trong tương lai. Em thử nói hoặc nhẩm nhé!"
+        },
+        "reporter": {
+          "questionVi": "Bạn muốn làm nghề gì trong tương lai?",
+          "answerVi": "Mình muốn trở thành phóng viên.",
+          "labelVi": "phóng viên",
+          "answerHighlight": "reporter",
+          "speakingCueVi": "Nhìn tranh và nói nghề em muốn làm trong tương lai. Em thử nói hoặc nhẩm nhé!"
+        },
+        "gardener": {
+          "questionVi": "Bạn muốn làm nghề gì trong tương lai?",
+          "answerVi": "Mình muốn trở thành người làm vườn.",
+          "labelVi": "người làm vườn",
+          "answerHighlight": "gardener",
+          "speakingCueVi": "Nhìn tranh và nói nghề em muốn làm trong tương lai. Em thử nói hoặc nhẩm nhé!"
+        },
+        "writer": {
+          "questionVi": "Bạn muốn làm nghề gì trong tương lai?",
+          "answerVi": "Mình muốn trở thành nhà văn.",
+          "labelVi": "nhà văn",
+          "answerHighlight": "writer",
+          "speakingCueVi": "Nhìn tranh và nói nghề em muốn làm trong tương lai. Em thử nói hoặc nhẩm nhé!"
+        }
+      }
+    },
+    "e5-u05-l2-p1": {
+      "title": "Hỏi lý do yêu thích một nghề nghiệp",
+      "question": "Why would you like to be a + nghề nghiệp?",
+      "answer": "Because I'd like to + công việc.",
+      "tip": "Hỏi lý do bằng Why, trả lời bắt đầu bằng Because I'd like to + động từ nguyên mẫu.",
+      "speakRole": "answer",
+      "choices": {
+        "teach-children": {
+          "questionVi": "Tại sao bạn muốn làm giáo viên?",
+          "answerVi": "Bởi vì mình muốn dạy trẻ em.",
+          "labelVi": "dạy trẻ em",
+          "questionHighlight": "teacher",
+          "answerHighlight": "teach children",
+          "speakingCueVi": "Nói lý do em muốn làm giáo viên (dạy trẻ em). Em thử nói hoặc nhẩm nhé!"
+        },
+        "report-the-news": {
+          "questionVi": "Tại sao bạn muốn làm phóng viên?",
+          "answerVi": "Bởi vì mình muốn đưa tin tức.",
+          "labelVi": "đưa tin tức",
+          "questionHighlight": "reporter",
+          "answerHighlight": "report the news",
+          "speakingCueVi": "Nói lý do em muốn làm phóng viên (đưa tin tức). Em thử nói hoặc nhẩm nhé!"
+        },
+        "grow-flowers": {
+          "questionVi": "Tại sao bạn muốn làm người làm vườn?",
+          "answerVi": "Bởi vì mình muốn trồng hoa.",
+          "labelVi": "trồng hoa",
+          "questionHighlight": "gardener",
+          "answerHighlight": "grow flowers",
+          "speakingCueVi": "Nói lý do em muốn làm người làm vườn (trồng hoa). Em thử nói hoặc nhẩm nhé!"
+        },
+        "write-stories": {
+          "questionVi": "Tại sao bạn muốn làm nhà văn?",
+          "answerVi": "Bởi vì mình muốn viết truyện.",
+          "labelVi": "viết truyện",
+          "questionHighlight": "writer",
+          "answerHighlight": "write stories",
+          "speakingCueVi": "Nói lý do em muốn làm nhà văn (viết truyện). Em thử nói hoặc nhẩm nhé!"
+        }
+      }
+    }
+  },
+  "replaces": "e5-u05-adv-01",
+  "challenge": {
+    "id": "e5-u05-adv-future-job",
+    "kind": "multiple_choice",
+    "tier": "advance",
+    "cognitiveLevel": "M2",
+    "unitRef": "unit-05",
+    "promptEn": "Read and choose the correct job.",
+    "promptVi": "Đọc đoạn hội thoại và chọn đúng nghề nghiệp tương lai của Lan.",
+    "questionText": "Ben: Why would you like to be a writer, Lan?\nLan: Because I'd like to write stories for children.\n→ What would Lan like to be in the future?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A firefighter."
+      },
+      {
+        "id": "b",
+        "text": "A writer."
+      },
+      {
+        "id": "c",
+        "text": "A reporter."
+      },
+      {
+        "id": "d",
+        "text": "A gardener."
+      }
+    ],
+    "answerId": "b",
+    "explanationVi": "Lan muốn viết truyện cho thiếu nhi (write stories) nên bạn ấy muốn làm nhà văn (a writer) nhé!"
+  }
+}

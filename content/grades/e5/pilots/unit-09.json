@@ -1,0 +1,133 @@
+{
+  "lessons": {
+    "e5-u09-l1-p1": {
+      "title": "Hỏi xem hôm qua các bạn có ở địa điểm nào không",
+      "question": "Were you at the [địa điểm] yesterday?",
+      "answer": "Yes, we were. / No, we weren't.",
+      "tip": "Thì quá khứ đơn với you dùng Were you at the ...? Trả lời: Yes, we were. (Có) hoặc No, we weren't. (Không).",
+      "speakRole": "answer",
+      "choices": {
+        "theatre": {
+          "questionVi": "Hôm qua các bạn có ở nhà hát không?",
+          "answerVi": "Có, chúng mình có ở đó.",
+          "labelVi": "nhà hát (Có)",
+          "questionHighlight": "theatre",
+          "answerHighlight": "Yes, we were.",
+          "speakingCueVi": "Gợi ý: Có (chúng mình có ở nhà hát). Em thử nói hoặc nhẩm câu trả lời nhé!"
+        },
+        "aquarium": {
+          "questionVi": "Hôm qua các bạn có ở thủy cung không?",
+          "answerVi": "Có, chúng mình có ở đó.",
+          "labelVi": "thủy cung (Có)",
+          "questionHighlight": "aquarium",
+          "answerHighlight": "Yes, we were.",
+          "speakingCueVi": "Gợi ý: Có (chúng mình có ở thủy cung). Em thử nói hoặc nhẩm câu trả lời nhé!"
+        },
+        "campsite": {
+          "questionVi": "Hôm qua các bạn có ở khu cắm trại không?",
+          "answerVi": "Không, chúng mình không ở đó.",
+          "labelVi": "khu cắm trại (Không)",
+          "questionHighlight": "campsite",
+          "answerHighlight": "No, we weren't.",
+          "speakingCueVi": "Gợi ý: Không (chúng mình không ở khu cắm trại). Em thử nói hoặc nhẩm câu trả lời nhé!"
+        },
+        "funfair": {
+          "questionVi": "Hôm qua các bạn có ở hội chợ giải trí không?",
+          "answerVi": "Không, chúng mình không ở đó.",
+          "labelVi": "hội chợ giải trí (Không)",
+          "questionHighlight": "funfair",
+          "answerHighlight": "No, we weren't.",
+          "speakingCueVi": "Gợi ý: Không (chúng mình không ở hội chợ). Em thử nói hoặc nhẩm câu trả lời nhé!"
+        }
+      }
+    },
+    "e5-u09-l2-p1": {
+      "title": "Hỏi xem hôm qua các bạn đã làm gì",
+      "question": "What did you do yesterday?",
+      "answer": "We + động từ quá khứ (V-ed).",
+      "tip": "Dùng do trong câu hỏi có did. Khi kể lại việc hôm qua, thêm -ed vào động từ có quy tắc (listen → listened, watch → watched, dance → danced, play → played).",
+      "speakRole": "answer",
+      "choices": {
+        "listen-to-music": {
+          "questionVi": "Hôm qua các bạn đã làm gì?",
+          "answerVi": "Chúng mình đã nghe nhạc.",
+          "labelVi": "nghe nhạc",
+          "answerHighlight": "listened to music",
+          "speakingCueVi": "Nhìn tranh và kể hôm qua các bạn đã làm gì (nghe nhạc). Em thử nói hoặc nhẩm nhé!",
+          "verb": {
+            "base": "listen to music",
+            "past": "listened to music",
+            "meaning": "nghe nhạc"
+          }
+        },
+        "watch-the-fish": {
+          "questionVi": "Hôm qua các bạn đã làm gì?",
+          "answerVi": "Chúng mình đã ngắm cá.",
+          "labelVi": "ngắm cá",
+          "answerHighlight": "watched the fish",
+          "speakingCueVi": "Nhìn tranh và kể hôm qua các bạn đã làm gì (ngắm cá). Em thử nói hoặc nhẩm nhé!",
+          "verb": {
+            "base": "watch the fish",
+            "past": "watched the fish",
+            "meaning": "ngắm cá"
+          }
+        },
+        "dance-around-the-campfire": {
+          "questionVi": "Hôm qua các bạn đã làm gì?",
+          "answerVi": "Chúng mình đã nhảy múa quanh lửa trại.",
+          "labelVi": "nhảy múa quanh lửa trại",
+          "answerHighlight": "danced around the campfire",
+          "speakingCueVi": "Nhìn tranh và kể hôm qua các bạn đã làm gì (nhảy múa quanh lửa trại). Em thử nói hoặc nhẩm nhé!",
+          "verb": {
+            "base": "dance around the campfire",
+            "past": "danced around the campfire",
+            "meaning": "nhảy múa quanh lửa trại"
+          }
+        },
+        "play-chess": {
+          "questionVi": "Hôm qua các bạn đã làm gì?",
+          "answerVi": "Chúng mình đã chơi cờ vua.",
+          "labelVi": "chơi cờ vua",
+          "answerHighlight": "played chess",
+          "speakingCueVi": "Nhìn tranh và kể hôm qua các bạn đã làm gì (chơi cờ vua). Em thử nói hoặc nhẩm nhé!",
+          "verb": {
+            "base": "play chess",
+            "past": "played chess",
+            "meaning": "chơi cờ vua"
+          }
+        }
+      }
+    }
+  },
+  "replaces": "e5-u09-adv-01",
+  "challenge": {
+    "id": "e5-u09-adv-outdoor-past",
+    "kind": "multiple_choice",
+    "tier": "advance",
+    "cognitiveLevel": "M2",
+    "unitRef": "unit-09",
+    "promptEn": "Read the dialogue and choose the correct answer.",
+    "promptVi": "Đọc đoạn hội thoại và chọn đúng việc Minh và Nam đã làm hôm qua.",
+    "questionText": "Lucy: Were you and Nam at the aquarium yesterday, Minh?\nMinh: Yes, we were. We watched the fish there.\n→ What did Minh and Nam do yesterday?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They listened to music."
+      },
+      {
+        "id": "b",
+        "text": "They watched the fish."
+      },
+      {
+        "id": "c",
+        "text": "They played chess."
+      },
+      {
+        "id": "d",
+        "text": "They danced around the campfire."
+      }
+    ],
+    "answerId": "b",
+    "explanationVi": "Minh kể \"We watched the fish there\" (chúng mình đã ngắm cá ở thủy cung) nhé!"
+  }
+}

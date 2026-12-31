@@ -37,18 +37,45 @@ function isSlotToken(raw: string): boolean {
 }
 
 function StructureFormula({ text, role }: { text: string; role: 'question' | 'answer' }) {
-  const parts = text.split(/\s*\+\s*/);
   const pillClass =
     role === 'question'
       ? 'bg-sky-100 text-sky-900 border-sky-200'
       : 'bg-orange-100 text-orange-900 border-orange-200';
+  const baseClass = cn(
+    'font-display text-lg font-bold leading-relaxed flex flex-wrap items-baseline gap-y-1',
+    role === 'question' ? 'text-sky-900' : 'text-orange-900'
+  );
+
+  // Cú pháp [nhãn] độc lập (dùng cho công thức phức tạp có dấu "/" hoặc sở hữu cách như It's [tên]'s.)
+  if (/\[[^\]]+\]/.test(text)) {
+    const segments = text.split(/(\[[^\]]+\])/g);
+    return (
+      <p className={baseClass}>
+        {segments.map((seg, idx) => {
+          if (!seg) return null;
+          if (seg.startsWith('[') && seg.endsWith(']')) {
+            return (
+              <span
+                key={idx}
+                className={cn(
+                  'mx-0.5 inline-block rounded-lg border px-2 py-0.5 text-[16px] leading-snug font-bold',
+                  pillClass
+                )}
+              >
+                {seg.slice(1, -1)}
+              </span>
+            );
+          }
+          return <span key={idx}>{seg}</span>;
+        })}
+      </p>
+    );
+  }
+
+  // Giữ nguyên cú pháp tách theo dấu "+" cho 4 Unit đã duyệt (02, 11, 15, 17)
+  const parts = text.split(/\s*\+\s*/);
   return (
-    <p
-      className={cn(
-        'font-display text-lg font-bold leading-relaxed flex flex-wrap items-baseline gap-y-1',
-        role === 'question' ? 'text-sky-900' : 'text-orange-900'
-      )}
-    >
+    <p className={baseClass}>
       {parts.map((part, idx) => {
         if (idx === 0) return <span key={idx}>{part}</span>;
         const match = part.match(/^(.+?)([?.…\s]*)$/);
@@ -81,7 +108,7 @@ function StructureFormula({ text, role }: { text: string; role: 'question' | 'an
 }
 
 const TIP_KEYWORD_REGEX =
-  /([A-Za-z][A-Za-z' -]{0,20}\s*→\s*[A-Za-z][A-Za-z' -]{0,24}|(?<![\p{L}\p{N}_])(?:Thanks for your advice|main characters|a stomach ache|a sore throat|a toothache|a headache|116 Hoa Binh Street|Yes, I don't|No, I don't|Yes, I didn't|No, I didn't|Yes, we weren't|No, we weren't|Yes, I do|Yes, I did|Yes, we were|Did you|Will you|Were you|How did|How often|How far|Who are|Where are|Where's|What's|They're|It's|He's|She's|I'm|I'd like|I'll|We'll|shouldn't|should|doesn't|didn't|don't|won't|would like|going to|Whose|this|that|does|did|do|was|were|will|We|with)(?![\p{L}\p{N}_]))/gu;
+  /([A-Za-z][A-Za-z' -]{0,20}\s*→\s*[A-Za-z][A-Za-z' -]{0,24}|(?<![\p{L}\p{N}_])(?:Thanks for your advice|main characters|a stomach ache|a sore throat|a toothache|a headache|116 Hoa Binh Street|Three times a week|Twice a week|Once a week|ground floor|first floor|second floor|third floor|Yes, we weren't|No, we weren't|Yes, they didn't|No, they didn't|Yes, I don't|No, I don't|Yes, I didn't|No, I didn't|No, I won't|Yes, I will|Yes, they did|Yes, we were|Yes, I do|Yes, I did|Every day|Could you|Can you|Did you|Will you|Were you|How did|How often|How far|Who are|Where are|Where's|What's|Because|They're|It's|He's|She's|I'm|I'd like|I think|I'll|We'll|shouldn't|should|doesn't|didn't|don't|won't|wasn't|weren't|would like|going to|want to|sometimes|usually|always|often|Once|Twice|kilometres|upstairs|downstairs|V-ing|V-ed|Whose|this|that|does|did|do|was|were|will|We|with)(?![\p{L}\p{N}_]))/gu;
 
 function StructureTip({ text }: { text: string }) {
   const nodes: React.ReactNode[] = [];
