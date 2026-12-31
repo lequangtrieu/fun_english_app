@@ -1,0 +1,113 @@
+{
+  "lessons": {
+    "e5-u18-p1": {
+      "title": "Hỏi xem bạn muốn đến thăm địa điểm nào",
+      "question": "Where do you want to visit?",
+      "answer": "I want to visit + địa điểm.",
+      "tip": "Sau want to luôn dùng động từ nguyên mẫu (visit): I want to visit + tên địa danh.",
+      "speakRole": "answer",
+      "choices": {
+        "ha-noi-opera-house": {
+          "questionVi": "Bạn muốn đến thăm nơi nào?",
+          "answerVi": "Mình muốn đến thăm Nhà hát Lớn Hà Nội.",
+          "labelVi": "Nhà hát Lớn Hà Nội",
+          "answerHighlight": "Ha Noi Opera House",
+          "speakingCueVi": "Nhìn tranh và nói địa điểm em muốn thăm (Nhà hát Lớn Hà Nội). Em thử nói hoặc nhẩm nhé!"
+        },
+        "dragon-bridge": {
+          "questionVi": "Bạn muốn đến thăm nơi nào?",
+          "answerVi": "Mình muốn đến thăm Cầu Rồng.",
+          "labelVi": "Cầu Rồng",
+          "answerHighlight": "Dragon Bridge",
+          "speakingCueVi": "Nhìn tranh và nói địa điểm em muốn thăm (Cầu Rồng). Em thử nói hoặc nhẩm nhé!"
+        },
+        "ngo-mon-square": {
+          "questionVi": "Bạn muốn đến thăm nơi nào?",
+          "answerVi": "Mình muốn đến thăm Quảng trường Ngọ Môn.",
+          "labelVi": "Quảng trường Ngọ Môn",
+          "answerHighlight": "Ngo Mon Square",
+          "speakingCueVi": "Nhìn tranh và nói địa điểm em muốn thăm (Quảng trường Ngọ Môn). Em thử nói hoặc nhẩm nhé!"
+        },
+        "ho-chi-minh-city-museum": {
+          "questionVi": "Bạn muốn đến thăm nơi nào?",
+          "answerVi": "Mình muốn đến thăm Bảo tàng TP. Hồ Chí Minh.",
+          "labelVi": "Bảo tàng TP. Hồ Chí Minh",
+          "answerHighlight": "Ho Chi Minh City Museum",
+          "speakingCueVi": "Nhìn tranh và nói địa điểm em muốn thăm (Bảo tàng TP. Hồ Chí Minh). Em thử nói hoặc nhẩm nhé!"
+        }
+      }
+    },
+    "e5-u18-p2": {
+      "title": "Hỏi và chỉ phương tiện di chuyển đến một địa điểm",
+      "question": "How can I get to + địa điểm?",
+      "answer": "You can get there + phương tiện.",
+      "tip": "Dùng by trước các phương tiện xe cộ (by bus, by bicycle, by taxi), nhưng đi bộ bắt buộc dùng on foot.",
+      "speakRole": "answer",
+      "choices": {
+        "bus": {
+          "questionVi": "Mình có thể đến Hồ Hoàn Kiếm bằng cách nào?",
+          "answerVi": "Bạn có thể đến đó bằng xe buýt.",
+          "labelVi": "bằng xe buýt",
+          "questionHighlight": "Hoan Kiem Lake",
+          "answerHighlight": "by bus",
+          "speakingCueVi": "Nhìn tranh và nói phương tiện đến đó (bằng xe buýt). Em thử nói hoặc nhẩm nhé!"
+        },
+        "bicycle": {
+          "questionVi": "Mình có thể đến Cầu Rồng bằng cách nào?",
+          "answerVi": "Bạn có thể đến đó bằng xe đạp.",
+          "labelVi": "bằng xe đạp",
+          "questionHighlight": "Dragon Bridge",
+          "answerHighlight": "by bicycle",
+          "speakingCueVi": "Nhìn tranh và nói phương tiện đến đó (bằng xe đạp). Em thử nói hoặc nhẩm nhé!"
+        },
+        "taxi": {
+          "questionVi": "Mình có thể đến Công viên nước Đầm Sen bằng cách nào?",
+          "answerVi": "Bạn có thể đến đó bằng xe taxi.",
+          "labelVi": "bằng xe taxi",
+          "questionHighlight": "Dam Sen Water Park",
+          "answerHighlight": "by taxi",
+          "speakingCueVi": "Nhìn tranh và nói phương tiện đến đó (bằng xe taxi). Em thử nói hoặc nhẩm nhé!"
+        },
+        "on-foot": {
+          "questionVi": "Mình có thể đến Chùa Thiên Mụ bằng cách nào?",
+          "answerVi": "Bạn có thể đi bộ đến đó.",
+          "labelVi": "đi bộ",
+          "questionHighlight": "Thien Mu Pagoda",
+          "answerHighlight": "on foot",
+          "speakingCueVi": "Nhìn tranh và nói cách đến đó (đi bộ – on foot). Em thử nói hoặc nhẩm nhé!"
+        }
+      }
+    }
+  },
+  "replaces": "e5-u18-adv-08",
+  "challenge": {
+    "id": "e5-u18-adv-transport-choice",
+    "kind": "multiple_choice",
+    "tier": "advance",
+    "cognitiveLevel": "M3",
+    "unitRef": "unit-18",
+    "promptEn": "Read the dialogue and choose the best reply.",
+    "promptVi": "Đọc hội thoại về cách đi đến Chùa Thiên Mụ. Chọn câu chỉ dẫn đúng cho Minh.",
+    "questionText": "Lucy: I want to visit Thien Mu Pagoda. It's very near our hotel. How can I get there?\nMinh: _____",
+    "options": [
+      {
+        "id": "a",
+        "text": "You can get there by foot."
+      },
+      {
+        "id": "b",
+        "text": "You can get there on foot."
+      },
+      {
+        "id": "c",
+        "text": "I want to visit Ngo Mon Square."
+      },
+      {
+        "id": "d",
+        "text": "It's in Ho Chi Minh City."
+      }
+    ],
+    "answerId": "b",
+    "explanationVi": "Chùa Thiên Mụ rất gần khách sạn nên có thể đi bộ; tiếng Anh nói \"on foot\" (không dùng \"by foot\")."
+  }
+}

@@ -475,34 +475,34 @@
               "explanationVi": "Apple juice và milk tea là đồ uống (What drinks)."
             },
             {
-              "id": "e5-ck2-de-03-r5-03",
+              "id": "e5-ck2-de-03-r5-03-story",
               "kind": "multiple_choice",
               "tier": "standard",
               "cognitiveLevel": "M2",
               "unitRef": "unit-17",
               "promptEn": "Choose the best answer.",
-              "promptVi": "Chọn câu có ngữ điệu LÊN GIỌNG (↗)!",
-              "questionText": "Which question has RISING intonation (↗) at the end?",
+              "promptVi": "Chọn câu trả lời đúng về câu chuyện trong SGK!",
+              "questionText": "How did the ant work in the story? – He _____.",
               "options": [
                 {
                   "id": "a",
-                  "text": "Did the ant work hard?"
+                  "text": "worked hard"
                 },
                 {
                   "id": "b",
-                  "text": "How far is it from Hue to Da Nang?"
+                  "text": "sang beautifully"
                 },
                 {
                   "id": "c",
-                  "text": "What do you think of Hoi An?"
+                  "text": "cooked well"
                 },
                 {
                   "id": "d",
-                  "text": "Where are you going to visit?"
+                  "text": "ran fast"
                 }
               ],
               "answerId": "a",
-              "explanationVi": "Câu hỏi Yes/No (Did the ant work hard?) lên giọng ở cuối câu (↗); 3 câu Wh- xuống giọng (↘)."
+              "explanationVi": "Trong truyện The Ant and the Grasshopper, chú kiến làm việc rất chăm chỉ (worked hard)."
             },
             {
               "id": "e5-ck2-de-03-r5-04",

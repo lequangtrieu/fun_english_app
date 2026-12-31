@@ -1,0 +1,109 @@
+{
+  "lessons": {
+    "e5-u20-p1": {
+      "title": "Hỏi dự định địa điểm tham quan mùa hè này",
+      "question": "Where are you going to visit this summer?",
+      "answer": "I'm going to visit + địa điểm.",
+      "tip": "Dùng I'm going to + động từ nguyên mẫu (visit) để nói về dự định cho kỳ nghỉ hè này (this summer).",
+      "speakRole": "answer",
+      "choices": {
+        "huong-river": {
+          "questionVi": "Mùa hè này bạn dự định đi thăm nơi nào?",
+          "answerVi": "Mình dự định đi thăm Sông Hương.",
+          "labelVi": "Sông Hương",
+          "answerHighlight": "Huong River",
+          "speakingCueVi": "Nhìn tranh và nói nơi em dự định thăm mùa hè này (Sông Hương). Em thử nói hoặc nhẩm nhé!"
+        },
+        "phong-nha-cave": {
+          "questionVi": "Mùa hè này bạn dự định đi thăm nơi nào?",
+          "answerVi": "Mình dự định đi thăm Động Phong Nha.",
+          "labelVi": "Động Phong Nha",
+          "answerHighlight": "Phong Nha Cave",
+          "speakingCueVi": "Nhìn tranh và nói nơi em dự định thăm mùa hè này (Động Phong Nha). Em thử nói hoặc nhẩm nhé!"
+        },
+        "phu-quoc-island": {
+          "questionVi": "Mùa hè này bạn dự định đi thăm nơi nào?",
+          "answerVi": "Mình dự định đi thăm Đảo Phú Quốc.",
+          "labelVi": "Đảo Phú Quốc",
+          "answerHighlight": "Phu Quoc Island",
+          "speakingCueVi": "Nhìn tranh và nói nơi em dự định thăm mùa hè này (Đảo Phú Quốc). Em thử nói hoặc nhẩm nhé!"
+        },
+        "dam-sen-aquarium": {
+          "questionVi": "Mùa hè này bạn dự định đi thăm nơi nào?",
+          "answerVi": "Mình dự định đi thăm Thủy cung Đầm Sen.",
+          "labelVi": "Thủy cung Đầm Sen",
+          "answerHighlight": "Dam Sen Aquarium",
+          "speakingCueVi": "Nhìn tranh và nói nơi em dự định thăm mùa hè này (Thủy cung Đầm Sen). Em thử nói hoặc nhẩm nhé!"
+        }
+      }
+    },
+    "e5-u20-p2": {
+      "title": "Hỏi kế hoạch hoạt động trong kỳ nghỉ hè",
+      "question": "What are you going to do this summer?",
+      "answer": "I'm going to + hoạt động.",
+      "tip": "Dùng I'm going to + động từ nguyên mẫu. Chú ý chính tả Anh–Anh chuẩn SGK: practise (luyện tập) dùng chữ s.",
+      "speakRole": "answer",
+      "choices": {
+        "join-a-music-club": {
+          "questionVi": "Mùa hè này bạn dự định làm gì?",
+          "answerVi": "Mình dự định tham gia một câu lạc bộ âm nhạc.",
+          "labelVi": "tham gia CLB âm nhạc",
+          "answerHighlight": "join a music club",
+          "speakingCueVi": "Nhìn tranh và nói việc em dự định làm hè này (tham gia CLB âm nhạc). Em thử nói hoặc nhẩm nhé!"
+        },
+        "go-camping": {
+          "questionVi": "Mùa hè này bạn dự định làm gì?",
+          "answerVi": "Mình dự định đi cắm trại.",
+          "labelVi": "đi cắm trại",
+          "answerHighlight": "go camping",
+          "speakingCueVi": "Nhìn tranh và nói việc em dự định làm hè này (đi cắm trại). Em thử nói hoặc nhẩm nhé!"
+        },
+        "visit-an-eco-farm": {
+          "questionVi": "Mùa hè này bạn dự định làm gì?",
+          "answerVi": "Mình dự định thăm một trang trại sinh thái.",
+          "labelVi": "thăm trang trại sinh thái",
+          "answerHighlight": "visit an eco-farm",
+          "speakingCueVi": "Nhìn tranh và nói việc em dự định làm hè này (thăm trang trại sinh thái). Em thử nói hoặc nhẩm nhé!"
+        },
+        "practise-swimming": {
+          "questionVi": "Mùa hè này bạn dự định làm gì?",
+          "answerVi": "Mình dự định luyện tập bơi lội.",
+          "labelVi": "luyện tập bơi lội",
+          "answerHighlight": "practise swimming",
+          "speakingCueVi": "Nhìn tranh và nói việc em dự định làm hè này (luyện tập bơi lội). Em thử nói hoặc nhẩm nhé!"
+        }
+      }
+    }
+  },
+  "replaces": "e5-u20-adv-08",
+  "challenge": {
+    "id": "e5-u20-adv-summer-plan",
+    "kind": "multiple_choice",
+    "tier": "advance",
+    "cognitiveLevel": "M3",
+    "unitRef": "unit-20",
+    "promptEn": "Read the dialogue and choose the best reply.",
+    "promptVi": "Đọc hội thoại về kế hoạch nghỉ hè của Minh. Chọn câu trả lời phù hợp nhất cho Minh.",
+    "questionText": "Mai: I'm going to visit Phu Quoc Island this summer. What are you going to do this summer, Minh?\nMinh: _____. I love singing and playing the violin.",
+    "options": [
+      {
+        "id": "a",
+        "text": "I'm going to visit Phong Nha Cave."
+      },
+      {
+        "id": "b",
+        "text": "I'm going to join a music club."
+      },
+      {
+        "id": "c",
+        "text": "I'm going to practise swimming."
+      },
+      {
+        "id": "d",
+        "text": "I'm going to visit an eco-farm."
+      }
+    ],
+    "answerId": "b",
+    "explanationVi": "Minh thích hát và chơi đàn vi-ô-lông nên mùa hè này bạn ấy dự định tham gia câu lạc bộ âm nhạc: \"I'm going to join a music club.\""
+  }
+}

@@ -14,8 +14,15 @@ export const GUIDED_E5_UNITS = [
   'unit-09',
   'unit-10',
   'unit-11',
+  'unit-12',
+  'unit-13',
+  'unit-14',
   'unit-15',
+  'unit-16',
   'unit-17',
+  'unit-18',
+  'unit-19',
+  'unit-20',
 ] as const;
 
 export const FEATURE_FLAGS = {

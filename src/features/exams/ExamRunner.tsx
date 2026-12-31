@@ -90,9 +90,10 @@ export function ExamRunner({ grade, exam, unitTitles }: ExamRunnerProps) {
     secondsLeft: number;
     currentIdx: number;
     answeredCount: number;
+    droppedCount: number;
   } | null>(null);
 
-  // Check for saved draft on mount (valid within 24 hours)
+  // Check for saved draft on mount (valid within 24 hours; drops stale question IDs cleanly)
   useEffect(() => {
     if (typeof window === 'undefined') return;
     try {
@@ -110,20 +111,33 @@ export function ExamRunner({ grade, exam, unitTitles }: ExamRunnerProps) {
         window.localStorage.removeItem(draftKey);
         return;
       }
-      const stats = countAnsweredUnits(exam, parsed.answers);
+      const validIds = new Set(flatQuestions.map((f) => f.question.id));
+      const filteredAnswers: ExamAnswersMap = {};
+      let droppedCount = 0;
+      for (const [k, v] of Object.entries(parsed.answers)) {
+        if (validIds.has(k)) {
+          filteredAnswers[k] = v;
+        } else {
+          droppedCount++;
+        }
+      }
+      const stats = countAnsweredUnits(exam, filteredAnswers);
       if (stats.answered > 0) {
         setPendingDraft({
-          answers: parsed.answers,
+          answers: filteredAnswers,
           audioPlays: parsed.audioPlays ?? {},
           secondsLeft: Math.max(30, Math.min(exam.durationMinutes * 60, parsed.secondsLeft ?? exam.durationMinutes * 60)),
           currentIdx: Math.max(0, Math.min(flatQuestions.length - 1, parsed.currentIdx ?? 0)),
           answeredCount: stats.answered,
+          droppedCount,
         });
+      } else if (droppedCount > 0) {
+        window.localStorage.removeItem(draftKey);
       }
     } catch {
       // Ignore corrupt draft
     }
-  }, [draftKey, exam, flatQuestions.length]);
+  }, [draftKey, exam, flatQuestions]);
 
   // Auto-save draft whenever answers, audio plays, or current question changes
   useEffect(() => {
@@ -276,7 +290,9 @@ export function ExamRunner({ grade, exam, unitTitles }: ExamRunnerProps) {
               📝 Bé có bài thi đang làm dở ({pendingDraft.answeredCount}/{total} ý)!
             </p>
             <p className="text-xs sm:text-sm font-bold text-[#475569]">
-              Hệ thống đã tự động giữ lại bài làm của bé. Con muốn làm tiếp hay làm mới từ đầu?
+              {pendingDraft.droppedCount > 0
+                ? `Đề vừa cập nhật ${pendingDraft.droppedCount} câu mới — các câu khác bé đã làm vẫn được giữ nguyên, nhớ làm thêm câu mới nhé!`
+                : 'Hệ thống đã tự động giữ lại bài làm của bé. Con muốn làm tiếp hay làm mới từ đầu?'}
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-2">

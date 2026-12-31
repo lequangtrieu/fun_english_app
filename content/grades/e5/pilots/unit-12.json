@@ -1,0 +1,113 @@
+{
+  "lessons": {
+    "e5-u12-p1": {
+      "title": "Hỏi xem bạn sẽ làm gì chuẩn bị cho dịp Tết",
+      "question": "Will you [hoạt động] for Tet?",
+      "answer": "Yes, I will. / No, I won't. I'll [hoạt động khác].",
+      "tip": "I'll = I will (mình sẽ), won't = will not (sẽ không). Sau will và won't luôn dùng động từ nguyên mẫu.",
+      "speakRole": "answer",
+      "choices": {
+        "decorate-the-house": {
+          "questionVi": "Bạn sẽ trang trí nhà cửa cho dịp Tết chứ?",
+          "answerVi": "Có, mình sẽ làm.",
+          "labelVi": "trang trí nhà cửa (Có)",
+          "questionHighlight": "decorate the house",
+          "answerHighlight": "Yes, I will.",
+          "speakingCueVi": "Gợi ý: Có (mình sẽ trang trí nhà). Em thử nói hoặc nhẩm câu trả lời nhé!"
+        },
+        "do-the-shopping": {
+          "questionVi": "Bạn sẽ đi mua sắm cho dịp Tết chứ?",
+          "answerVi": "Có, mình sẽ làm.",
+          "labelVi": "đi mua sắm (Có)",
+          "questionHighlight": "do the shopping",
+          "answerHighlight": "Yes, I will.",
+          "speakingCueVi": "Gợi ý: Có (mình sẽ đi mua sắm). Em thử nói hoặc nhẩm câu trả lời nhé!"
+        },
+        "make-spring-rolls": {
+          "questionVi": "Bạn sẽ gói bánh chưng cho dịp Tết chứ?",
+          "answerVi": "Không, mình không gói. Mình sẽ làm nem rán.",
+          "labelVi": "làm nem rán (Không)",
+          "questionHighlight": "make banh chung",
+          "answerHighlight": "No, I won't. I'll make spring rolls.",
+          "speakingCueVi": "Gợi ý: Không, mình sẽ làm nem rán. Em thử nói hoặc nhẩm câu trả lời nhé!"
+        },
+        "buy-a-branch-of-peach-blossoms": {
+          "questionVi": "Bạn sẽ mua hoa hồng cho dịp Tết chứ?",
+          "answerVi": "Không, mình không mua. Mình sẽ mua một cành hoa đào.",
+          "labelVi": "mua cành hoa đào (Không)",
+          "questionHighlight": "buy roses",
+          "answerHighlight": "No, I won't. I'll buy a branch of peach blossoms.",
+          "speakingCueVi": "Gợi ý: Không, mình sẽ mua một cành hoa đào. Em thử nói hoặc nhẩm câu trả lời nhé!"
+        }
+      }
+    },
+    "e5-u12-p2": {
+      "title": "Hỏi xem bạn sẽ đi đâu vào dịp Tết",
+      "question": "Where will you go at Tet?",
+      "answer": "I'll go to + địa điểm.",
+      "tip": "Dùng at Tet (vào dịp Tết) và for Tet (cho dịp Tết). Trả lời dự định bằng I'll go to + địa điểm.",
+      "speakRole": "answer",
+      "choices": {
+        "my-grandparents-house": {
+          "questionVi": "Vào dịp Tết bạn sẽ đi đâu?",
+          "answerVi": "Mình sẽ đến nhà ông bà mình.",
+          "labelVi": "nhà ông bà mình",
+          "answerHighlight": "my grandparents' house",
+          "speakingCueVi": "Nhìn tranh và nói em sẽ đi đâu vào dịp Tết (nhà ông bà). Em thử nói hoặc nhẩm nhé!"
+        },
+        "fireworks-show": {
+          "questionVi": "Vào dịp Tết bạn sẽ đi đâu?",
+          "answerVi": "Mình sẽ đi xem màn bắn pháo hoa.",
+          "labelVi": "màn bắn pháo hoa",
+          "answerHighlight": "a fireworks show",
+          "speakingCueVi": "Nhìn tranh và nói em sẽ đi đâu vào dịp Tết (xem bắn pháo hoa). Em thử nói hoặc nhẩm nhé!"
+        },
+        "new-year-party": {
+          "questionVi": "Vào dịp Tết bạn sẽ đi đâu?",
+          "answerVi": "Mình sẽ đi dự tiệc mừng Năm mới.",
+          "labelVi": "tiệc mừng Năm mới",
+          "answerHighlight": "a New Year party",
+          "speakingCueVi": "Nhìn tranh và nói em sẽ đi đâu vào dịp Tết (tiệc Năm mới). Em thử nói hoặc nhẩm nhé!"
+        },
+        "flower-festival": {
+          "questionVi": "Vào dịp Tết bạn sẽ đi đâu?",
+          "answerVi": "Mình sẽ đi lễ hội hoa.",
+          "labelVi": "lễ hội hoa",
+          "answerHighlight": "a flower festival",
+          "speakingCueVi": "Nhìn tranh và nói em sẽ đi đâu vào dịp Tết (lễ hội hoa). Em thử nói hoặc nhẩm nhé!"
+        }
+      }
+    }
+  },
+  "replaces": "e5-u12-adv-08",
+  "challenge": {
+    "id": "e5-u12-adv-tet-plans",
+    "kind": "multiple_choice",
+    "tier": "advance",
+    "cognitiveLevel": "M3",
+    "unitRef": "unit-12",
+    "promptEn": "Read the dialogue and choose the best reply.",
+    "promptVi": "Đọc hội thoại của Mai và Ben. Chọn câu trả lời phù hợp nhất cho Mai.",
+    "questionText": "Ben: Will you buy roses for Tet, Mai?\nMai: _____. My family loves peach blossoms for Tet.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Yes, I will. I'll buy roses."
+      },
+      {
+        "id": "b",
+        "text": "No, I won't. I'll buy a branch of peach blossoms."
+      },
+      {
+        "id": "c",
+        "text": "I'll go to a fireworks show."
+      },
+      {
+        "id": "d",
+        "text": "No, I don't. I make spring rolls."
+      }
+    ],
+    "answerId": "b",
+    "explanationVi": "Gia đình Mai thích hoa đào nên Mai không mua hoa hồng mà sẽ mua một cành hoa đào: \"No, I won't. I'll buy a branch of peach blossoms.\""
+  }
+}

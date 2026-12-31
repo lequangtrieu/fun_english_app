@@ -1,0 +1,117 @@
+{
+  "lessons": {
+    "e5-u16-p1": {
+      "title": "Hỏi thời tiết theo các mùa trong năm",
+      "question": "How's the weather in [địa điểm] in + mùa?",
+      "answer": "It's + thời tiết.",
+      "tip": "Dùng How's the weather và in trước tên mùa (spring – warm, summer – hot, autumn – cool, winter – cold). Trả lời bằng It's.",
+      "speakRole": "answer",
+      "choices": {
+        "summer": {
+          "questionVi": "Thời tiết ở Hà Nội vào mùa hè như thế nào?",
+          "answerVi": "Trời nóng.",
+          "labelVi": "mùa hè – nóng",
+          "questionHighlight": "summer",
+          "answerHighlight": "hot",
+          "speakingCueVi": "Nhìn tranh và nói thời tiết mùa hè ở Hà Nội (nóng). Em thử nói hoặc nhẩm nhé!"
+        },
+        "autumn": {
+          "questionVi": "Thời tiết ở Hà Nội vào mùa thu như thế nào?",
+          "answerVi": "Trời mát mẻ.",
+          "labelVi": "mùa thu – mát mẻ",
+          "questionHighlight": "autumn",
+          "answerHighlight": "cool",
+          "speakingCueVi": "Nhìn tranh và nói thời tiết mùa thu ở Hà Nội (mát mẻ). Em thử nói hoặc nhẩm nhé!"
+        },
+        "winter": {
+          "questionVi": "Thời tiết ở Hà Nội vào mùa đông như thế nào?",
+          "answerVi": "Trời lạnh.",
+          "labelVi": "mùa đông – lạnh",
+          "questionHighlight": "winter",
+          "answerHighlight": "cold",
+          "speakingCueVi": "Nhìn tranh và nói thời tiết mùa đông ở Hà Nội (lạnh). Em thử nói hoặc nhẩm nhé!"
+        },
+        "spring": {
+          "questionVi": "Thời tiết ở Hà Nội vào mùa xuân như thế nào?",
+          "answerVi": "Trời ấm áp.",
+          "labelVi": "mùa xuân – ấm áp",
+          "questionHighlight": "spring",
+          "answerHighlight": "warm",
+          "speakingCueVi": "Nhìn tranh và nói thời tiết mùa xuân ở Hà Nội (ấm áp). Em thử nói hoặc nhẩm nhé!"
+        }
+      }
+    },
+    "e5-u16-p2": {
+      "title": "Hỏi trang phục thường mặc theo mùa",
+      "question": "What do you usually wear in + mùa?",
+      "answer": "I wear + trang phục.",
+      "tip": "Dùng a trước trang phục số ít (a blouse, a jumper), không dùng a trước đồ số nhiều (trousers, jeans).",
+      "speakRole": "answer",
+      "choices": {
+        "blouse": {
+          "questionVi": "Bạn thường mặc gì vào mùa xuân?",
+          "answerVi": "Mình mặc áo kiểu (áo sơ mi nữ).",
+          "labelVi": "áo kiểu",
+          "questionHighlight": "spring",
+          "answerHighlight": "a blouse",
+          "speakingCueVi": "Nhìn tranh và nói trang phục em mặc vào mùa xuân (áo kiểu). Em thử nói hoặc nhẩm nhé!"
+        },
+        "trousers": {
+          "questionVi": "Bạn thường mặc gì vào mùa hè?",
+          "answerVi": "Mình mặc quần dài.",
+          "labelVi": "quần dài",
+          "questionHighlight": "summer",
+          "answerHighlight": "trousers",
+          "speakingCueVi": "Nhìn tranh và nói trang phục em mặc vào mùa hè (quần dài). Em thử nói hoặc nhẩm nhé!"
+        },
+        "jeans": {
+          "questionVi": "Bạn thường mặc gì vào mùa thu?",
+          "answerVi": "Mình mặc quần bò (quần jeans).",
+          "labelVi": "quần jeans",
+          "questionHighlight": "autumn",
+          "answerHighlight": "jeans",
+          "speakingCueVi": "Nhìn tranh và nói trang phục em mặc vào mùa thu (quần jeans). Em thử nói hoặc nhẩm nhé!"
+        },
+        "jumper": {
+          "questionVi": "Bạn thường mặc gì vào mùa đông?",
+          "answerVi": "Mình mặc áo len chui đầu.",
+          "labelVi": "áo len chui đầu",
+          "questionHighlight": "winter",
+          "answerHighlight": "a jumper",
+          "speakingCueVi": "Nhìn tranh và nói trang phục em mặc vào mùa đông (áo len). Em thử nói hoặc nhẩm nhé!"
+        }
+      }
+    }
+  },
+  "replaces": "e5-u16-adv-08",
+  "challenge": {
+    "id": "e5-u16-adv-season-clothes",
+    "kind": "multiple_choice",
+    "tier": "advance",
+    "cognitiveLevel": "M3",
+    "unitRef": "unit-16",
+    "promptEn": "Read the dialogue and choose the best reply.",
+    "promptVi": "Đọc hội thoại về thời tiết mùa đông ở Hà Nội. Chọn câu trả lời phù hợp nhất cho Linh.",
+    "questionText": "Bill: How's the weather in Ha Noi in winter?\nLinh: It's very cold.\nBill: What do you usually wear in winter?\nLinh: _____",
+    "options": [
+      {
+        "id": "a",
+        "text": "It's hot in summer."
+      },
+      {
+        "id": "b",
+        "text": "I usually wear a jumper and jeans."
+      },
+      {
+        "id": "c",
+        "text": "I wear a trousers."
+      },
+      {
+        "id": "d",
+        "text": "It's cool in autumn."
+      }
+    ],
+    "answerId": "b",
+    "explanationVi": "Mùa đông trời rất lạnh nên Linh mặc áo len và quần jeans (\"I usually wear a jumper and jeans.\"); không dùng \"a trousers\" vì trousers là số nhiều."
+  }
+}
