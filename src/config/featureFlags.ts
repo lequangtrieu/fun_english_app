@@ -5,6 +5,8 @@
  */
 export const FEATURE_FLAGS = {
   student: {
+    /** Bản thử cục bộ. Chỉ bật cho E5 Unit 11 khi chạy máy chủ xem trước. */
+    unit11Pilot: process.env.FUNENGLISH_UNIT11_PILOT === '1',
     /** Từ điển bỏ túi 160 từ trên Bản đồ Unit */
     pocketDictionary: false,
     /** Trang Mini-Games tách riêng (/e5/games) */

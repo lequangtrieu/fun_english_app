@@ -26,7 +26,9 @@ export default async function SemesterReviewPage({
 
   const semester = sParsed.data;
   const meta = getGradeMeta(grade);
-  const units = getAllReadyUnits(grade).filter((u) => u.semester === semester);
+  const year = getAllReadyUnits(grade);
+  const units = year.filter((u) => u.semester === semester);
+  const verbs = year.flatMap(u => Object.values(u.guided?.lessons ?? {}).flatMap(l => Object.values(l.choices)));
   const isHk1 = semester === 'hk1';
 
   return (
@@ -49,7 +51,7 @@ export default async function SemesterReviewPage({
         </div>
       </div>
 
-      <SemesterReviewHub grade={grade} semester={semester} units={units} />
+      <SemesterReviewHub grade={grade} semester={semester} units={units} verbs={verbs} />
     </div>
   );
 }

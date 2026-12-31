@@ -175,8 +175,13 @@ export function SentenceBuilder({ patterns }: SentenceBuilderProps) {
         </div>
       </SurfaceCard>
 
-      {/* SGK Dialogue */}
-      {pattern.dialogues.length > 0 && (
+      <LessonDialogue pattern={pattern} />
+    </div>
+  );
+}
+
+export function LessonDialogue({ pattern }: { pattern: SentencePattern }) {
+  return pattern.dialogues.length > 0 ? (
         <SurfaceCard className="p-4 sm:p-6 space-y-3.5">
           <div className="flex items-center gap-2">
             <MessageCircle className="w-5 h-5 text-[#1CB0F6]" />
@@ -223,7 +228,5 @@ export function SentenceBuilder({ patterns }: SentenceBuilderProps) {
             })}
           </div>
         </SurfaceCard>
-      )}
-    </div>
-  );
+  ) : null;
 }

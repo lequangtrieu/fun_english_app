@@ -15,7 +15,8 @@ import {
   Check,
   Volume2,
 } from 'lucide-react';
-import type { ExerciseItem, GradeId, SemesterId, UnitData } from '@/types/schema';
+import type { ExerciseItem, GradeId, GuidedChoice, SemesterId, UnitData } from '@/types/schema';
+import { VerbList } from '@/features/patterns/VerbList';
 import { FEATURE_FLAGS } from '@/config/featureFlags';
 import { audioManager } from '@/lib/audio/AudioManager';
 import { getMediaUrl } from '@/lib/media/mediaUrl';
@@ -29,6 +30,7 @@ interface SemesterReviewHubProps {
   grade: GradeId;
   semester: SemesterId;
   units: UnitData[];
+  verbs: GuidedChoice[];
 }
 
 type HubTab = 'practice' | 'custom' | 'reference' | 'grammar';
@@ -51,7 +53,7 @@ function pickBalancedExercises(units: UnitData[], count: number): ExerciseItem[]
   return picked;
 }
 
-export function SemesterReviewHub({ grade, semester, units }: SemesterReviewHubProps) {
+export function SemesterReviewHub({ grade, semester, units, verbs }: SemesterReviewHubProps) {
   const [activeTab, setActiveTab] = useState<HubTab>('practice');
   const [selectedSlugs, setSelectedSlugs] = useState<string[]>(() =>
     units.slice(0, 3).map((u) => u.id)
@@ -59,7 +61,7 @@ export function SemesterReviewHub({ grade, semester, units }: SemesterReviewHubP
   const [customCount, setCustomCount] = useState<10 | 15 | 20>(15);
   const [searchQuery, setSearchQuery] = useState('');
   const [refFilterUnit, setRefFilterUnit] = useState<string>('all');
-  const [refMode, setRefMode] = useState<'vocab' | 'patterns'>('vocab');
+  const [refMode, setRefMode] = useState<'vocab' | 'patterns' | 'verbs'>('vocab');
   const [activeSession, setActiveSession] = useState<{
     label: string;
     exercises: ExerciseItem[];
@@ -184,7 +186,7 @@ export function SemesterReviewHub({ grade, semester, units }: SemesterReviewHubP
       </div>
 
       {/* Mode Tabs */}
-      <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 bg-white p-1.5 rounded-2xl border-2 border-[#E6ECF5]">
+      <div className={cn("grid grid-cols-2 sm:grid-cols-4 gap-2 bg-white p-1.5 rounded-2xl border-2 border-[#E6ECF5]", verbs.length > 0 && "[&>button]:min-h-12")}>
         <button
           type="button"
           onClick={() => {
@@ -462,19 +464,20 @@ export function SemesterReviewHub({ grade, semester, units }: SemesterReviewHubP
       {activeTab === 'reference' && (
         <div className="space-y-4">
           <SurfaceCard className="space-y-3 p-4">
-            <div className="flex flex-col sm:flex-row gap-2.5">
+            <div className="flex flex-col lg:flex-row gap-2.5">
               <div className="relative flex-1">
                 <Search className="w-5 h-5 text-[#94A3B8] absolute left-3.5 top-1/2 -translate-y-1/2" />
                 <input
                   type="text"
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
-                  placeholder="Tìm từ tiếng Anh hoặc nghĩa tiếng Việt (vd: dentist, mùa thu, should...)"
+                  aria-label="Tìm từ hoặc mẫu câu"
+                  placeholder={refMode === 'verbs' ? 'Tìm swim, swam hoặc bơi…' : 'Tìm từ tiếng Anh hoặc nghĩa tiếng Việt (vd: dentist, mùa thu, should...)'}
                   className="w-full min-h-[48px] pl-11 pr-4 rounded-2xl border-2 border-[#E6ECF5] focus:border-[#1CB0F6] focus:outline-none text-base font-semibold bg-[#F8FAFC]"
                 />
               </div>
 
-              <div className="grid grid-cols-2 gap-1.5 bg-[#F8FAFC] p-1 rounded-2xl border-2 border-[#E6ECF5] shrink-0">
+              <div className={cn('grid gap-1 bg-[#F8FAFC] p-1 rounded-2xl border-2 border-[#E6ECF5] shrink-0 [&>button]:min-h-12', verbs.length ? 'grid-cols-3' : 'grid-cols-2')}>
                 <button
                   type="button"
                   onClick={() => setRefMode('vocab')}
@@ -495,11 +498,17 @@ export function SemesterReviewHub({ grade, semester, units }: SemesterReviewHubP
                 >
                   <MessageSquareText className="w-4 h-4" /> Mẫu câu ({filteredPatterns.length})
                 </button>
+                {verbs.length > 0 && (
+                  <button type="button" aria-pressed={refMode === 'verbs'} onClick={() => setRefMode('verbs')}
+                    className="cursor-pointer px-2 rounded-xl font-display font-bold text-teal-800 aria-pressed:bg-teal-700 aria-pressed:text-white">
+                    Động từ
+                  </button>
+                )}
               </div>
             </div>
 
             {/* Unit Filter Pills */}
-            <div className="flex gap-1.5 overflow-x-auto pb-1">
+            <div className={cn('flex gap-1.5 overflow-x-auto pb-1', refMode === 'verbs' && 'hidden')}>
               <button
                 type="button"
                 onClick={() => setRefFilterUnit('all')}
@@ -530,7 +539,13 @@ export function SemesterReviewHub({ grade, semester, units }: SemesterReviewHubP
             </div>
           </SurfaceCard>
 
-          {refMode === 'vocab' ? (
+          {refMode === 'verbs' ? (
+            <SurfaceCard className="p-5">
+              <h2 className="font-display text-xl font-bold text-teal-800">Sổ tay động từ · Unit 11</h2>
+              <p className="text-lg text-slate-600">Động từ gốc → Dạng quá khứ</p>
+              <VerbList entries={verbs} query={searchQuery} />
+            </SurfaceCard>
+          ) : refMode === 'vocab' ? (
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               {filteredVocab.map((v) => (
                 <button

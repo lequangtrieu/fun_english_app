@@ -1,9 +1,11 @@
 import fs from 'fs';
 import path from 'path';
+import { FEATURE_FLAGS } from '@/config/featureFlags';
 import {
   GradeIdSchema,
   GradeIndexSchema,
   GradeMetaSchema,
+  GuidedUnitSchema,
   MockExamDataSchema,
   SpeakingPracticeSetSchema,
   UnitDataSchema,
@@ -44,12 +46,38 @@ export function getGradeMeta(grade: GradeId): GradeMeta {
   return GradeMetaSchema.parse(readJsonFile(filePath));
 }
 
+// Resolve once on the server for the Unit, review and mistake catalogues.
+export function resolveUnit(data: unknown, enabled: boolean): UnitData {
+  const unit = UnitDataSchema.parse(data);
+  if (!enabled || unit.grade !== 'e5' || unit.id !== 'unit-11') return unit;
+  const guide = GuidedUnitSchema.parse(
+    readJsonFile(path.join(CONTENT_ROOT, unit.grade, 'pilots', unit.id + '.json'))
+  );
+  if (unit.patterns.length !== 2) throw new Error('Expected two Unit 11 lessons');
+  for (const p of unit.patterns) {
+    const lesson = guide.lessons[p.id];
+    if (p.slots[0]?.options.length !== 4) throw new Error('Expected four pictures: ' + p.id);
+    for (const o of p.slots[0].options) {
+      if (!lesson?.choices[o.id] || !o.questionEn || !o.answerEn || !o.imageUrl ||
+          !o.questionAudioUrl || !o.audioUrl) throw new Error('Missing guided example: ' + o.id);
+    }
+  }
+  const index = unit.exercises.findIndex(e => e.id === guide.replaces);
+  if (index < 0 || unit.exercises.some(e => e.id === guide.challenge.id) ||
+      guide.challenge.unitRef !== unit.id || guide.challenge.tier !== unit.exercises[index].tier ||
+      guide.challenge.cognitiveLevel !== unit.exercises[index].cognitiveLevel) {
+    throw new Error('Invalid Unit 11 challenge replacement');
+  }
+  unit.exercises[index] = guide.challenge;
+  return { ...unit, guided: guide };
+}
+
 export function getUnitData(grade: GradeId, unitSlug: string): UnitData | null {
   const filePath = path.join(CONTENT_ROOT, grade, 'units', `${unitSlug}.json`);
   if (!fs.existsSync(filePath)) {
     return null;
   }
-  return UnitDataSchema.parse(readJsonFile(filePath));
+  return resolveUnit(readJsonFile(filePath), FEATURE_FLAGS.student.unit11Pilot);
 }
 
 export function getAllReadyUnits(grade: GradeId): UnitData[] {
@@ -59,7 +87,7 @@ export function getAllReadyUnits(grade: GradeId): UnitData[] {
     .readdirSync(unitsDir)
     .filter((f) => f.endsWith('.json'))
     .sort();
-  return files.map((f) => UnitDataSchema.parse(readJsonFile(path.join(unitsDir, f))));
+  return files.map((f) => resolveUnit(readJsonFile(path.join(unitsDir, f)), FEATURE_FLAGS.student.unit11Pilot));
 }
 
 export function getAllExams(grade: GradeId): MockExamData[] {

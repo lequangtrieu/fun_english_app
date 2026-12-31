@@ -174,8 +174,9 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
     };
     const isNewStation = !prevUnit[station];
     const updatedUnit = { ...prevUnit, [station]: true };
+    // An advance score of 80–89% already earned three stars.
     const nextStars =
-      updatedUnit.practiceBestScore >= 90
+      prevUnit.starsEarned === 3 || updatedUnit.practiceBestScore >= 90
         ? (3 as const)
         : updatedUnit.practiceBestScore >= 70
           ? (2 as const)

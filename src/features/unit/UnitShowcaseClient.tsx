@@ -23,6 +23,7 @@ import { useProgressStore } from '@/lib/storage/useProgressStore';
 import { FlashcardDeck } from '@/features/vocab/FlashcardDeck';
 import { VocabDictationSprint } from '@/features/vocab/VocabDictationSprint';
 import { SentenceBuilder } from '@/features/patterns/SentenceBuilder';
+import { GuidedPatterns } from '@/features/patterns/GuidedPatterns';
 import { ExerciseRunner } from '@/features/exercises/ExerciseRunner';
 import { UnitCheatSheet } from '@/features/unit/UnitCheatSheet';
 import { PhonicsLab } from '@/features/phonics/PhonicsLab';
@@ -58,13 +59,15 @@ function UnitShowcaseInner({ unit }: { unit: UnitData }) {
 
   useEffect(() => {
     if (qTab && (VALID_TABS as readonly string[]).includes(qTab)) {
-      if (qTab === 'summary' && !FEATURE_FLAGS.student.unitSummaryTab) {
+      if (qTab === 'phonics' && unit.guided) {
+        setTab('patterns');
+      } else if (qTab === 'summary' && !FEATURE_FLAGS.student.unitSummaryTab) {
         setTab('vocab');
       } else {
         setTab(qTab as TabId);
       }
     }
-  }, [unit.id, qTab]);
+  }, [unit.id, unit.guided, qTab]);
 
   const uProg = progress.unitProgress[unit.id];
   const standardExercises = unit.exercises.filter((e) => e.tier === 'standard');
@@ -118,7 +121,7 @@ function UnitShowcaseInner({ unit }: { unit: UnitData }) {
     },
   ];
 
-  if (FEATURE_FLAGS.student.phonicsStation && unit.phonics.length > 0) {
+  if (!unit.guided && FEATURE_FLAGS.student.phonicsStation && unit.phonics.length > 0) {
     tabs.push({
       id: 'phonics',
       label: unit.phonics[0]?.type === 'intonation' ? '4. Ngữ điệu' : '4. Trọng âm',
@@ -140,7 +143,7 @@ function UnitShowcaseInner({ unit }: { unit: UnitData }) {
   const handleSelectTab = (nextTab: TabId) => {
     audioManager.playSfx('pop');
     setTab(nextTab);
-    if (nextTab === 'patterns') recordUnitStation(unit.id, 'patternsDone');
+    if (nextTab === 'patterns' && !unit.guided) recordUnitStation(unit.id, 'patternsDone');
     if (nextTab === 'phonics') recordUnitStation(unit.id, 'phonicsDone');
     if (typeof window !== 'undefined') {
       window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -162,7 +165,8 @@ function UnitShowcaseInner({ unit }: { unit: UnitData }) {
         : 2;
 
   return (
-    <div className={cn('space-y-4 sm:space-y-5', !focusMode && 'pb-24 md:pb-6')}>
+    <div className={cn('space-y-4 sm:space-y-5', !focusMode && 'pb-24 md:pb-6',
+      unit.guided && '[&_button]:min-h-12 [&_a]:min-h-12 [&:has([data-speaking])_.after-lesson]:hidden')}>
       {/* Banner Chế độ Tập trung khi HS quét QR hoặc bấm Link Zalo cô giao */}
       {focusMode ? (
         <div className="rounded-2xl bg-gradient-to-r from-[#EFF6FF] to-[#ECFDDF] border-2 border-[#93C5FD] px-4 py-3 flex flex-wrap items-center justify-between gap-2.5">
@@ -181,7 +185,7 @@ function UnitShowcaseInner({ unit }: { unit: UnitData }) {
             <LayoutGrid className="w-3.5 h-3.5" /> Xem cả Unit
           </Link>
         </div>
-      ) : (
+      ) : unit.guided && tab === 'patterns' ? null : (
         /* Dải tiến độ sao gọn gàng cho học sinh (0 nút Giáo viên!) */
         <div className="flex items-center justify-between gap-2 rounded-2xl bg-white border-2 border-[#E6ECF5] px-4 py-2.5">
           <div className="flex items-center gap-2.5 min-w-0">
@@ -189,7 +193,7 @@ function UnitShowcaseInner({ unit }: { unit: UnitData }) {
             <span className="font-display font-bold text-sm sm:text-base text-[#475569] truncate">
               {(uProg?.practiceBestScore ?? 0) > 0
                 ? `Kỷ lục của con: ${uProg?.practiceBestScore}%`
-                : 'Học vui & làm bài nhận 3 sao vàng!'}
+                : unit.guided ? 'Làm bài nhận sao' : 'Học vui & làm bài nhận 3 sao vàng!'}
             </span>
           </div>
           {tab !== 'practice' && (
@@ -280,7 +284,7 @@ function UnitShowcaseInner({ unit }: { unit: UnitData }) {
           {!focusMode && (
             <div className="rounded-2xl bg-[#FFF7ED] border-2 border-[#FED7AA] p-4 flex flex-col sm:flex-row items-center justify-between gap-3">
               <p className="font-display font-bold text-base text-[#9A3412] text-center sm:text-left">
-                👏 Nhớ các từ vựng rồi? Mình chuyển sang ghép <strong>Mẫu câu</strong> nhé!
+                👏 Nhớ các từ vựng rồi? Mình chuyển sang {unit.guided ? 'học' : 'ghép'} <strong>Mẫu câu</strong> nhé!
               </p>
               <KidButton
                 variant="coral"
@@ -298,13 +302,15 @@ function UnitShowcaseInner({ unit }: { unit: UnitData }) {
       {/* Chặng 2: Học Mẫu câu */}
       {tab === 'patterns' && (
         <div className="space-y-4">
-          <SentenceBuilder patterns={unit.patterns} />
+          {unit.guided ? (
+            <GuidedPatterns unit={unit} guide={unit.guided} />
+          ) : <SentenceBuilder patterns={unit.patterns} />}
 
           {/* Dẫn dắt tuyến tính sang Bước 3 */}
           {!focusMode && (
-            <div className="rounded-2xl bg-[#F0FDF4] border-2 border-[#BBF7D0] p-4 flex flex-col sm:flex-row items-center justify-between gap-3">
+            <div className="after-lesson rounded-2xl bg-[#F0FDF4] border-2 border-[#BBF7D0] p-4 flex flex-col sm:flex-row items-center justify-between gap-3">
               <p className="font-display font-bold text-base text-[#166534] text-center sm:text-left">
-                ⭐ Ghép câu siêu quá! Vào <strong>Luyện tập</strong> để gom đủ 3 sao vàng nào!
+                ⭐ {unit.guided ? 'Sẵn sàng rồi chứ?' : 'Ghép câu siêu quá!'} Vào <strong>Luyện tập</strong> để gom đủ 3 sao vàng nào!
               </p>
               <KidButton
                 variant="success"
@@ -356,8 +362,8 @@ function UnitShowcaseInner({ unit }: { unit: UnitData }) {
                   🚀 Thử thách Nâng cao
                 </h3>
                 <p className="text-base font-semibold text-[#475569]">
-                  <strong>{advanceExercises.length} câu hỏi</strong> vận dụng mẫu câu tình huống,
-                  trọng âm chuẩn SGK và sắp xếp câu dài.
+                  <strong>{advanceExercises.length} câu hỏi</strong> vận dụng mẫu câu tình huống,{' '}
+                  {unit.guided ? 'đọc hiểu hội thoại' : 'trọng âm chuẩn SGK'} và sắp xếp câu dài.
                 </p>
                 <p className="text-sm font-bold text-[#64748B]">⏱️ 4–5 phút • Đạt ≥80% nhận ⭐⭐⭐</p>
               </div>
@@ -385,7 +391,7 @@ function UnitShowcaseInner({ unit }: { unit: UnitData }) {
       )}
 
       {/* Chặng 4 (gọn cho E5): Trọng âm / Ngữ điệu */}
-      {tab === 'phonics' && FEATURE_FLAGS.student.phonicsStation && (
+      {!unit.guided && tab === 'phonics' && FEATURE_FLAGS.student.phonicsStation && (
         <div className="space-y-4">
           <PhonicsLab unitId={unit.id} phonicsList={unit.phonics} />
           {!focusMode && (
@@ -410,7 +416,7 @@ function UnitShowcaseInner({ unit }: { unit: UnitData }) {
 
       {/* Nút tạo Phiếu khen Zalo ngay trong Focus Mode để báo cáo Cô & Ba Mẹ */}
       {focusMode && (
-        <SurfaceCard className="p-4 sm:p-5 bg-gradient-to-r from-[#FEFCE8] via-white to-[#ECFDDF] border-[#FDE047] flex flex-col sm:flex-row items-center justify-between gap-3">
+        <SurfaceCard className="after-lesson p-4 sm:p-5 bg-gradient-to-r from-[#FEFCE8] via-white to-[#ECFDDF] border-[#FDE047] flex flex-col sm:flex-row items-center justify-between gap-3">
           <div className="text-center sm:text-left">
             <p className="font-display font-extrabold text-lg text-[#1E293B]">
               🎉 Con đã hoàn thành bài ôn cô giao?

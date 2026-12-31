@@ -1,0 +1,115 @@
+{
+  "lessons": {
+    "e5-u11-p1": {
+      "title": "Hỏi đáp về chuyến đi biển",
+      "question": "Did you + động từ nguyên mẫu …?",
+      "answer": "Yes, I did. I + động từ quá khứ … + with + người đi cùng.",
+      "tip": "Sau Did you, dùng động từ gốc. Khi kể lại, đổi sang dạng quá khứ.",
+      "choices": {
+        "swim": {
+          "questionVi": "Hôm đó bạn có bơi không?",
+          "answerVi": "Có. Mình đã bơi cùng mẹ.",
+          "cue": "cùng mẹ",
+          "base": "swim",
+          "past": "swam",
+          "meaning": "bơi"
+        },
+        "take-photos": {
+          "questionVi": "Hôm đó bạn có chụp ảnh không?",
+          "answerVi": "Có. Mình đã chụp ảnh cùng bố.",
+          "cue": "cùng bố",
+          "base": "take photos",
+          "past": "took photos",
+          "meaning": "chụp ảnh"
+        },
+        "collect-seashells": {
+          "questionVi": "Hôm đó bạn có nhặt vỏ sò không?",
+          "answerVi": "Có. Mình đã nhặt vỏ sò cùng anh trai.",
+          "cue": "cùng anh trai",
+          "base": "collect seashells",
+          "past": "collected seashells",
+          "meaning": "nhặt vỏ sò"
+        },
+        "walk-on-the-beach": {
+          "questionVi": "Hôm đó bạn có đi dạo trên bãi biển không?",
+          "answerVi": "Có. Mình đã đi dạo trên bãi biển cùng gia đình.",
+          "cue": "cùng gia đình",
+          "base": "walk on the beach",
+          "past": "walked on the beach",
+          "meaning": "đi dạo trên bãi biển"
+        }
+      }
+    },
+    "e5-u11-p2": {
+      "title": "Gia đình bạn đã làm gì ở đó?",
+      "question": "What did your family do in + địa điểm?",
+      "answer": "We + động từ quá khứ …",
+      "tip": "Dùng do trong câu hỏi. Khi kể về cả nhà, bắt đầu bằng We.",
+      "choices": {
+        "take-a-boat-trip-around-the-bay": {
+          "questionVi": "Gia đình bạn đã làm gì ở Hạ Long?",
+          "answerVi": "Gia đình mình đã đi thuyền quanh vịnh.",
+          "cue": "Ha Long",
+          "base": "take a boat trip around the bay",
+          "past": "took a boat trip around the bay",
+          "meaning": "đi thuyền quanh vịnh"
+        },
+        "eat-seafood": {
+          "questionVi": "Gia đình bạn đã làm gì ở Nha Trang?",
+          "answerVi": "Gia đình mình đã ăn hải sản.",
+          "cue": "Nha Trang",
+          "base": "eat seafood",
+          "past": "ate seafood",
+          "meaning": "ăn hải sản"
+        },
+        "see-some-interesting-places": {
+          "questionVi": "Gia đình bạn đã làm gì ở Sydney?",
+          "answerVi": "Gia đình mình đã tham quan một số địa điểm thú vị.",
+          "cue": "Sydney",
+          "base": "see some interesting places",
+          "past": "saw some interesting places",
+          "meaning": "tham quan một số địa điểm thú vị"
+        },
+        "buy-souvenirs": {
+          "questionVi": "Gia đình bạn đã làm gì ở Singapore?",
+          "answerVi": "Gia đình mình đã mua quà lưu niệm.",
+          "cue": "Singapore",
+          "base": "buy souvenirs",
+          "past": "bought souvenirs",
+          "meaning": "mua quà lưu niệm"
+        }
+      }
+    }
+  },
+  "replaces": "e5-u11-adv-08",
+  "challenge": {
+    "id": "e5-u11-adv-family-trip",
+    "kind": "multiple_choice",
+    "tier": "advance",
+    "cognitiveLevel": "M3",
+    "unitRef": "unit-11",
+    "promptEn": "Read and choose the best reply.",
+    "promptVi": "Đọc lời kể của Mai. Chọn câu giúp Mai kể lại cả hai việc gia đình đã làm.",
+    "questionText": "Mai: I went to Singapore with my family. I bought souvenirs. My brother took photos.\nBen: What did your family do in Singapore?\nMai: _____",
+    "options": [
+      {
+        "id": "a",
+        "text": "We ate seafood and took photos."
+      },
+      {
+        "id": "b",
+        "text": "We bought souvenirs and ate seafood."
+      },
+      {
+        "id": "c",
+        "text": "We bought souvenirs and took photos."
+      },
+      {
+        "id": "d",
+        "text": "We collected seashells and took photos."
+      }
+    ],
+    "answerId": "c",
+    "explanationVi": "Mai mua quà lưu niệm, còn anh trai chụp ảnh. Em dùng We để kể cả hai việc của gia đình nhé!"
+  }
+}

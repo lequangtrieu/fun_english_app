@@ -243,6 +243,29 @@ export type ExerciseItem = z.infer<typeof ExerciseItemSchema>;
 // 3. UNIT & GRADE METADATA
 // ============================================================================
 
+const GuidedChoiceSchema = z.object({
+  questionVi: z.string().min(1),
+  answerVi: z.string().min(1),
+  cue: z.string().min(1),
+  base: z.string().min(1),
+  past: z.string().min(1),
+  meaning: z.string().min(1),
+});
+export type GuidedChoice = z.infer<typeof GuidedChoiceSchema>;
+
+export const GuidedUnitSchema = z.object({
+  lessons: z.record(z.string(), z.object({
+    title: z.string().min(1),
+    question: z.string().min(1),
+    answer: z.string().min(1),
+    tip: z.string().min(1),
+    choices: z.record(z.string(), GuidedChoiceSchema),
+  })),
+  replaces: z.string().min(1),
+  challenge: ExerciseItemSchema,
+});
+export type GuidedUnit = z.infer<typeof GuidedUnitSchema>;
+
 export const UnitDataSchema = z.object({
   id: z.string().min(1), // e.g. "unit-01"
   grade: GradeIdSchema,
@@ -259,7 +282,7 @@ export const UnitDataSchema = z.object({
   phonics: z.array(PhonicsItemSchema).default([]),
   exercises: z.array(ExerciseItemSchema).default([]),
 });
-export type UnitData = z.infer<typeof UnitDataSchema>;
+export type UnitData = z.infer<typeof UnitDataSchema> & { guided?: GuidedUnit };
 
 export const GradeIndexItemSchema = z.object({
   id: GradeIdSchema,
