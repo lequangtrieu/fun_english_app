@@ -5,6 +5,7 @@ import { Copy, Check, Download, X } from 'lucide-react';
 import { useProgressStore } from '@/lib/storage/useProgressStore';
 import { getAvatarById, getFrameById } from '@/lib/gamification/catalog';
 import { KidButton } from '@/components/ui/KidButton';
+import { lockPageScroll } from '@/lib/ui/scrollLock';
 
 interface PraiseCardModalProps {
   activityTitle: string;
@@ -212,9 +213,21 @@ export function PraiseCardModal({
     }
   };
 
+  useEffect(() => {
+    const unlock = lockPageScroll();
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => {
+      unlock();
+      window.removeEventListener('keydown', onKeyDown);
+    };
+  }, [onClose]);
+
   return (
-    <div className="fixed inset-0 z-50 bg-black/50 backdrop-blur-xs flex items-center justify-center p-4 overflow-y-auto">
-      <div className="bg-white rounded-3xl border-2 border-[#E6ECF5] max-w-lg w-full p-5 sm:p-6 space-y-4 shadow-2xl my-auto">
+    <div className="fixed inset-0 z-50 bg-black/50 backdrop-blur-xs flex flex-col p-4 overflow-y-auto">
+      <div className="bg-white rounded-3xl border-2 border-[#E6ECF5] max-w-lg w-full p-5 sm:p-6 space-y-4 shadow-2xl mx-auto my-auto">
         <div className="flex items-center justify-between">
           <h3 className="font-display font-extrabold text-2xl text-[#1E293B]">
             🏅 Phiếu khen gửi Zalo

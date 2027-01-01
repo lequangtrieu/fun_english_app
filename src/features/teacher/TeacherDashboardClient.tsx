@@ -26,6 +26,7 @@ import { RandomNamePicker } from './RandomNamePicker';
 import { TeacherAssignQrPanel } from './TeacherAssignQrPanel';
 import { GrammarProjectorModal } from './GrammarProjectorModal';
 import { getCalendarDefaultSemester, useTeacherSession } from './useTeacherSession';
+import { lockPageScroll } from '@/lib/ui/scrollLock';
 import { cn } from '@/lib/cn';
 
 type TeacherTab = 'present' | 'mystery' | 'assign';
@@ -82,6 +83,19 @@ export function TeacherDashboardClient({ gradeBundles }: { gradeBundles: Teacher
       setSelectedUnitId(firstInSem.id);
     }
   }, [hydrated, session.semester, session.unitIdByGrade, selectedGradeId, units]);
+
+  useEffect(() => {
+    if (!showNamePickerModal) return;
+    const unlock = lockPageScroll();
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setShowNamePickerModal(false);
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => {
+      unlock();
+      window.removeEventListener('keydown', onKeyDown);
+    };
+  }, [showNamePickerModal]);
 
   const visibleUnits = units.filter((u) => u.semester === semester);
   const activeUnit = units.find((u) => u.id === selectedUnitId) ?? visibleUnits[0] ?? units[0];
@@ -443,7 +457,7 @@ export function TeacherDashboardClient({ gradeBundles }: { gradeBundles: Teacher
       {/* Modal Quay gọi tên học sinh công bằng */}
       {showNamePickerModal && FEATURE_FLAGS.teacher.randomNamePicker && (
         <div
-          className="fixed inset-0 z-[75] bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-3 sm:p-6 overflow-y-auto"
+          className="fixed inset-0 z-[75] bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-3 sm:p-6 overflow-hidden"
           role="dialog"
           aria-modal="true"
           aria-label="Quay gọi tên học sinh"

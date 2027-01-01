@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useMemo, useState } from 'react';
-import { BookOpen, Eye, EyeOff, ListChecks, Minus, Plus, Volume2 } from 'lucide-react';
+import { BookOpen, Eye, EyeOff, Languages, ListChecks, Minus, Plus, Volume2 } from 'lucide-react';
 import type { GuidedVerb, UnitData } from '@/types/schema';
 import { audioManager } from '@/lib/audio/AudioManager';
 import {
@@ -135,7 +135,7 @@ export function ClassroomTheoryStage({
             )}
           >
             {showVi ? <Eye className="w-4 h-4" /> : <EyeOff className="w-4 h-4" />}
-            🇻🇳 {showVi ? 'Hiện nghĩa Việt' : 'Ẩn nghĩa Việt'}
+            <Languages className="w-4 h-4" /> {showVi ? 'Hiện nghĩa Việt' : 'Ẩn nghĩa Việt'}
           </button>
 
           {/* Hiện/Ẩn Bảng Từ vựng kèm theo */}

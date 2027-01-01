@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
-import { CheckCircle2, ChevronLeft, ChevronRight, Eye, EyeOff, Volume2 } from 'lucide-react';
+import { CheckCircle2, ChevronLeft, ChevronRight, Eye, EyeOff, Languages, Volume2 } from 'lucide-react';
 import type { ExerciseItem, UnitData } from '@/types/schema';
 import { getMediaUrl } from '@/lib/media/mediaUrl';
 import { audioManager } from '@/lib/audio/AudioManager';
@@ -445,8 +445,8 @@ export function ClassroomQuizStage({
               </div>
             )}
             <div className={cn(current.imageUrl ? 'md:col-span-7' : 'md:col-span-12', 'space-y-4')}>
-              <p className="font-display font-extrabold text-2xl sm:text-3xl text-[#15803D]">
-                🇻🇳 {current.meaningVi}
+              <p className="font-display font-extrabold text-2xl sm:text-3xl text-[#15803D] inline-flex items-center gap-2">
+                <Languages className="w-6 h-6 shrink-0" /> {current.meaningVi}
               </p>
               {current.scrambledLetters && !revealed && (
                 <div className="flex flex-wrap gap-2">

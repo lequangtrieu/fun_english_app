@@ -24,6 +24,7 @@ import { SurfaceCard } from '@/components/ui/SurfaceCard';
 import { KidButton } from '@/components/ui/KidButton';
 import { ClassroomTimerBar } from '@/features/classroom/ClassroomTimerBar';
 import { useTeacherSession } from './useTeacherSession';
+import { lockPageScroll } from '@/lib/ui/scrollLock';
 import { cn } from '@/lib/cn';
 
 type LessonScope = 'all' | 1 | 2;
@@ -165,17 +166,20 @@ export function MysteryBoxGame({
   );
 
   useEffect(() => {
-    if (!isFullscreen) return;
-    const prevOverflow = document.body.style.overflow;
-    document.body.style.overflow = 'hidden';
+    if (!isFullscreen && !activeTile) return;
+    const unlock = lockPageScroll();
     const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape' && !activeTile) {
-        setIsFullscreen(false);
+      if (e.key === 'Escape') {
+        if (activeTile) {
+          setActiveTile(null);
+        } else if (isFullscreen) {
+          setIsFullscreen(false);
+        }
       }
     };
     window.addEventListener('keydown', onKeyDown);
     return () => {
-      document.body.style.overflow = prevOverflow;
+      unlock();
       window.removeEventListener('keydown', onKeyDown);
     };
   }, [isFullscreen, activeTile]);
@@ -227,7 +231,7 @@ export function MysteryBoxGame({
   const allDone = openedBoxes.length >= tiles.length;
 
   const content = (
-    <div className={cn('space-y-3.5', isFullscreen && 'max-w-6xl w-full mx-auto')}>
+    <div className={cn('space-y-3.5', isFullscreen && 'max-w-6xl w-full mx-auto my-auto')}>
       {/* Header & Scoreboard */}
       <SurfaceCard className="p-3.5 sm:p-4 space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
@@ -455,8 +459,8 @@ export function MysteryBoxGame({
 
       {/* Opened Mystery Box Modal */}
       {activeTile && (
-        <div className="fixed inset-0 z-[65] bg-black/55 backdrop-blur-xs flex items-center justify-center p-4">
-          <SurfaceCard className="w-full max-w-2xl p-6 sm:p-8 space-y-5 shadow-2xl">
+        <div className="fixed inset-0 z-[65] bg-black/55 backdrop-blur-xs flex items-center justify-center p-3 sm:p-4 overflow-hidden">
+          <SurfaceCard className="w-full max-w-2xl max-h-[92vh] overflow-y-auto p-5 sm:p-7 space-y-5 shadow-2xl">
             <div className="flex items-center justify-between gap-2">
               <span className="px-4 py-1 rounded-full bg-[#FEFCE8] border-2 border-[#FDE047] font-display font-extrabold text-base text-[#B45309]">
                 Ô số #{activeTile.boxNum} • +{activeTile.points} điểm cho {TEAMS[safeActiveTeam].name}
@@ -578,7 +582,7 @@ export function MysteryBoxGame({
         role="dialog"
         aria-modal="true"
         aria-label="12 Ô số Bí mật toàn màn hình"
-        className="fixed inset-0 z-50 bg-[#FFFDF7] overflow-y-auto px-4 sm:px-8 py-4 sm:py-6 flex flex-col justify-center"
+        className="fixed inset-0 z-50 bg-[#FFFDF7] overflow-y-auto px-4 sm:px-8 py-4 sm:py-6 flex flex-col"
       >
         {content}
       </div>

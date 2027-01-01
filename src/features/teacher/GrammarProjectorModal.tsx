@@ -8,6 +8,7 @@ import {
   type IrregularVerb,
 } from '@/lib/content/grammarReference';
 import { audioManager } from '@/lib/audio/AudioManager';
+import { lockPageScroll } from '@/lib/ui/scrollLock';
 import { cn } from '@/lib/cn';
 
 export function GrammarProjectorModal({ onClose }: { onClose: () => void }) {
@@ -17,14 +18,13 @@ export function GrammarProjectorModal({ onClose }: { onClose: () => void }) {
   const [verbs, setVerbs] = useState<IrregularVerb[]>(GRADE5_IRREGULAR_VERBS);
 
   useEffect(() => {
-    const prevOverflow = document.body.style.overflow;
-    document.body.style.overflow = 'hidden';
+    const unlock = lockPageScroll();
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') onClose();
     };
     window.addEventListener('keydown', onKeyDown);
     return () => {
-      document.body.style.overflow = prevOverflow;
+      unlock();
       window.removeEventListener('keydown', onKeyDown);
     };
   }, [onClose]);
@@ -99,7 +99,7 @@ export function GrammarProjectorModal({ onClose }: { onClose: () => void }) {
         </button>
       </header>
 
-      <main className="flex-1 overflow-y-auto px-4 sm:px-8 py-5 sm:py-6">
+      <main className="flex-1 min-h-0 overflow-y-auto px-4 sm:px-8 py-5 sm:py-6">
         {tab === 'tenses' ? (
           <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-3 gap-4 sm:gap-5">
             {GRADE5_CORE_TENSES.map((t) => {

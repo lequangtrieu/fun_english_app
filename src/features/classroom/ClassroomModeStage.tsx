@@ -9,6 +9,7 @@ import {
   Eye,
   EyeOff,
   FileText,
+  Languages,
   Maximize2,
   MessageCircle,
   MessageSquareText,
@@ -34,6 +35,7 @@ import { ClassroomTheoryStage } from './ClassroomTheoryStage';
 import { ClassroomQuizStage } from './ClassroomQuizStage';
 import { RandomNamePicker } from '@/features/teacher/RandomNamePicker';
 import { useTeacherSession } from '@/features/teacher/useTeacherSession';
+import { lockPageScroll } from '@/lib/ui/scrollLock';
 import { cn } from '@/lib/cn';
 
 export type StageMode = 'vocab' | 'theory' | 'patterns' | 'roleplay' | 'quiz';
@@ -142,12 +144,11 @@ export function ClassroomModeStage({
     [getFilteredVocab, findPatternIndex]
   );
 
-  // Lock background body scroll while Classroom Mode is open
+  // Lock background html + body scroll while Classroom Mode is open (zero double scrollbar)
   useEffect(() => {
-    const prevOverflow = document.body.style.overflow;
-    document.body.style.overflow = 'hidden';
+    const unlock = lockPageScroll();
     return () => {
-      document.body.style.overflow = prevOverflow;
+      unlock();
       audioManager.stop();
       if (document.fullscreenElement) {
         void document.exitFullscreen().catch(() => {});
@@ -512,16 +513,11 @@ export function ClassroomModeStage({
         </div>
       )}
 
-      {/* MAIN PROJECTOR STAGE */}
-      <main
-        className={cn(
-          'flex-1 overflow-y-auto px-3 sm:px-6 lg:px-8 py-3 sm:py-4 flex flex-col',
-          stageMode === 'theory' ? 'justify-start' : 'justify-center'
-        )}
-      >
+      {/* MAIN PROJECTOR STAGE — dùng my-auto thay vì justify-center để không bao giờ cắt đỉnh khi cuộn */}
+      <main className="flex-1 min-h-0 overflow-y-auto px-3 sm:px-6 lg:px-8 py-3 sm:py-4 flex flex-col">
         {/* ================= MODE 1: GIANT FLASHCARD STAGE ================= */}
         {stageMode === 'vocab' && currentCard && (
-          <div className="max-w-6xl w-full mx-auto space-y-3">
+          <div className="max-w-6xl w-full mx-auto my-auto space-y-3">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
                 {unit.vocab.some((v) => v.lesson === 1) && unit.vocab.some((v) => v.lesson === 2) && (
@@ -577,7 +573,7 @@ export function ClassroomModeStage({
                       : 'bg-[#F1F5F9] border-[#CBD5E1] text-[#64748B]'
                   )}
                 >
-                  🇻🇳 {showVi ? 'Hiện nghĩa' : 'Ẩn nghĩa'}
+                  <Languages className="w-4 h-4" /> {showVi ? 'Hiện nghĩa' : 'Ẩn nghĩa'}
                 </button>
 
                 <button
@@ -738,7 +734,7 @@ export function ClassroomModeStage({
 
         {/* ================= MODE 3: GIANT SENTENCE BUILDER STAGE ================= */}
         {stageMode === 'patterns' && currentPattern && currentOption && (
-          <div className="max-w-6xl w-full mx-auto space-y-3">
+          <div className="max-w-6xl w-full mx-auto my-auto space-y-3">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div className="inline-flex bg-[#FFF7ED] p-1 rounded-2xl border-2 border-[#FED7AA]">
                 {unit.patterns.map((p, idx) => (
@@ -772,7 +768,7 @@ export function ClassroomModeStage({
                       : 'bg-[#F1F5F9] border-[#CBD5E1] text-[#64748B]'
                   )}
                 >
-                  🇻🇳 {patternShowVi ? 'Hiện dịch Việt' : 'Ẩn dịch Việt'}
+                  <Languages className="w-4 h-4" /> {patternShowVi ? 'Hiện dịch Việt' : 'Ẩn dịch Việt'}
                 </button>
 
                 <button
@@ -938,7 +934,7 @@ export function ClassroomModeStage({
 
         {/* ================= MODE 4: DIALOGUE ROLE-PLAY PROJECTOR ================= */}
         {stageMode === 'roleplay' && rpPattern && (
-          <div className="max-w-5xl w-full mx-auto space-y-3.5">
+          <div className="max-w-5xl w-full mx-auto my-auto space-y-3.5">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div className="inline-flex bg-[#ECFDDF] p-1 rounded-2xl border-2 border-[#86EFAC]">
                 {unit.patterns.map((p, idx) => (
@@ -987,9 +983,9 @@ export function ClassroomModeStage({
                 <button
                   type="button"
                   onClick={() => setRpShowVi((v) => !v)}
-                  className="min-h-[36px] px-3 rounded-xl bg-white border-2 border-[#E6ECF5] font-display font-bold text-xs sm:text-sm text-[#475569] cursor-pointer"
+                  className="min-h-[36px] px-3 rounded-xl bg-white border-2 border-[#E6ECF5] font-display font-bold text-xs sm:text-sm text-[#475569] inline-flex items-center gap-1.5 cursor-pointer"
                 >
-                  🇻🇳 {rpShowVi ? 'Ẩn dịch' : 'Hiện dịch'}
+                  <Languages className="w-4 h-4" /> {rpShowVi ? 'Ẩn dịch' : 'Hiện dịch'}
                 </button>
               </div>
             </div>
@@ -1061,28 +1057,34 @@ export function ClassroomModeStage({
                   Phím tắt: Space / → hiện câu tiếp • ← lùi câu
                 </p>
                 <div className="flex items-center gap-2">
-                  <button
-                    type="button"
-                    onClick={() => setRpVisibleCount(rpDialogues.length)}
-                    className="min-h-[44px] px-4 rounded-2xl bg-white border-2 border-[#1CB0F6] font-display font-extrabold text-sm sm:text-base text-[#0284C7] cursor-pointer"
-                  >
-                    Hiện tất cả ({rpDialogues.length} câu)
-                  </button>
-                  {rpVisibleCount < rpDialogues.length && (
-                    <button
-                      type="button"
-                      onClick={() => {
-                        const nextIdx = rpVisibleCount;
-                        setRpVisibleCount(nextIdx + 1);
-                        const nextLine = rpDialogues[nextIdx];
-                        if (nextLine) {
-                          void audioManager.playClip(nextLine.audioUrl, { fallbackText: nextLine.en });
-                        }
-                      }}
-                      className="min-h-[44px] px-5 rounded-2xl bg-[#58CC02] border-b-4 border-[#46A302] font-display font-extrabold text-base text-white cursor-pointer"
-                    >
-                      Hiện câu tiếp →
-                    </button>
+                  {rpVisibleCount < rpDialogues.length ? (
+                    <>
+                      <button
+                        type="button"
+                        onClick={() => setRpVisibleCount(rpDialogues.length)}
+                        className="min-h-[44px] px-4 rounded-2xl bg-white border-2 border-[#1CB0F6] font-display font-extrabold text-sm sm:text-base text-[#0284C7] cursor-pointer"
+                      >
+                        Hiện tất cả ({rpDialogues.length} câu)
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          const nextIdx = rpVisibleCount;
+                          setRpVisibleCount(nextIdx + 1);
+                          const nextLine = rpDialogues[nextIdx];
+                          if (nextLine) {
+                            void audioManager.playClip(nextLine.audioUrl, { fallbackText: nextLine.en });
+                          }
+                        }}
+                        className="min-h-[44px] px-5 rounded-2xl bg-[#58CC02] border-b-4 border-[#46A302] font-display font-extrabold text-base text-white cursor-pointer"
+                      >
+                        Hiện câu tiếp →
+                      </button>
+                    </>
+                  ) : (
+                    <span className="px-4 py-2 rounded-2xl bg-[#ECFDDF] border border-[#86EFAC] font-display font-extrabold text-sm text-[#15803D]">
+                      ✓ Đã hiện đủ {rpDialogues.length} câu thoại
+                    </span>
                   )}
                 </div>
               </div>
@@ -1092,14 +1094,16 @@ export function ClassroomModeStage({
 
         {/* ================= MODE 5: CLASSROOM QUIZ / QUICK CLASS CHECK ================= */}
         {stageMode === 'quiz' && (
-          <ClassroomQuizStage unit={unit} keyboardDisabled={showNamePicker} />
+          <div className="w-full my-auto">
+            <ClassroomQuizStage unit={unit} keyboardDisabled={showNamePicker} />
+          </div>
         )}
       </main>
 
       {/* In-Stage Random Name Picker Overlay (lưu danh sách đã gọi xuyên suốt tiết học!) */}
       {showNamePicker && FEATURE_FLAGS.teacher.randomNamePicker && (
         <div
-          className="fixed inset-0 z-[70] bg-slate-900/65 backdrop-blur-xs flex items-center justify-center p-3 sm:p-6 overflow-y-auto"
+          className="fixed inset-0 z-[70] bg-slate-900/65 backdrop-blur-xs flex items-center justify-center p-3 sm:p-6 overflow-hidden"
           role="dialog"
           aria-modal="true"
           aria-label="Quay gọi tên học sinh ngay khi chiếu bảng"
