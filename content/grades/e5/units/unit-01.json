@@ -591,34 +591,34 @@
       "explanationVi": "Mẫu câu hỏi sở thích: What's your favourite sport?"
     },
     {
-      "id": "e5-u01-adv-01",
+      "id": "e5-u01-adv-favourite-detail",
       "kind": "multiple_choice",
       "tier": "advance",
       "cognitiveLevel": "M2",
       "unitRef": "unit-01",
-      "promptEn": "Choose the word with stress on the FIRST syllable.",
-      "promptVi": "Chọn từ có trọng âm rơi vào âm tiết THỨ NHẤT!",
-      "questionText": "Từ nào nhấn trọng âm ở âm tiết đầu giống \"'dolphin\"?",
+      "promptEn": "Read the dialogue and choose the correct answer.",
+      "promptVi": "Đọc đoạn hội thoại và chọn đúng câu trả lời về sở thích của Linh.",
+      "questionText": "Bill: What's your favourite sport, Linh?\nLinh: It's table tennis. What about your favourite colour?\nBill: It's pink.\n→ What's Linh's favourite sport?",
       "options": [
         {
           "id": "a",
-          "text": "tennis"
+          "text": "It's pink."
         },
         {
           "id": "b",
-          "text": "about"
+          "text": "It's table tennis."
         },
         {
           "id": "c",
-          "text": "hello"
+          "text": "It's a dolphin."
         },
         {
           "id": "d",
-          "text": "today"
+          "text": "It's a sandwich."
         }
       ],
-      "answerId": "a",
-      "explanationVi": "'tennis nhấn âm tiết thứ nhất ('TEN-nis), giống 'dolphin!"
+      "answerId": "b",
+      "explanationVi": "Linh trả lời \"It's table tennis\" khi Bill hỏi về môn thể thao yêu thích (favourite sport) nhé!"
     },
     {
       "id": "e5-u01-adv-02",
@@ -790,5 +790,87 @@
       ],
       "explanationVi": "Cấu trúc: I live in the countryside."
     }
-  ]
+  ],
+  "guided": {
+    "lessons": {
+      "e5-u01-l1-p1": {
+        "title": "Giới thiệu về lớp học và nơi ở",
+        "question": "Can you tell me about yourself?",
+        "answer": "I'm in [lớp học]. / I live in the [nơi ở].",
+        "tip": "Dùng I'm in + lớp học (Class 5A) và I live in the + nơi ở (city / countryside).",
+        "speakRole": "answer",
+        "choices": {
+          "class-5a": {
+            "questionVi": "Bạn có thể kể cho mình nghe về bạn không?",
+            "answerVi": "Mình học lớp 5A.",
+            "labelVi": "lớp 5A",
+            "answerHighlight": "Class 5A",
+            "speakingCueVi": "Giới thiệu em học lớp 5A. Em thử nói hoặc nhẩm câu trả lời nhé!"
+          },
+          "class-5b": {
+            "questionVi": "Bạn có thể kể cho mình nghe về bạn không?",
+            "answerVi": "Mình học lớp 5B.",
+            "labelVi": "lớp 5B",
+            "answerHighlight": "Class 5B",
+            "speakingCueVi": "Giới thiệu em học lớp 5B. Em thử nói hoặc nhẩm câu trả lời nhé!"
+          },
+          "city": {
+            "questionVi": "Bạn có thể kể cho mình nghe về bạn không?",
+            "answerVi": "Mình sống ở thành phố.",
+            "labelVi": "thành phố",
+            "answerHighlight": "city",
+            "speakingCueVi": "Giới thiệu em sống ở thành phố. Em thử nói hoặc nhẩm câu trả lời nhé!"
+          },
+          "countryside": {
+            "questionVi": "Bạn có thể kể cho mình nghe về bạn không?",
+            "answerVi": "Mình sống ở nông thôn.",
+            "labelVi": "nông thôn",
+            "answerHighlight": "countryside",
+            "speakingCueVi": "Giới thiệu em sống ở nông thôn. Em thử nói hoặc nhẩm câu trả lời nhé!"
+          }
+        }
+      },
+      "e5-u01-l2-p1": {
+        "title": "Hỏi đáp về sở thích của bạn",
+        "question": "What's your favourite + chủ đề?",
+        "answer": "It's + sở thích.",
+        "tip": "Chú ý chính tả Anh–Anh chuẩn SGK: favourite và colour đều có chữ u. Dùng It's để trả lời.",
+        "speakRole": "answer",
+        "choices": {
+          "table-tennis": {
+            "questionVi": "Môn thể thao yêu thích của bạn là gì?",
+            "answerVi": "Đó là môn bóng bàn.",
+            "labelVi": "bóng bàn",
+            "questionHighlight": "sport",
+            "answerHighlight": "table tennis",
+            "speakingCueVi": "Nhìn tranh và nói môn thể thao yêu thích của em. Em thử nói hoặc nhẩm nhé!"
+          },
+          "pink": {
+            "questionVi": "Màu sắc yêu thích của bạn là gì?",
+            "answerVi": "Đó là màu hồng.",
+            "labelVi": "màu hồng",
+            "questionHighlight": "colour",
+            "answerHighlight": "pink",
+            "speakingCueVi": "Nhìn tranh và nói màu sắc yêu thích của em. Em thử nói hoặc nhẩm nhé!"
+          },
+          "dolphin": {
+            "questionVi": "Con vật yêu thích của bạn là gì?",
+            "answerVi": "Đó là con cá heo.",
+            "labelVi": "cá heo",
+            "questionHighlight": "animal",
+            "answerHighlight": "a dolphin",
+            "speakingCueVi": "Nhìn tranh và nói con vật yêu thích của em. Em thử nói hoặc nhẩm nhé!"
+          },
+          "sandwich": {
+            "questionVi": "Món ăn yêu thích của bạn là gì?",
+            "answerVi": "Đó là bánh mì kẹp.",
+            "labelVi": "bánh mì kẹp",
+            "questionHighlight": "food",
+            "answerHighlight": "a sandwich",
+            "speakingCueVi": "Nhìn tranh và nói món ăn yêu thích của em. Em thử nói hoặc nhẩm nhé!"
+          }
+        }
+      }
+    }
+  }
 }

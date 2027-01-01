@@ -37,6 +37,7 @@ type StageMode = 'vocab' | 'patterns' | 'roleplay' | 'phonics';
 interface ClassroomModeStageProps {
   unit: UnitData;
   initialMode?: StageMode;
+  initialLesson?: 1 | 2;
   onClose: () => void;
 }
 
@@ -50,13 +51,24 @@ const TEAM_CONFIGS = [
 export function ClassroomModeStage({
   unit,
   initialMode = 'vocab',
+  initialLesson,
   onClose,
 }: ClassroomModeStageProps) {
   const [stageMode, setStageMode] = useState<StageMode>(initialMode);
   const [isBrowserFullscreen, setIsBrowserFullscreen] = useState(false);
 
+  const getFilteredVocab = (filter: 'all' | 1 | 2): VocabItem[] => {
+    if (filter === 'all') return [...unit.vocab];
+    const subset = unit.vocab.filter((v) => v.lesson === filter);
+    return subset.length > 0 ? subset : [...unit.vocab];
+  };
+  const initialPatternIndex = initialLesson
+    ? Math.max(0, unit.patterns.findIndex((p) => p.lesson === initialLesson))
+    : 0;
+
   // Flashcard classroom state
-  const [deck, setDeck] = useState<VocabItem[]>(() => [...unit.vocab]);
+  const [vocabLessonFilter, setVocabLessonFilter] = useState<'all' | 1 | 2>(initialLesson ?? 'all');
+  const [deck, setDeck] = useState<VocabItem[]>(() => getFilteredVocab(initialLesson ?? 'all'));
   const [cardIdx, setCardIdx] = useState(0);
   const [showWord, setShowWord] = useState(true);
   const [showVi, setShowVi] = useState(true);
@@ -64,12 +76,12 @@ export function ClassroomModeStage({
   const [isShuffled, setIsShuffled] = useState(false);
 
   // Sentence Builder classroom state
-  const [patternIdx, setPatternIdx] = useState(0);
+  const [patternIdx, setPatternIdx] = useState(initialPatternIndex);
   const [slotIdx, setSlotIdx] = useState(0);
   const [hideAnswer, setHideAnswer] = useState(false);
 
   // Role-play dialogue state
-  const [rpLessonIdx, setRpLessonIdx] = useState(0);
+  const [rpLessonIdx, setRpLessonIdx] = useState(initialPatternIndex);
   const [rpVisibleCount, setRpVisibleCount] = useState(1);
   const [rpMutedSide, setRpMutedSide] = useState<'none' | 'A' | 'B'>('none');
   const [rpShowVi, setRpShowVi] = useState(true);
@@ -136,14 +148,24 @@ export function ClassroomModeStage({
     setCardIdx((i) => (i + 1) % deck.length);
   }, [deck.length]);
 
+  const handleChangeVocabLesson = (next: 'all' | 1 | 2) => {
+    audioManager.stop();
+    audioManager.playSfx('pop');
+    setVocabLessonFilter(next);
+    setDeck(getFilteredVocab(next));
+    setCardIdx(0);
+    setIsShuffled(false);
+  };
+
   const handleToggleShuffle = () => {
     audioManager.playSfx('pop');
+    const base = getFilteredVocab(vocabLessonFilter);
     if (isShuffled) {
-      setDeck([...unit.vocab]);
+      setDeck(base);
       setCardIdx(0);
       setIsShuffled(false);
     } else {
-      const copy = [...unit.vocab];
+      const copy = [...base];
       for (let i = copy.length - 1; i > 0; i--) {
         const j = Math.floor(Math.random() * (i + 1));
         [copy[i], copy[j]] = [copy[j], copy[i]];
@@ -458,6 +480,32 @@ export function ClassroomModeStage({
           <div className="max-w-6xl w-full mx-auto space-y-4">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div className="flex flex-wrap items-center gap-2">
+                {unit.vocab.some((v) => v.lesson === 1) && unit.vocab.some((v) => v.lesson === 2) && (
+                  <div className="inline-flex rounded-xl bg-white p-0.5 border-2 border-[#E6ECF5]">
+                    {(
+                      [
+                        { id: 'all' as const, label: 'Cả Unit' },
+                        { id: 1 as const, label: 'L1' },
+                        { id: 2 as const, label: 'L2' },
+                      ]
+                    ).map((opt) => (
+                      <button
+                        key={String(opt.id)}
+                        type="button"
+                        onClick={() => handleChangeVocabLesson(opt.id)}
+                        className={cn(
+                          'min-h-[34px] px-2.5 rounded-lg font-display font-bold text-xs sm:text-sm cursor-pointer transition-colors',
+                          vocabLessonFilter === opt.id
+                            ? 'bg-[#7C3AED] text-white'
+                            : 'text-[#64748B] hover:text-[#1E293B]'
+                        )}
+                      >
+                        {opt.label}
+                      </button>
+                    ))}
+                  </div>
+                )}
+
                 <button
                   type="button"
                   onClick={() => setShowWord((v) => !v)}

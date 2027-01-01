@@ -5,7 +5,6 @@ import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import {
   ArrowRight,
-  AudioLines,
   Award,
   BookOpen,
   CheckCircle2,
@@ -20,54 +19,56 @@ import { FEATURE_FLAGS } from '@/config/featureFlags';
 import { audioManager } from '@/lib/audio/AudioManager';
 import { useProgressStore } from '@/lib/storage/useProgressStore';
 import { FlashcardDeck } from '@/features/vocab/FlashcardDeck';
-import { SentenceBuilder } from '@/features/patterns/SentenceBuilder';
 import { GuidedPatterns } from '@/features/patterns/GuidedPatterns';
 import { ExerciseRunner } from '@/features/exercises/ExerciseRunner';
-import { PhonicsLab } from '@/features/phonics/PhonicsLab';
 import { PraiseCardModal } from '@/features/gamification/PraiseCardModal';
 import { SurfaceCard } from '@/components/ui/SurfaceCard';
 import { KidButton } from '@/components/ui/KidButton';
 import { StarRating } from '@/components/ui/StarRating';
 import { cn } from '@/lib/cn';
 
-type TabId = 'vocab' | 'patterns' | 'practice' | 'phonics';
-const VALID_TABS: readonly TabId[] = ['vocab', 'patterns', 'practice', 'phonics'];
+type TabId = 'vocab' | 'patterns' | 'practice';
+const VALID_TABS: readonly TabId[] = ['vocab', 'patterns', 'practice'];
 
 const TAB_LABELS_FOCUS: Record<TabId, string> = {
   vocab: 'Học Từ vựng',
   patterns: 'Học Mẫu câu',
   practice: 'Làm Bài tập',
-  phonics: 'Luyện Trọng âm',
 };
 
 function UnitShowcaseInner({ unit }: { unit: UnitData }) {
   const searchParams = useSearchParams();
   const qTab = searchParams.get('tab');
+  const qLesson = searchParams.get('lesson');
+  const initialLesson: 1 | 2 | undefined =
+    qLesson === '1' ? 1 : qLesson === '2' ? 2 : undefined;
   const focusMode =
     FEATURE_FLAGS.student.focusModeSupport && searchParams.get('focus') === '1';
 
   const [tab, setTab] = useState<TabId>('vocab');
   const [activeTier, setActiveTier] = useState<null | 'standard' | 'advance'>(null);
   const [showPraiseModal, setShowPraiseModal] = useState(false);
-  const { progress, recordUnitStation } = useProgressStore();
+  const { progress } = useProgressStore();
 
   useEffect(() => {
     if (qTab === 'summary') {
       setTab('vocab');
+    } else if (qTab === 'phonics') {
+      // Bảo toàn liên kết QR cũ ?tab=phonics -> mở chặng Mẫu câu
+      setTab('patterns');
     } else if (qTab && (VALID_TABS as readonly string[]).includes(qTab)) {
-      if (qTab === 'phonics' && unit.guided) {
-        setTab('patterns');
-      } else {
-        setTab(qTab as TabId);
-      }
+      setTab(qTab as TabId);
     }
-  }, [unit.id, unit.guided, qTab]);
+  }, [unit.id, qTab]);
 
   const uProg = progress.unitProgress[unit.id];
   const standardExercises = unit.exercises.filter((e) => e.tier === 'standard');
   const advanceExercises = unit.exercises.filter((e) => e.tier === 'advance');
 
-  const masteredVocabCount = unit.vocab.filter(
+  const focusVocabItems = initialLesson
+    ? unit.vocab.filter((v) => v.lesson === initialLesson)
+    : unit.vocab;
+  const masteredVocabCount = focusVocabItems.filter(
     (v) => progress.vocabMastery[v.id]?.status === 'mastered'
   ).length;
 
@@ -115,43 +116,40 @@ function UnitShowcaseInner({ unit }: { unit: UnitData }) {
     },
   ];
 
-  if (!unit.guided && FEATURE_FLAGS.student.phonicsStation && unit.phonics.length > 0) {
-    tabs.push({
-      id: 'phonics',
-      label: unit.phonics[0]?.type === 'intonation' ? '4. Ngữ điệu' : '4. Trọng âm',
-      shortLabel: unit.phonics[0]?.type === 'intonation' ? 'Ngữ điệu' : 'Trọng âm',
-      icon: <AudioLines className="w-5 h-5" />,
-      done: uProg?.phonicsDone,
-    });
-  }
-
   const handleSelectTab = (nextTab: TabId) => {
     audioManager.playSfx('pop');
     setTab(nextTab);
-    if (nextTab === 'patterns' && !unit.guided) recordUnitStation(unit.id, 'patternsDone');
-    if (nextTab === 'phonics') recordUnitStation(unit.id, 'phonicsDone');
     if (typeof window !== 'undefined') {
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
   };
 
+  const focusLessonSuffix =
+    initialLesson && (tab === 'vocab' || tab === 'patterns')
+      ? ` (Lesson ${initialLesson})`
+      : '';
+
   const focusScoreText =
     tab === 'vocab'
-      ? `Đã ôn ${masteredVocabCount}/${unit.vocab.length} từ vựng`
+      ? `Đã ôn ${masteredVocabCount}/${focusVocabItems.length} từ vựng${focusLessonSuffix}`
       : tab === 'practice' && (uProg?.practiceBestScore ?? 0) > 0
         ? `Đạt ${uProg?.practiceBestScore}% bài tập`
-        : 'Hoàn thành bài cô giao!';
+        : `Hoàn thành bài cô giao${focusLessonSuffix}!`;
 
   const focusStars: 1 | 2 | 3 =
     (uProg?.starsEarned ?? 0) >= 3
       ? 3
-      : tab === 'vocab' && masteredVocabCount >= unit.vocab.length
+      : tab === 'vocab' && masteredVocabCount >= focusVocabItems.length
         ? 3
         : 2;
 
   return (
-    <div className={cn('space-y-4 sm:space-y-5', !focusMode && 'pb-24 md:pb-6',
-      unit.guided && '[&_button]:min-h-12 [&_a]:min-h-12 [&:has([data-speaking])_.after-lesson]:hidden')}>
+    <div
+      className={cn(
+        'space-y-4 sm:space-y-5 [&_button]:min-h-12 [&_a]:min-h-12 [&:has([data-speaking])_.after-lesson]:hidden',
+        !focusMode && 'pb-24 md:pb-6'
+      )}
+    >
       {/* Banner Chế độ Tập trung khi HS quét QR hoặc bấm Link Zalo cô giao */}
       {focusMode ? (
         <div className="rounded-2xl bg-gradient-to-r from-[#EFF6FF] to-[#ECFDDF] border-2 border-[#93C5FD] px-4 py-3 flex flex-wrap items-center justify-between gap-2.5">
@@ -160,7 +158,7 @@ function UnitShowcaseInner({ unit }: { unit: UnitData }) {
               📌 Bài cô giao
             </span>
             <p className="font-display font-bold text-sm sm:text-base text-[#1E293B] truncate">
-              {TAB_LABELS_FOCUS[tab]} — Unit {unit.number}: {unit.titleEn}
+              {TAB_LABELS_FOCUS[tab]}{focusLessonSuffix} — Unit {unit.number}: {unit.titleEn}
             </p>
           </div>
           <Link
@@ -170,7 +168,7 @@ function UnitShowcaseInner({ unit }: { unit: UnitData }) {
             <LayoutGrid className="w-3.5 h-3.5" /> Xem cả Unit
           </Link>
         </div>
-      ) : unit.guided && tab === 'patterns' ? null : (
+      ) : tab === 'patterns' ? null : (
         /* Dải tiến độ sao gọn gàng cho học sinh (0 nút Giáo viên!) */
         <div className="flex items-center justify-between gap-2 rounded-2xl bg-white border-2 border-[#E6ECF5] px-4 py-2.5">
           <div className="flex items-center gap-2.5 min-w-0">
@@ -178,7 +176,7 @@ function UnitShowcaseInner({ unit }: { unit: UnitData }) {
             <span className="font-display font-bold text-sm sm:text-base text-[#475569] truncate">
               {(uProg?.practiceBestScore ?? 0) > 0
                 ? `Kỷ lục của con: ${uProg?.practiceBestScore}%`
-                : unit.guided ? 'Làm bài nhận sao' : 'Học vui & làm bài nhận 3 sao vàng!'}
+                : 'Làm bài nhận sao'}
             </span>
           </div>
           {tab !== 'practice' && (
@@ -224,13 +222,13 @@ function UnitShowcaseInner({ unit }: { unit: UnitData }) {
       {/* Chặng 1: Học Từ vựng */}
       {tab === 'vocab' && (
         <div className="space-y-4">
-          <FlashcardDeck unitId={unit.id} items={unit.vocab} />
+          <FlashcardDeck unitId={unit.id} items={unit.vocab} initialLesson={initialLesson} />
 
           {/* Dẫn dắt tuyến tính sang Bước 2 */}
           {!focusMode && (
             <div className="rounded-2xl bg-[#FFF7ED] border-2 border-[#FED7AA] p-4 flex flex-col sm:flex-row items-center justify-between gap-3">
               <p className="font-display font-bold text-base text-[#9A3412] text-center sm:text-left">
-                👏 Nhớ các từ vựng rồi? Mình chuyển sang {unit.guided ? 'học' : 'ghép'} <strong>Mẫu câu</strong> nhé!
+                👏 Nhớ các từ vựng rồi? Mình chuyển sang học <strong>Mẫu câu</strong> nhé!
               </p>
               <KidButton
                 variant="coral"
@@ -246,17 +244,15 @@ function UnitShowcaseInner({ unit }: { unit: UnitData }) {
       )}
 
       {/* Chặng 2: Học Mẫu câu */}
-      {tab === 'patterns' && (
+      {tab === 'patterns' && unit.guided && (
         <div className="space-y-4">
-          {unit.guided ? (
-            <GuidedPatterns unit={unit} guide={unit.guided} />
-          ) : <SentenceBuilder patterns={unit.patterns} />}
+          <GuidedPatterns unit={unit} guide={unit.guided} initialLesson={initialLesson} />
 
           {/* Dẫn dắt tuyến tính sang Bước 3 */}
           {!focusMode && (
             <div className="after-lesson rounded-2xl bg-[#F0FDF4] border-2 border-[#BBF7D0] p-4 flex flex-col sm:flex-row items-center justify-between gap-3">
               <p className="font-display font-bold text-base text-[#166534] text-center sm:text-left">
-                ⭐ {unit.guided ? 'Sẵn sàng rồi chứ?' : 'Ghép câu siêu quá!'} Vào <strong>Luyện tập</strong> để gom đủ 3 sao vàng nào!
+                ⭐ Sẵn sàng rồi chứ? Vào <strong>Luyện tập</strong> để gom đủ 3 sao vàng nào!
               </p>
               <KidButton
                 variant="success"
@@ -308,8 +304,8 @@ function UnitShowcaseInner({ unit }: { unit: UnitData }) {
                   🚀 Thử thách Nâng cao
                 </h3>
                 <p className="text-base font-semibold text-[#475569]">
-                  <strong>{advanceExercises.length} câu hỏi</strong> vận dụng mẫu câu tình huống,{' '}
-                  {unit.guided ? 'đọc hiểu hội thoại' : 'trọng âm chuẩn SGK'} và sắp xếp câu dài.
+                  <strong>{advanceExercises.length} câu hỏi</strong> vận dụng mẫu câu tình huống,
+                  đọc hiểu hội thoại và sắp xếp câu dài.
                 </p>
                 <p className="text-sm font-bold text-[#64748B]">⏱️ 4–5 phút • Đạt ≥80% nhận ⭐⭐⭐</p>
               </div>
@@ -324,28 +320,6 @@ function UnitShowcaseInner({ unit }: { unit: UnitData }) {
               </KidButton>
             </SurfaceCard>
           </div>
-        </div>
-      )}
-
-      {/* Chặng 4 (gọn cho E5): Trọng âm / Ngữ điệu */}
-      {!unit.guided && tab === 'phonics' && FEATURE_FLAGS.student.phonicsStation && (
-        <div className="space-y-4">
-          <PhonicsLab unitId={unit.id} phonicsList={unit.phonics} />
-          {!focusMode && (
-            <div className="rounded-2xl bg-[#EFF6FF] border-2 border-[#BFDBFE] p-4 flex flex-col sm:flex-row items-center justify-between gap-3">
-              <p className="font-display font-bold text-base text-[#1D4ED8] text-center sm:text-left">
-                🔊 Nghe kỹ trọng âm rồi? Quay lại <strong>Luyện tập</strong> thử sức nhé!
-              </p>
-              <KidButton
-                variant="primary"
-                size="md"
-                onClick={() => handleSelectTab('practice')}
-                className="w-full sm:w-auto shrink-0"
-              >
-                Làm Bài tập ngay <ArrowRight className="w-4 h-4" />
-              </KidButton>
-            </div>
-          )}
         </div>
       )}
 
@@ -377,7 +351,7 @@ function UnitShowcaseInner({ unit }: { unit: UnitData }) {
       {showPraiseModal && (
         <PraiseCardModal
           activityTitle={`Unit ${unit.number}: ${unit.titleEn}`}
-          modeLabel={`Bài ôn cô giao • ${TAB_LABELS_FOCUS[tab]}`}
+          modeLabel={`Bài ôn cô giao • ${TAB_LABELS_FOCUS[tab]}${focusLessonSuffix}`}
           scoreText={focusScoreText}
           stars={focusStars}
           badgeLabel="🌟 Chăm chỉ hoàn thành bài cô giao"
@@ -391,12 +365,7 @@ function UnitShowcaseInner({ unit }: { unit: UnitData }) {
           aria-label="Chuyển chặng học trong Unit"
           className="md:hidden fixed inset-x-0 bottom-0 z-40 bg-white/95 backdrop-blur border-t-2 border-[#E6ECF5] shadow-[0_-4px_16px_rgba(15,23,42,0.06)] pb-[env(safe-area-inset-bottom)]"
         >
-          <div
-            className={cn(
-              'grid px-2 py-1.5 gap-1',
-              tabs.length === 3 ? 'grid-cols-3' : tabs.length === 4 ? 'grid-cols-4' : 'grid-cols-5'
-            )}
-          >
+          <div className="grid grid-cols-3 px-2 py-1.5 gap-1">
             {tabs.map((t) => {
               const active = tab === t.id;
               return (

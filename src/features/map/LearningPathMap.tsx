@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import {
   CheckCircle2,
@@ -20,7 +20,48 @@ import { cn } from '@/lib/cn';
 
 export function LearningPathMap({ meta }: { meta: GradeMeta }) {
   const [semesterTab, setSemesterTab] = useState<'hk1' | 'hk2'>('hk1');
-  const { progress } = useProgressStore();
+  const userPickedSemester = useRef(false);
+  const { progress, hydrated } = useProgressStore();
+
+  useEffect(() => {
+    if (!hydrated || userPickedSemester.current) return;
+
+    // 1. Ưu tiên học kỳ của Unit học sinh vừa học gần nhất
+    const unitSemesterMap = new Map(meta.units.map((u) => [u.slug, u.semester]));
+    let latestSem: 'hk1' | 'hk2' | null = null;
+    let latestTime = '';
+    let highestTouchedNum = -1;
+
+    for (const u of meta.units) {
+      const up = progress.unitProgress[u.slug];
+      if (!up) continue;
+      if (up.completedAt && up.completedAt > latestTime) {
+        latestTime = up.completedAt;
+        latestSem = unitSemesterMap.get(u.slug) ?? null;
+      } else if (
+        !latestTime &&
+        (up.starsEarned > 0 || up.vocabDone || up.patternsDone) &&
+        u.number > highestTouchedNum
+      ) {
+        highestTouchedNum = u.number;
+        latestSem = u.semester;
+      }
+    }
+
+    if (latestSem) {
+      setSemesterTab(latestSem);
+      return;
+    }
+
+    // 2. Học sinh mới chưa có tiến độ: tự chọn theo lịch năm học (tháng 1–5 -> HK2)
+    const month = new Date().getMonth(); // 0 = Jan .. 4 = May
+    setSemesterTab(month >= 0 && month <= 4 ? 'hk2' : 'hk1');
+  }, [hydrated, meta.units, progress.unitProgress]);
+
+  const handlePickSemester = (next: 'hk1' | 'hk2') => {
+    userPickedSemester.current = true;
+    setSemesterTab(next);
+  };
 
   const hk1Units = meta.units.filter((u) => u.semester === 'hk1');
   const hk2Units = meta.units.filter((u) => u.semester === 'hk2');
@@ -44,7 +85,7 @@ export function LearningPathMap({ meta }: { meta: GradeMeta }) {
       <div className="grid grid-cols-2 gap-2 bg-white p-1.5 rounded-2xl border-2 border-[#E6ECF5]">
         <button
           type="button"
-          onClick={() => setSemesterTab('hk1')}
+          onClick={() => handlePickSemester('hk1')}
           className={cn(
             'min-h-[48px] px-3 py-2 rounded-xl font-display font-extrabold text-sm sm:text-base cursor-pointer transition-all',
             semesterTab === 'hk1'
@@ -56,7 +97,7 @@ export function LearningPathMap({ meta }: { meta: GradeMeta }) {
         </button>
         <button
           type="button"
-          onClick={() => setSemesterTab('hk2')}
+          onClick={() => handlePickSemester('hk2')}
           className={cn(
             'min-h-[48px] px-3 py-2 rounded-xl font-display font-extrabold text-sm sm:text-base cursor-pointer transition-all',
             semesterTab === 'hk2'

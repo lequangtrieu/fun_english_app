@@ -23,10 +23,12 @@ import { cn } from '@/lib/cn';
 interface FlashcardDeckProps {
   unitId: string;
   items: VocabItem[];
+  initialLesson?: 1 | 2;
 }
 
-export function FlashcardDeck({ unitId, items }: FlashcardDeckProps) {
+export function FlashcardDeck({ unitId, items, initialLesson }: FlashcardDeckProps) {
   const [mode, setMode] = useState<'deck' | 'grid'>('deck');
+  const [lessonFilter, setLessonFilter] = useState<'all' | 1 | 2>(initialLesson ?? 'all');
   const [index, setIndex] = useState(0);
   const [flipped, setFlipped] = useState(false);
   const hideWord = false;
@@ -36,44 +38,72 @@ export function FlashcardDeck({ unitId, items }: FlashcardDeckProps) {
   const touchStartY = useRef<number | null>(null);
 
   const { progress, markVocabStatus, recordUnitStation } = useProgressStore();
-  const current = items[index];
+
+  useEffect(() => {
+    setLessonFilter(initialLesson ?? 'all');
+    setIndex(0);
+    setFlipped(false);
+  }, [unitId, initialLesson]);
+
+  const l1Count = items.filter((v) => v.lesson === 1).length;
+  const l2Count = items.filter((v) => v.lesson === 2).length;
+  const hasMultipleLessons = l1Count > 0 && l2Count > 0;
+
+  const visibleItems =
+    lessonFilter === 'all' ? items : items.filter((v) => v.lesson === lessonFilter);
+  const activeItems = visibleItems.length > 0 ? visibleItems : items;
+  const safeIndex = Math.min(index, Math.max(0, activeItems.length - 1));
+  const current = activeItems[safeIndex];
 
   // Preload current & next card studio audio for instant playback on 4G
   useEffect(() => {
     if (!current) return;
     audioManager.preload(current.audioUrl);
     audioManager.preload(current.exampleAudioUrl);
-    const nextItem = items[(index + 1) % items.length];
+    const nextItem = activeItems[(safeIndex + 1) % activeItems.length];
     if (nextItem) {
       audioManager.preload(nextItem.audioUrl);
     }
-  }, [current, index, items]);
+  }, [current, safeIndex, activeItems]);
 
-  const masteredCount = items.filter(
+  const masteredCount = activeItems.filter(
     (v) => progress.vocabMastery[v.id]?.status === 'mastered'
   ).length;
-  const pct = Math.round((masteredCount / Math.max(1, items.length)) * 100);
+  const totalMasteredAll = items.filter(
+    (v) => progress.vocabMastery[v.id]?.status === 'mastered'
+  ).length;
+  const pct = Math.round((masteredCount / Math.max(1, activeItems.length)) * 100);
+
+  const handleSelectLesson = (next: 'all' | 1 | 2) => {
+    audioManager.stop();
+    audioManager.playSfx('pop');
+    setLessonFilter(next);
+    setIndex(0);
+    setFlipped(false);
+  };
 
   const goTo = (nextIdx: number) => {
-    const wrapped = (nextIdx + items.length) % items.length;
+    const wrapped = (nextIdx + activeItems.length) % activeItems.length;
     setFlipped(false);
     setIndex(wrapped);
-    if (autoRead && items[wrapped]) {
-      const target = items[wrapped];
+    if (autoRead && activeItems[wrapped]) {
+      const target = activeItems[wrapped];
       void audioManager.playClip(target.audioUrl, { fallbackText: target.word });
     }
   };
 
   const handleMark = (status: 'learning' | 'mastered') => {
     if (!current) return;
+    const wasMastered = progress.vocabMastery[current.id]?.status === 'mastered';
     markVocabStatus(current.id, status);
     audioManager.playSfx(status === 'mastered' ? 'correct' : 'pop');
-    if (status === 'mastered' && masteredCount + 1 >= items.length) {
+    const nextMasteredAll = totalMasteredAll + (status === 'mastered' && !wasMastered ? 1 : 0);
+    if (status === 'mastered' && nextMasteredAll >= items.length) {
       recordUnitStation(unitId, 'vocabDone');
       audioManager.playSfx('celebrate');
     }
-    if (index < items.length - 1) {
-      goTo(index + 1);
+    if (safeIndex < activeItems.length - 1) {
+      goTo(safeIndex + 1);
     } else {
       setFlipped(false);
     }
@@ -94,20 +124,52 @@ export function FlashcardDeck({ unitId, items }: FlashcardDeckProps) {
     // Horizontal swipe threshold (> 55px and clearly horizontal)
     if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.4) {
       audioManager.playSfx('pop');
-      if (dx < 0) goTo(index + 1);
-      else goTo(index - 1);
+      if (dx < 0) goTo(safeIndex + 1);
+      else goTo(safeIndex - 1);
     }
   };
 
   return (
     <div className="space-y-4">
+      {/* Lọc nhanh theo Lesson (tách mềm: mặc định xem cả Unit, chạm 1 cái để học đúng Lesson) */}
+      {hasMultipleLessons && (
+        <div
+          className="grid grid-cols-3 gap-1.5 rounded-2xl bg-[#EFF6FF] p-1.5 border border-[#BFDBFE]"
+          role="group"
+          aria-label="Lọc từ vựng theo Lesson"
+        >
+          {(
+            [
+              { id: 'all' as const, label: `Tất cả (${items.length})` },
+              { id: 1 as const, label: `Lesson 1 (${l1Count})` },
+              { id: 2 as const, label: `Lesson 2 (${l2Count})` },
+            ]
+          ).map((opt) => (
+            <button
+              key={String(opt.id)}
+              type="button"
+              aria-pressed={lessonFilter === opt.id}
+              onClick={() => handleSelectLesson(opt.id)}
+              className={cn(
+                'min-h-[44px] px-2.5 py-1.5 rounded-xl font-display font-bold text-sm sm:text-base cursor-pointer transition-all',
+                lessonFilter === opt.id
+                  ? 'bg-[#1CB0F6] text-white border-b-4 border-[#1492CE]'
+                  : 'text-[#1E3A8A] hover:bg-white'
+              )}
+            >
+              {opt.label}
+            </button>
+          ))}
+        </div>
+      )}
+
       {/* Top Progress + Mode Controls */}
       <div className="flex flex-wrap items-center justify-between gap-2.5">
         <div className="flex-1 min-w-[180px]">
           <ProgressBar
             value={pct}
             color="meadow"
-            label={`Đã thuộc ${masteredCount}/${items.length} từ`}
+            label={`Đã thuộc ${masteredCount}/${activeItems.length} từ`}
           />
         </div>
 
@@ -169,7 +231,7 @@ export function FlashcardDeck({ unitId, items }: FlashcardDeckProps) {
               >
                 <div className="flex items-center justify-between text-xs sm:text-sm font-bold text-[#64748B]">
                   <span className="px-2.5 py-1 rounded-full bg-[#EFF6FF] text-[#1D4ED8]">
-                    Lesson {current.lesson} • {index + 1}/{items.length}
+                    Lesson {current.lesson} • {safeIndex + 1}/{activeItems.length}
                   </span>
                   <span className="inline-flex items-center gap-1 text-[#1CB0F6]">
                     <RotateCw className="w-3.5 h-3.5" /> Chạm lật • Vuốt đổi thẻ
@@ -291,14 +353,14 @@ export function FlashcardDeck({ unitId, items }: FlashcardDeckProps) {
             <KidButton
               variant="secondary"
               size="sm"
-              onClick={() => goTo(index - 1)}
+              onClick={() => goTo(safeIndex - 1)}
               aria-label="Thẻ trước"
             >
               <ChevronLeft className="w-5 h-5" /> Trước
             </KidButton>
 
             <div className="flex items-center gap-1.5">
-              {items.map((it, i) => {
+              {activeItems.map((it, i) => {
                 const isMastered = progress.vocabMastery[it.id]?.status === 'mastered';
                 return (
                   <button
@@ -308,7 +370,7 @@ export function FlashcardDeck({ unitId, items }: FlashcardDeckProps) {
                     onClick={() => goTo(i)}
                     className={cn(
                       'h-2.5 rounded-full transition-all cursor-pointer',
-                      i === index
+                      i === safeIndex
                         ? 'w-6 bg-[#1CB0F6]'
                         : isMastered
                           ? 'w-2.5 bg-[#58CC02]'
@@ -322,7 +384,7 @@ export function FlashcardDeck({ unitId, items }: FlashcardDeckProps) {
             <KidButton
               variant="secondary"
               size="sm"
-              onClick={() => goTo(index + 1)}
+              onClick={() => goTo(safeIndex + 1)}
               aria-label="Thẻ tiếp theo"
             >
               Sau <ChevronRight className="w-5 h-5" />
@@ -331,7 +393,7 @@ export function FlashcardDeck({ unitId, items }: FlashcardDeckProps) {
         </div>
       ) : (
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4">
-          {items.map((item) => {
+          {activeItems.map((item) => {
             const isMastered = progress.vocabMastery[item.id]?.status === 'mastered';
             return (
               <SurfaceCard

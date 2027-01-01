@@ -1,20 +1,15 @@
 import fs from 'fs';
 import path from 'path';
-import { FEATURE_FLAGS, GUIDED_E5_UNITS } from '@/config/featureFlags';
 import {
   GradeIdSchema,
   GradeIndexSchema,
   GradeMetaSchema,
-  GuidedUnitSchema,
   MockExamDataSchema,
-  SpeakingPracticeSetSchema,
   UnitDataSchema,
   type GradeId,
   type GradeIndex,
   type GradeMeta,
-  type GuidedUnit,
   type MockExamData,
-  type SpeakingPracticeSet,
   type UnitData,
 } from '@/types/schema';
 
@@ -47,13 +42,17 @@ export function getGradeMeta(grade: GradeId): GradeMeta {
   return GradeMetaSchema.parse(readJsonFile(filePath));
 }
 
-export function validateGuidedMerge(unit: UnitData, guide: GuidedUnit): string[] {
+export function validateGuidedUnit(unit: UnitData): string[] {
   const errors: string[] = [];
+  if (!unit.guided) {
+    errors.push(`${unit.id}: missing guided definition`);
+    return errors;
+  }
   if (unit.patterns.length === 0) {
     errors.push(`${unit.id}: unit has no patterns`);
   }
   for (const p of unit.patterns) {
-    const lesson = guide.lessons[p.id];
+    const lesson = unit.guided.lessons[p.id];
     if (!lesson) {
       errors.push(`${unit.id}/${p.id}: missing guided lesson definition`);
       continue;
@@ -84,63 +83,7 @@ export function validateGuidedMerge(unit: UnitData, guide: GuidedUnit): string[]
       }
     }
   }
-
-  const index = unit.exercises.findIndex((e) => e.id === guide.replaces);
-  if (index < 0) {
-    errors.push(`${unit.id}: replaces "${guide.replaces}" not found in unit.exercises`);
-  } else {
-    const target = unit.exercises[index];
-    if (unit.exercises.some((e) => e.id === guide.challenge.id)) {
-      errors.push(`${unit.id}: challenge.id "${guide.challenge.id}" duplicates an existing exercise`);
-    }
-    if (guide.challenge.unitRef !== unit.id) {
-      errors.push(`${unit.id}: challenge.unitRef "${guide.challenge.unitRef}" != "${unit.id}"`);
-    }
-    if (guide.challenge.tier !== target.tier) {
-      errors.push(`${unit.id}: challenge.tier "${guide.challenge.tier}" != "${target.tier}"`);
-    }
-    if (guide.challenge.cognitiveLevel !== target.cognitiveLevel) {
-      errors.push(
-        `${unit.id}: challenge.cognitiveLevel "${guide.challenge.cognitiveLevel}" != "${target.cognitiveLevel}"`
-      );
-    }
-    if (guide.challenge.kind === 'multiple_choice') {
-      const optIds = guide.challenge.options.map((o) => o.id);
-      if (new Set(optIds).size !== optIds.length) {
-        errors.push(`${unit.id}: challenge "${guide.challenge.id}" has duplicate option IDs`);
-      }
-      if (!optIds.includes(guide.challenge.answerId)) {
-        errors.push(`${unit.id}: challenge "${guide.challenge.id}" answerId not in options`);
-      }
-    }
-  }
-
   return errors;
-}
-
-// Resolve once on the server for the Unit and Semester Review catalogues.
-export function resolveUnit(
-  data: unknown,
-  enabled: boolean,
-  allowlist: readonly string[] = GUIDED_E5_UNITS
-): UnitData {
-  const unit = UnitDataSchema.parse(data);
-  if (!enabled || unit.grade !== 'e5' || !allowlist.includes(unit.id)) return unit;
-
-  const pilotPath = path.join(CONTENT_ROOT, unit.grade, 'pilots', `${unit.id}.json`);
-  if (!fs.existsSync(pilotPath)) {
-    throw new Error(`Missing guided pilot file for ${unit.grade}/${unit.id}: ${pilotPath}`);
-  }
-  const guide = GuidedUnitSchema.parse(readJsonFile(pilotPath));
-  const errors = validateGuidedMerge(unit, guide);
-  if (errors.length > 0) {
-    throw new Error(`Invalid guided data for ${unit.id}:\n- ${errors.join('\n- ')}`);
-  }
-
-  const index = unit.exercises.findIndex((e) => e.id === guide.replaces);
-  const exercises = [...unit.exercises];
-  exercises[index] = guide.challenge;
-  return { ...unit, exercises, guided: guide };
 }
 
 export function getUnitData(grade: GradeId, unitSlug: string): UnitData | null {
@@ -148,7 +91,7 @@ export function getUnitData(grade: GradeId, unitSlug: string): UnitData | null {
   if (!fs.existsSync(filePath)) {
     return null;
   }
-  return resolveUnit(readJsonFile(filePath), FEATURE_FLAGS.student.guidedE5);
+  return UnitDataSchema.parse(readJsonFile(filePath));
 }
 
 export function getAllReadyUnits(grade: GradeId): UnitData[] {
@@ -158,7 +101,7 @@ export function getAllReadyUnits(grade: GradeId): UnitData[] {
     .readdirSync(unitsDir)
     .filter((f) => f.endsWith('.json'))
     .sort();
-  return files.map((f) => resolveUnit(readJsonFile(path.join(unitsDir, f)), FEATURE_FLAGS.student.guidedE5));
+  return files.map((f) => UnitDataSchema.parse(readJsonFile(path.join(unitsDir, f))));
 }
 
 export function getAllExams(grade: GradeId): MockExamData[] {
@@ -175,14 +118,4 @@ export function getExamData(grade: GradeId, examId: string): MockExamData | null
   const filePath = path.join(CONTENT_ROOT, grade, 'exams', `${examId}.json`);
   if (!fs.existsSync(filePath)) return null;
   return MockExamDataSchema.parse(readJsonFile(filePath));
-}
-
-export function getSpeakingPracticeSets(grade: GradeId): SpeakingPracticeSet[] {
-  const examsDir = path.join(CONTENT_ROOT, grade, 'exams');
-  if (!fs.existsSync(examsDir)) return [];
-  const files = fs
-    .readdirSync(examsDir)
-    .filter((f) => f.startsWith('speaking-') && f.endsWith('.json'))
-    .sort();
-  return files.map((f) => SpeakingPracticeSetSchema.parse(readJsonFile(path.join(examsDir, f))));
 }

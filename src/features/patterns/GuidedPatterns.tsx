@@ -7,7 +7,7 @@ import { audioManager } from '@/lib/audio/AudioManager';
 import { getMediaUrl } from '@/lib/media/mediaUrl';
 import { useProgressStore } from '@/lib/storage/useProgressStore';
 import { cn } from '@/lib/cn';
-import { LessonDialogue } from './SentenceBuilder';
+import { LessonDialogue } from './LessonDialogue';
 import { VerbList } from './VerbList';
 
 const button =
@@ -175,8 +175,21 @@ function Speech({
 type Attempt = { index: number; shown: boolean };
 const speakingLabel = 'Luyện nói';
 
-export function GuidedPatterns({ unit, guide }: { unit: UnitData; guide: GuidedUnit }) {
-  const [lesson, setLesson] = useState(0);
+export function GuidedPatterns({
+  unit,
+  guide,
+  initialLesson,
+}: {
+  unit: UnitData;
+  guide: GuidedUnit;
+  initialLesson?: 1 | 2;
+}) {
+  const resolveLessonIndex = (l?: 1 | 2) => {
+    if (!l) return 0;
+    const found = unit.patterns.findIndex((p) => p.lesson === l);
+    return found >= 0 ? found : 0;
+  };
+  const [lesson, setLesson] = useState(() => resolveLessonIndex(initialLesson));
   const [selected, setSelected] = useState(0);
   const [structureOpen, setStructureOpen] = useState(true);
   const [verbsOpen, setVerbsOpen] = useState(false);
@@ -185,6 +198,20 @@ export function GuidedPatterns({ unit, guide }: { unit: UnitData; guide: GuidedU
   const [explored, setExplored] = useState<Record<string, boolean>>({});
   const record = useProgressStore((s) => s.recordUnitStation);
   const stage = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    if (!initialLesson) return;
+    const found = unit.patterns.findIndex((p) => p.lesson === initialLesson);
+    if (found >= 0) {
+      audioManager.stop();
+      setAttempt(null);
+      setSpeakingQueue([]);
+      setStructureOpen(true);
+      setVerbsOpen(false);
+      setSelected(0);
+      setLesson(found);
+    }
+  }, [unit.id, unit.patterns, initialLesson]);
 
   const pattern = unit.patterns[lesson];
   const info = guide.lessons[pattern.id];

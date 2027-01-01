@@ -6,7 +6,12 @@ export default function TeacherHomePage() {
   const activeGrades = getActiveGradeIds();
   const gradeBundles: TeacherGradeBundle[] = activeGrades.map((gradeId) => {
     const meta = getGradeMeta(gradeId);
-    const units = getAllReadyUnits(gradeId);
+    // Loại bỏ mảng exercises & guided (chỉ dành cho HS) để giảm ~65% dữ liệu truyền xuống /teacher
+    const units = getAllReadyUnits(gradeId).map((u) => ({
+      ...u,
+      exercises: [],
+      guided: undefined,
+    }));
     return {
       gradeId,
       nameVi: meta.nameVi,

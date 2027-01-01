@@ -755,35 +755,120 @@
       "explanationVi": "Câu chuẩn: He drinks orange juice three times a week."
     },
     {
-      "id": "e5-u14-adv-08",
+      "id": "e5-u14-adv-healthy-frequency",
       "kind": "multiple_choice",
       "tier": "advance",
       "cognitiveLevel": "M3",
       "unitRef": "unit-14",
-      "promptEn": "Listen and choose the stressed words.",
-      "promptVi": "Nghe câu hỏi và chọn nhóm từ mang trọng âm câu!",
-      "audioUrl": "/media/e5/audio/phonics/unit-14/ph-01.mp3",
-      "questionText": "Does she eat healthy food?",
+      "promptEn": "Read and choose the best answer.",
+      "promptVi": "Đọc thói quen của Mary và chọn câu trả lời đúng về tần suất tập yoga của bạn ấy.",
+      "questionText": "Mary stays healthy by doing yoga every Sunday morning and eating vegetables from Monday to Sunday.\nBen: How often does Mary do yoga?\nMai: _____",
       "options": [
         {
           "id": "a",
-          "text": "eat / healthy / food"
+          "text": "Once a week."
         },
         {
           "id": "b",
-          "text": "Does / she"
+          "text": "Twice a week."
         },
         {
           "id": "c",
-          "text": "she / eat"
+          "text": "Three times a week."
         },
         {
           "id": "d",
-          "text": "Does / food"
+          "text": "Every day."
         }
       ],
       "answerId": "a",
-      "explanationVi": "Trọng âm câu nhấn vào các từ mang nghĩa chính: eat, healthy, food."
+      "explanationVi": "Mary chỉ tập yoga vào sáng Chủ nhật hàng tuần (every Sunday morning), tức là 1 lần một tuần (Once a week) nhé!"
     }
-  ]
+  ],
+  "guided": {
+    "lessons": {
+      "e5-u14-p1": {
+        "title": "Hỏi xem bạn ấy giữ gìn sức khỏe bằng cách nào",
+        "question": "How does [he / she] stay healthy?",
+        "answer": "He / She + thói quen tốt.",
+        "tip": "Với chủ ngữ He / She, nhớ thêm s / es vào động từ: do → does, play → plays, drink → drinks, eat → eats.",
+        "speakRole": "answer",
+        "choices": {
+          "do-morning-exercise": {
+            "questionVi": "Cô ấy giữ gìn sức khỏe bằng cách nào?",
+            "answerVi": "Cô ấy tập thể dục buổi sáng.",
+            "labelVi": "tập thể dục buổi sáng",
+            "questionHighlight": "she",
+            "answerHighlight": "does morning exercise",
+            "speakingCueVi": "Nhìn tranh và nói cách cô ấy giữ sức khỏe (tập thể dục buổi sáng). Em thử nói hoặc nhẩm nhé!"
+          },
+          "play-sports": {
+            "questionVi": "Cậu ấy giữ gìn sức khỏe bằng cách nào?",
+            "answerVi": "Cậu ấy chơi thể thao.",
+            "labelVi": "chơi thể thao",
+            "questionHighlight": "he",
+            "answerHighlight": "plays sports",
+            "speakingCueVi": "Nhìn tranh và nói cách cậu ấy giữ sức khỏe (chơi thể thao). Em thử nói hoặc nhẩm nhé!"
+          },
+          "drink-fresh-juice": {
+            "questionVi": "Cô ấy giữ gìn sức khỏe bằng cách nào?",
+            "answerVi": "Cô ấy uống nước ép tươi.",
+            "labelVi": "uống nước ép tươi",
+            "questionHighlight": "she",
+            "answerHighlight": "drinks fresh juice",
+            "speakingCueVi": "Nhìn tranh và nói cách cô ấy giữ sức khỏe (uống nước ép tươi). Em thử nói hoặc nhẩm nhé!"
+          },
+          "eat-healthy-food": {
+            "questionVi": "Cậu ấy giữ gìn sức khỏe bằng cách nào?",
+            "answerVi": "Cậu ấy ăn thức ăn lành mạnh.",
+            "labelVi": "ăn thức ăn lành mạnh",
+            "questionHighlight": "he",
+            "answerHighlight": "eats healthy food",
+            "speakingCueVi": "Nhìn tranh và nói cách cậu ấy giữ sức khỏe (ăn thức ăn lành mạnh). Em thử nói hoặc nhẩm nhé!"
+          }
+        }
+      },
+      "e5-u14-p2": {
+        "title": "Hỏi mức độ thường xuyên của hoạt động",
+        "question": "How often does [he / she] + hoạt động?",
+        "answer": "[Once / Twice / Three times a week] / [Every day].",
+        "tip": "Hỏi mức độ thường xuyên dùng How often. Trả lời: Once a week (1 lần/tuần), Twice a week (2 lần/tuần), Three times a week (3 lần/tuần), Every day (hàng ngày).",
+        "speakRole": "answer",
+        "choices": {
+          "do-yoga": {
+            "questionVi": "Cô ấy tập yoga bao lâu một lần?",
+            "answerVi": "Một lần một tuần.",
+            "labelVi": "1 lần một tuần",
+            "questionHighlight": "do yoga",
+            "answerHighlight": "Once a week",
+            "speakingCueVi": "Gợi ý: 1 lần một tuần. Em thử nói hoặc nhẩm câu trả lời nhé!"
+          },
+          "play-badminton": {
+            "questionVi": "Cậu ấy chơi cầu lông bao lâu một lần?",
+            "answerVi": "Hai lần một tuần.",
+            "labelVi": "2 lần một tuần",
+            "questionHighlight": "play badminton",
+            "answerHighlight": "Twice a week",
+            "speakingCueVi": "Gợi ý: 2 lần một tuần. Em thử nói hoặc nhẩm câu trả lời nhé!"
+          },
+          "drink-orange-juice": {
+            "questionVi": "Cậu ấy uống nước cam bao lâu một lần?",
+            "answerVi": "Ba lần một tuần.",
+            "labelVi": "3 lần một tuần",
+            "questionHighlight": "drink orange juice",
+            "answerHighlight": "Three times a week",
+            "speakingCueVi": "Gợi ý: 3 lần một tuần. Em thử nói hoặc nhẩm câu trả lời nhé!"
+          },
+          "eat-vegetables": {
+            "questionVi": "Cô ấy ăn rau củ bao lâu một lần?",
+            "answerVi": "Hàng ngày.",
+            "labelVi": "hàng ngày",
+            "questionHighlight": "eat vegetables",
+            "answerHighlight": "Every day",
+            "speakingCueVi": "Gợi ý: hàng ngày. Em thử nói hoặc nhẩm câu trả lời nhé!"
+          }
+        }
+      }
+    }
+  }
 }

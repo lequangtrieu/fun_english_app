@@ -1,14 +1,10 @@
 'use client';
 
 import { create } from 'zustand';
-import { createDefaultProgress, StudentProgressSchema, type StudentProgress } from '@/types/schema';
+import { createDefaultProgress, type StudentProgress } from '@/types/schema';
 import { progressRepository } from './LocalProgressRepository';
 import { audioManager } from '@/lib/audio/AudioManager';
-import {
-  AVATAR_CATALOG,
-  FRAME_CATALOG,
-  evaluateUnlockedBadges,
-} from '@/lib/gamification/catalog';
+import { evaluateUnlockedBadges } from '@/lib/gamification/catalog';
 
 interface ProgressState {
   progress: StudentProgress;
@@ -28,12 +24,6 @@ interface ProgressState {
     scoreBySkill: { listening: number; reading: number; writing: number };
     weakUnits: string[];
   }) => void;
-  recordMiniGameWin: (game: 'memory' | 'wordpop', coinsEarned?: number) => void;
-  recordSpeakingPractice: () => void;
-  recordSongPlayed: () => void;
-  buyOrEquipAvatar: (avatarId: string) => boolean;
-  buyOrEquipFrame: (frameId: string) => boolean;
-  importProgress: (rawInput: string) => { ok: boolean; message: string };
   resetAll: () => Promise<void>;
 }
 
@@ -318,163 +308,6 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
       examHistory: [newEntry, ...current.examHistory].slice(0, 30),
     };
     finalizeAndSave(next, set);
-  },
-
-  recordMiniGameWin: (game, coinsEarned = 15) => {
-    const current = get().progress;
-    const next: StudentProgress = {
-      ...current,
-      gamification: {
-        ...withUpdatedStreak(current),
-        xp: current.gamification.xp + 25,
-        rewardCoins: current.gamification.rewardCoins + coinsEarned,
-        gamesPlayed: current.gamification.gamesPlayed + 1,
-        memoryWins: current.gamification.memoryWins + (game === 'memory' ? 1 : 0),
-        wordPopWins: current.gamification.wordPopWins + (game === 'wordpop' ? 1 : 0),
-      },
-    };
-    finalizeAndSave(next, set);
-  },
-
-  recordSpeakingPractice: () => {
-    const current = get().progress;
-    const next: StudentProgress = {
-      ...current,
-      gamification: {
-        ...withUpdatedStreak(current),
-        xp: current.gamification.xp + 12,
-        rewardCoins: current.gamification.rewardCoins + 5,
-        speakingPracticed: current.gamification.speakingPracticed + 1,
-      },
-    };
-    finalizeAndSave(next, set);
-  },
-
-  recordSongPlayed: () => {
-    const current = get().progress;
-    const next: StudentProgress = {
-      ...current,
-      gamification: {
-        ...withUpdatedStreak(current),
-        xp: current.gamification.xp + 8,
-        rewardCoins: current.gamification.rewardCoins + 3,
-        songsListened: current.gamification.songsListened + 1,
-      },
-    };
-    finalizeAndSave(next, set);
-  },
-
-  buyOrEquipAvatar: (avatarId) => {
-    const item = AVATAR_CATALOG.find((a) => a.id === avatarId);
-    if (!item) return false;
-    const current = get().progress;
-    const owned = current.gamification.unlockedAvatars.includes(avatarId);
-
-    if (owned) {
-      audioManager.playSfx('pop');
-      finalizeAndSave(
-        {
-          ...current,
-          profile: { ...current.profile, avatarId },
-        },
-        set
-      );
-      return true;
-    }
-
-    if (current.gamification.rewardCoins < item.cost) {
-      audioManager.playSfx('wrong');
-      return false;
-    }
-
-    audioManager.playSfx('celebrate');
-    finalizeAndSave(
-      {
-        ...current,
-        profile: { ...current.profile, avatarId },
-        gamification: {
-          ...current.gamification,
-          rewardCoins: current.gamification.rewardCoins - item.cost,
-          unlockedAvatars: [...current.gamification.unlockedAvatars, avatarId],
-        },
-      },
-      set
-    );
-    return true;
-  },
-
-  buyOrEquipFrame: (frameId) => {
-    const item = FRAME_CATALOG.find((f) => f.id === frameId);
-    if (!item) return false;
-    const current = get().progress;
-    const owned = current.gamification.unlockedFrames.includes(frameId);
-
-    if (owned) {
-      audioManager.playSfx('pop');
-      finalizeAndSave(
-        {
-          ...current,
-          gamification: { ...current.gamification, equippedFrame: frameId },
-        },
-        set
-      );
-      return true;
-    }
-
-    if (current.gamification.rewardCoins < item.cost) {
-      audioManager.playSfx('wrong');
-      return false;
-    }
-
-    audioManager.playSfx('celebrate');
-    finalizeAndSave(
-      {
-        ...current,
-        gamification: {
-          ...current.gamification,
-          rewardCoins: current.gamification.rewardCoins - item.cost,
-          unlockedFrames: [...current.gamification.unlockedFrames, frameId],
-          equippedFrame: frameId,
-        },
-      },
-      set
-    );
-    return true;
-  },
-
-  importProgress: (rawInput) => {
-    const trimmed = rawInput.trim();
-    if (!trimmed) {
-      return { ok: false, message: 'Vui lòng dán mã sao lưu hoặc chọn file .json trước nhé!' };
-    }
-    try {
-      let jsonStr = trimmed;
-      if (trimmed.startsWith('FE1:')) {
-        const b64 = trimmed.slice(4).trim();
-        const binStr = atob(b64);
-        const bytes = Uint8Array.from(binStr, (ch) => ch.charCodeAt(0));
-        jsonStr = new TextDecoder().decode(bytes);
-      }
-      const parsedRaw = JSON.parse(jsonStr);
-      const parsed = StudentProgressSchema.safeParse(parsedRaw);
-      if (!parsed.success) {
-        return {
-          ok: false,
-          message: 'Mã sao lưu hoặc file không đúng định dạng FunEnglish. Bé kiểm tra lại nhé!',
-        };
-      }
-      audioManager.playSfx('celebrate');
-      finalizeAndSave(parsed.data, set);
-      return {
-        ok: true,
-        message: `🎉 Đã khôi phục thành công (${parsed.data.gamification.totalStars} ⭐, ${parsed.data.gamification.streakDays} ngày Streak)!`,
-      };
-    } catch {
-      return {
-        ok: false,
-        message: 'Không thể giải mã dữ liệu sao lưu. Hãy chắc chắn đã copy đủ toàn bộ mã nhé!',
-      };
-    }
   },
 
   resetAll: async () => {

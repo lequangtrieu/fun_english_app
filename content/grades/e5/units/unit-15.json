@@ -759,35 +759,112 @@
       "explanationVi": "Câu chuẩn: I have a sore throat."
     },
     {
-      "id": "e5-u15-adv-08",
+      "id": "e5-u15-adv-health-advice",
       "kind": "multiple_choice",
       "tier": "advance",
       "cognitiveLevel": "M3",
       "unitRef": "unit-15",
-      "promptEn": "Listen and choose the stressed words.",
-      "promptVi": "Nghe câu hỏi và chọn từ mang trọng âm câu!",
-      "audioUrl": "/media/e5/audio/phonics/unit-15/ph-01.mp3",
-      "questionText": "What's the matter?",
+      "promptEn": "Read the dialogue and choose the best advice.",
+      "promptVi": "Đọc hội thoại của Mai và Minh. Chọn lời khuyên phù hợp nhất cho Minh.",
+      "questionText": "Mai: What's the matter, Minh?\nMinh: I have a toothache. I can't eat my lunch.\nMai: _____",
       "options": [
         {
           "id": "a",
-          "text": "What's / matter"
+          "text": "You should go to the dentist."
         },
         {
           "id": "b",
-          "text": "the"
+          "text": "You should eat a lot of sweets."
         },
         {
           "id": "c",
-          "text": "the / matter"
+          "text": "Thanks for your advice."
         },
         {
           "id": "d",
-          "text": "What's / the"
+          "text": "I have a sore throat."
         }
       ],
       "answerId": "a",
-      "explanationVi": "Trọng âm câu rơi vào What's và matter."
+      "explanationVi": "Minh bị đau răng (toothache), nên Mai khuyên bạn đi khám nha sĩ: \"You should go to the dentist.\""
     }
-  ]
+  ],
+  "guided": {
+    "lessons": {
+      "e5-u15-p1": {
+        "title": "Hỏi thăm vấn đề sức khỏe",
+        "question": "What's the matter?",
+        "answer": "I have a + triệu chứng.",
+        "tip": "Nhớ dùng mạo từ a trước triệu chứng: a toothache, a headache, a sore throat, a stomach ache (tách 2 từ theo Anh–Anh).",
+        "speakRole": "answer",
+        "choices": {
+          "toothache": {
+            "questionVi": "Bạn bị làm sao thế?",
+            "answerVi": "Mình bị đau răng.",
+            "labelVi": "đau răng",
+            "answerHighlight": "a toothache",
+            "speakingCueVi": "Nhìn tranh và nói em bị đau ở đâu nhé! Em thử nói hoặc nhẩm câu trả lời."
+          },
+          "headache": {
+            "questionVi": "Bạn bị làm sao thế?",
+            "answerVi": "Mình bị đau đầu.",
+            "labelVi": "đau đầu",
+            "answerHighlight": "a headache",
+            "speakingCueVi": "Nhìn tranh và nói em bị đau ở đâu nhé! Em thử nói hoặc nhẩm câu trả lời."
+          },
+          "sore-throat": {
+            "questionVi": "Bạn bị làm sao thế?",
+            "answerVi": "Mình bị đau họng.",
+            "labelVi": "đau họng",
+            "answerHighlight": "a sore throat",
+            "speakingCueVi": "Nhìn tranh và nói em bị đau ở đâu nhé! Em thử nói hoặc nhẩm câu trả lời."
+          },
+          "stomach-ache": {
+            "questionVi": "Bạn bị làm sao thế?",
+            "answerVi": "Mình bị đau bụng.",
+            "labelVi": "đau bụng",
+            "answerHighlight": "a stomach ache",
+            "speakingCueVi": "Nhìn tranh và nói em bị đau ở đâu nhé! Em thử nói hoặc nhẩm câu trả lời."
+          }
+        }
+      },
+      "e5-u15-p2": {
+        "title": "Đưa ra lời khuyên về sức khỏe",
+        "question": "You should + động từ nguyên mẫu …",
+        "answer": "Thanks for your advice.",
+        "tip": "Sau should (nên) luôn dùng động từ nguyên mẫu. Khi nhận lời khuyên, đáp lịch sự: Thanks for your advice.",
+        "speakRole": "question",
+        "choices": {
+          "go-to-the-dentist": {
+            "questionVi": "Bạn nên đi khám nha sĩ.",
+            "answerVi": "Cảm ơn lời khuyên của bạn.",
+            "labelVi": "đi khám nha sĩ",
+            "questionHighlight": "go to the dentist",
+            "speakingCueVi": "Khuyên bạn đi khám nha sĩ. Em thử nói hoặc nhẩm câu khuyên (You should …) nhé!"
+          },
+          "have-a-rest": {
+            "questionVi": "Bạn nên nghỉ ngơi.",
+            "answerVi": "Cảm ơn lời khuyên của bạn.",
+            "labelVi": "nghỉ ngơi",
+            "questionHighlight": "have a rest",
+            "speakingCueVi": "Khuyên bạn nghỉ ngơi. Em thử nói hoặc nhẩm câu khuyên (You should …) nhé!"
+          },
+          "drink-warm-water": {
+            "questionVi": "Bạn nên uống nước ấm.",
+            "answerVi": "Cảm ơn lời khuyên của bạn.",
+            "labelVi": "uống nước ấm",
+            "questionHighlight": "drink warm water",
+            "speakingCueVi": "Khuyên bạn uống nước ấm. Em thử nói hoặc nhẩm câu khuyên (You should …) nhé!"
+          },
+          "take-some-medicine": {
+            "questionVi": "Bạn nên uống thuốc.",
+            "answerVi": "Cảm ơn lời khuyên của bạn.",
+            "labelVi": "uống thuốc",
+            "questionHighlight": "take some medicine",
+            "speakingCueVi": "Khuyên bạn uống thuốc. Em thử nói hoặc nhẩm câu khuyên (You should …) nhé!"
+          }
+        }
+      }
+    }
+  }
 }

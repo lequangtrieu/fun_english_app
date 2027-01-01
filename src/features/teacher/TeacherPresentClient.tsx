@@ -11,13 +11,17 @@ const VALID_MODES: readonly StageMode[] = ['vocab', 'patterns', 'roleplay', 'pho
 export function TeacherPresentClient({ unit }: { unit: UnitData }) {
   const router = useRouter();
   const [mode, setMode] = useState<StageMode>('vocab');
+  const [lesson, setLesson] = useState<1 | 2 | undefined>(undefined);
   const [ready, setReady] = useState(false);
 
   useEffect(() => {
-    const qMode = new URLSearchParams(window.location.search).get('mode');
+    const params = new URLSearchParams(window.location.search);
+    const qMode = params.get('mode');
     if (qMode && (VALID_MODES as readonly string[]).includes(qMode)) {
       setMode(qMode as StageMode);
     }
+    const qLesson = params.get('lesson');
+    setLesson(qLesson === '1' ? 1 : qLesson === '2' ? 2 : undefined);
     setReady(true);
   }, [unit.id]);
 
@@ -33,6 +37,7 @@ export function TeacherPresentClient({ unit }: { unit: UnitData }) {
     <ClassroomModeStage
       unit={unit}
       initialMode={mode}
+      initialLesson={lesson}
       onClose={() => router.push('/teacher')}
     />
   );

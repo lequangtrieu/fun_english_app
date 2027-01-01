@@ -9,6 +9,7 @@ import { KidButton } from '@/components/ui/KidButton';
 import { cn } from '@/lib/cn';
 
 type AssignTarget = 'vocab' | 'patterns' | 'practice' | 'all';
+type LessonScope = 'all' | '1' | '2';
 
 const PRODUCTION_BASE_URL = 'https://fun-english-app.vercel.app';
 
@@ -46,11 +47,15 @@ const TARGET_OPTIONS: Array<{
 
 export function TeacherAssignQrPanel({ unit }: { unit: UnitData }) {
   const [target, setTarget] = useState<AssignTarget>('vocab');
+  const [lessonScope, setLessonScope] = useState<LessonScope>('all');
   const [focusMode, setFocusMode] = useState(true);
   const [useProdUrl, setUseProdUrl] = useState(true);
   const [origin, setOrigin] = useState(PRODUCTION_BASE_URL);
   const [qrDataUrl, setQrDataUrl] = useState('');
   const [copiedType, setCopiedType] = useState<'none' | 'link' | 'zalo' | 'present'>('none');
+
+  const supportsLessonFilter = target === 'vocab' || target === 'patterns';
+  const activeLesson = supportsLessonFilter && lessonScope !== 'all' ? lessonScope : null;
 
   useEffect(() => {
     if (typeof window !== 'undefined' && window.location.origin) {
@@ -63,26 +68,30 @@ export function TeacherAssignQrPanel({ unit }: { unit: UnitData }) {
   const studentUrl = useMemo(() => {
     const params = new URLSearchParams();
     if (target !== 'all') params.set('tab', target);
+    if (activeLesson) params.set('lesson', activeLesson);
     if (focusMode) params.set('focus', '1');
     const qs = params.toString();
     return `${baseUrl}/${unit.grade}/unit/${unit.id}${qs ? `?${qs}` : ''}`;
-  }, [baseUrl, unit.grade, unit.id, target, focusMode]);
+  }, [baseUrl, unit.grade, unit.id, target, activeLesson, focusMode]);
 
-  const teacherPresentUrl = useMemo(
-    () => `${baseUrl}/teacher/present/${unit.grade}/${unit.id}?mode=${target === 'patterns' ? 'patterns' : 'vocab'}`,
-    [baseUrl, unit.grade, unit.id, target]
-  );
+  const teacherPresentUrl = useMemo(() => {
+    const params = new URLSearchParams();
+    params.set('mode', target === 'patterns' ? 'patterns' : 'vocab');
+    if (activeLesson) params.set('lesson', activeLesson);
+    return `${baseUrl}/teacher/present/${unit.grade}/${unit.id}?${params.toString()}`;
+  }, [baseUrl, unit.grade, unit.id, target, activeLesson]);
 
   const selectedOption = TARGET_OPTIONS.find((o) => o.id === target) ?? TARGET_OPTIONS[0];
 
   const zaloMessage = useMemo(() => {
+    const lessonLabel = activeLesson ? ` — Lesson ${activeLesson}` : '';
     return [
-      `📌 BÀI ÔN TẬP TIẾNG ANH 5 — Unit ${unit.number}: ${unit.titleEn} (${unit.titleVi})`,
-      `👉 Phụ huynh cho con bấm link dưới đây để ${selectedOption.zaloTask} (mở học ngay, không cần mật khẩu):`,
+      `📌 BÀI ÔN TẬP TIẾNG ANH 5 — Unit ${unit.number}: ${unit.titleEn} (${unit.titleVi})${lessonLabel}`,
+      `👉 Phụ huynh cho con bấm link dưới đây để ${selectedOption.zaloTask}${activeLesson ? ` (Lesson ${activeLesson})` : ''} (mở học ngay, không cần mật khẩu):`,
       studentUrl,
       `⭐ Học khoảng 5–10 phút để nhớ bài vững hơn nhé các con!`,
     ].join('\n');
-  }, [unit.number, unit.titleEn, unit.titleVi, selectedOption.zaloTask, studentUrl]);
+  }, [unit.number, unit.titleEn, unit.titleVi, selectedOption.zaloTask, activeLesson, studentUrl]);
 
   useEffect(() => {
     let active = true;
@@ -117,7 +126,8 @@ export function TeacherAssignQrPanel({ unit }: { unit: UnitData }) {
     if (!qrDataUrl) return;
     const a = document.createElement('a');
     a.href = qrDataUrl;
-    a.download = `FunEnglish_${unit.grade.toUpperCase()}_${unit.id}_${target}.png`;
+    const lessonSuffix = activeLesson ? `_l${activeLesson}` : '';
+    a.download = `FunEnglish_${unit.grade.toUpperCase()}_${unit.id}_${target}${lessonSuffix}.png`;
     a.click();
   };
 
@@ -163,6 +173,36 @@ export function TeacherAssignQrPanel({ unit }: { unit: UnitData }) {
             ))}
           </div>
         </div>
+
+        {/* Lọc tùy chọn theo Lesson khi giao Từ vựng hoặc Mẫu câu */}
+        {supportsLessonFilter && (
+          <div className="flex flex-wrap items-center gap-2 pt-0.5">
+            <span className="font-display font-bold text-sm text-[#334155]">Phạm vi Lesson:</span>
+            <div className="inline-flex rounded-xl bg-[#F8FAFC] p-1 border border-[#E2E8F0] gap-1">
+              {(
+                [
+                  { id: 'all' as const, label: 'Cả Unit' },
+                  { id: '1' as const, label: 'Lesson 1' },
+                  { id: '2' as const, label: 'Lesson 2' },
+                ]
+              ).map((opt) => (
+                <button
+                  key={opt.id}
+                  type="button"
+                  onClick={() => setLessonScope(opt.id)}
+                  className={cn(
+                    'px-3 py-1 rounded-lg font-display font-bold text-xs sm:text-sm cursor-pointer transition-colors',
+                    lessonScope === opt.id
+                      ? 'bg-[#1CB0F6] text-white'
+                      : 'text-[#64748B] hover:text-[#1E293B]'
+                  )}
+                >
+                  {opt.label}
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
 
         {/* Tùy chọn Focus Mode & Domain */}
         <div className="flex flex-wrap gap-3 pt-1">

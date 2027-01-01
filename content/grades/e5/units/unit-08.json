@@ -591,34 +591,34 @@
       "explanationVi": "Cấu trúc: They're under the desk."
     },
     {
-      "id": "e5-u08-adv-01",
+      "id": "e5-u08-adv-classroom-items",
       "kind": "multiple_choice",
       "tier": "advance",
       "cognitiveLevel": "M2",
       "unitRef": "unit-08",
-      "promptEn": "Choose the word with stress on the SECOND syllable.",
-      "promptVi": "Chọn từ nhấn trọng âm ở âm tiết THỨ HAI!",
-      "questionText": "Từ nào nhấn âm tiết 2 giống \"a'bove\"?",
+      "promptEn": "Read the dialogue and choose the correct answer.",
+      "promptVi": "Đọc đoạn hội thoại và chọn đúng chủ nhân của cây bút sáp màu.",
+      "questionText": "Linh: There is a crayon under the desk. Whose crayon is this?\nNam: It's Bill's.\n→ Whose crayon is under the desk?",
       "options": [
         {
           "id": "a",
-          "text": "beside"
+          "text": "It's Mary's."
         },
         {
           "id": "b",
-          "text": "under"
+          "text": "It's Bill's."
         },
         {
           "id": "c",
-          "text": "crayon"
+          "text": "It's Nam's."
         },
         {
           "id": "d",
-          "text": "pencil"
+          "text": "It's Mai's."
         }
       ],
-      "answerId": "a",
-      "explanationVi": "be'side và a'bove đều nhấn âm tiết thứ hai; còn 'under, 'crayon, 'pencil nhấn âm 1."
+      "answerId": "b",
+      "explanationVi": "Nam trả lời \"It's Bill's\" nên cây bút sáp màu ở dưới bàn là của Bill nhé!"
     },
     {
       "id": "e5-u08-adv-02",
@@ -788,5 +788,91 @@
       ],
       "explanationVi": "Mẫu câu chuẩn: Whose pencil sharpener is this?"
     }
-  ]
+  ],
+  "guided": {
+    "lessons": {
+      "e5-u08-l1-p1": {
+        "title": "Hỏi vị trí của các đồ dùng học tập",
+        "question": "Where are the + đồ vật số nhiều?",
+        "answer": "They're + [giới từ vị trí] + the [đồ vật].",
+        "tip": "Đồ vật số nhiều (pencils, erasers, pictures, pens) hỏi bằng Where are và trả lời bằng They're.",
+        "speakRole": "answer",
+        "choices": {
+          "beside": {
+            "questionVi": "Những cây bút chì ở đâu?",
+            "answerVi": "Chúng ở bên cạnh quyển sách.",
+            "labelVi": "bên cạnh quyển sách",
+            "questionHighlight": "pencils",
+            "answerHighlight": "beside the book",
+            "speakingCueVi": "Nhìn tranh và nói vị trí những cây bút chì (bên cạnh quyển sách). Em thử nói hoặc nhẩm nhé!"
+          },
+          "under": {
+            "questionVi": "Những cục tẩy ở đâu?",
+            "answerVi": "Chúng ở dưới cái bàn.",
+            "labelVi": "dưới cái bàn",
+            "questionHighlight": "erasers",
+            "answerHighlight": "under the desk",
+            "speakingCueVi": "Nhìn tranh và nói vị trí những cục tẩy (dưới cái bàn). Em thử nói hoặc nhẩm nhé!"
+          },
+          "above": {
+            "questionVi": "Những bức tranh ở đâu?",
+            "answerVi": "Chúng ở phía trên cửa sổ.",
+            "labelVi": "phía trên cửa sổ",
+            "questionHighlight": "pictures",
+            "answerHighlight": "above the window",
+            "speakingCueVi": "Nhìn tranh và nói vị trí những bức tranh (phía trên cửa sổ). Em thử nói hoặc nhẩm nhé!"
+          },
+          "in-front-of": {
+            "questionVi": "Những cây bút mực ở đâu?",
+            "answerVi": "Chúng ở phía trước cái đồng hồ.",
+            "labelVi": "phía trước đồng hồ",
+            "questionHighlight": "pens",
+            "answerHighlight": "in front of the clock",
+            "speakingCueVi": "Nhìn tranh và nói vị trí những cây bút mực (phía trước đồng hồ). Em thử nói hoặc nhẩm nhé!"
+          }
+        }
+      },
+      "e5-u08-l2-p1": {
+        "title": "Hỏi xem đồ dùng học tập này là của ai",
+        "question": "Whose [đồ vật] is this?",
+        "answer": "It's [tên]'s.",
+        "tip": "Dùng Whose để hỏi của ai, và trả lời It's kèm tên người thêm 's để chỉ sở hữu (Mary's, Bill's, Nam's, Mai's).",
+        "speakRole": "answer",
+        "choices": {
+          "glue-stick": {
+            "questionVi": "Thỏi keo dán này là của ai?",
+            "answerVi": "Nó là của Mary.",
+            "labelVi": "keo dán của Mary",
+            "questionHighlight": "glue stick",
+            "answerHighlight": "Mary's",
+            "speakingCueVi": "Gợi ý: của Mary. Em thử nói hoặc nhẩm câu trả lời nhé!"
+          },
+          "crayon": {
+            "questionVi": "Cây bút sáp màu này là của ai?",
+            "answerVi": "Nó là của Bill.",
+            "labelVi": "bút sáp của Bill",
+            "questionHighlight": "crayon",
+            "answerHighlight": "Bill's",
+            "speakingCueVi": "Gợi ý: của Bill. Em thử nói hoặc nhẩm câu trả lời nhé!"
+          },
+          "set-square": {
+            "questionVi": "Cái thước ê-ke này là của ai?",
+            "answerVi": "Nó là của Nam.",
+            "labelVi": "thước ê-ke của Nam",
+            "questionHighlight": "set square",
+            "answerHighlight": "Nam's",
+            "speakingCueVi": "Gợi ý: của Nam. Em thử nói hoặc nhẩm câu trả lời nhé!"
+          },
+          "pencil-sharpener": {
+            "questionVi": "Cái gọt bút chì này là của ai?",
+            "answerVi": "Nó là của Mai.",
+            "labelVi": "gọt bút chì của Mai",
+            "questionHighlight": "pencil sharpener",
+            "answerHighlight": "Mai's",
+            "speakingCueVi": "Gợi ý: của Mai. Em thử nói hoặc nhẩm câu trả lời nhé!"
+          }
+        }
+      }
+    }
+  }
 }

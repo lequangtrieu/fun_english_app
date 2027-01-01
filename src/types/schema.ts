@@ -273,8 +273,6 @@ export type GuidedLesson = z.infer<typeof GuidedLessonSchema>;
 
 export const GuidedUnitSchema = z.object({
   lessons: z.record(z.string(), GuidedLessonSchema),
-  replaces: z.string().min(1),
-  challenge: ExerciseItemSchema,
 });
 export type GuidedUnit = z.infer<typeof GuidedUnitSchema>;
 
@@ -293,8 +291,9 @@ export const UnitDataSchema = z.object({
   patterns: z.array(SentencePatternSchema).min(1),
   phonics: z.array(PhonicsItemSchema).default([]),
   exercises: z.array(ExerciseItemSchema).default([]),
+  guided: GuidedUnitSchema.optional(),
 });
-export type UnitData = z.infer<typeof UnitDataSchema> & { guided?: GuidedUnit };
+export type UnitData = z.infer<typeof UnitDataSchema>;
 
 export const GradeIndexItemSchema = z.object({
   id: GradeIdSchema,
@@ -375,46 +374,6 @@ export const MockExamDataSchema = z.object({
   ),
 });
 export type MockExamData = z.infer<typeof MockExamDataSchema>;
-
-export const SpeakingPracticeSetSchema = z.object({
-  id: z.string().min(1),
-  grade: GradeIdSchema,
-  semester: SemesterIdSchema,
-  titleVi: z.string().min(1),
-  subtitleVi: z.string().min(1),
-  part1Warmup: z.array(
-    z.object({
-      id: z.string().min(1),
-      questionEn: z.string().min(1),
-      questionVi: z.string().min(1),
-      sampleAnswerEn: z.string().min(1),
-      audioUrl: z.string().optional(),
-      unitRef: z.string().min(1),
-    })
-  ),
-  part2Pictures: z.array(
-    z.object({
-      id: z.string().min(1),
-      imageUrl: z.string().min(1),
-      promptEn: z.string().min(1),
-      promptVi: z.string().min(1),
-      sampleAnswerEn: z.string().min(1),
-      audioUrl: z.string().optional(),
-      unitRef: z.string().min(1),
-    })
-  ),
-  part3Topics: z.array(
-    z.object({
-      id: z.string().min(1),
-      topicEn: z.string().min(1),
-      topicVi: z.string().min(1),
-      guidingQuestions: z.array(z.string().min(1)).min(2),
-      sampleTalkEn: z.string().min(1),
-      unitRef: z.string().min(1),
-    })
-  ),
-});
-export type SpeakingPracticeSet = z.infer<typeof SpeakingPracticeSetSchema>;
 
 export const SongChantItemSchema = z.object({
   id: z.string().min(1),
