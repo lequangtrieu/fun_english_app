@@ -10,7 +10,7 @@ export const FEATURE_FLAGS = {
     focusModeSupport: true,
   },
   teacher: {
-    /** Trụ cột 1: Chiếu bảng Giảng bài Pro (Từ vựng · Mẫu câu · Hội thoại · Phonics) */
+    /** Trụ cột 1: Chiếu bảng Giảng bài Pro (Từ vựng · Lý thuyết & Ghi vở · Mẫu câu · Hội thoại · Chữa bài tập) */
     classroomPresentation: true,
     /** Trụ cột 2: Game 12 Ô số Bí mật */
     mysteryBoxGame: true,

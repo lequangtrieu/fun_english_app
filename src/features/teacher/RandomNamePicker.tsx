@@ -6,6 +6,7 @@ import { Edit3, Plus, RotateCcw, Sparkles, Trash2, Users } from 'lucide-react';
 import { audioManager } from '@/lib/audio/AudioManager';
 import { SurfaceCard } from '@/components/ui/SurfaceCard';
 import { KidButton } from '@/components/ui/KidButton';
+import { useTeacherSession } from './useTeacherSession';
 import { cn } from '@/lib/cn';
 
 const STORAGE_KEY = 'funenglish_teacher_rosters_v1';
@@ -36,13 +37,13 @@ const DEFAULT_ROSTERS: ClassRoster[] = [
 ];
 
 export function RandomNamePicker() {
+  const { session, recordCalledName, clearCalledNames } = useTeacherSession();
   const [rosters, setRosters] = useState<ClassRoster[]>(DEFAULT_ROSTERS);
   const [activeId, setActiveId] = useState<string>('5a');
   const [editing, setEditing] = useState(false);
   const [draftName, setDraftName] = useState('');
   const [draftList, setDraftList] = useState('');
   const [noRepeat, setNoRepeat] = useState(true);
-  const [calledNames, setCalledNames] = useState<string[]>([]);
   const [picking, setPicking] = useState(false);
   const [displayName, setDisplayName] = useState<string | null>(null);
 
@@ -71,6 +72,7 @@ export function RandomNamePicker() {
   };
 
   const activeRoster = rosters.find((r) => r.id === activeId) ?? rosters[0];
+  const calledNames = session.calledNamesByRoster[activeRoster.id] ?? [];
   const remainingPool = noRepeat
     ? activeRoster.students.filter((s) => !calledNames.includes(s))
     : activeRoster.students;
@@ -91,7 +93,7 @@ export function RandomNamePicker() {
     const next = [...rosters, created];
     persistRosters(next);
     setActiveId(newId);
-    setCalledNames([]);
+    clearCalledNames(newId);
     setDisplayName(null);
     setDraftName(created.name);
     setDraftList(created.students.join('\n'));
@@ -111,7 +113,7 @@ export function RandomNamePicker() {
         : r
     );
     persistRosters(next);
-    setCalledNames([]);
+    clearCalledNames(activeRoster.id);
     setDisplayName(null);
     setEditing(false);
   };
@@ -121,7 +123,6 @@ export function RandomNamePicker() {
     const next = rosters.filter((r) => r.id !== activeRoster.id);
     persistRosters(next);
     setActiveId(next[0].id);
-    setCalledNames([]);
     setDisplayName(null);
     setEditing(false);
   };
@@ -131,7 +132,7 @@ export function RandomNamePicker() {
     const pool = remainingPool.length > 0 ? remainingPool : activeRoster.students;
     if (pool.length === 0) return;
     if (remainingPool.length === 0 && noRepeat) {
-      setCalledNames([]);
+      clearCalledNames(activeRoster.id);
     }
 
     setPicking(true);
@@ -150,7 +151,7 @@ export function RandomNamePicker() {
         setDisplayName(winner);
         setPicking(false);
         if (noRepeat) {
-          setCalledNames((prev) => (prev.includes(winner) ? prev : [...prev, winner]));
+          recordCalledName(activeRoster.id, winner);
         }
         audioManager.playSfx('celebrate');
         void confetti({ particleCount: 75, spread: 70, origin: { y: 0.6 } });
@@ -161,11 +162,11 @@ export function RandomNamePicker() {
   return (
     <div className="space-y-4">
       {/* Class Roster Selector */}
-      <SurfaceCard className="p-4 space-y-3">
+      <SurfaceCard className="p-3.5 sm:p-4 space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div className="flex items-center gap-2 flex-wrap">
-            <span className="font-display font-extrabold text-base text-[#1E293B] inline-flex items-center gap-1.5">
-              <Users className="w-5 h-5 text-[#1CB0F6]" /> Danh sách lớp (lưu riêng trên máy GV):
+            <span className="font-display font-extrabold text-sm sm:text-base text-[#1E293B] inline-flex items-center gap-1.5">
+              <Users className="w-5 h-5 text-[#1CB0F6]" /> Danh sách lớp:
             </span>
             {rosters.map((r) => (
               <button
@@ -173,12 +174,11 @@ export function RandomNamePicker() {
                 type="button"
                 onClick={() => {
                   setActiveId(r.id);
-                  setCalledNames([]);
                   setDisplayName(null);
                   setEditing(false);
                 }}
                 className={cn(
-                  'px-3 py-1.5 rounded-xl border-2 font-display font-extrabold text-xs sm:text-sm cursor-pointer',
+                  'px-3 py-1 rounded-xl border-2 font-display font-extrabold text-xs sm:text-sm cursor-pointer',
                   r.id === activeRoster.id
                     ? 'bg-[#1CB0F6] text-white border-[#1492CE]'
                     : 'bg-white text-[#475569] border-[#E6ECF5]'
@@ -190,7 +190,7 @@ export function RandomNamePicker() {
             <button
               type="button"
               onClick={handleAddClass}
-              className="px-2.5 py-1.5 rounded-xl border-2 border-dashed border-[#94A3B8] text-xs font-extrabold text-[#475569] hover:border-[#1CB0F6] hover:text-[#1CB0F6] inline-flex items-center gap-1 cursor-pointer"
+              className="px-2.5 py-1 rounded-xl border-2 border-dashed border-[#94A3B8] text-xs font-extrabold text-[#475569] hover:border-[#1CB0F6] hover:text-[#1CB0F6] inline-flex items-center gap-1 cursor-pointer"
             >
               <Plus className="w-3.5 h-3.5" /> Thêm lớp
             </button>
@@ -249,8 +249,8 @@ export function RandomNamePicker() {
       </SurfaceCard>
 
       {/* Giant Projector Name Picker Stage */}
-      <SurfaceCard className="text-center p-6 sm:p-10 bg-gradient-to-b from-[#EFF6FF] via-white to-[#FEFCE8] border-[#BAE6FD] space-y-6">
-        <div className="flex flex-wrap items-center justify-center gap-3 text-sm font-bold text-[#475569]">
+      <SurfaceCard className="text-center p-5 sm:p-8 bg-gradient-to-b from-[#EFF6FF] via-white to-[#FEFCE8] border-[#BAE6FD] space-y-5">
+        <div className="flex flex-wrap items-center justify-center gap-3 text-xs sm:text-sm font-bold text-[#475569]">
           <label className="inline-flex items-center gap-2 cursor-pointer select-none bg-white px-3.5 py-1.5 rounded-full border border-[#E6ECF5]">
             <input
               type="checkbox"
@@ -258,7 +258,7 @@ export function RandomNamePicker() {
               onChange={(e) => setNoRepeat(e.target.checked)}
               className="w-4 h-4 accent-[#1CB0F6]"
             />
-            <span>Không gọi lặp lại bạn đã lên bảng</span>
+            <span>Không gọi lặp lại (tự nhớ suốt tiết học)</span>
           </label>
           <span className="px-3.5 py-1.5 rounded-full bg-white border border-[#E6ECF5]">
             Còn lại: <strong className="text-[#1CB0F6]">{remainingPool.length}</strong> /{' '}
@@ -269,7 +269,7 @@ export function RandomNamePicker() {
         {/* Big Name Spotlight Box */}
         <div
           className={cn(
-            'max-w-2xl mx-auto min-h-[160px] sm:min-h-[190px] rounded-3xl bg-white border-4 flex flex-col items-center justify-center p-6 shadow-md transition-all',
+            'max-w-2xl mx-auto min-h-[140px] sm:min-h-[175px] rounded-3xl bg-white border-4 flex flex-col items-center justify-center p-5 shadow-md transition-all',
             picking
               ? 'border-[#FF8A3D] scale-[1.02]'
               : displayName
@@ -279,10 +279,10 @@ export function RandomNamePicker() {
         >
           {displayName ? (
             <>
-              <span className="text-sm font-extrabold uppercase tracking-wider text-[#16A34A] mb-1">
+              <span className="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-[#16A34A] mb-1">
                 {picking ? '🎲 Đang chọn ngẫu nhiên...' : '🎉 MỜI BẠN LÊN BẢNG / TRẢ LỜI:'}
               </span>
-              <p className="font-display font-extrabold text-4xl sm:text-6xl text-[#1E293B] leading-tight break-words">
+              <p className="font-display font-extrabold text-4xl sm:text-5xl text-[#1E293B] leading-tight break-words">
                 {displayName}
               </p>
             </>
@@ -308,7 +308,7 @@ export function RandomNamePicker() {
               variant="ghost"
               size="md"
               onClick={() => {
-                setCalledNames([]);
+                clearCalledNames(activeRoster.id);
                 setDisplayName(null);
               }}
             >
@@ -320,7 +320,7 @@ export function RandomNamePicker() {
         {calledNames.length > 0 && (
           <div className="pt-3 border-t-2 border-[#E6ECF5] text-left max-w-2xl mx-auto">
             <p className="text-xs font-extrabold text-[#64748B] uppercase mb-2">
-              Các bạn đã được gọi trong vòng này:
+              Các bạn đã được gọi trong tiết học này:
             </p>
             <div className="flex flex-wrap gap-1.5">
               {calledNames.map((n, i) => (

@@ -1,9 +1,11 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import {
-  AudioLines,
+  BookMarked,
   BookOpen,
+  ClipboardCheck,
+  FileText,
   Gift,
   MessageCircle,
   MessageSquareText,
@@ -13,40 +15,73 @@ import {
   Users,
   X,
 } from 'lucide-react';
-import type { GradeId, UnitData } from '@/types/schema';
+import type { GradeId, SemesterId, UnitData } from '@/types/schema';
 import { FEATURE_FLAGS } from '@/config/featureFlags';
 import { SurfaceCard } from '@/components/ui/SurfaceCard';
 import { KidButton } from '@/components/ui/KidButton';
-import { ClassroomModeStage } from '@/features/classroom/ClassroomModeStage';
+import { ClassroomModeStage, type StageMode } from '@/features/classroom/ClassroomModeStage';
 import { ClassroomTimerBar } from '@/features/classroom/ClassroomTimerBar';
 import { MysteryBoxGame } from './MysteryBoxGame';
 import { RandomNamePicker } from './RandomNamePicker';
 import { TeacherAssignQrPanel } from './TeacherAssignQrPanel';
+import { GrammarProjectorModal } from './GrammarProjectorModal';
+import { getCalendarDefaultSemester, useTeacherSession } from './useTeacherSession';
 import { cn } from '@/lib/cn';
 
 type TeacherTab = 'present' | 'mystery' | 'assign';
-type PresentMode = 'vocab' | 'patterns' | 'roleplay' | 'phonics';
+
+export interface TeacherExamSummary {
+  id: string;
+  titleVi: string;
+  semester: SemesterId;
+  durationMinutes: number;
+}
 
 export interface TeacherGradeBundle {
   gradeId: GradeId;
   nameVi: string;
   units: UnitData[];
+  exams: TeacherExamSummary[];
 }
 
 export function TeacherDashboardClient({ gradeBundles }: { gradeBundles: TeacherGradeBundle[] }) {
+  const { session, hydrated, setTeachingContext } = useTeacherSession();
   const [selectedGradeId, setSelectedGradeId] = useState<GradeId>(
     gradeBundles[0]?.gradeId ?? 'e5'
   );
   const currentBundle =
     gradeBundles.find((b) => b.gradeId === selectedGradeId) ?? gradeBundles[0];
-  const units = currentBundle?.units ?? [];
+  const units = useMemo(() => currentBundle?.units ?? [], [currentBundle]);
 
   const [semester, setSemester] = useState<'hk1' | 'hk2'>('hk1');
   const [selectedUnitId, setSelectedUnitId] = useState(units[0]?.id ?? 'unit-01');
   const [tab, setTab] = useState<TeacherTab>('present');
-  const [presentStageMode, setPresentStageMode] = useState<PresentMode | null>(null);
+  const [presentStageMode, setPresentStageMode] = useState<StageMode | null>(null);
   const [showTimer, setShowTimer] = useState(false);
   const [showNamePickerModal, setShowNamePickerModal] = useState(false);
+  const [showGrammarModal, setShowGrammarModal] = useState(false);
+  const didRestoreRef = useRef(false);
+
+  // Tự khôi phục Học kỳ & Unit đang dạy (hoặc mặc định theo lịch năm học: tháng 1–5 -> HK2)
+  useEffect(() => {
+    if (!hydrated || didRestoreRef.current || units.length === 0) return;
+    didRestoreRef.current = true;
+
+    const savedUnitId = session.unitIdByGrade[selectedGradeId];
+    const savedUnit = savedUnitId ? units.find((u) => u.id === savedUnitId) : undefined;
+    if (savedUnit) {
+      setSemester(savedUnit.semester);
+      setSelectedUnitId(savedUnit.id);
+      return;
+    }
+
+    const defaultSem = session.semester ?? getCalendarDefaultSemester();
+    setSemester(defaultSem);
+    const firstInSem = units.find((u) => u.semester === defaultSem);
+    if (firstInSem) {
+      setSelectedUnitId(firstInSem.id);
+    }
+  }, [hydrated, session.semester, session.unitIdByGrade, selectedGradeId, units]);
 
   const visibleUnits = units.filter((u) => u.semester === semester);
   const activeUnit = units.find((u) => u.id === selectedUnitId) ?? visibleUnits[0] ?? units[0];
@@ -54,16 +89,32 @@ export function TeacherDashboardClient({ gradeBundles }: { gradeBundles: Teacher
 
   const handleSwitchGrade = (nextGrade: GradeId) => {
     setSelectedGradeId(nextGrade);
-    setSemester('hk1');
     const nextBundle = gradeBundles.find((b) => b.gradeId === nextGrade);
-    const firstUnit = nextBundle?.units[0];
-    if (firstUnit) setSelectedUnitId(firstUnit.id);
+    const nextUnits = nextBundle?.units ?? [];
+    const savedId = session.unitIdByGrade[nextGrade];
+    const targetUnit =
+      (savedId ? nextUnits.find((u) => u.id === savedId) : undefined) ??
+      nextUnits.find((u) => u.semester === semester) ??
+      nextUnits[0];
+    if (targetUnit) {
+      setSemester(targetUnit.semester);
+      setSelectedUnitId(targetUnit.id);
+      setTeachingContext(nextGrade, targetUnit.semester, targetUnit.id);
+    }
   };
 
   const handleSwitchSemester = (nextSem: 'hk1' | 'hk2') => {
     setSemester(nextSem);
     const firstInSem = units.find((u) => u.semester === nextSem);
-    if (firstInSem) setSelectedUnitId(firstInSem.id);
+    if (firstInSem) {
+      setSelectedUnitId(firstInSem.id);
+      setTeachingContext(selectedGradeId, nextSem, firstInSem.id);
+    }
+  };
+
+  const handleSelectUnit = (u: UnitData) => {
+    setSelectedUnitId(u.id);
+    setTeachingContext(selectedGradeId, u.semester, u.id);
   };
 
   return (
@@ -128,6 +179,15 @@ export function TeacherDashboardClient({ gradeBundles }: { gradeBundles: Teacher
           <div className="flex flex-wrap items-center gap-2">
             <button
               type="button"
+              onClick={() => setShowGrammarModal(true)}
+              className="min-h-[42px] px-3.5 rounded-2xl border-2 bg-white text-[#B45309] border-[#FDE047] hover:bg-[#FEFCE8] font-display font-extrabold text-xs sm:text-sm inline-flex items-center gap-1.5 cursor-pointer"
+              title="Chiếu bảng 3 Thì & 24 Động từ bất quy tắc ôn cuối kỳ"
+            >
+              <BookMarked className="w-4 h-4" /> Ngữ pháp cuối kỳ
+            </button>
+
+            <button
+              type="button"
               onClick={() => setShowTimer((v) => !v)}
               className={cn(
                 'min-h-[42px] px-3.5 rounded-2xl border-2 font-display font-extrabold text-xs sm:text-sm inline-flex items-center gap-1.5 cursor-pointer',
@@ -162,19 +222,20 @@ export function TeacherDashboardClient({ gradeBundles }: { gradeBundles: Teacher
           </div>
         </div>
 
-        {/* Chọn nhanh Unit trong học kỳ */}
-        <div className="flex gap-1.5 overflow-x-auto pb-1">
+        {/* Lưới chọn nhanh 10 Unit trong học kỳ — nhìn trọn 2 hàng không cần cuộn ngang */}
+        <div className="grid grid-cols-2 sm:grid-cols-5 gap-1.5">
           {visibleUnits.map((u) => (
             <button
               key={u.id}
               type="button"
-              onClick={() => setSelectedUnitId(u.id)}
+              onClick={() => handleSelectUnit(u)}
               className={cn(
-                'px-3 py-1.5 rounded-xl border-2 font-display font-extrabold text-xs sm:text-sm shrink-0 cursor-pointer transition-all',
+                'px-2.5 py-2 rounded-xl border-2 font-display font-extrabold text-xs text-left truncate cursor-pointer transition-all',
                 selectedUnitId === u.id
                   ? 'bg-[#7C3AED] text-white border-[#5B21B6] shadow-xs'
                   : 'bg-white text-[#475569] border-[#E6ECF5] hover:border-[#A78BFA]'
               )}
+              title={`Unit ${u.number}: ${u.titleEn} (${u.titleVi})`}
             >
               {u.icon} U{u.number}: {u.titleEn}
             </button>
@@ -188,7 +249,7 @@ export function TeacherDashboardClient({ gradeBundles }: { gradeBundles: Teacher
         </div>
       )}
 
-      {/* Đúng 3 Trụ cột Cốt lõi của Giáo viên (đã ẩn Vòng quay 4 Tổ & In HTML A4) */}
+      {/* Đúng 3 Trụ cột Cốt lõi của Giáo viên */}
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 bg-white p-1.5 rounded-2xl border-2 border-[#E6ECF5]">
         <button
           type="button"
@@ -237,40 +298,48 @@ export function TeacherDashboardClient({ gradeBundles }: { gradeBundles: Teacher
       {/* Nội dung từng trụ cột */}
       {tab === 'present' && (
         <div className="space-y-4">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
             {(
               [
                 {
                   mode: 'vocab' as const,
-                  title: 'Chiếu Từ vựng',
+                  title: '1. Chiếu Từ vựng',
                   subtitle: `${activeUnit.vocab.length} thẻ từ hình lớn + loa SGK + ẩn/hiện chữ`,
                   icon: BookOpen,
                   cardClass: 'border-[#BAE6FD] hover:border-[#1CB0F6] bg-gradient-to-b from-white to-[#EFF6FF]',
                   iconClass: 'bg-[#E0F2FE] text-[#0284C7]',
                 },
                 {
+                  mode: 'theory' as const,
+                  title: '2. Lý thuyết & Ghi vở',
+                  subtitle: 'Công thức Hỏi–Đáp cỡ lớn + ví dụ gạch chân + bảng động từ cho HS chép',
+                  icon: FileText,
+                  cardClass: 'border-[#DDD6FE] hover:border-[#7C3AED] bg-gradient-to-b from-white to-[#F5F3FF]',
+                  iconClass: 'bg-[#EDE9FE] text-[#6D28D9]',
+                },
+                {
                   mode: 'patterns' as const,
-                  title: 'Chiếu Mẫu câu',
-                  subtitle: `${activeUnit.patterns.length} mẫu câu Lesson 1 & 2 tương tác thay tranh`,
+                  title: '3. Luyện Mẫu câu',
+                  subtitle: `${activeUnit.patterns.length} mẫu câu Lesson 1 & 2 thay tranh + dịch Việt`,
                   icon: MessageSquareText,
                   cardClass: 'border-[#FED7AA] hover:border-[#FF8A3D] bg-gradient-to-b from-white to-[#FFF7ED]',
                   iconClass: 'bg-[#FFEDD5] text-[#EA580C]',
                 },
                 {
                   mode: 'roleplay' as const,
-                  title: 'Hội thoại Đóng vai',
-                  subtitle: 'Bật từng câu thoại + tắt tiếng nhân vật A/B cho lớp đọc',
+                  title: '4. Hội thoại Đóng vai',
+                  subtitle: 'Bật từng câu thoại + tắt tiếng vai A/B cho lớp đọc',
                   icon: MessageCircle,
                   cardClass: 'border-[#BBF7D0] hover:border-[#58CC02] bg-gradient-to-b from-white to-[#F0FDF4]',
                   iconClass: 'bg-[#DCFCE7] text-[#15803D]',
                 },
                 {
-                  mode: 'phonics' as const,
-                  title: 'Chiếu Trọng âm / Ngữ điệu',
-                  subtitle: `${activeUnit.phonics.length} nội dung Lesson 3 cỡ lớn kèm audio`,
-                  icon: AudioLines,
-                  cardClass: 'border-[#DDD6FE] hover:border-[#7C3AED] bg-gradient-to-b from-white to-[#F5F3FF]',
-                  iconClass: 'bg-[#EDE9FE] text-[#6D28D9]',
+                  mode: 'quiz' as const,
+                  title: '5. Chữa bài tập',
+                  subtitle: `${activeUnit.exercises.length} câu hỏi cỡ lớn (Cơ bản & Thử thách) + chốt đáp án`,
+                  icon: ClipboardCheck,
+                  cardClass: 'border-[#A5F3FC] hover:border-[#0EA5E9] bg-gradient-to-b from-white to-[#ECFEFF]',
+                  iconClass: 'bg-[#CFFAFE] text-[#0369A1]',
                 },
               ]
             ).map((item) => {
@@ -281,18 +350,18 @@ export function TeacherDashboardClient({ gradeBundles }: { gradeBundles: Teacher
                   type="button"
                   onClick={() => setPresentStageMode(item.mode)}
                   className={cn(
-                    'rounded-3xl border-2 p-5 text-left transition-all cursor-pointer active:scale-[0.98] flex flex-col justify-between gap-4 shadow-xs',
+                    'rounded-3xl border-2 p-4 text-left transition-all cursor-pointer active:scale-[0.98] flex flex-col justify-between gap-3.5 shadow-xs',
                     item.cardClass
                   )}
                 >
-                  <span className={cn('w-12 h-12 rounded-2xl flex items-center justify-center', item.iconClass)}>
-                    <Icon className="w-6 h-6" />
+                  <span className={cn('w-11 h-11 rounded-2xl flex items-center justify-center', item.iconClass)}>
+                    <Icon className="w-5 h-5" />
                   </span>
                   <div className="space-y-1">
-                    <h3 className="font-display font-extrabold text-lg text-[#1E293B]">
+                    <h3 className="font-display font-extrabold text-base text-[#1E293B]">
                       {item.title}
                     </h3>
-                    <p className="text-xs sm:text-sm font-semibold text-[#64748B] leading-snug">
+                    <p className="text-xs font-semibold text-[#64748B] leading-snug">
                       {item.subtitle}
                     </p>
                   </div>
@@ -327,12 +396,15 @@ export function TeacherDashboardClient({ gradeBundles }: { gradeBundles: Teacher
                   Mẫu câu trọng tâm ({activeUnit.patterns.length} mẫu)
                 </p>
                 <ul className="space-y-1.5 text-sm font-semibold text-[#334155]">
-                  {activeUnit.patterns.map((p) => (
-                    <li key={p.id} className="rounded-xl bg-[#FFF7ED] border border-[#FED7AA] px-3 py-2">
-                      <span className="font-extrabold text-[#C2410C]">L{p.lesson}:</span>{' '}
-                      {p.questionTemplate} → {p.answerTemplate}
-                    </li>
-                  ))}
+                  {activeUnit.patterns.map((p) => {
+                    const gl = activeUnit.guided?.lessons[p.id];
+                    return (
+                      <li key={p.id} className="rounded-xl bg-[#FFF7ED] border border-[#FED7AA] px-3 py-2">
+                        <span className="font-extrabold text-[#C2410C]">L{p.lesson}:</span>{' '}
+                        {gl ? `${gl.question} → ${gl.answer}` : `${p.questionTemplate} → ${p.answerTemplate}`}
+                      </li>
+                    );
+                  })}
                 </ul>
               </div>
             </div>
@@ -341,27 +413,19 @@ export function TeacherDashboardClient({ gradeBundles }: { gradeBundles: Teacher
       )}
 
       {tab === 'mystery' && FEATURE_FLAGS.teacher.mysteryBoxGame && (
-        <div className="space-y-3">
-          {FEATURE_FLAGS.teacher.randomNamePicker && (
-            <div className="flex items-center justify-between gap-2 rounded-2xl bg-[#EFF6FF] border-2 border-[#BAE6FD] px-4 py-2.5">
-              <p className="text-xs sm:text-sm font-bold text-[#0369A1]">
-                💡 Mẹo dạy trên lớp: Bấm <strong>Quay gọi tên HS</strong> để chọn ngẫu nhiên bạn lên mở ô số!
-              </p>
-              <button
-                type="button"
-                onClick={() => setShowNamePickerModal(true)}
-                className="min-h-[38px] px-3.5 rounded-xl bg-[#1CB0F6] hover:bg-[#0284C7] text-white font-display font-extrabold text-xs sm:text-sm inline-flex items-center gap-1.5 cursor-pointer shrink-0"
-              >
-                <Users className="w-4 h-4" /> Quay gọi tên HS
-              </button>
-            </div>
-          )}
-          <MysteryBoxGame key={`mystery-${activeUnit.id}`} unit={activeUnit} />
-        </div>
+        <MysteryBoxGame
+          key={`mystery-${activeUnit.id}`}
+          unit={activeUnit}
+          onOpenNamePicker={
+            FEATURE_FLAGS.teacher.randomNamePicker
+              ? () => setShowNamePickerModal(true)
+              : undefined
+          }
+        />
       )}
 
       {tab === 'assign' && FEATURE_FLAGS.teacher.assignQrBuilder && (
-        <TeacherAssignQrPanel unit={activeUnit} />
+        <TeacherAssignQrPanel unit={activeUnit} exams={currentBundle.exams} />
       )}
 
       {/* Fullscreen Classroom Mode Pro */}
@@ -373,10 +437,13 @@ export function TeacherDashboardClient({ gradeBundles }: { gradeBundles: Teacher
         />
       )}
 
+      {/* Fullscreen Ngữ pháp cuối kỳ (3 Thì + 24 Động từ V1 -> V2) */}
+      {showGrammarModal && <GrammarProjectorModal onClose={() => setShowGrammarModal(false)} />}
+
       {/* Modal Quay gọi tên học sinh công bằng */}
       {showNamePickerModal && FEATURE_FLAGS.teacher.randomNamePicker && (
         <div
-          className="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-3 sm:p-6 overflow-y-auto"
+          className="fixed inset-0 z-[75] bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-3 sm:p-6 overflow-y-auto"
           role="dialog"
           aria-modal="true"
           aria-label="Quay gọi tên học sinh"

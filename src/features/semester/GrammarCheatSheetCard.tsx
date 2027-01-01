@@ -3,42 +3,9 @@
 import React, { useState } from 'react';
 import { BookMarked, Eye, EyeOff, Sparkles, CheckCircle2 } from 'lucide-react';
 import { audioManager } from '@/lib/audio/AudioManager';
+import { GRADE5_IRREGULAR_VERBS } from '@/lib/content/grammarReference';
 import { SurfaceCard } from '@/components/ui/SurfaceCard';
 import { cn } from '@/lib/cn';
-
-interface IrregularVerb {
-  v1: string;
-  v2: string;
-  vi: string;
-  unit: string;
-}
-
-const GRADE5_IRREGULAR_VERBS: IrregularVerb[] = [
-  { v1: 'go', v2: 'went', vi: 'đi', unit: 'U9, U10, U11' },
-  { v1: 'swim', v2: 'swam', vi: 'bơi lội', unit: 'U11' },
-  { v1: 'take', v2: 'took', vi: 'chụp (ảnh) / đi (thuyền)', unit: 'U11' },
-  { v1: 'eat', v2: 'ate', vi: 'ăn', unit: 'U11, U14' },
-  { v1: 'see', v2: 'saw', vi: 'thấy / tham quan', unit: 'U11' },
-  { v1: 'buy', v2: 'bought', vi: 'mua', unit: 'U11, U12' },
-  { v1: 'have', v2: 'had', vi: 'có / ăn (bữa)', unit: 'U9, U15' },
-  { v1: 'do', v2: 'did', vi: 'làm', unit: 'U9, U11' },
-  { v1: 'be (am/is)', v2: 'was', vi: 'thì / ở (số ít)', unit: 'U9, U10, U17' },
-  { v1: 'be (are)', v2: 'were', vi: 'thì / ở (số nhiều)', unit: 'U9, U10' },
-  { v1: 'sing', v2: 'sang', vi: 'hát', unit: 'U9, U17' },
-  { v1: 'make', v2: 'made', vi: 'làm / chế biến', unit: 'U12' },
-  { v1: 'drink', v2: 'drank', vi: 'uống', unit: 'U14' },
-  { v1: 'come', v2: 'came', vi: 'đến', unit: 'U9' },
-  { v1: 'run', v2: 'ran', vi: 'chạy', unit: 'U17' },
-  { v1: 'win', v2: 'won', vi: 'chiến thắng', unit: 'U17' },
-  { v1: 'write', v2: 'wrote', vi: 'viết', unit: 'U7' },
-  { v1: 'read', v2: 'read', vi: 'đọc (phát âm /red/)', unit: 'U7, U17' },
-  { v1: 'draw', v2: 'drew', vi: 'vẽ', unit: 'U4' },
-  { v1: 'ride', v2: 'rode', vi: 'đạp (xe)', unit: 'U4, U18' },
-  { v1: 'wear', v2: 'wore', vi: 'mặc / đội', unit: 'U16' },
-  { v1: 'tell', v2: 'told', vi: 'kể (chuyện)', unit: 'U17' },
-  { v1: 'give', v2: 'gave', vi: 'tặng / đưa cho', unit: 'U12' },
-  { v1: 'get', v2: 'got', vi: 'đến nơi / nhận được', unit: 'U18' },
-];
 
 export function GrammarCheatSheetCard() {
   const [quizMode, setQuizMode] = useState(false);
