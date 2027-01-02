@@ -159,7 +159,28 @@
       ]
     }
   ],
-  "phonics": [],
+  "phonics": [
+    {
+      "id": "e2-u13-ph-01",
+      "type": "letter_sound",
+      "titleVi": "Âm chữ cái bài học: N",
+      "ruleVi": "Bấm vào loa để nghe và đọc to theo giọng chuẩn SGK nhé!",
+      "items": [
+        {
+          "text": "N",
+          "ipa": "",
+          "audioUrl": "/media/e2/audio/phonics/unit-13/ph-01.mp3",
+          "highlight": "N"
+        },
+        {
+          "text": "n",
+          "ipa": "/n/",
+          "audioUrl": "/media/e2/audio/phonics/unit-13/ph-02.mp3",
+          "highlight": "n"
+        }
+      ]
+    }
+  ],
   "exercises": [
     {
       "id": "e2-u13-std-01",

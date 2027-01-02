@@ -81,8 +81,7 @@
               "questionEn": "Pass me the jam, please.",
               "answerEn": "Pass me the jam, please.",
               "imageUrl": "/media/e2/vocab/unit-07/jam.webp",
-              "audioUrl": "/media/e2/audio/dialogues/unit-07/l3-d01.mp3",
-              "questionAudioUrl": "/media/e2/audio/dialogues/unit-07/l3-d01.mp3"
+              "audioUrl": "/media/e2/audio/dialogues/unit-07/l3-d01.mp3"
             },
             {
               "id": "opt-2",
@@ -125,7 +124,28 @@
       ]
     }
   ],
-  "phonics": [],
+  "phonics": [
+    {
+      "id": "e2-u07-ph-01",
+      "type": "letter_sound",
+      "titleVi": "Âm chữ cái bài học: J",
+      "ruleVi": "Bấm vào loa để nghe và đọc to theo giọng chuẩn SGK nhé!",
+      "items": [
+        {
+          "text": "J",
+          "ipa": "",
+          "audioUrl": "/media/e2/audio/phonics/unit-07/ph-01.mp3",
+          "highlight": "J"
+        },
+        {
+          "text": "j",
+          "ipa": "/dʒ/",
+          "audioUrl": "/media/e2/audio/phonics/unit-07/ph-02.mp3",
+          "highlight": "j"
+        }
+      ]
+    }
+  ],
   "exercises": [
     {
       "id": "e2-u07-std-01",

@@ -181,7 +181,6 @@
               "questionEn": "Is this our library?",
               "answerEn": "Yes, it is.",
               "imageUrl": "/media/e3/vocab/unit-06/library.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-06/l1-p04.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-06/l1-p01.mp3"
             },
             {
@@ -191,7 +190,6 @@
               "questionEn": "Is this our playground?",
               "answerEn": "No, it isn't.",
               "imageUrl": "/media/e3/vocab/unit-06/playground.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-06/l1-p04.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-06/l1-p01.mp3"
             }
           ]
@@ -271,7 +269,6 @@
               "questionEn": "Let's go to the art room.",
               "answerEn": "OK, let's go.",
               "imageUrl": "/media/e3/vocab/unit-06/art-room.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-06/l2-p02.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-06/l2-p01.mp3"
             },
             {
@@ -281,7 +278,6 @@
               "questionEn": "Let's go to the music room.",
               "answerEn": "OK, let's go.",
               "imageUrl": "/media/e3/vocab/unit-06/music-room.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-06/l2-p02.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-06/l2-p01.mp3"
             },
             {
@@ -291,7 +287,6 @@
               "questionEn": "Let's go to the gym.",
               "answerEn": "OK, let's go.",
               "imageUrl": "/media/e3/vocab/unit-06/gym.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-06/l2-p02.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-06/l2-p01.mp3"
             }
           ]

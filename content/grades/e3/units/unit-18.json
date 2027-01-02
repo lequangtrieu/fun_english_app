@@ -256,7 +256,6 @@
               "questionEn": "What are you doing?",
               "answerEn": "I'm drawing a picture.",
               "imageUrl": "/media/e3/vocab/unit-18/drawing-a-picture.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-18/l2-p02.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-18/l2-p01.mp3"
             },
             {
@@ -266,7 +265,6 @@
               "questionEn": "What are you doing?",
               "answerEn": "I'm watching TV.",
               "imageUrl": "/media/e3/vocab/unit-18/watching-tv.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-18/l2-p02.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-18/l2-p01.mp3"
             },
             {
@@ -276,7 +274,6 @@
               "questionEn": "What are you doing?",
               "answerEn": "I'm listening to music.",
               "imageUrl": "/media/e3/vocab/unit-18/listening-to-music.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-18/l2-p02.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-18/l2-p01.mp3"
             }
           ]

@@ -50,7 +50,7 @@
       "ipa": "/æt ˈeɪti wʌn træn hʌŋ daʊ striːt/",
       "meaningVi": "ở số 81 phố Trần Hưng Đạo",
       "lesson": 1,
-      "imageUrl": "/media/e4/vocab/unit-11/street.webp",
+      "imageUrl": "/media/e4/vocab/unit-11/at-in-name-of-the-street-road.webp",
       "audioUrl": "/media/e4/audio/vocab/unit-11/at-81-tran-hung-dao-street.mp3",
       "exampleEn": "I live at 81 Tran Hung Dao Street.",
       "exampleVi": "Mình sống ở số 81 phố Trần Hưng Đạo.",
@@ -67,7 +67,7 @@
       "ipa": "/æt naɪn kwæŋ trʌŋ rəʊd/",
       "meaningVi": "ở số 9 đường Quang Trung",
       "lesson": 1,
-      "imageUrl": "/media/e4/vocab/unit-11/road.webp",
+      "imageUrl": "/media/e4/vocab/unit-11/live.webp",
       "audioUrl": "/media/e4/audio/vocab/unit-11/at-9-quang-trung-road.mp3",
       "exampleEn": "I live at 9 Quang Trung Road.",
       "exampleVi": "Mình sống ở số 9 đường Quang Trung.",
@@ -185,7 +185,7 @@
               "vi": "ở số 81 phố Trần Hưng Đạo",
               "questionEn": "Where do you live?",
               "answerEn": "I live at 81 Tran Hung Dao Street.",
-              "imageUrl": "/media/e4/vocab/unit-11/street.webp",
+              "imageUrl": "/media/e4/vocab/unit-11/at-in-name-of-the-street-road.webp",
               "audioUrl": "/media/e4/audio/patterns/unit-11/l1-p06.mp3",
               "questionAudioUrl": "/media/e4/audio/patterns/unit-11/l1-p05.mp3"
             },
@@ -195,7 +195,7 @@
               "vi": "ở số 9 đường Quang Trung",
               "questionEn": "Where do you live?",
               "answerEn": "I live at 9 Quang Trung Road.",
-              "imageUrl": "/media/e4/vocab/unit-11/road.webp",
+              "imageUrl": "/media/e4/vocab/unit-11/live.webp",
               "audioUrl": "/media/e4/audio/patterns/unit-11/l1-p08.mp3",
               "questionAudioUrl": "/media/e4/audio/patterns/unit-11/l1-p07.mp3"
             }
@@ -571,25 +571,20 @@
       "unitRef": "unit-11",
       "promptEn": "Arrange the letters to make the correct word.",
       "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
-      "imageUrl": "/media/e4/vocab/unit-11/quiet.webp",
-      "audioUrl": "/media/e4/audio/vocab/unit-11/quiet-village.mp3",
-      "meaningVi": "ngôi làng yên tĩnh",
-      "answer": "quiet village",
+      "imageUrl": "/media/e4/vocab/unit-11/big.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-11/big-city.mp3",
+      "meaningVi": "thành phố lớn",
+      "answer": "big city",
       "scrambledLetters": [
         "i",
-        "t",
-        "e",
-        "g",
-        "l",
-        "l",
-        "a",
-        "q",
-        "v",
-        "u",
+        "y",
+        "c",
         "i",
-        "e"
+        "t",
+        "b",
+        "g"
       ],
-      "explanationVi": "Đáp án đúng là \"quiet village\" (ngôi làng yên tĩnh)."
+      "explanationVi": "Đáp án đúng là \"big city\" (thành phố lớn)."
     },
     {
       "id": "e4-u11-adv-01",

@@ -49,7 +49,7 @@
       "ipa": "/tuː dɔːz/",
       "meaningVi": "hai cái cửa ra vào",
       "lesson": 1,
-      "imageUrl": "/media/e3/vocab/unit-14/desk.webp",
+      "imageUrl": "/media/e3/vocab/unit-14/two-doors.webp",
       "audioUrl": "/media/e3/audio/vocab/unit-14/two-doors.mp3",
       "exampleEn": "There are two doors in the room.",
       "exampleVi": "Có hai cái cửa ra vào trong phòng.",
@@ -66,7 +66,7 @@
       "ipa": "/tuː ˈwɪndəʊz/",
       "meaningVi": "hai cái cửa sổ",
       "lesson": 1,
-      "imageUrl": "/media/e3/vocab/unit-14/door.webp",
+      "imageUrl": "/media/e3/vocab/unit-14/two-windows.webp",
       "audioUrl": "/media/e3/audio/vocab/unit-14/two-windows.mp3",
       "exampleEn": "There are two windows in the room.",
       "exampleVi": "Có hai cái cửa sổ trong phòng.",
@@ -173,7 +173,6 @@
               "questionEn": "What's in your bedroom?",
               "answerEn": "There's a bed in the room.",
               "imageUrl": "/media/e3/vocab/unit-14/bed.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-14/l1-p02.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-14/l1-p01.mp3"
             },
             {
@@ -182,8 +181,7 @@
               "vi": "hai cái cửa ra vào",
               "questionEn": "What's in your bedroom?",
               "answerEn": "There are two doors in the room.",
-              "imageUrl": "/media/e3/vocab/unit-14/desk.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-14/l1-p02.mp3",
+              "imageUrl": "/media/e3/vocab/unit-14/two-doors.webp",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-14/l1-p01.mp3"
             },
             {
@@ -192,8 +190,7 @@
               "vi": "hai cái cửa sổ",
               "questionEn": "What's in your bedroom?",
               "answerEn": "There are two windows in the room.",
-              "imageUrl": "/media/e3/vocab/unit-14/door.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-14/l1-p02.mp3",
+              "imageUrl": "/media/e3/vocab/unit-14/two-windows.webp",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-14/l1-p01.mp3"
             }
           ]
@@ -252,7 +249,6 @@
               "questionEn": "Look at the bed.",
               "answerEn": "The bed is big.",
               "imageUrl": "/media/e3/vocab/unit-14/big.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-14/l2-p02.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-14/l2-p01.mp3"
             },
             {
@@ -262,7 +258,6 @@
               "questionEn": "Look at the windows.",
               "answerEn": "The windows are small.",
               "imageUrl": "/media/e3/vocab/unit-14/small.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-14/l2-p02.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-14/l2-p01.mp3"
             },
             {
@@ -272,7 +267,6 @@
               "questionEn": "Look at the chairs.",
               "answerEn": "The chairs are new.",
               "imageUrl": "/media/e3/vocab/unit-14/new.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-14/l2-p02.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-14/l2-p01.mp3"
             }
           ]

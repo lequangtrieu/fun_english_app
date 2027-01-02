@@ -87,6 +87,28 @@ export function WordSpellingView({ item, disabled, onSubmit }: Props) {
       </div>
 
       {/* Answer Tray */}
+      {item.answer.trim().includes(' ') && (
+        <div className="flex flex-wrap items-center justify-center gap-3 text-xs font-extrabold text-[#0369A1]">
+          <span className="px-2.5 py-0.5 rounded-full bg-[#E0F2FE]">
+            Gợi ý tách {item.answer.trim().split(/\s+/).length} từ:
+          </span>
+          <div className="flex flex-wrap items-center gap-2.5">
+            {item.answer
+              .trim()
+              .split(/\s+/)
+              .map((wordPart, wIdx) => (
+                <span key={wIdx} className="inline-flex items-center gap-1">
+                  {Array.from(wordPart).map((_, cIdx) => (
+                    <span
+                      key={cIdx}
+                      className="w-3.5 h-3.5 rounded bg-white border-2 border-[#7DD3FC] inline-block"
+                    />
+                  ))}
+                </span>
+              ))}
+          </div>
+        </div>
+      )}
       <div className="min-h-[76px] rounded-3xl bg-[#EFF6FF] border-2 border-dashed border-[#93C5FD] p-4 flex flex-wrap items-center justify-center gap-2">
         {pickedTiles.length === 0 ? (
           <span className="text-base font-bold text-[#64748B]">

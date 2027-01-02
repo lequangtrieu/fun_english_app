@@ -78,16 +78,16 @@
       "exampleAudioUrl": "/media/e4/audio/patterns/unit-02/l1-p08.mp3"
     },
     {
-      "id": "e4-u02-five-o-clock",
-      "word": "five o'clock",
+      "id": "e4-u02-go-to-school",
+      "word": "go to school",
       "partOfSpeech": "phrase",
-      "ipa": "/faɪv əˈklɒk/",
-      "meaningVi": "5 giờ đúng",
+      "ipa": "/ɡəʊ tə skuːl/",
+      "meaningVi": "đi học",
       "lesson": 2,
-      "imageUrl": "/media/e4/vocab/unit-02/o-clock.webp",
-      "audioUrl": "/media/e4/audio/vocab/unit-02/five-o-clock.mp3",
-      "exampleEn": "I get up at five o'clock.",
-      "exampleVi": "Mình thức dậy lúc 5 giờ đúng.",
+      "imageUrl": "/media/e4/vocab/unit-02/go-to-school.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-02/go-to-school.mp3",
+      "exampleEn": "I go to school at seven o'clock.",
+      "exampleVi": "Mình đi học lúc 7 giờ đúng.",
       "tags": [
         "hk1",
         "unit-02"
@@ -112,16 +112,16 @@
       "exampleAudioUrl": "/media/e4/audio/patterns/unit-02/l2-p01.mp3"
     },
     {
-      "id": "e4-u02-six-fifteen-l2",
-      "word": "six fifteen",
+      "id": "e4-u02-go-to-bed",
+      "word": "go to bed",
       "partOfSpeech": "phrase",
-      "ipa": "/sɪks ˌfɪfˈtiːn/",
-      "meaningVi": "6 giờ 15 phút",
+      "ipa": "/ɡəʊ tə bed/",
+      "meaningVi": "đi ngủ",
       "lesson": 2,
-      "imageUrl": "/media/e4/vocab/unit-02/fifteen.webp",
-      "audioUrl": "/media/e4/audio/vocab/unit-02/six-fifteen.mp3",
-      "exampleEn": "I have breakfast at six fifteen.",
-      "exampleVi": "Mình ăn sáng lúc 6 giờ 15 phút.",
+      "imageUrl": "/media/e4/vocab/unit-02/go-to-bed.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-02/go-to-bed.mp3",
+      "exampleEn": "I go to bed at nine o'clock.",
+      "exampleVi": "Mình đi ngủ lúc 9 giờ đúng.",
       "tags": [
         "hk1",
         "unit-02"
@@ -449,15 +449,15 @@
       "promptEn": "Look at the picture and choose the correct word.",
       "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
       "imageUrl": "/media/e4/vocab/unit-02/o-clock.webp",
-      "audioUrl": "/media/e4/audio/vocab/unit-02/five-o-clock.mp3",
+      "audioUrl": "/media/e4/audio/vocab/unit-02/six-o-clock.mp3",
       "options": [
-        "six thirty",
-        "have (breakfast)",
-        "six fifteen",
-        "five o'clock"
+        "get up",
+        "six forty-five",
+        "six o'clock",
+        "six thirty"
       ],
-      "answer": "five o'clock",
-      "explanationVi": "Bức tranh minh họa cho \"five o'clock\" (5 giờ đúng)."
+      "answer": "six o'clock",
+      "explanationVi": "Bức tranh minh họa cho \"six o'clock\" (6 giờ đúng)."
     },
     {
       "id": "e4-u02-std-06",

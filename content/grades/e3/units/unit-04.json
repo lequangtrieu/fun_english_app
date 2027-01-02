@@ -109,22 +109,6 @@
       "exampleAudioUrl": "/media/e3/audio/patterns/unit-04/l2-p01.mp3"
     },
     {
-      "id": "e3-u04-ears",
-      "word": "ears",
-      "partOfSpeech": "n",
-      "ipa": "/ɪəz/",
-      "meaningVi": "đôi tai",
-      "lesson": 2,
-      "imageUrl": "/media/e3/vocab/unit-04/ear.webp",
-      "audioUrl": "/media/e3/audio/vocab/unit-04/ears.mp3",
-      "exampleEn": "Touch your ears!",
-      "exampleVi": "Hãy chạm vào đôi tai của bạn!",
-      "tags": [
-        "hk1",
-        "unit-04"
-      ]
-    },
-    {
       "id": "e3-u04-open",
       "word": "open",
       "partOfSpeech": "v",
@@ -172,7 +156,6 @@
               "questionEn": "What's this?",
               "answerEn": "It's a hand.",
               "imageUrl": "/media/e3/vocab/unit-04/hand.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-04/l1-p02.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-04/l1-p01.mp3"
             },
             {
@@ -182,7 +165,6 @@
               "questionEn": "What's this?",
               "answerEn": "It's an ear.",
               "imageUrl": "/media/e3/vocab/unit-04/ear.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-04/l1-p02.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-04/l1-p01.mp3"
             },
             {
@@ -192,7 +174,6 @@
               "questionEn": "What's this?",
               "answerEn": "It's an eye.",
               "imageUrl": "/media/e3/vocab/unit-04/eye.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-04/l1-p02.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-04/l1-p01.mp3"
             }
           ]
@@ -248,8 +229,7 @@
               "questionEn": "Touch your hair!",
               "answerEn": "Touch your nose!",
               "imageUrl": "/media/e3/vocab/unit-04/touch.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-04/l2-p01.mp3",
-              "questionAudioUrl": "/media/e3/audio/patterns/unit-04/l2-p01.mp3"
+              "audioUrl": "/media/e3/audio/patterns/unit-04/l2-p01.mp3"
             },
             {
               "id": "opt-2",
@@ -257,9 +237,7 @@
               "vi": "tóc",
               "questionEn": "Touch your hair!",
               "answerEn": "Touch your hair!",
-              "imageUrl": "/media/e3/vocab/unit-04/hair.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-04/l2-p01.mp3",
-              "questionAudioUrl": "/media/e3/audio/patterns/unit-04/l2-p01.mp3"
+              "imageUrl": "/media/e3/vocab/unit-04/hair.webp"
             },
             {
               "id": "opt-3",
@@ -267,9 +245,7 @@
               "vi": "đôi tai",
               "questionEn": "Touch your ears!",
               "answerEn": "Touch your ears!",
-              "imageUrl": "/media/e3/vocab/unit-04/ear.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-04/l2-p01.mp3",
-              "questionAudioUrl": "/media/e3/audio/patterns/unit-04/l2-p01.mp3"
+              "imageUrl": "/media/e3/vocab/unit-04/ear.webp"
             },
             {
               "id": "opt-4",
@@ -278,8 +254,7 @@
               "questionEn": "Open your mouth!",
               "answerEn": "Open your mouth!",
               "imageUrl": "/media/e3/vocab/unit-04/open.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-04/l2-p02.mp3",
-              "questionAudioUrl": "/media/e3/audio/patterns/unit-04/l2-p02.mp3"
+              "audioUrl": "/media/e3/audio/patterns/unit-04/l2-p02.mp3"
             }
           ]
         }
@@ -372,12 +347,12 @@
       "unitRef": "unit-04",
       "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
       "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
-      "audioUrl": "/media/e3/audio/vocab/unit-04/ears.mp3",
-      "transcript": "ears",
-      "imageUrl": "/media/e3/vocab/unit-04/ear.webp",
-      "pictureLabel": "ears",
+      "audioUrl": "/media/e3/audio/vocab/unit-04/face.mp3",
+      "transcript": "face",
+      "imageUrl": "/media/e3/vocab/unit-04/face.webp",
+      "pictureLabel": "face",
       "expectedTick": true,
-      "explanationVi": "Đúng rồi! Băng đọc \"ears\" (đôi tai) khớp với tranh."
+      "explanationVi": "Đúng rồi! Băng đọc \"face\" (mặt) khớp với tranh."
     },
     {
       "id": "e3-u04-std-04",

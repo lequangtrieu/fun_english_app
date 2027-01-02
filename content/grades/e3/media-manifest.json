@@ -1,9 +1,9 @@
 {
   "grade": "e3",
-  "generatedAt": "2027-01-02T01:21:43Z",
+  "generatedAt": "2027-01-02T06:30:57Z",
   "baseUrl": "https://pub-96b6e592ec6d48f9b978617769402e6a.r2.dev",
-  "totalFiles": 823,
-  "totalBytes": 16782619,
+  "totalFiles": 836,
+  "totalBytes": 17022807,
   "files": {
     "/media/e3/audio/dialogues/unit-01/l1-d01.mp3": {
       "bytes": 11298,
@@ -3265,6 +3265,11 @@
       "sha256": "6bd1d1edb6784e2bc9f36a7f2e97dfbb9e4e83b980479ce84913c3ef9439dbb7",
       "uploaded": true
     },
+    "/media/e3/vocab/unit-01/ben.webp": {
+      "bytes": 18840,
+      "sha256": "468533fdd8dec49a5eb57d5c78ea3db23be0cb04d79718e98f6507b811d8658f",
+      "uploaded": true
+    },
     "/media/e3/vocab/unit-01/bye.webp": {
       "bytes": 23908,
       "sha256": "51c45036b03e7d98630bff47648fe5042d06f82d55899a61e199cc35cb5677fe",
@@ -3300,6 +3305,21 @@
       "sha256": "6adaf954617d9e4e3b762f3b7b4b7558aaa9b25823bd69f74e24e06f9efae4d5",
       "uploaded": true
     },
+    "/media/e3/vocab/unit-01/lucy.webp": {
+      "bytes": 19878,
+      "sha256": "80df073fd70e203002134e4af73111beba878575682f38cc1429a2103f174556",
+      "uploaded": true
+    },
+    "/media/e3/vocab/unit-01/mai.webp": {
+      "bytes": 17592,
+      "sha256": "69d3c0ff3e10257a7fb5c19d342302542d524324599ade5d97cf2e6aad978d98",
+      "uploaded": true
+    },
+    "/media/e3/vocab/unit-01/minh.webp": {
+      "bytes": 17182,
+      "sha256": "1c34c65bf95920e6f782228e5189ad6831a6da306f4d3567bcdfd9bc789fe29d",
+      "uploaded": true
+    },
     "/media/e3/vocab/unit-01/thank-you.webp": {
       "bytes": 17774,
       "sha256": "32e141a74d061c25ce8e0fb2734120eea436cc81432f0c5c4951db1859096d63",
@@ -3310,14 +3330,34 @@
       "sha256": "018db599b62e714181ec5260d6a7ef4781329b17920051217d8e6890bf50ddb9",
       "uploaded": true
     },
+    "/media/e3/vocab/unit-02/bill.webp": {
+      "bytes": 17484,
+      "sha256": "cb1ef78864a0edb8f3217720667fa091a0eaaf2ac353a76bcfeed1cc9029cf9f",
+      "uploaded": true
+    },
     "/media/e3/vocab/unit-02/eight.webp": {
       "bytes": 5594,
       "sha256": "f5bb3b869704633c0c991059f6ca963079e080a60b4a945a2d7ffe7976c35f83",
       "uploaded": true
     },
+    "/media/e3/vocab/unit-02/linh.webp": {
+      "bytes": 22172,
+      "sha256": "e76cdc3ed7cc36be1e96cffcdabdc29c2ba3c5a71fe15de04559754e6e1748e9",
+      "uploaded": true
+    },
+    "/media/e3/vocab/unit-02/mary.webp": {
+      "bytes": 22604,
+      "sha256": "75aeee9e24923f4711e30b1e6825ce3164d51c517c6d3fcd3fec428ba8da041d",
+      "uploaded": true
+    },
     "/media/e3/vocab/unit-02/my.webp": {
       "bytes": 20428,
       "sha256": "5627a67720e3de234997c6d58cd8e96919cd4395b68a0fdbb26b2471236f5821",
+      "uploaded": true
+    },
+    "/media/e3/vocab/unit-02/nam.webp": {
+      "bytes": 13280,
+      "sha256": "f39443ec7268d92804a1444662303df5eee12eab22bd582371c38c1e956b0aa0",
       "uploaded": true
     },
     "/media/e3/vocab/unit-02/name.webp": {
@@ -3355,9 +3395,19 @@
       "sha256": "99da3b567586f3c685484e597e8593cc3d6dfe58925a26b2f004b17677efe996",
       "uploaded": true
     },
+    "/media/e3/vocab/unit-03/ben.webp": {
+      "bytes": 18840,
+      "sha256": "468533fdd8dec49a5eb57d5c78ea3db23be0cb04d79718e98f6507b811d8658f",
+      "uploaded": true
+    },
     "/media/e3/vocab/unit-03/friend.webp": {
       "bytes": 9774,
       "sha256": "4006f960fbf38359a0f8589fe00b2fc0991559ca0b989b5eb4f8fe2df94d012b",
+      "uploaded": true
+    },
+    "/media/e3/vocab/unit-03/mai.webp": {
+      "bytes": 17592,
+      "sha256": "69d3c0ff3e10257a7fb5c19d342302542d524324599ade5d97cf2e6aad978d98",
       "uploaded": true
     },
     "/media/e3/vocab/unit-03/mr.webp": {
@@ -3865,6 +3915,16 @@
       "sha256": "0b7e5d785869dcbc87e4616ade51d38cab64c34a4bcc56c5aa5f4f47847712cd",
       "uploaded": true
     },
+    "/media/e3/vocab/unit-14/two-doors.webp": {
+      "bytes": 17404,
+      "sha256": "74eea7fb850171fe6ecec28d5b4c9e345cc2fe88152efcf36f8b4c7846c5cc8e",
+      "uploaded": true
+    },
+    "/media/e3/vocab/unit-14/two-windows.webp": {
+      "bytes": 17296,
+      "sha256": "2ec78f471134bd438e864f9c56b5458e6db2485f1becc995f0144724ef10dd2d",
+      "uploaded": true
+    },
     "/media/e3/vocab/unit-14/window.webp": {
       "bytes": 6736,
       "sha256": "ae9e420a42dbd6eac05fe035ffb29d8305a7d81ef937f7cae614a60bcddda9fd",
@@ -4088,6 +4148,11 @@
     "/media/e3/vocab/unit-20/counting.webp": {
       "bytes": 16888,
       "sha256": "2fac3a0aa938fb89f9486c493a7e0ec92240888b6c97e15d5b0739ab3e8aa2db",
+      "uploaded": true
+    },
+    "/media/e3/vocab/unit-20/dancing.webp": {
+      "bytes": 20024,
+      "sha256": "3653b5c15367952a4b91caeb375d28cce78c6824938e6acabb64def3e0cdcb44",
       "uploaded": true
     },
     "/media/e3/vocab/unit-20/elephant.webp": {

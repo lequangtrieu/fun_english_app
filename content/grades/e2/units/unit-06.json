@@ -79,9 +79,7 @@
               "vi": "Có một cái hộp ở đó không?",
               "questionEn": "Is there a box?",
               "answerEn": "Is there a box?",
-              "imageUrl": "/media/e2/vocab/unit-06/box.webp",
-              "audioUrl": "/media/e2/audio/vocab/unit-06/box.mp3",
-              "questionAudioUrl": "/media/e2/audio/vocab/unit-06/box.mp3"
+              "imageUrl": "/media/e2/vocab/unit-06/box.webp"
             },
             {
               "id": "opt-2",
@@ -138,7 +136,34 @@
       ]
     }
   ],
-  "phonics": [],
+  "phonics": [
+    {
+      "id": "e2-u06-ph-01",
+      "type": "letter_sound",
+      "titleVi": "Âm chữ cái bài học: X",
+      "ruleVi": "Bấm vào loa để nghe và đọc to theo giọng chuẩn SGK nhé!",
+      "items": [
+        {
+          "text": "X",
+          "ipa": "",
+          "audioUrl": "/media/e2/audio/phonics/unit-06/ph-01.mp3",
+          "highlight": "X"
+        },
+        {
+          "text": "x",
+          "ipa": "/ks/",
+          "audioUrl": "/media/e2/audio/phonics/unit-06/ph-02.mp3",
+          "highlight": "x"
+        },
+        {
+          "text": "Sound 3",
+          "ipa": "",
+          "audioUrl": "/media/e2/audio/phonics/unit-06/ph-03.mp3",
+          "highlight": "Sound 3"
+        }
+      ]
+    }
+  ],
   "exercises": [
     {
       "id": "e2-u06-std-01",

@@ -143,7 +143,28 @@
       ]
     }
   ],
-  "phonics": [],
+  "phonics": [
+    {
+      "id": "e1-u09-ph-01",
+      "type": "letter_sound",
+      "titleVi": "Âm chữ cái bài học: O",
+      "ruleVi": "Bấm vào loa để nghe và đọc to theo giọng chuẩn SGK nhé!",
+      "items": [
+        {
+          "text": "O",
+          "ipa": "/əʊ/",
+          "audioUrl": "/media/e1/audio/phonics/unit-09/ph-01.mp3",
+          "highlight": "O"
+        },
+        {
+          "text": "o",
+          "ipa": "/ɒ/",
+          "audioUrl": "/media/e1/audio/phonics/unit-09/ph-02.mp3",
+          "highlight": "o"
+        }
+      ]
+    }
+  ],
   "exercises": [
     {
       "id": "e1-u09-std-01",

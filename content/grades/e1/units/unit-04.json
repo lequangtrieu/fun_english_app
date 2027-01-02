@@ -96,8 +96,7 @@
               "questionEn": "This is a dog.",
               "answerEn": "This is a dog.",
               "imageUrl": "/media/e1/vocab/unit-04/dog.webp",
-              "audioUrl": "/media/e1/audio/patterns/unit-04/l2-p01.mp3",
-              "questionAudioUrl": "/media/e1/audio/patterns/unit-04/l2-p01.mp3"
+              "audioUrl": "/media/e1/audio/patterns/unit-04/l2-p01.mp3"
             },
             {
               "id": "opt-2",
@@ -106,8 +105,7 @@
               "questionEn": "This is a desk.",
               "answerEn": "This is a desk.",
               "imageUrl": "/media/e1/vocab/unit-04/desk.webp",
-              "audioUrl": "/media/e1/audio/patterns/unit-04/l2-p02.mp3",
-              "questionAudioUrl": "/media/e1/audio/patterns/unit-04/l2-p02.mp3"
+              "audioUrl": "/media/e1/audio/patterns/unit-04/l2-p02.mp3"
             },
             {
               "id": "opt-3",
@@ -115,9 +113,7 @@
               "vi": "Đây là một cái cửa ra vào.",
               "questionEn": "This is a door.",
               "answerEn": "This is a door.",
-              "imageUrl": "/media/e1/vocab/unit-04/door.webp",
-              "audioUrl": "/media/e1/audio/vocab/unit-04/door.mp3",
-              "questionAudioUrl": "/media/e1/audio/vocab/unit-04/door.mp3"
+              "imageUrl": "/media/e1/vocab/unit-04/door.webp"
             },
             {
               "id": "opt-4",
@@ -125,9 +121,7 @@
               "vi": "Đây là một con vịt.",
               "questionEn": "This is a duck.",
               "answerEn": "This is a duck.",
-              "imageUrl": "/media/e1/vocab/unit-04/duck.webp",
-              "audioUrl": "/media/e1/audio/vocab/unit-04/duck.mp3",
-              "questionAudioUrl": "/media/e1/audio/vocab/unit-04/duck.mp3"
+              "imageUrl": "/media/e1/vocab/unit-04/duck.webp"
             }
           ]
         }
@@ -135,7 +129,28 @@
       "dialogues": []
     }
   ],
-  "phonics": [],
+  "phonics": [
+    {
+      "id": "e1-u04-ph-01",
+      "type": "letter_sound",
+      "titleVi": "Âm chữ cái bài học: D",
+      "ruleVi": "Bấm vào loa để nghe và đọc to theo giọng chuẩn SGK nhé!",
+      "items": [
+        {
+          "text": "D",
+          "ipa": "/diː/",
+          "audioUrl": "/media/e1/audio/phonics/unit-04/ph-01.mp3",
+          "highlight": "D"
+        },
+        {
+          "text": "d",
+          "ipa": "/d/",
+          "audioUrl": "/media/e1/audio/phonics/unit-04/ph-02.mp3",
+          "highlight": "d"
+        }
+      ]
+    }
+  ],
   "exercises": [
     {
       "id": "e1-u04-std-01",

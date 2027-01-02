@@ -67,7 +67,7 @@
       "ipa": "/æt ðə zuː/",
       "meaningVi": "ở sở thú",
       "lesson": 1,
-      "imageUrl": "/media/e4/vocab/unit-10/campsite.webp",
+      "imageUrl": "/media/e4/vocab/unit-10/at-the-zoo.webp",
       "audioUrl": "/media/e4/audio/vocab/unit-10/at-the-zoo.mp3",
       "exampleEn": "Were you at the zoo last weekend?",
       "exampleVi": "Cuối tuần trước bạn có ở sở thú không?",
@@ -135,7 +135,7 @@
       "ipa": "/ˈlʌndən/",
       "meaningVi": "Luân Đôn (thủ đô của nước Anh)",
       "lesson": 2,
-      "imageUrl": "/media/e4/vocab/unit-10/tokyo.webp",
+      "imageUrl": "/media/e4/vocab/unit-10/london.webp",
       "audioUrl": "/media/e4/audio/vocab/unit-10/london.mp3",
       "exampleEn": "I was in London.",
       "exampleVi": "Mình đã ở Luân Đôn.",
@@ -165,7 +165,7 @@
               "vi": "ở sở thú",
               "questionEn": "Were you at the zoo last weekend?",
               "answerEn": "Yes, I was.",
-              "imageUrl": "/media/e4/vocab/unit-10/beach.webp",
+              "imageUrl": "/media/e4/vocab/unit-10/at-the-zoo.webp",
               "audioUrl": "/media/e4/audio/patterns/unit-10/l1-p02.mp3",
               "questionAudioUrl": "/media/e4/audio/patterns/unit-10/l1-p01.mp3"
             },
@@ -175,7 +175,7 @@
               "vi": "ở bãi biển",
               "questionEn": "Were you on the beach last weekend?",
               "answerEn": "No, I wasn't.",
-              "imageUrl": "/media/e4/vocab/unit-10/campsite.webp",
+              "imageUrl": "/media/e4/vocab/unit-10/beach.webp",
               "audioUrl": "/media/e4/audio/patterns/unit-10/l1-p04.mp3",
               "questionAudioUrl": "/media/e4/audio/patterns/unit-10/l1-p03.mp3"
             },
@@ -185,7 +185,7 @@
               "vi": "ở khu cắm trại",
               "questionEn": "Were you at the campsite last weekend?",
               "answerEn": "Yes, I was.",
-              "imageUrl": "/media/e4/vocab/unit-10/countryside.webp",
+              "imageUrl": "/media/e4/vocab/unit-10/campsite.webp",
               "audioUrl": "/media/e4/audio/patterns/unit-10/l1-p06.mp3",
               "questionAudioUrl": "/media/e4/audio/patterns/unit-10/l1-p05.mp3"
             },
@@ -195,7 +195,7 @@
               "vi": "ở nông thôn",
               "questionEn": "Were you in the countryside last weekend?",
               "answerEn": "No, I wasn't.",
-              "imageUrl": "/media/e4/vocab/unit-10/campsite.webp",
+              "imageUrl": "/media/e4/vocab/unit-10/countryside.webp",
               "audioUrl": "/media/e4/audio/patterns/unit-10/l1-p08.mp3",
               "questionAudioUrl": "/media/e4/audio/patterns/unit-10/l1-p07.mp3"
             }
@@ -258,7 +258,7 @@
               "vi": "Luân Đôn",
               "questionEn": "Where were you last summer?",
               "answerEn": "I was in London.",
-              "imageUrl": "/media/e4/vocab/unit-10/sydney.webp",
+              "imageUrl": "/media/e4/vocab/unit-10/london.webp",
               "audioUrl": "/media/e4/audio/patterns/unit-10/l2-p02.mp3",
               "questionAudioUrl": "/media/e4/audio/patterns/unit-10/l2-p01.mp3"
             },
@@ -268,7 +268,7 @@
               "vi": "Xít-ni",
               "questionEn": "Where were you last summer?",
               "answerEn": "I was in Sydney.",
-              "imageUrl": "/media/e4/vocab/unit-10/tokyo.webp",
+              "imageUrl": "/media/e4/vocab/unit-10/sydney.webp",
               "audioUrl": "/media/e4/audio/patterns/unit-10/l2-p04.mp3",
               "questionAudioUrl": "/media/e4/audio/patterns/unit-10/l2-p03.mp3"
             },
@@ -278,7 +278,7 @@
               "vi": "Tô-ki-ô",
               "questionEn": "Where were you last summer?",
               "answerEn": "I was in Tokyo.",
-              "imageUrl": "/media/e4/vocab/unit-10/bangkok.webp",
+              "imageUrl": "/media/e4/vocab/unit-10/tokyo.webp",
               "audioUrl": "/media/e4/audio/patterns/unit-10/l2-p06.mp3",
               "questionAudioUrl": "/media/e4/audio/patterns/unit-10/l2-p05.mp3"
             },
@@ -288,7 +288,7 @@
               "vi": "Băng Cốc",
               "questionEn": "Where were you last summer?",
               "answerEn": "I was in Bangkok.",
-              "imageUrl": "/media/e4/vocab/unit-10/tokyo.webp",
+              "imageUrl": "/media/e4/vocab/unit-10/bangkok.webp",
               "audioUrl": "/media/e4/audio/patterns/unit-10/l2-p08.mp3",
               "questionAudioUrl": "/media/e4/audio/patterns/unit-10/l2-p07.mp3"
             }

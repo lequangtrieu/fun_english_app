@@ -281,7 +281,6 @@
               "questionEn": "Do you have a notebook?",
               "answerEn": "Yes, I do.",
               "imageUrl": "/media/e3/vocab/unit-08/notebook.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-08/l2-p04.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-08/l2-p01.mp3"
             },
             {
@@ -291,7 +290,6 @@
               "questionEn": "Do you have an eraser?",
               "answerEn": "No, I don't.",
               "imageUrl": "/media/e3/vocab/unit-08/eraser.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-08/l2-p04.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-08/l2-p01.mp3"
             }
           ]

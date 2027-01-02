@@ -71,13 +71,14 @@ export type SentencePattern = z.infer<typeof SentencePatternSchema>;
 
 export const PhonicsItemSchema = z.object({
   id: z.string().min(1),
-  type: z.enum(['word_stress', 'sentence_stress', 'intonation']),
+  type: z.enum(['word_stress', 'sentence_stress', 'intonation', 'letter_sound']),
   titleVi: z.string().min(1),
   ruleVi: z.string().min(1),
   items: z.array(
     z.object({
       text: z.string().min(1),
       highlight: z.string().min(1),
+      ipa: z.string().optional(),
       audioUrl: z.string().min(1),
     })
   ),

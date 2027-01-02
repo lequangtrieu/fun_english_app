@@ -50,7 +50,7 @@
       "ipa": "/ɑːt/",
       "meaningVi": "môn Mĩ thuật",
       "lesson": 1,
-      "imageUrl": "/media/e4/vocab/unit-08/it-information-technology.webp",
+      "imageUrl": "/media/e4/vocab/unit-08/art.webp",
       "audioUrl": "/media/e4/audio/vocab/unit-08/art.mp3",
       "exampleEn": "It's art.",
       "exampleVi": "Đó là môn Mĩ thuật.",
@@ -67,7 +67,7 @@
       "ipa": "/ˈmjuːzɪk/",
       "meaningVi": "môn Âm nhạc",
       "lesson": 1,
-      "imageUrl": "/media/e4/vocab/unit-08/maths-teacher.webp",
+      "imageUrl": "/media/e4/vocab/unit-08/music.webp",
       "audioUrl": "/media/e4/audio/vocab/unit-08/music.mp3",
       "exampleEn": "It's music.",
       "exampleVi": "Đó là môn Âm nhạc.",
@@ -84,7 +84,7 @@
       "ipa": "/ˈɪŋɡlɪʃ/",
       "meaningVi": "môn Tiếng Anh",
       "lesson": 2,
-      "imageUrl": "/media/e4/vocab/unit-08/english-teacher.webp",
+      "imageUrl": "/media/e4/vocab/unit-08/english.webp",
       "audioUrl": "/media/e4/audio/vocab/unit-08/english.mp3",
       "exampleEn": "Why do you like English?",
       "exampleVi": "Tại sao bạn thích môn Tiếng Anh?",
@@ -118,7 +118,7 @@
       "ipa": "/mæθs/",
       "meaningVi": "môn Toán",
       "lesson": 2,
-      "imageUrl": "/media/e4/vocab/unit-08/maths-teacher.webp",
+      "imageUrl": "/media/e4/vocab/unit-08/maths.webp",
       "audioUrl": "/media/e4/audio/vocab/unit-08/maths.mp3",
       "exampleEn": "Why do you like maths?",
       "exampleVi": "Tại sao bạn thích môn Toán?",
@@ -165,7 +165,7 @@
               "vi": "môn Mĩ thuật",
               "questionEn": "What's your favourite subject?",
               "answerEn": "It's art.",
-              "imageUrl": "/media/e4/vocab/unit-08/why.webp",
+              "imageUrl": "/media/e4/vocab/unit-08/art.webp",
               "audioUrl": "/media/e4/audio/patterns/unit-08/l1-p02.mp3",
               "questionAudioUrl": "/media/e4/audio/patterns/unit-08/l1-p01.mp3"
             },
@@ -175,7 +175,7 @@
               "vi": "môn Âm nhạc",
               "questionEn": "What's your favourite subject?",
               "answerEn": "It's music.",
-              "imageUrl": "/media/e4/vocab/unit-08/because.webp",
+              "imageUrl": "/media/e4/vocab/unit-08/music.webp",
               "audioUrl": "/media/e4/audio/patterns/unit-08/l1-p04.mp3",
               "questionAudioUrl": "/media/e4/audio/patterns/unit-08/l1-p03.mp3"
             },
@@ -348,22 +348,27 @@
       "transcript": "maths",
       "options": [
         {
-          "id": "a",
-          "imageUrl": "/media/e4/vocab/unit-08/maths-teacher.webp",
-          "label": "maths teacher"
+          "id": "opt-1",
+          "imageUrl": "/media/e4/vocab/unit-08/music.webp",
+          "label": "music"
         },
         {
-          "id": "b",
-          "imageUrl": "/media/e4/vocab/unit-08/it-information-technology.webp",
-          "label": "IT"
+          "id": "opt-2",
+          "imageUrl": "/media/e4/vocab/unit-08/art.webp",
+          "label": "art"
         },
         {
-          "id": "c",
-          "imageUrl": "/media/e4/vocab/unit-08/maths-teacher.webp",
+          "id": "opt-3",
+          "imageUrl": "/media/e4/vocab/unit-08/maths.webp",
           "label": "maths"
+        },
+        {
+          "id": "opt-4",
+          "imageUrl": "/media/e4/vocab/unit-08/english.webp",
+          "label": "English"
         }
       ],
-      "answerId": "c",
+      "answerId": "opt-3",
       "explanationVi": "Trong băng đọc \"maths\" nghĩa là \"môn Toán\"."
     },
     {
@@ -378,22 +383,27 @@
       "transcript": "IT",
       "options": [
         {
-          "id": "a",
-          "imageUrl": "/media/e4/vocab/unit-08/english-teacher.webp",
-          "label": "English"
-        },
-        {
-          "id": "b",
+          "id": "opt-1",
           "imageUrl": "/media/e4/vocab/unit-08/it-information-technology.webp",
           "label": "IT"
         },
         {
-          "id": "c",
-          "imageUrl": "/media/e4/vocab/unit-08/it-information-technology.webp",
-          "label": "art"
+          "id": "opt-2",
+          "imageUrl": "/media/e4/vocab/unit-08/english-teacher.webp",
+          "label": "English teacher"
+        },
+        {
+          "id": "opt-3",
+          "imageUrl": "/media/e4/vocab/unit-08/pe-physical-education.webp",
+          "label": "PE"
+        },
+        {
+          "id": "opt-4",
+          "imageUrl": "/media/e4/vocab/unit-08/music.webp",
+          "label": "music"
         }
       ],
-      "answerId": "b",
+      "answerId": "opt-1",
       "explanationVi": "Trong băng đọc \"IT\" nghĩa là \"môn Tin học, môn Công nghệ thông tin\"."
     },
     {
@@ -491,14 +501,14 @@
           "id": "p3",
           "left": "art",
           "right": "môn Mĩ thuật",
-          "leftImageUrl": "/media/e4/vocab/unit-08/it-information-technology.webp",
+          "leftImageUrl": "/media/e4/vocab/unit-08/art.webp",
           "leftAudioUrl": "/media/e4/audio/vocab/unit-08/art.mp3"
         },
         {
           "id": "p4",
           "left": "music",
           "right": "môn Âm nhạc",
-          "leftImageUrl": "/media/e4/vocab/unit-08/maths-teacher.webp",
+          "leftImageUrl": "/media/e4/vocab/unit-08/music.webp",
           "leftAudioUrl": "/media/e4/audio/vocab/unit-08/music.mp3"
         }
       ],
@@ -517,7 +527,7 @@
           "id": "p1",
           "left": "English",
           "right": "môn Tiếng Anh",
-          "leftImageUrl": "/media/e4/vocab/unit-08/english-teacher.webp",
+          "leftImageUrl": "/media/e4/vocab/unit-08/english.webp",
           "leftAudioUrl": "/media/e4/audio/vocab/unit-08/english.mp3"
         },
         {
@@ -531,7 +541,7 @@
           "id": "p3",
           "left": "maths",
           "right": "môn Toán",
-          "leftImageUrl": "/media/e4/vocab/unit-08/maths-teacher.webp",
+          "leftImageUrl": "/media/e4/vocab/unit-08/maths.webp",
           "leftAudioUrl": "/media/e4/audio/vocab/unit-08/maths.mp3"
         },
         {

@@ -76,16 +76,16 @@
       ]
     },
     {
-      "id": "e3-u16-parrots-l2",
-      "word": "parrots",
+      "id": "e3-u16-dogs",
+      "word": "dogs",
       "partOfSpeech": "n",
-      "ipa": "/ˈpærəts/",
-      "meaningVi": "những con vẹt",
+      "ipa": "/dɒɡz/",
+      "meaningVi": "những con chó",
       "lesson": 2,
-      "imageUrl": "/media/e3/vocab/unit-16/parrot.webp",
-      "audioUrl": "/media/e3/audio/vocab/unit-16/parrots.mp3",
-      "exampleEn": "How many parrots do you have?",
-      "exampleVi": "Bạn có bao nhiêu con vẹt?",
+      "imageUrl": "/media/e3/vocab/unit-16/dog.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-16/dogs.mp3",
+      "exampleEn": "I have some dogs.",
+      "exampleVi": "Mình có một vài con chó.",
       "tags": [
         "hk2",
         "unit-16"
@@ -125,22 +125,6 @@
         "unit-16"
       ],
       "exampleAudioUrl": "/media/e3/audio/patterns/unit-16/l2-p01.mp3"
-    },
-    {
-      "id": "e3-u16-dogs-some",
-      "word": "dogs / some",
-      "partOfSpeech": "det",
-      "ipa": "/sʌm/",
-      "meaningVi": "những con chó / một vài",
-      "lesson": 2,
-      "imageUrl": "/media/e3/vocab/unit-16/some.webp",
-      "audioUrl": "/media/e3/audio/vocab/unit-16/dogs-some.mp3",
-      "exampleEn": "How many dogs do you have? – I have some.",
-      "exampleVi": "Bạn có bao nhiêu con chó? – Mình có một vài con.",
-      "tags": [
-        "hk2",
-        "unit-16"
-      ]
     }
   ],
   "patterns": [
@@ -183,7 +167,6 @@
               "questionEn": "Do you have any rabbits?",
               "answerEn": "Yes, I do.",
               "imageUrl": "/media/e3/vocab/unit-16/rabbit.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-16/l1-p02.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-16/l1-p01.mp3"
             },
             {
@@ -193,7 +176,6 @@
               "questionEn": "Do you have any cats?",
               "answerEn": "No, I don't.",
               "imageUrl": "/media/e3/vocab/unit-16/cat.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-16/l1-p04.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-16/l1-p01.mp3"
             }
           ]
@@ -280,7 +262,6 @@
               "questionEn": "How many dogs do you have?",
               "answerEn": "I have some.",
               "imageUrl": "/media/e3/vocab/unit-16/some.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-16/l2-p02.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-16/l2-p03.mp3"
             },
             {
@@ -299,8 +280,7 @@
               "vi": "những con chó / một vài",
               "questionEn": "How many rabbits do you have?",
               "answerEn": "I have some.",
-              "imageUrl": "/media/e3/vocab/unit-16/some.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-16/l2-p02.mp3",
+              "imageUrl": "/media/e3/vocab/unit-16/bird.webp",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-16/l2-p01.mp3"
             }
           ]

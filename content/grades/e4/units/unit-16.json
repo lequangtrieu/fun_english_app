@@ -293,7 +293,6 @@
               "questionEn": "Do you want to go to the supermarket?",
               "answerEn": "Great! Let's go.",
               "imageUrl": "/media/e4/vocab/unit-16/supermarket.webp",
-              "audioUrl": "/media/e4/audio/patterns/unit-16/l2-p02.mp3",
               "questionAudioUrl": "/media/e4/audio/patterns/unit-16/l2-p05.mp3"
             },
             {
@@ -303,7 +302,6 @@
               "questionEn": "Do you want to go to the bakery?",
               "answerEn": "Sorry, I can't.",
               "imageUrl": "/media/e4/vocab/unit-16/bakery.webp",
-              "audioUrl": "/media/e4/audio/patterns/unit-16/l2-p04.mp3",
               "questionAudioUrl": "/media/e4/audio/patterns/unit-16/l2-p08.mp3"
             }
           ]

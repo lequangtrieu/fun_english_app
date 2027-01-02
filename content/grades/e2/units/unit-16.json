@@ -126,7 +126,28 @@
       ]
     }
   ],
-  "phonics": [],
+  "phonics": [
+    {
+      "id": "e2-u16-ph-01",
+      "type": "letter_sound",
+      "titleVi": "Âm chữ cái bài học: T",
+      "ruleVi": "Bấm vào loa để nghe và đọc to theo giọng chuẩn SGK nhé!",
+      "items": [
+        {
+          "text": "T",
+          "ipa": "/tiː/",
+          "audioUrl": "/media/e2/audio/phonics/unit-16/ph-01.mp3",
+          "highlight": "T"
+        },
+        {
+          "text": "t",
+          "ipa": "/t/",
+          "audioUrl": "/media/e2/audio/phonics/unit-16/ph-02.mp3",
+          "highlight": "t"
+        }
+      ]
+    }
+  ],
   "exercises": [
     {
       "id": "e2-u16-std-01",

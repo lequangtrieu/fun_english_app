@@ -182,7 +182,6 @@
               "questionEn": "Who's that?",
               "answerEn": "It's my brother.",
               "imageUrl": "/media/e3/vocab/unit-11/brother.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-11/l1-p04.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-11/l1-p01.mp3"
             },
             {
@@ -192,7 +191,6 @@
               "questionEn": "Who's this?",
               "answerEn": "It's my sister.",
               "imageUrl": "/media/e3/vocab/unit-11/sister.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-11/l1-p04.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-11/l1-p01.mp3"
             }
           ]
@@ -268,7 +266,6 @@
               "questionEn": "How old is she?",
               "answerEn": "She's eighteen.",
               "imageUrl": "/media/e3/vocab/unit-11/eighteen.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-11/l2-p04.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-11/l2-p01.mp3"
             },
             {
@@ -278,7 +275,6 @@
               "questionEn": "How old is he?",
               "answerEn": "He's nineteen.",
               "imageUrl": "/media/e3/vocab/unit-11/nineteen.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-11/l2-p04.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-11/l2-p01.mp3"
             }
           ]

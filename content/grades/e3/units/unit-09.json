@@ -170,7 +170,6 @@
               "questionEn": "What colour is it?",
               "answerEn": "It's brown.",
               "imageUrl": "/media/e3/vocab/unit-09/brown.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-09/l1-p02.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-09/l1-p01.mp3"
             },
             {
@@ -180,7 +179,6 @@
               "questionEn": "What colour is it?",
               "answerEn": "It's red.",
               "imageUrl": "/media/e3/vocab/unit-09/red.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-09/l1-p02.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-09/l1-p01.mp3"
             },
             {
@@ -190,7 +188,6 @@
               "questionEn": "What colour is it?",
               "answerEn": "It's yellow.",
               "imageUrl": "/media/e3/vocab/unit-09/yellow.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-09/l1-p02.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-09/l1-p01.mp3"
             }
           ]
@@ -256,7 +253,6 @@
               "questionEn": "What colour are they?",
               "answerEn": "They're green.",
               "imageUrl": "/media/e3/vocab/unit-09/green.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-09/l2-p02.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-09/l2-p01.mp3"
             },
             {
@@ -266,7 +262,6 @@
               "questionEn": "What colour are they?",
               "answerEn": "They're white.",
               "imageUrl": "/media/e3/vocab/unit-09/white.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-09/l2-p02.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-09/l2-p01.mp3"
             },
             {
@@ -276,7 +271,6 @@
               "questionEn": "What colour are they?",
               "answerEn": "They're black.",
               "imageUrl": "/media/e3/vocab/unit-09/black.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-09/l2-p02.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-09/l2-p01.mp3"
             }
           ]

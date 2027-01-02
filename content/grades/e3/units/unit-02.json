@@ -16,7 +16,7 @@
       "ipa": "/næm/",
       "meaningVi": "bạn Nam",
       "lesson": 1,
-      "imageUrl": "/media/e3/vocab/unit-02/eight.webp",
+      "imageUrl": "/media/e3/vocab/unit-02/nam.webp",
       "audioUrl": "/media/e3/audio/vocab/unit-02/nam.mp3",
       "exampleEn": "My name's Nam.",
       "exampleVi": "Tên mình là Nam.",
@@ -33,7 +33,7 @@
       "ipa": "/bɪl/",
       "meaningVi": "bạn Bill",
       "lesson": 1,
-      "imageUrl": "/media/e3/vocab/unit-02/my.webp",
+      "imageUrl": "/media/e3/vocab/unit-02/bill.webp",
       "audioUrl": "/media/e3/audio/vocab/unit-02/bill.mp3",
       "exampleEn": "My name's Bill.",
       "exampleVi": "Tên mình là Bill.",
@@ -49,7 +49,7 @@
       "ipa": "/lɪn/",
       "meaningVi": "bạn Linh",
       "lesson": 1,
-      "imageUrl": "/media/e3/vocab/unit-02/name.webp",
+      "imageUrl": "/media/e3/vocab/unit-02/linh.webp",
       "audioUrl": "/media/e3/audio/vocab/unit-02/linh.mp3",
       "exampleEn": "My name's Linh.",
       "exampleVi": "Tên mình là Linh.",
@@ -65,7 +65,7 @@
       "ipa": "/ˈmeəri/",
       "meaningVi": "bạn Mary",
       "lesson": 1,
-      "imageUrl": "/media/e3/vocab/unit-02/nine.webp",
+      "imageUrl": "/media/e3/vocab/unit-02/mary.webp",
       "audioUrl": "/media/e3/audio/vocab/unit-02/mary.mp3",
       "exampleEn": "My name's Mary.",
       "exampleVi": "Tên mình là Mary.",
@@ -159,7 +159,7 @@
               "vi": "bạn Nam",
               "questionEn": "What's your name?",
               "answerEn": "My name's Nam.",
-              "imageUrl": "/media/e3/vocab/unit-02/eight.webp",
+              "imageUrl": "/media/e3/vocab/unit-02/nam.webp",
               "audioUrl": "/media/e3/audio/patterns/unit-02/l1-p02.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-02/l1-p01.mp3"
             },
@@ -169,8 +169,7 @@
               "vi": "bạn Bill",
               "questionEn": "What's your name?",
               "answerEn": "My name's Bill.",
-              "imageUrl": "/media/e3/vocab/unit-02/my.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-02/l1-p02.mp3",
+              "imageUrl": "/media/e3/vocab/unit-02/bill.webp",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-02/l1-p01.mp3"
             },
             {
@@ -179,8 +178,7 @@
               "vi": "bạn Linh",
               "questionEn": "What's your name?",
               "answerEn": "My name's Linh.",
-              "imageUrl": "/media/e3/vocab/unit-02/name.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-02/l1-p02.mp3",
+              "imageUrl": "/media/e3/vocab/unit-02/linh.webp",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-02/l1-p01.mp3"
             },
             {
@@ -189,8 +187,7 @@
               "vi": "bạn Mary",
               "questionEn": "What's your name?",
               "answerEn": "My name's Mary.",
-              "imageUrl": "/media/e3/vocab/unit-02/nine.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-02/l1-p02.mp3",
+              "imageUrl": "/media/e3/vocab/unit-02/mary.webp",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-02/l1-p01.mp3"
             }
           ]
@@ -270,7 +267,6 @@
               "questionEn": "How old are you?",
               "answerEn": "I'm eight years old.",
               "imageUrl": "/media/e3/vocab/unit-02/eight.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-02/l2-p02.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-02/l2-p01.mp3"
             },
             {
@@ -280,7 +276,6 @@
               "questionEn": "How old are you?",
               "answerEn": "I'm nine years old.",
               "imageUrl": "/media/e3/vocab/unit-02/nine.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-02/l2-p02.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-02/l2-p01.mp3"
             },
             {
@@ -290,7 +285,6 @@
               "questionEn": "How old are you?",
               "answerEn": "I'm ten years old.",
               "imageUrl": "/media/e3/vocab/unit-02/ten.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-02/l2-p02.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-02/l2-p01.mp3"
             }
           ]
@@ -342,22 +336,27 @@
       "transcript": "eight",
       "options": [
         {
-          "id": "a",
-          "imageUrl": "/media/e3/vocab/unit-02/eight.webp",
-          "label": "Nam"
+          "id": "opt-1",
+          "imageUrl": "/media/e3/vocab/unit-02/seven.webp",
+          "label": "seven"
         },
         {
-          "id": "b",
+          "id": "opt-2",
           "imageUrl": "/media/e3/vocab/unit-02/eight.webp",
           "label": "eight"
         },
         {
-          "id": "c",
-          "imageUrl": "/media/e3/vocab/unit-02/my.webp",
-          "label": "Bill"
+          "id": "opt-3",
+          "imageUrl": "/media/e3/vocab/unit-02/nam.webp",
+          "label": "Nam"
+        },
+        {
+          "id": "opt-4",
+          "imageUrl": "/media/e3/vocab/unit-02/linh.webp",
+          "label": "Linh"
         }
       ],
-      "answerId": "b",
+      "answerId": "opt-2",
       "explanationVi": "Trong băng đọc \"eight\" nghĩa là \"tám (8)\"."
     },
     {
@@ -428,13 +427,13 @@
       "unitRef": "unit-02",
       "promptEn": "Look at the picture and choose the correct word.",
       "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
-      "imageUrl": "/media/e3/vocab/unit-02/name.webp",
+      "imageUrl": "/media/e3/vocab/unit-02/linh.webp",
       "audioUrl": "/media/e3/audio/vocab/unit-02/linh.mp3",
       "options": [
-        "eight",
-        "seven",
+        "Linh",
+        "Nam",
         "nine",
-        "Linh"
+        "Mary"
       ],
       "answer": "Linh",
       "explanationVi": "Bức tranh minh họa cho \"Linh\" (bạn Linh)."
@@ -471,28 +470,28 @@
           "id": "p1",
           "left": "Nam",
           "right": "bạn Nam",
-          "leftImageUrl": "/media/e3/vocab/unit-02/eight.webp",
+          "leftImageUrl": "/media/e3/vocab/unit-02/nam.webp",
           "leftAudioUrl": "/media/e3/audio/vocab/unit-02/nam.mp3"
         },
         {
           "id": "p2",
           "left": "Bill",
           "right": "bạn Bill",
-          "leftImageUrl": "/media/e3/vocab/unit-02/my.webp",
+          "leftImageUrl": "/media/e3/vocab/unit-02/bill.webp",
           "leftAudioUrl": "/media/e3/audio/vocab/unit-02/bill.mp3"
         },
         {
           "id": "p3",
           "left": "Linh",
           "right": "bạn Linh",
-          "leftImageUrl": "/media/e3/vocab/unit-02/name.webp",
+          "leftImageUrl": "/media/e3/vocab/unit-02/linh.webp",
           "leftAudioUrl": "/media/e3/audio/vocab/unit-02/linh.mp3"
         },
         {
           "id": "p4",
           "left": "Mary",
           "right": "bạn Mary",
-          "leftImageUrl": "/media/e3/vocab/unit-02/nine.webp",
+          "leftImageUrl": "/media/e3/vocab/unit-02/mary.webp",
           "leftAudioUrl": "/media/e3/audio/vocab/unit-02/mary.mp3"
         }
       ],

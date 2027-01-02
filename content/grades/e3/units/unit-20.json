@@ -129,7 +129,7 @@
       "ipa": "/ˈdɑːnsɪŋ/",
       "meaningVi": "đang nhảy múa",
       "lesson": 2,
-      "imageUrl": "/media/e3/vocab/unit-20/tiger.webp",
+      "imageUrl": "/media/e3/vocab/unit-20/dancing.webp",
       "audioUrl": "/media/e3/audio/vocab/unit-20/dancing.mp3",
       "exampleEn": "It's dancing.",
       "exampleVi": "Nó đang nhảy múa.",
@@ -170,7 +170,6 @@
               "questionEn": "What can you see?",
               "answerEn": "I can see a horse.",
               "imageUrl": "/media/e3/vocab/unit-20/horse.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-20/l1-p02.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-20/l1-p01.mp3"
             },
             {
@@ -180,7 +179,6 @@
               "questionEn": "What can you see?",
               "answerEn": "I can see a monkey.",
               "imageUrl": "/media/e3/vocab/unit-20/monkey.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-20/l1-p02.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-20/l1-p01.mp3"
             },
             {
@@ -190,7 +188,6 @@
               "questionEn": "What can you see?",
               "answerEn": "I can see a peacock.",
               "imageUrl": "/media/e3/vocab/unit-20/peacock.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-20/l1-p02.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-20/l1-p01.mp3"
             }
           ]
@@ -256,7 +253,6 @@
               "questionEn": "What's the monkey doing?",
               "answerEn": "It's swinging.",
               "imageUrl": "/media/e3/vocab/unit-20/swinging.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-20/l2-p02.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-20/l2-p01.mp3"
             },
             {
@@ -266,7 +262,6 @@
               "questionEn": "What's the tiger doing?",
               "answerEn": "It's climbing.",
               "imageUrl": "/media/e3/vocab/unit-20/climbing.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-20/l2-p02.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-20/l2-p01.mp3"
             },
             {
@@ -275,8 +270,7 @@
               "vi": "nhảy múa",
               "questionEn": "What's the elephant doing?",
               "answerEn": "It's dancing.",
-              "imageUrl": "/media/e3/vocab/unit-20/tiger.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-20/l2-p02.mp3",
+              "imageUrl": "/media/e3/vocab/unit-20/dancing.webp",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-20/l2-p01.mp3"
             }
           ]

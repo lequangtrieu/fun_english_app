@@ -270,7 +270,6 @@
               "questionEn": "What do you do at break time?",
               "answerEn": "I chat with my friends.",
               "imageUrl": "/media/e3/vocab/unit-10/chat.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-10/l2-p02.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-10/l2-p01.mp3"
             },
             {
@@ -280,7 +279,6 @@
               "questionEn": "What do you do at break time?",
               "answerEn": "I play football.",
               "imageUrl": "/media/e3/vocab/unit-10/play-football.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-10/l2-p02.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-10/l2-p01.mp3"
             },
             {
@@ -290,7 +288,6 @@
               "questionEn": "What do you do at break time?",
               "answerEn": "I play table tennis.",
               "imageUrl": "/media/e3/vocab/unit-10/play-table-tennis.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-10/l2-p02.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-10/l2-p01.mp3"
             }
           ]
@@ -571,27 +568,25 @@
       "unitRef": "unit-10",
       "promptEn": "Arrange the letters to make the correct word.",
       "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
-      "imageUrl": "/media/e3/vocab/unit-10/play-volleyball.webp",
-      "audioUrl": "/media/e3/audio/vocab/unit-10/play-volleyball.mp3",
-      "meaningVi": "chơi bóng chuyền",
-      "answer": "play volleyball",
+      "imageUrl": "/media/e3/vocab/unit-10/play-football.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-10/play-football.mp3",
+      "meaningVi": "chơi bóng đá",
+      "answer": "play football",
       "scrambledLetters": [
-        "y",
-        "l",
-        "e",
+        "t",
         "o",
-        "y",
+        "f",
+        "a",
         "b",
         "l",
-        "v",
-        "p",
         "a",
+        "o",
+        "p",
         "l",
         "l",
-        "l",
-        "a"
+        "y"
       ],
-      "explanationVi": "Đáp án đúng là \"play volleyball\" (chơi bóng chuyền)."
+      "explanationVi": "Đáp án đúng là \"play football\" (chơi bóng đá)."
     },
     {
       "id": "e3-u10-adv-01",

@@ -118,7 +118,28 @@
       ]
     }
   ],
-  "phonics": [],
+  "phonics": [
+    {
+      "id": "e1-u12-ph-01",
+      "type": "letter_sound",
+      "titleVi": "Âm chữ cái bài học: L",
+      "ruleVi": "Bấm vào loa để nghe và đọc to theo giọng chuẩn SGK nhé!",
+      "items": [
+        {
+          "text": "L",
+          "ipa": "/el/",
+          "audioUrl": "/media/e1/audio/phonics/unit-12/ph-01.mp3",
+          "highlight": "L"
+        },
+        {
+          "text": "l",
+          "ipa": "/l/",
+          "audioUrl": "/media/e1/audio/phonics/unit-12/ph-02.mp3",
+          "highlight": "l"
+        }
+      ]
+    }
+  ],
   "exercises": [
     {
       "id": "e1-u12-std-01",

@@ -129,16 +129,16 @@
       "exampleAudioUrl": "/media/e4/audio/patterns/unit-07/l2-p05.mp3"
     },
     {
-      "id": "e4-u07-english-monday",
-      "word": "English, Monday",
+      "id": "e4-u07-monday",
+      "word": "Monday",
       "partOfSpeech": "n",
-      "ipa": "/ˈɪŋɡlɪʃ/",
-      "meaningVi": "môn Tiếng Anh",
+      "ipa": "/ˈmʌndeɪ/",
+      "meaningVi": "thứ Hai",
       "lesson": 2,
-      "imageUrl": "/media/e4/vocab/unit-07/english.webp",
-      "audioUrl": "/media/e4/audio/vocab/unit-07/english-monday.mp3",
-      "exampleEn": "I have English on Mondays.",
-      "exampleVi": "Mình có môn Tiếng Anh vào các ngày thứ Hai.",
+      "imageUrl": "/media/e4/vocab/unit-07/monday.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-07/monday.mp3",
+      "exampleEn": "When do you have English? – I have it on Monday.",
+      "exampleVi": "Bạn có môn Tiếng Anh vào khi nào? – Mình có vào thứ Hai.",
       "tags": [
         "hk1",
         "unit-07"

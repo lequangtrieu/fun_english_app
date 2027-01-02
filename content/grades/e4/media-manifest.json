@@ -1,9 +1,9 @@
 {
   "grade": "e4",
-  "generatedAt": "2027-01-02T01:20:41Z",
+  "generatedAt": "2027-01-02T06:34:46Z",
   "baseUrl": "https://pub-96b6e592ec6d48f9b978617769402e6a.r2.dev",
-  "totalFiles": 1052,
-  "totalBytes": 23738316,
+  "totalFiles": 1071,
+  "totalBytes": 24196841,
   "files": {
     "/media/e4/audio/dialogues/unit-01/l1-d01.mp3": {
       "bytes": 9342,
@@ -4235,6 +4235,16 @@
       "sha256": "250c3aaeab6bbb7a44319d1eeda7ff86f92835c13d8c49ec1c9b8dd03c82279b",
       "uploaded": true
     },
+    "/media/e4/audio/vocab/unit-17/bakery.mp3": {
+      "bytes": 10910,
+      "sha256": "113e6651119ae37f3244c9802e32dea6df2d56adcd05a745af242e8b1370a5b9",
+      "uploaded": true
+    },
+    "/media/e4/audio/vocab/unit-17/bookshop.mp3": {
+      "bytes": 11223,
+      "sha256": "8be83a927537fe1acef1060049f417a605e4473e9b6b213007676c22bbc85ddd",
+      "uploaded": true
+    },
     "/media/e4/audio/vocab/unit-17/go-straight.mp3": {
       "bytes": 15612,
       "sha256": "3c357df119b61737f1fd59cbdda2eef67d2cdc66fb758a2fa9001193d6034030",
@@ -4243,6 +4253,11 @@
     "/media/e4/audio/vocab/unit-17/stop.mp3": {
       "bytes": 11223,
       "sha256": "e5262c1bad4a1a8c9aef83b20b9482fa4153549ae4174ea80575c346c388d5f5",
+      "uploaded": true
+    },
+    "/media/e4/audio/vocab/unit-17/supermarket.mp3": {
+      "bytes": 16552,
+      "sha256": "5a89985b5a220c4a6999660f6708d0fbc387ca675be6f40750ff346b2d91566a",
       "uploaded": true
     },
     "/media/e4/audio/vocab/unit-17/turn-left.mp3": {
@@ -4640,6 +4655,11 @@
       "sha256": "95c4bffda35a13112fc3fc4bc915c666dc12ccd793b1cb5dc9b3e0348106c2e3",
       "uploaded": true
     },
+    "/media/e4/vocab/unit-05/yes.webp": {
+      "bytes": 6368,
+      "sha256": "45659a5a350f07cb40a6a2c996269b9ae6bb01e8ecf07365817550430ac54874",
+      "uploaded": true
+    },
     "/media/e4/vocab/unit-06/city.webp": {
       "bytes": 30630,
       "sha256": "b46f8d03ac6cb060b56566f85e2fabb9f8d02972bc64575ef468f2678195d5a6",
@@ -4658,6 +4678,11 @@
     "/media/e4/vocab/unit-06/mountains.webp": {
       "bytes": 19456,
       "sha256": "6c2820d57bd9f888a675e3a412a908e58e517043377b7fd58a22f3cf56143305",
+      "uploaded": true
+    },
+    "/media/e4/vocab/unit-06/one.webp": {
+      "bytes": 8064,
+      "sha256": "2212561581955cde2622c6a99fc33a3ba9ce43cc9ae2c0d2b042ae6bb71eec6d",
       "uploaded": true
     },
     "/media/e4/vocab/unit-06/playground.webp": {
@@ -4695,6 +4720,11 @@
       "sha256": "3a0e7272fd3fd45d0d09114579c5ae5b87e1ad95de6fcd64dd1a4be6834f63a6",
       "uploaded": true
     },
+    "/media/e4/vocab/unit-07/monday.webp": {
+      "bytes": 5438,
+      "sha256": "8730a599d5ce10c6f709fc8f720e20e70766374b41bb23ad27442d90592f36d1",
+      "uploaded": true
+    },
     "/media/e4/vocab/unit-07/music.webp": {
       "bytes": 23340,
       "sha256": "baf6bf51d7d235c2682e9066de0c7b23e67d64acb0b892e19a49bb9868c5f46a",
@@ -4710,6 +4740,11 @@
       "sha256": "e66514765091df7e07cc231cb79b03d940bc0d4470bd0f89f80f21e03e2026de",
       "uploaded": true
     },
+    "/media/e4/vocab/unit-08/art.webp": {
+      "bytes": 20646,
+      "sha256": "999c4b0d87442dfadf95e45ddedbe450adb42fa3871787abf7d0af790d2e7835",
+      "uploaded": true
+    },
     "/media/e4/vocab/unit-08/because.webp": {
       "bytes": 29634,
       "sha256": "d9b17404297c3e7f8e1ccd12b83c2a3ddcbc15f6a013cf1a33a6d28ade9a3a7f",
@@ -4720,6 +4755,11 @@
       "sha256": "e76ee14ac548a6fc2a3373a4f3e69094f5a37a14109a4a5736e150a0c6c6e597",
       "uploaded": true
     },
+    "/media/e4/vocab/unit-08/english.webp": {
+      "bytes": 29590,
+      "sha256": "b678a84472a58c5e434b24b99cb9fb2f8b6f743a972b5c45c0cc72beb061d167",
+      "uploaded": true
+    },
     "/media/e4/vocab/unit-08/it-information-technology.webp": {
       "bytes": 19520,
       "sha256": "00205fafb45ecb2de453a1aa2ed13f7663e515977de47b0bedee9463d08666ed",
@@ -4728,6 +4768,16 @@
     "/media/e4/vocab/unit-08/maths-teacher.webp": {
       "bytes": 9732,
       "sha256": "30308e96ff7ec696454b1d4f371d3086bdd40e5a992576cf7768fe2f5495bf91",
+      "uploaded": true
+    },
+    "/media/e4/vocab/unit-08/maths.webp": {
+      "bytes": 27608,
+      "sha256": "3a0e7272fd3fd45d0d09114579c5ae5b87e1ad95de6fcd64dd1a4be6834f63a6",
+      "uploaded": true
+    },
+    "/media/e4/vocab/unit-08/music.webp": {
+      "bytes": 23340,
+      "sha256": "baf6bf51d7d235c2682e9066de0c7b23e67d64acb0b892e19a49bb9868c5f46a",
       "uploaded": true
     },
     "/media/e4/vocab/unit-08/pe-physical-education.webp": {
@@ -4760,6 +4810,11 @@
       "sha256": "83c046fcc4d815e816cebe6d81c28c39dc2d72ffe7c968d97639b4cddf7a1b25",
       "uploaded": true
     },
+    "/media/e4/vocab/unit-09/may.webp": {
+      "bytes": 9448,
+      "sha256": "c941b6de66c4444afa21f11bc3279b3562ceb7be05190f86b2f23486b0d34484",
+      "uploaded": true
+    },
     "/media/e4/vocab/unit-09/november.webp": {
       "bytes": 9896,
       "sha256": "8ea31f69d3833998afa1efb54faeefe9040060b4b6fda3cf5335e362c2422347",
@@ -4785,6 +4840,11 @@
       "sha256": "9095a7060d4389ae196db9fc41ac010f85f6088ec3b3c4c034b6d523676843bd",
       "uploaded": true
     },
+    "/media/e4/vocab/unit-10/at-the-zoo.webp": {
+      "bytes": 38640,
+      "sha256": "2081db579b75be08dd71a04225e8dadef1b229b31ed673d9759bb934176e521f",
+      "uploaded": true
+    },
     "/media/e4/vocab/unit-10/bangkok.webp": {
       "bytes": 44300,
       "sha256": "7bd5f7324440e422b461560c4f0b3982ee718447d5a8667723ddd907a7eab116",
@@ -4808,6 +4868,11 @@
     "/media/e4/vocab/unit-10/last.webp": {
       "bytes": 14468,
       "sha256": "510be6d5780533b49a006f9ac7931c9a57e6574e8f1f2c7557aeec055851d47b",
+      "uploaded": true
+    },
+    "/media/e4/vocab/unit-10/london.webp": {
+      "bytes": 32170,
+      "sha256": "7752eac217a244e7b9964da2679cbf8a1a75c0a8554f09b19d77ae505d559450",
       "uploaded": true
     },
     "/media/e4/vocab/unit-10/sydney.webp": {
@@ -4868,6 +4933,11 @@
     "/media/e4/vocab/unit-12/actor.webp": {
       "bytes": 7768,
       "sha256": "b6f85357695bb084af8bd62ec7f25d4a04adf392f1982ed403650467c8a39fd7",
+      "uploaded": true
+    },
+    "/media/e4/vocab/unit-12/at-a-school.webp": {
+      "bytes": 49622,
+      "sha256": "fcbf1f53b09990099a9e2c3003ede6a6bf43d7e35edc1fa76914c1017bf46d42",
       "uploaded": true
     },
     "/media/e4/vocab/unit-12/factory.webp": {
@@ -5085,6 +5155,16 @@
       "sha256": "914afab871546ab35f86f114df01615ec402d14b5cd43e2fa6ca017c0092d10b",
       "uploaded": true
     },
+    "/media/e4/vocab/unit-17/bakery.webp": {
+      "bytes": 42634,
+      "sha256": "beb006db9f60fdf7c89da5dccfa59f33c12b92561d27aea6d9c970f38b0c480a",
+      "uploaded": true
+    },
+    "/media/e4/vocab/unit-17/bookshop.webp": {
+      "bytes": 51026,
+      "sha256": "609b3979ca501012d451df96b107fbcbaad81c17a35d9795419dd6c49ae7965e",
+      "uploaded": true
+    },
     "/media/e4/vocab/unit-17/get-to.webp": {
       "bytes": 13712,
       "sha256": "3173f4553e4c34d998bb82e8b340eb82903627108f9e2f45499bcf51ae4d879e",
@@ -5108,6 +5188,11 @@
     "/media/e4/vocab/unit-17/stop.webp": {
       "bytes": 3034,
       "sha256": "5ef82297400ec2f3097d7200087cdcecfa9cd1040ae31d20cb260a1b09949e68",
+      "uploaded": true
+    },
+    "/media/e4/vocab/unit-17/supermarket.webp": {
+      "bytes": 36452,
+      "sha256": "e8e1ecac834f5ed4f6e66d44dd5a11e738d93ca965009d7a086350fd6b0462de",
       "uploaded": true
     },
     "/media/e4/vocab/unit-17/turn-left.webp": {
@@ -5240,9 +5325,19 @@
       "sha256": "2c529572ececfb60623c5a85b9895abaab8dcad90bbf7e2e9f35f052285b4175",
       "uploaded": true
     },
+    "/media/e4/vocab/unit-20/dancing-around-the-campfire.webp": {
+      "bytes": 20024,
+      "sha256": "3653b5c15367952a4b91caeb375d28cce78c6824938e6acabb64def3e0cdcb44",
+      "uploaded": true
+    },
     "/media/e4/vocab/unit-20/play-card-games.webp": {
       "bytes": 36310,
       "sha256": "420019a0148b9ac300792a03f3a2a078c35d5f97a13dbdabb1396d9018e407a8",
+      "uploaded": true
+    },
+    "/media/e4/vocab/unit-20/playing-tug-of-war.webp": {
+      "bytes": 18770,
+      "sha256": "87b3fe8d6c265f90a13fb01f656f1277db70656ab82025e585490d3922c9631a",
       "uploaded": true
     },
     "/media/e4/vocab/unit-20/put-up-a-tent.webp": {

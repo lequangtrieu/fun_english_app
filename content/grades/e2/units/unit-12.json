@@ -119,7 +119,28 @@
       ]
     }
   ],
-  "phonics": [],
+  "phonics": [
+    {
+      "id": "e2-u12-ph-01",
+      "type": "letter_sound",
+      "titleVi": "Âm chữ cái bài học: A",
+      "ruleVi": "Bấm vào loa để nghe và đọc to theo giọng chuẩn SGK nhé!",
+      "items": [
+        {
+          "text": "a",
+          "ipa": "/eɪ/",
+          "audioUrl": "/media/e2/audio/phonics/unit-12/ph-01.mp3",
+          "highlight": "a"
+        },
+        {
+          "text": "a",
+          "ipa": "/eɪ/",
+          "audioUrl": "/media/e2/audio/phonics/unit-12/ph-02.mp3",
+          "highlight": "a"
+        }
+      ]
+    }
+  ],
   "exercises": [
     {
       "id": "e2-u12-std-01",

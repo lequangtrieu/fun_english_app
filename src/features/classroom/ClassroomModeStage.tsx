@@ -32,6 +32,7 @@ import { getGradeProfile } from '@/config/gradeProfiles';
 import { getMediaUrl } from '@/lib/media/mediaUrl';
 import { audioManager } from '@/lib/audio/AudioManager';
 import { AudioPlayButton } from '@/components/audio/AudioPlayButton';
+import { PhonicsLetterBar } from '@/features/vocab/PhonicsLetterBar';
 import { Emphasis } from '@/features/patterns/StructureFormulaView';
 import { ClassroomTimerBar } from './ClassroomTimerBar';
 import { ClassroomTheoryStage } from './ClassroomTheoryStage';
@@ -545,6 +546,7 @@ export function ClassroomModeStage({
         {/* ================= MODE 1: GIANT FLASHCARD STAGE ================= */}
         {stageMode === 'vocab' && currentCard && (
           <div className="max-w-6xl w-full mx-auto my-auto space-y-3">
+            <PhonicsLetterBar phonics={unit.phonics} compact />
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
                 {unit.vocab.some((v) => v.lesson === 1) && unit.vocab.some((v) => v.lesson === 2) && (

@@ -99,7 +99,7 @@
       "ipa": "/ɪn ðə ˈlɪvɪŋ ruːm/",
       "meaningVi": "ở trong phòng khách",
       "lesson": 2,
-      "imageUrl": "/media/e3/vocab/unit-13/living-room.webp",
+      "imageUrl": "/media/e3/vocab/unit-13/house.webp",
       "audioUrl": "/media/e3/audio/vocab/unit-13/in-the-living-room.mp3",
       "exampleEn": "They're in the living room.",
       "exampleVi": "Chúng ở trong phòng khách.",
@@ -132,7 +132,7 @@
       "ipa": "/ɒn ðə ˈteɪbl/",
       "meaningVi": "ở trên bàn",
       "lesson": 2,
-      "imageUrl": "/media/e3/vocab/unit-13/table.webp",
+      "imageUrl": "/media/e3/vocab/unit-13/lamp.webp",
       "audioUrl": "/media/e3/audio/vocab/unit-13/on-the-table.mp3",
       "exampleEn": "They're on the table.",
       "exampleVi": "Chúng ở trên bàn.",
@@ -183,7 +183,6 @@
               "questionEn": "Where's the kitchen?",
               "answerEn": "It's there.",
               "imageUrl": "/media/e3/vocab/unit-13/kitchen.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-13/l1-p04.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-13/l1-p01.mp3"
             },
             {
@@ -193,7 +192,6 @@
               "questionEn": "Where's the bathroom?",
               "answerEn": "It's here.",
               "imageUrl": "/media/e3/vocab/unit-13/bathroom.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-13/l1-p04.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-13/l1-p01.mp3"
             }
           ]
@@ -258,7 +256,7 @@
               "vi": "ở trong phòng khách",
               "questionEn": "Where are the chairs?",
               "answerEn": "They're in the living room.",
-              "imageUrl": "/media/e3/vocab/unit-13/living-room.webp",
+              "imageUrl": "/media/e3/vocab/unit-13/house.webp",
               "audioUrl": "/media/e3/audio/patterns/unit-13/l2-p04.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-13/l2-p03.mp3"
             },
@@ -269,7 +267,6 @@
               "questionEn": "Where are the chairs?",
               "answerEn": "They're in the kitchen.",
               "imageUrl": "/media/e3/vocab/unit-13/chair.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-13/l2-p04.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-13/l2-p01.mp3"
             },
             {
@@ -278,8 +275,7 @@
               "vi": "ở trên bàn",
               "questionEn": "Where are the books?",
               "answerEn": "They're on the table.",
-              "imageUrl": "/media/e3/vocab/unit-13/table.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-13/l2-p04.mp3",
+              "imageUrl": "/media/e3/vocab/unit-13/lamp.webp",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-13/l2-p01.mp3"
             }
           ]

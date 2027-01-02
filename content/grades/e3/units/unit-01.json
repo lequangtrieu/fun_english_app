@@ -16,7 +16,7 @@
       "ipa": "/ben/",
       "meaningVi": "bạn Ben",
       "lesson": 1,
-      "imageUrl": "/media/e3/vocab/unit-01/bye.webp",
+      "imageUrl": "/media/e3/vocab/unit-01/ben.webp",
       "audioUrl": "/media/e3/audio/vocab/unit-01/ben.mp3",
       "exampleEn": "I'm Ben.",
       "exampleVi": "Mình là Ben.",
@@ -33,7 +33,7 @@
       "ipa": "/maɪ/",
       "meaningVi": "bạn Mai",
       "lesson": 1,
-      "imageUrl": "/media/e3/vocab/unit-01/fine.webp",
+      "imageUrl": "/media/e3/vocab/unit-01/mai.webp",
       "audioUrl": "/media/e3/audio/vocab/unit-01/mai.mp3",
       "exampleEn": "I'm Mai.",
       "exampleVi": "Mình là Mai.",
@@ -50,7 +50,7 @@
       "ipa": "/mɪn/",
       "meaningVi": "bạn Minh",
       "lesson": 1,
-      "imageUrl": "/media/e3/vocab/unit-01/goodbye.webp",
+      "imageUrl": "/media/e3/vocab/unit-01/minh.webp",
       "audioUrl": "/media/e3/audio/vocab/unit-01/minh.mp3",
       "exampleEn": "Hi. I'm Minh.",
       "exampleVi": "Xin chào. Mình là Minh.",
@@ -66,7 +66,7 @@
       "ipa": "/ˈluːsi/",
       "meaningVi": "bạn Lucy",
       "lesson": 1,
-      "imageUrl": "/media/e3/vocab/unit-01/hello.webp",
+      "imageUrl": "/media/e3/vocab/unit-01/lucy.webp",
       "audioUrl": "/media/e3/audio/vocab/unit-01/lucy.mp3",
       "exampleEn": "Hello. I'm Lucy.",
       "exampleVi": "Xin chào. Mình là Lucy.",
@@ -146,7 +146,7 @@
               "vi": "bạn Ben",
               "questionEn": "Hello.",
               "answerEn": "I'm Ben.",
-              "imageUrl": "/media/e3/vocab/unit-01/bye.webp",
+              "imageUrl": "/media/e3/vocab/unit-01/ben.webp",
               "audioUrl": "/media/e3/audio/patterns/unit-01/l1-p02.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-01/l1-p01.mp3"
             },
@@ -156,7 +156,7 @@
               "vi": "bạn Mai",
               "questionEn": "Hi, Ben.",
               "answerEn": "I'm Mai.",
-              "imageUrl": "/media/e3/vocab/unit-01/fine.webp",
+              "imageUrl": "/media/e3/vocab/unit-01/mai.webp",
               "audioUrl": "/media/e3/audio/patterns/unit-01/l1-p04.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-01/l1-p03.mp3"
             },
@@ -166,8 +166,7 @@
               "vi": "bạn Minh",
               "questionEn": "Hi.",
               "answerEn": "I'm Minh.",
-              "imageUrl": "/media/e3/vocab/unit-01/goodbye.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-01/l1-p04.mp3",
+              "imageUrl": "/media/e3/vocab/unit-01/minh.webp",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-01/l1-p01.mp3"
             },
             {
@@ -176,8 +175,7 @@
               "vi": "bạn Lucy",
               "questionEn": "Hello, Minh.",
               "answerEn": "I'm Lucy.",
-              "imageUrl": "/media/e3/vocab/unit-01/hello.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-01/l1-p04.mp3",
+              "imageUrl": "/media/e3/vocab/unit-01/lucy.webp",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-01/l1-p01.mp3"
             }
           ]
@@ -271,8 +269,7 @@
               "questionEn": "Goodbye, Mai.",
               "answerEn": "Goodbye, Ben.",
               "imageUrl": "/media/e3/vocab/unit-01/goodbye.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-01/l2-p04.mp3",
-              "questionAudioUrl": "/media/e3/audio/patterns/unit-01/l2-p04.mp3"
+              "audioUrl": "/media/e3/audio/patterns/unit-01/l2-p04.mp3"
             },
             {
               "id": "opt-3",
@@ -280,9 +277,7 @@
               "vi": "tạm biệt (thân mật)",
               "questionEn": "Goodbye, Ben.",
               "answerEn": "Bye, Mai.",
-              "imageUrl": "/media/e3/vocab/unit-01/bye.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-01/l2-p04.mp3",
-              "questionAudioUrl": "/media/e3/audio/patterns/unit-01/l2-p04.mp3"
+              "imageUrl": "/media/e3/vocab/unit-01/bye.webp"
             }
           ]
         }
@@ -340,22 +335,27 @@
       "transcript": "Mai",
       "options": [
         {
-          "id": "a",
-          "imageUrl": "/media/e3/vocab/unit-01/goodbye.webp",
-          "label": "Minh"
-        },
-        {
-          "id": "b",
-          "imageUrl": "/media/e3/vocab/unit-01/fine.webp",
+          "id": "opt-1",
+          "imageUrl": "/media/e3/vocab/unit-01/mai.webp",
           "label": "Mai"
         },
         {
-          "id": "c",
+          "id": "opt-2",
+          "imageUrl": "/media/e3/vocab/unit-01/lucy.webp",
+          "label": "Lucy"
+        },
+        {
+          "id": "opt-3",
+          "imageUrl": "/media/e3/vocab/unit-01/goodbye.webp",
+          "label": "goodbye"
+        },
+        {
+          "id": "opt-4",
           "imageUrl": "/media/e3/vocab/unit-01/thank-you.webp",
           "label": "Fine, thank you"
         }
       ],
-      "answerId": "b",
+      "answerId": "opt-1",
       "explanationVi": "Trong băng đọc \"Mai\" nghĩa là \"bạn Mai\"."
     },
     {
@@ -370,22 +370,27 @@
       "transcript": "Ben",
       "options": [
         {
-          "id": "a",
-          "imageUrl": "/media/e3/vocab/unit-01/fine.webp",
-          "label": "Mai"
+          "id": "opt-1",
+          "imageUrl": "/media/e3/vocab/unit-01/minh.webp",
+          "label": "Minh"
         },
         {
-          "id": "b",
-          "imageUrl": "/media/e3/vocab/unit-01/bye.webp",
-          "label": "Ben"
-        },
-        {
-          "id": "c",
+          "id": "opt-2",
           "imageUrl": "/media/e3/vocab/unit-01/bye.webp",
           "label": "bye"
+        },
+        {
+          "id": "opt-3",
+          "imageUrl": "/media/e3/vocab/unit-01/goodbye.webp",
+          "label": "goodbye"
+        },
+        {
+          "id": "opt-4",
+          "imageUrl": "/media/e3/vocab/unit-01/ben.webp",
+          "label": "Ben"
         }
       ],
-      "answerId": "b",
+      "answerId": "opt-4",
       "explanationVi": "Trong băng đọc \"Ben\" nghĩa là \"bạn Ben\"."
     },
     {
@@ -445,13 +450,13 @@
       "unitRef": "unit-01",
       "promptEn": "Look at the picture and choose the correct word.",
       "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
-      "imageUrl": "/media/e3/vocab/unit-01/hello.webp",
+      "imageUrl": "/media/e3/vocab/unit-01/lucy.webp",
       "audioUrl": "/media/e3/audio/vocab/unit-01/lucy.mp3",
       "options": [
-        "Ben",
+        "Minh",
         "Lucy",
         "goodbye",
-        "bye"
+        "Ben"
       ],
       "answer": "Lucy",
       "explanationVi": "Bức tranh minh họa cho \"Lucy\" (bạn Lucy)."
@@ -469,28 +474,28 @@
           "id": "p1",
           "left": "Ben",
           "right": "bạn Ben",
-          "leftImageUrl": "/media/e3/vocab/unit-01/bye.webp",
+          "leftImageUrl": "/media/e3/vocab/unit-01/ben.webp",
           "leftAudioUrl": "/media/e3/audio/vocab/unit-01/ben.mp3"
         },
         {
           "id": "p2",
           "left": "Mai",
           "right": "bạn Mai",
-          "leftImageUrl": "/media/e3/vocab/unit-01/fine.webp",
+          "leftImageUrl": "/media/e3/vocab/unit-01/mai.webp",
           "leftAudioUrl": "/media/e3/audio/vocab/unit-01/mai.mp3"
         },
         {
           "id": "p3",
           "left": "Minh",
           "right": "bạn Minh",
-          "leftImageUrl": "/media/e3/vocab/unit-01/goodbye.webp",
+          "leftImageUrl": "/media/e3/vocab/unit-01/minh.webp",
           "leftAudioUrl": "/media/e3/audio/vocab/unit-01/minh.mp3"
         },
         {
           "id": "p4",
           "left": "Lucy",
           "right": "bạn Lucy",
-          "leftImageUrl": "/media/e3/vocab/unit-01/hello.webp",
+          "leftImageUrl": "/media/e3/vocab/unit-01/lucy.webp",
           "leftAudioUrl": "/media/e3/audio/vocab/unit-01/lucy.mp3"
         }
       ],

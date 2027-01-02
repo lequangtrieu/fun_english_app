@@ -78,16 +78,16 @@
       "exampleAudioUrl": "/media/e4/audio/patterns/unit-17/l1-p08.mp3"
     },
     {
-      "id": "e4-u17-go-straight-l2",
-      "word": "go straight",
-      "partOfSpeech": "v. phr.",
-      "ipa": "/ɡəʊ streɪt/",
-      "meaningVi": "đi thẳng",
+      "id": "e4-u17-bookshop",
+      "word": "bookshop",
+      "partOfSpeech": "n",
+      "ipa": "/ˈbʊkʃɒp/",
+      "meaningVi": "hiệu sách",
       "lesson": 2,
-      "imageUrl": "/media/e4/vocab/unit-17/go-straight.webp",
-      "audioUrl": "/media/e4/audio/vocab/unit-17/go-straight.mp3",
-      "exampleEn": "Go straight.",
-      "exampleVi": "Hãy đi thẳng.",
+      "imageUrl": "/media/e4/vocab/unit-17/bookshop.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-17/bookshop.mp3",
+      "exampleEn": "How can I get to the bookshop?",
+      "exampleVi": "Làm thế nào để mình đến hiệu sách?",
       "tags": [
         "hk2",
         "unit-17"
@@ -95,16 +95,16 @@
       "exampleAudioUrl": "/media/e4/audio/patterns/unit-17/l2-p02.mp3"
     },
     {
-      "id": "e4-u17-turn-right-l2",
-      "word": "turn right",
-      "partOfSpeech": "v. phr.",
-      "ipa": "/tɜːn ˈraɪt/",
-      "meaningVi": "rẽ phải",
+      "id": "e4-u17-bakery",
+      "word": "bakery",
+      "partOfSpeech": "n",
+      "ipa": "/ˈbeɪkəri/",
+      "meaningVi": "tiệm bánh",
       "lesson": 2,
-      "imageUrl": "/media/e4/vocab/unit-17/turn-right.webp",
-      "audioUrl": "/media/e4/audio/vocab/unit-17/turn-right.mp3",
-      "exampleEn": "Turn right.",
-      "exampleVi": "Hãy rẽ phải.",
+      "imageUrl": "/media/e4/vocab/unit-17/bakery.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-17/bakery.mp3",
+      "exampleEn": "How can I get to the bakery?",
+      "exampleVi": "Làm thế nào để mình đến tiệm bánh?",
       "tags": [
         "hk2",
         "unit-17"
@@ -112,16 +112,16 @@
       "exampleAudioUrl": "/media/e4/audio/patterns/unit-17/l2-p04.mp3"
     },
     {
-      "id": "e4-u17-turn-left-l2",
-      "word": "turn left",
-      "partOfSpeech": "v. phr.",
-      "ipa": "/tɜːn ˈleft/",
-      "meaningVi": "rẽ trái",
+      "id": "e4-u17-supermarket",
+      "word": "supermarket",
+      "partOfSpeech": "n",
+      "ipa": "/ˈsuːpəmɑːkɪt/",
+      "meaningVi": "siêu thị",
       "lesson": 2,
-      "imageUrl": "/media/e4/vocab/unit-17/turn-left.webp",
-      "audioUrl": "/media/e4/audio/vocab/unit-17/turn-left.mp3",
-      "exampleEn": "Turn left.",
-      "exampleVi": "Hãy rẽ trái.",
+      "imageUrl": "/media/e4/vocab/unit-17/supermarket.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-17/supermarket.mp3",
+      "exampleEn": "How can I get to the supermarket?",
+      "exampleVi": "Làm thế nào để mình đến siêu thị?",
       "tags": [
         "hk2",
         "unit-17"

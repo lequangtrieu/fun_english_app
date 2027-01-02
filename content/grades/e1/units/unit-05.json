@@ -75,22 +75,6 @@
         "unit-05"
       ],
       "exampleAudioUrl": "/media/e1/audio/patterns/unit-05/l3-p01.mp3"
-    },
-    {
-      "id": "e1-u05-fish-and-chips",
-      "word": "fish and chips",
-      "partOfSpeech": "phrase",
-      "ipa": "/fɪʃ ən tʃɪps/",
-      "meaningVi": "món cá tẩm bột và khoai tây chiên",
-      "lesson": 1,
-      "imageUrl": "/media/e1/vocab/unit-05/chips.webp",
-      "audioUrl": "/media/e1/audio/vocab/unit-05/fish.mp3",
-      "exampleEn": "I like fish and chips.",
-      "exampleVi": "Mình thích món cá và khoai tây chiên.",
-      "tags": [
-        "hk1",
-        "unit-05"
-      ]
     }
   ],
   "patterns": [
@@ -113,8 +97,7 @@
               "questionEn": "I like milk.",
               "answerEn": "I like milk.",
               "imageUrl": "/media/e1/vocab/unit-05/milk.webp",
-              "audioUrl": "/media/e1/audio/patterns/unit-05/l3-p01.mp3",
-              "questionAudioUrl": "/media/e1/audio/patterns/unit-05/l3-p01.mp3"
+              "audioUrl": "/media/e1/audio/patterns/unit-05/l3-p01.mp3"
             },
             {
               "id": "opt-2",
@@ -123,8 +106,7 @@
               "questionEn": "This is fish.",
               "answerEn": "This is fish.",
               "imageUrl": "/media/e1/vocab/unit-05/fish.webp",
-              "audioUrl": "/media/e1/audio/patterns/unit-05/l2-p01.mp3",
-              "questionAudioUrl": "/media/e1/audio/patterns/unit-05/l2-p01.mp3"
+              "audioUrl": "/media/e1/audio/patterns/unit-05/l2-p01.mp3"
             },
             {
               "id": "opt-3",
@@ -133,8 +115,7 @@
               "questionEn": "This is chicken.",
               "answerEn": "This is chicken.",
               "imageUrl": "/media/e1/vocab/unit-05/chicken.webp",
-              "audioUrl": "/media/e1/audio/patterns/unit-05/l2-p02.mp3",
-              "questionAudioUrl": "/media/e1/audio/patterns/unit-05/l2-p02.mp3"
+              "audioUrl": "/media/e1/audio/patterns/unit-05/l2-p02.mp3"
             },
             {
               "id": "opt-4",
@@ -142,9 +123,7 @@
               "vi": "Mình thích khoai tây chiên.",
               "questionEn": "I like chips.",
               "answerEn": "I like chips.",
-              "imageUrl": "/media/e1/vocab/unit-05/chips.webp",
-              "audioUrl": "/media/e1/audio/vocab/unit-05/chips.mp3",
-              "questionAudioUrl": "/media/e1/audio/vocab/unit-05/chips.mp3"
+              "imageUrl": "/media/e1/vocab/unit-05/chips.webp"
             }
           ]
         }
@@ -152,7 +131,28 @@
       "dialogues": []
     }
   ],
-  "phonics": [],
+  "phonics": [
+    {
+      "id": "e1-u05-ph-01",
+      "type": "letter_sound",
+      "titleVi": "Âm chữ cái bài học: I",
+      "ruleVi": "Bấm vào loa để nghe và đọc to theo giọng chuẩn SGK nhé!",
+      "items": [
+        {
+          "text": "I",
+          "ipa": "/aɪ/",
+          "audioUrl": "/media/e1/audio/phonics/unit-05/ph-01.mp3",
+          "highlight": "I"
+        },
+        {
+          "text": "i",
+          "ipa": "/ɪ/",
+          "audioUrl": "/media/e1/audio/phonics/unit-05/ph-02.mp3",
+          "highlight": "i"
+        }
+      ]
+    }
+  ],
   "exercises": [
     {
       "id": "e1-u05-std-01",

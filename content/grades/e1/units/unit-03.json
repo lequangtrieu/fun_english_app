@@ -95,8 +95,7 @@
               "questionEn": "This is my bag.",
               "answerEn": "This is my bag.",
               "imageUrl": "/media/e1/vocab/unit-03/bag.webp",
-              "audioUrl": "/media/e1/audio/patterns/unit-03/l3-p01.mp3",
-              "questionAudioUrl": "/media/e1/audio/patterns/unit-03/l3-p01.mp3"
+              "audioUrl": "/media/e1/audio/patterns/unit-03/l3-p01.mp3"
             },
             {
               "id": "opt-2",
@@ -104,9 +103,7 @@
               "vi": "Đây là quả táo của mình.",
               "questionEn": "This is my apple.",
               "answerEn": "This is my apple.",
-              "imageUrl": "/media/e1/vocab/unit-03/apple.webp",
-              "audioUrl": "/media/e1/audio/vocab/unit-03/apple.mp3",
-              "questionAudioUrl": "/media/e1/audio/vocab/unit-03/apple.mp3"
+              "imageUrl": "/media/e1/vocab/unit-03/apple.webp"
             },
             {
               "id": "opt-3",
@@ -114,9 +111,7 @@
               "vi": "Đây là lon đồ uống của mình.",
               "questionEn": "This is my can.",
               "answerEn": "This is my can.",
-              "imageUrl": "/media/e1/vocab/unit-03/can.webp",
-              "audioUrl": "/media/e1/audio/vocab/unit-03/can.mp3",
-              "questionAudioUrl": "/media/e1/audio/vocab/unit-03/can.mp3"
+              "imageUrl": "/media/e1/vocab/unit-03/can.webp"
             },
             {
               "id": "opt-4",
@@ -124,9 +119,7 @@
               "vi": "Đây là cái mũ của mình.",
               "questionEn": "This is my hat.",
               "answerEn": "This is my hat.",
-              "imageUrl": "/media/e1/vocab/unit-03/hat.webp",
-              "audioUrl": "/media/e1/audio/vocab/unit-03/hat.mp3",
-              "questionAudioUrl": "/media/e1/audio/vocab/unit-03/hat.mp3"
+              "imageUrl": "/media/e1/vocab/unit-03/hat.webp"
             }
           ]
         }
@@ -134,7 +127,28 @@
       "dialogues": []
     }
   ],
-  "phonics": [],
+  "phonics": [
+    {
+      "id": "e1-u03-ph-01",
+      "type": "letter_sound",
+      "titleVi": "Âm chữ cái bài học: A",
+      "ruleVi": "Bấm vào loa để nghe và đọc to theo giọng chuẩn SGK nhé!",
+      "items": [
+        {
+          "text": "A",
+          "ipa": "/eɪ/",
+          "audioUrl": "/media/e1/audio/phonics/unit-03/ph-01.mp3",
+          "highlight": "A"
+        },
+        {
+          "text": "a",
+          "ipa": "/æ/",
+          "audioUrl": "/media/e1/audio/phonics/unit-03/ph-02.mp3",
+          "highlight": "a"
+        }
+      ]
+    }
+  ],
   "exercises": [
     {
       "id": "e1-u03-std-01",

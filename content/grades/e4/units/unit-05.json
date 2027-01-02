@@ -135,7 +135,7 @@
       "ipa": "/jes/",
       "meaningVi": "có / vâng",
       "lesson": 2,
-      "imageUrl": "/media/e4/vocab/unit-05/can.webp",
+      "imageUrl": "/media/e4/vocab/unit-05/yes.webp",
       "audioUrl": "/media/e4/audio/vocab/unit-05/l2-yes-2.mp3",
       "exampleEn": "Yes, he can.",
       "exampleVi": "Có, cậu ấy có thể.",
@@ -341,22 +341,27 @@
       "transcript": "roller skate",
       "options": [
         {
-          "id": "a",
+          "id": "opt-1",
+          "imageUrl": "/media/e4/vocab/unit-05/yes.webp",
+          "label": "yes"
+        },
+        {
+          "id": "opt-2",
+          "imageUrl": "/media/e4/vocab/unit-05/play-the-guitar.webp",
+          "label": "play the guitar"
+        },
+        {
+          "id": "opt-3",
+          "imageUrl": "/media/e4/vocab/unit-05/ride-a-bike.webp",
+          "label": "ride (a bike)"
+        },
+        {
+          "id": "opt-4",
           "imageUrl": "/media/e4/vocab/unit-05/roller-skate.webp",
           "label": "roller skate"
-        },
-        {
-          "id": "b",
-          "imageUrl": "/media/e4/vocab/unit-05/ride-a-horse.webp",
-          "label": "ride (a horse)"
-        },
-        {
-          "id": "c",
-          "imageUrl": "/media/e4/vocab/unit-05/can.webp",
-          "label": "yes"
         }
       ],
-      "answerId": "a",
+      "answerId": "opt-4",
       "explanationVi": "Trong băng đọc \"roller skate\" nghĩa là \"trượt pa tanh\"."
     },
     {
@@ -371,22 +376,27 @@
       "transcript": "yes",
       "options": [
         {
-          "id": "a",
-          "imageUrl": "/media/e4/vocab/unit-05/can.webp",
+          "id": "opt-1",
+          "imageUrl": "/media/e4/vocab/unit-05/roller-skate.webp",
+          "label": "roller skate"
+        },
+        {
+          "id": "opt-2",
+          "imageUrl": "/media/e4/vocab/unit-05/yes.webp",
           "label": "yes"
         },
         {
-          "id": "b",
+          "id": "opt-3",
           "imageUrl": "/media/e4/vocab/unit-05/ride-a-bike.webp",
           "label": "ride (a bike)"
         },
         {
-          "id": "c",
-          "imageUrl": "/media/e4/vocab/unit-05/roller-skate.webp",
-          "label": "roller skate"
+          "id": "opt-4",
+          "imageUrl": "/media/e4/vocab/unit-05/play-the-piano.webp",
+          "label": "play the piano"
         }
       ],
-      "answerId": "a",
+      "answerId": "opt-2",
       "explanationVi": "Trong băng đọc \"yes\" nghĩa là \"có / vâng\"."
     },
     {
@@ -397,12 +407,12 @@
       "unitRef": "unit-05",
       "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
       "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
-      "audioUrl": "/media/e4/audio/vocab/unit-05/l2-yes-2.mp3",
-      "transcript": "yes",
-      "imageUrl": "/media/e4/vocab/unit-05/can.webp",
-      "pictureLabel": "yes",
+      "audioUrl": "/media/e4/audio/vocab/unit-05/ride-a-bike.mp3",
+      "transcript": "ride (a bike)",
+      "imageUrl": "/media/e4/vocab/unit-05/ride-a-bike.webp",
+      "pictureLabel": "ride (a bike)",
       "expectedTick": true,
-      "explanationVi": "Đúng rồi! Băng đọc \"yes\" (có / vâng) khớp với tranh."
+      "explanationVi": "Đúng rồi! Băng đọc \"ride (a bike)\" (đạp xe) khớp với tranh."
     },
     {
       "id": "e4-u05-std-04",
@@ -531,7 +541,7 @@
           "id": "p4",
           "left": "yes",
           "right": "có / vâng",
-          "leftImageUrl": "/media/e4/vocab/unit-05/can.webp",
+          "leftImageUrl": "/media/e4/vocab/unit-05/yes.webp",
           "leftAudioUrl": "/media/e4/audio/vocab/unit-05/l2-yes-2.mp3"
         }
       ],

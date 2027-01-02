@@ -98,8 +98,7 @@
               "questionEn": "It's a red pen.",
               "answerEn": "It's a red pen.",
               "imageUrl": "/media/e1/vocab/unit-06/pen.webp",
-              "audioUrl": "/media/e1/audio/patterns/unit-06/l3-p01.mp3",
-              "questionAudioUrl": "/media/e1/audio/patterns/unit-06/l3-p01.mp3"
+              "audioUrl": "/media/e1/audio/patterns/unit-06/l3-p01.mp3"
             },
             {
               "id": "opt-2",
@@ -108,8 +107,7 @@
               "questionEn": "I have a red bell.",
               "answerEn": "I have a red bell.",
               "imageUrl": "/media/e1/vocab/unit-06/bell.webp",
-              "audioUrl": "/media/e1/audio/patterns/unit-06/l2-p01.mp3",
-              "questionAudioUrl": "/media/e1/audio/patterns/unit-06/l2-p01.mp3"
+              "audioUrl": "/media/e1/audio/patterns/unit-06/l2-p01.mp3"
             },
             {
               "id": "opt-3",
@@ -118,8 +116,7 @@
               "questionEn": "I have a red pencil.",
               "answerEn": "I have a red pencil.",
               "imageUrl": "/media/e1/vocab/unit-06/pencil.webp",
-              "audioUrl": "/media/e1/audio/patterns/unit-06/l2-p02.mp3",
-              "questionAudioUrl": "/media/e1/audio/patterns/unit-06/l2-p02.mp3"
+              "audioUrl": "/media/e1/audio/patterns/unit-06/l2-p02.mp3"
             },
             {
               "id": "opt-4",
@@ -127,9 +124,7 @@
               "vi": "Màu đỏ.",
               "questionEn": "It's red.",
               "answerEn": "It's red.",
-              "imageUrl": "/media/e1/vocab/unit-06/red.webp",
-              "audioUrl": "/media/e1/audio/vocab/unit-06/red.mp3",
-              "questionAudioUrl": "/media/e1/audio/vocab/unit-06/red.mp3"
+              "imageUrl": "/media/e1/vocab/unit-06/red.webp"
             }
           ]
         }
@@ -137,7 +132,28 @@
       "dialogues": []
     }
   ],
-  "phonics": [],
+  "phonics": [
+    {
+      "id": "e1-u06-ph-01",
+      "type": "letter_sound",
+      "titleVi": "Âm chữ cái bài học: E",
+      "ruleVi": "Bấm vào loa để nghe và đọc to theo giọng chuẩn SGK nhé!",
+      "items": [
+        {
+          "text": "E",
+          "ipa": "/iː/",
+          "audioUrl": "/media/e1/audio/phonics/unit-06/ph-01.mp3",
+          "highlight": "E"
+        },
+        {
+          "text": "e",
+          "ipa": "/e/",
+          "audioUrl": "/media/e1/audio/phonics/unit-06/ph-02.mp3",
+          "highlight": "e"
+        }
+      ]
+    }
+  ],
   "exercises": [
     {
       "id": "e1-u06-std-01",

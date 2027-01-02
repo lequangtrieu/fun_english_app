@@ -545,25 +545,19 @@
       "unitRef": "unit-15",
       "promptEn": "Arrange the letters to make the correct word.",
       "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
-      "imageUrl": "/media/e4/vocab/unit-15/sports-centre.webp",
-      "audioUrl": "/media/e4/audio/vocab/unit-15/sports-centre.mp3",
-      "meaningVi": "trung tâm thể thao",
-      "answer": "sports centre",
+      "imageUrl": "/media/e4/vocab/unit-15/cinema.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-15/cinema.mp3",
+      "meaningVi": "rạp chiếu phim",
+      "answer": "cinema",
       "scrambledLetters": [
-        "r",
-        "e",
-        "s",
-        "t",
-        "t",
-        "s",
+        "m",
         "c",
-        "o",
-        "p",
+        "a",
         "n",
-        "e",
-        "r"
+        "i",
+        "e"
       ],
-      "explanationVi": "Đáp án đúng là \"sports centre\" (trung tâm thể thao)."
+      "explanationVi": "Đáp án đúng là \"cinema\" (rạp chiếu phim)."
     },
     {
       "id": "e4-u15-std-10",
@@ -573,27 +567,21 @@
       "unitRef": "unit-15",
       "promptEn": "Arrange the letters to make the correct word.",
       "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
-      "imageUrl": "/media/e4/vocab/unit-15/shopping-centre.webp",
-      "audioUrl": "/media/e4/audio/vocab/unit-15/shopping-centre.mp3",
-      "meaningVi": "trung tâm mua sắm",
-      "answer": "shopping centre",
+      "imageUrl": "/media/e4/vocab/unit-15/do-yoga.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-15/does-yoga.mp3",
+      "meaningVi": "tập yoga",
+      "answer": "does yoga",
       "scrambledLetters": [
-        "g",
-        "t",
-        "p",
-        "e",
-        "n",
-        "h",
-        "i",
-        "n",
         "s",
-        "p",
         "o",
+        "g",
         "e",
-        "c",
-        "r"
+        "a",
+        "y",
+        "o",
+        "d"
       ],
-      "explanationVi": "Đáp án đúng là \"shopping centre\" (trung tâm mua sắm)."
+      "explanationVi": "Đáp án đúng là \"does yoga\" (tập yoga)."
     },
     {
       "id": "e4-u15-adv-01",

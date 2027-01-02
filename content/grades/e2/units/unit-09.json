@@ -121,7 +121,28 @@
       ]
     }
   ],
-  "phonics": [],
+  "phonics": [
+    {
+      "id": "e2-u09-ph-01",
+      "type": "letter_sound",
+      "titleVi": "Âm chữ cái bài học: Y",
+      "ruleVi": "Bấm vào loa để nghe và đọc to theo giọng chuẩn SGK nhé!",
+      "items": [
+        {
+          "text": "Y",
+          "ipa": "",
+          "audioUrl": "/media/e2/audio/phonics/unit-09/ph-01.mp3",
+          "highlight": "Y"
+        },
+        {
+          "text": "y",
+          "ipa": "/j/",
+          "audioUrl": "/media/e2/audio/phonics/unit-09/ph-02.mp3",
+          "highlight": "y"
+        }
+      ]
+    }
+  ],
   "exercises": [
     {
       "id": "e2-u09-std-01",

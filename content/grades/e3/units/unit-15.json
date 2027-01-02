@@ -182,7 +182,6 @@
               "questionEn": "Would you like some meat?",
               "answerEn": "Yes, please.",
               "imageUrl": "/media/e3/vocab/unit-15/meat.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-15/l1-p04.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-15/l1-p01.mp3"
             },
             {
@@ -192,7 +191,6 @@
               "questionEn": "Would you like some juice?",
               "answerEn": "No, thanks.",
               "imageUrl": "/media/e3/vocab/unit-15/juice.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-15/l1-p04.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-15/l1-p01.mp3"
             }
           ]
@@ -268,7 +266,6 @@
               "questionEn": "What would you like to drink?",
               "answerEn": "I'd like some water, please.",
               "imageUrl": "/media/e3/vocab/unit-15/water.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-15/l2-p04.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-15/l2-p01.mp3"
             },
             {
@@ -278,7 +275,6 @@
               "questionEn": "What would you like to drink?",
               "answerEn": "I'd like some milk, please.",
               "imageUrl": "/media/e3/vocab/unit-15/milk.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-15/l2-p04.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-15/l2-p01.mp3"
             }
           ]

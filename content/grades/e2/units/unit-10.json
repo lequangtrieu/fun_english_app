@@ -126,7 +126,28 @@
       ]
     }
   ],
-  "phonics": [],
+  "phonics": [
+    {
+      "id": "e2-u10-ph-01",
+      "type": "letter_sound",
+      "titleVi": "Âm chữ cái bài học: Z",
+      "ruleVi": "Bấm vào loa để nghe và đọc to theo giọng chuẩn SGK nhé!",
+      "items": [
+        {
+          "text": "Z",
+          "ipa": "",
+          "audioUrl": "/media/e2/audio/phonics/unit-10/ph-01.mp3",
+          "highlight": "Z"
+        },
+        {
+          "text": "z",
+          "ipa": "/z/",
+          "audioUrl": "/media/e2/audio/phonics/unit-10/ph-02.mp3",
+          "highlight": "z"
+        }
+      ]
+    }
+  ],
   "exercises": [
     {
       "id": "e2-u10-std-01",

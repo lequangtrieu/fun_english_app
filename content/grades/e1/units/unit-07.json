@@ -97,8 +97,7 @@
               "questionEn": "There's a garden.",
               "answerEn": "There's a garden.",
               "imageUrl": "/media/e1/vocab/unit-07/garden.webp",
-              "audioUrl": "/media/e1/audio/patterns/unit-07/l3-p01.mp3",
-              "questionAudioUrl": "/media/e1/audio/patterns/unit-07/l3-p01.mp3"
+              "audioUrl": "/media/e1/audio/patterns/unit-07/l3-p01.mp3"
             },
             {
               "id": "opt-2",
@@ -107,8 +106,7 @@
               "questionEn": "There's a gate.",
               "answerEn": "There's a gate.",
               "imageUrl": "/media/e1/vocab/unit-07/gate.webp",
-              "audioUrl": "/media/e1/audio/patterns/unit-07/l2-p01.mp3",
-              "questionAudioUrl": "/media/e1/audio/patterns/unit-07/l2-p01.mp3"
+              "audioUrl": "/media/e1/audio/patterns/unit-07/l2-p01.mp3"
             },
             {
               "id": "opt-3",
@@ -117,8 +115,7 @@
               "questionEn": "There's a girl.",
               "answerEn": "There's a girl.",
               "imageUrl": "/media/e1/vocab/unit-07/girl.webp",
-              "audioUrl": "/media/e1/audio/patterns/unit-07/l2-p02.mp3",
-              "questionAudioUrl": "/media/e1/audio/patterns/unit-07/l2-p02.mp3"
+              "audioUrl": "/media/e1/audio/patterns/unit-07/l2-p02.mp3"
             },
             {
               "id": "opt-4",
@@ -126,9 +123,7 @@
               "vi": "Có một con dê.",
               "questionEn": "There's a goat.",
               "answerEn": "There's a goat.",
-              "imageUrl": "/media/e1/vocab/unit-07/goat.webp",
-              "audioUrl": "/media/e1/audio/vocab/unit-07/goat.mp3",
-              "questionAudioUrl": "/media/e1/audio/vocab/unit-07/goat.mp3"
+              "imageUrl": "/media/e1/vocab/unit-07/goat.webp"
             }
           ]
         }
@@ -136,7 +131,28 @@
       "dialogues": []
     }
   ],
-  "phonics": [],
+  "phonics": [
+    {
+      "id": "e1-u07-ph-01",
+      "type": "letter_sound",
+      "titleVi": "Âm chữ cái bài học: G",
+      "ruleVi": "Bấm vào loa để nghe và đọc to theo giọng chuẩn SGK nhé!",
+      "items": [
+        {
+          "text": "G",
+          "ipa": "",
+          "audioUrl": "/media/e1/audio/phonics/unit-07/ph-01.mp3",
+          "highlight": "G"
+        },
+        {
+          "text": "g",
+          "ipa": "/ɡ/",
+          "audioUrl": "/media/e1/audio/phonics/unit-07/ph-02.mp3",
+          "highlight": "g"
+        }
+      ]
+    }
+  ],
   "exercises": [
     {
       "id": "e1-u07-std-01",

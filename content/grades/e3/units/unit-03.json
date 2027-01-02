@@ -49,7 +49,7 @@
       "ipa": "/ben/",
       "meaningVi": "bạn Ben",
       "lesson": 1,
-      "imageUrl": "/media/e3/vocab/unit-03/ms.webp",
+      "imageUrl": "/media/e3/vocab/unit-03/ben.webp",
       "audioUrl": "/media/e3/audio/vocab/unit-03/ben.mp3",
       "exampleEn": "This is Ben.",
       "exampleVi": "Đây là bạn Ben.",
@@ -66,7 +66,7 @@
       "ipa": "/maɪ/",
       "meaningVi": "bạn Mai",
       "lesson": 1,
-      "imageUrl": "/media/e3/vocab/unit-03/no.webp",
+      "imageUrl": "/media/e3/vocab/unit-03/mai.webp",
       "audioUrl": "/media/e3/audio/vocab/unit-03/mai.mp3",
       "exampleEn": "This is Mai.",
       "exampleVi": "Đây là bạn Mai.",
@@ -93,23 +93,6 @@
       "exampleAudioUrl": "/media/e3/audio/patterns/unit-03/l2-p02.mp3"
     },
     {
-      "id": "e3-u03-l2-yes-4",
-      "word": "yes",
-      "partOfSpeech": "excl",
-      "ipa": "/jes/",
-      "meaningVi": "vâng, đúng",
-      "lesson": 2,
-      "imageUrl": "/media/e3/vocab/unit-03/yes.webp",
-      "audioUrl": "/media/e3/audio/vocab/unit-03/l2-yes-4.mp3",
-      "exampleEn": "Yes, it is.",
-      "exampleVi": "Đúng rồi.",
-      "tags": [
-        "hk1",
-        "unit-03"
-      ],
-      "exampleAudioUrl": "/media/e3/audio/patterns/unit-03/l2-p02.mp3"
-    },
-    {
       "id": "e3-u03-l2-no-6",
       "word": "no",
       "partOfSpeech": "excl",
@@ -118,23 +101,6 @@
       "lesson": 2,
       "imageUrl": "/media/e3/vocab/unit-03/no.webp",
       "audioUrl": "/media/e3/audio/vocab/unit-03/l2-no-6.mp3",
-      "exampleEn": "No, it isn't.",
-      "exampleVi": "Không phải đâu.",
-      "tags": [
-        "hk1",
-        "unit-03"
-      ],
-      "exampleAudioUrl": "/media/e3/audio/patterns/unit-03/l2-p04.mp3"
-    },
-    {
-      "id": "e3-u03-l2-no-9",
-      "word": "no",
-      "partOfSpeech": "excl",
-      "ipa": "/nəʊ/",
-      "meaningVi": "không",
-      "lesson": 2,
-      "imageUrl": "/media/e3/vocab/unit-03/no.webp",
-      "audioUrl": "/media/e3/audio/vocab/unit-03/l2-no-9.mp3",
       "exampleEn": "No, it isn't.",
       "exampleVi": "Không phải đâu.",
       "tags": [
@@ -174,7 +140,6 @@
               "questionEn": "This is Mai.",
               "answerEn": "That's Ms Hoa.",
               "imageUrl": "/media/e3/vocab/unit-03/ms.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-03/l1-p02.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-03/l1-p01.mp3"
             },
             {
@@ -183,8 +148,7 @@
               "vi": "bạn Ben",
               "questionEn": "This is Ben.",
               "answerEn": "Hi, Ben.",
-              "imageUrl": "/media/e3/vocab/unit-03/ms.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-03/l1-p02.mp3",
+              "imageUrl": "/media/e3/vocab/unit-03/ben.webp",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-03/l1-p01.mp3"
             },
             {
@@ -193,8 +157,7 @@
               "vi": "bạn Mai",
               "questionEn": "This is Mai.",
               "answerEn": "Hello, Mai.",
-              "imageUrl": "/media/e3/vocab/unit-03/no.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-03/l1-p02.mp3",
+              "imageUrl": "/media/e3/vocab/unit-03/mai.webp",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-03/l1-p01.mp3"
             }
           ]
@@ -259,7 +222,7 @@
               "vi": "vâng, đúng",
               "questionEn": "Is that Bill?",
               "answerEn": "No, it isn't.",
-              "imageUrl": "/media/e3/vocab/unit-03/yes.webp",
+              "imageUrl": "/media/e3/vocab/unit-03/ben.webp",
               "audioUrl": "/media/e3/audio/patterns/unit-03/l2-p04.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-03/l2-p03.mp3"
             },
@@ -270,7 +233,6 @@
               "questionEn": "Is this Ben?",
               "answerEn": "No, it isn't.",
               "imageUrl": "/media/e3/vocab/unit-03/no.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-03/l2-p04.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-03/l2-p01.mp3"
             },
             {
@@ -279,7 +241,7 @@
               "vi": "không",
               "questionEn": "Is that Nam?",
               "answerEn": "No, it isn't. It's Minh.",
-              "imageUrl": "/media/e3/vocab/unit-03/no.webp",
+              "imageUrl": "/media/e3/vocab/unit-03/friend.webp",
               "audioUrl": "/media/e3/audio/patterns/unit-03/l2-p05.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-03/l2-p01.mp3"
             }
@@ -365,26 +327,31 @@
       "unitRef": "unit-03",
       "promptEn": "Listen and choose the correct picture.",
       "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
-      "audioUrl": "/media/e3/audio/vocab/unit-03/l2-no-9.mp3",
+      "audioUrl": "/media/e3/audio/vocab/unit-03/l2-no-6.mp3",
       "transcript": "no",
       "options": [
         {
-          "id": "a",
+          "id": "opt-1",
           "imageUrl": "/media/e3/vocab/unit-03/no.webp",
           "label": "no"
         },
         {
-          "id": "b",
-          "imageUrl": "/media/e3/vocab/unit-03/no.webp",
+          "id": "opt-2",
+          "imageUrl": "/media/e3/vocab/unit-03/yes.webp",
+          "label": "yes"
+        },
+        {
+          "id": "opt-3",
+          "imageUrl": "/media/e3/vocab/unit-03/mai.webp",
           "label": "Mai"
         },
         {
-          "id": "c",
-          "imageUrl": "/media/e3/vocab/unit-03/yes.webp",
-          "label": "yes"
+          "id": "opt-4",
+          "imageUrl": "/media/e3/vocab/unit-03/ms.webp",
+          "label": "Ms Hoa"
         }
       ],
-      "answerId": "a",
+      "answerId": "opt-1",
       "explanationVi": "Trong băng đọc \"no\" nghĩa là \"không\"."
     },
     {
@@ -506,31 +473,31 @@
       "pairs": [
         {
           "id": "p1",
-          "left": "yes",
-          "right": "vâng, đúng",
-          "leftImageUrl": "/media/e3/vocab/unit-03/yes.webp",
-          "leftAudioUrl": "/media/e3/audio/vocab/unit-03/l2-yes-2.mp3"
+          "left": "Mr Long",
+          "right": "thầy Long",
+          "leftImageUrl": "/media/e3/vocab/unit-03/mr.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-03/mr-long.mp3"
         },
         {
           "id": "p2",
-          "left": "yes",
-          "right": "vâng, đúng",
-          "leftImageUrl": "/media/e3/vocab/unit-03/yes.webp",
-          "leftAudioUrl": "/media/e3/audio/vocab/unit-03/l2-yes-4.mp3"
+          "left": "Ms Hoa",
+          "right": "cô Hoa",
+          "leftImageUrl": "/media/e3/vocab/unit-03/ms.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-03/ms-hoa.mp3"
         },
         {
           "id": "p3",
-          "left": "no",
-          "right": "không",
-          "leftImageUrl": "/media/e3/vocab/unit-03/no.webp",
-          "leftAudioUrl": "/media/e3/audio/vocab/unit-03/l2-no-6.mp3"
+          "left": "Ben",
+          "right": "bạn Ben",
+          "leftImageUrl": "/media/e3/vocab/unit-03/ben.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-03/ben.mp3"
         },
         {
           "id": "p4",
-          "left": "no",
-          "right": "không",
-          "leftImageUrl": "/media/e3/vocab/unit-03/no.webp",
-          "leftAudioUrl": "/media/e3/audio/vocab/unit-03/l2-no-9.mp3"
+          "left": "Mai",
+          "right": "bạn Mai",
+          "leftImageUrl": "/media/e3/vocab/unit-03/mai.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-03/mai.mp3"
         }
       ],
       "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."

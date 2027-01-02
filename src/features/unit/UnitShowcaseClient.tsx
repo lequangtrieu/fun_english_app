@@ -22,6 +22,7 @@ import { getMediaUrl } from '@/lib/media/mediaUrl';
 import { useProgressStore } from '@/lib/storage/useProgressStore';
 import { getUnitProgress } from '@/lib/storage/progressKeys';
 import { FlashcardDeck } from '@/features/vocab/FlashcardDeck';
+import { PhonicsLetterBar } from '@/features/vocab/PhonicsLetterBar';
 import { GuidedPatterns } from '@/features/patterns/GuidedPatterns';
 import { LessonDialogue } from '@/features/patterns/LessonDialogue';
 import { AudioPlayButton } from '@/components/audio/AudioPlayButton';
@@ -236,6 +237,10 @@ function UnitShowcaseInner({ unit }: { unit: UnitData }) {
       {/* Chặng 1: Học Từ vựng */}
       {tab === 'vocab' && (
         <div className="space-y-4">
+          <PhonicsLetterBar
+            phonics={unit.phonics}
+            onPlayStart={() => recordUnitStation(unit.grade, unit.id, 'vocabDone')}
+          />
           <FlashcardDeck
             grade={unit.grade}
             unitId={unit.id}
@@ -315,15 +320,13 @@ function UnitShowcaseInner({ unit }: { unit: UnitData }) {
                                 <p className="text-sm font-semibold text-[#64748B]">{opt.vi}</p>
                               </div>
                             </div>
-                            {opt.audioUrl && (
-                              <AudioPlayButton
-                                audioUrl={opt.audioUrl}
-                                fallbackText={opt.answerEn ?? opt.en}
-                                size="sm"
-                                showSlow={false}
-                                onPlayStart={() => recordUnitStation(unit.grade, unit.id, 'patternsDone')}
-                              />
-                            )}
+                            <AudioPlayButton
+                              audioUrl={opt.audioUrl ?? ''}
+                              fallbackText={opt.answerEn ?? opt.en}
+                              size="sm"
+                              showSlow={false}
+                              onPlayStart={() => recordUnitStation(unit.grade, unit.id, 'patternsDone')}
+                            />
                           </div>
                         ))}
                       </div>

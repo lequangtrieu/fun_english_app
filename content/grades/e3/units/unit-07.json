@@ -106,39 +106,6 @@
         "hk1",
         "unit-07"
       ]
-    },
-    {
-      "id": "e3-u07-open-the-book",
-      "word": "open the book",
-      "partOfSpeech": "v",
-      "ipa": "/ˈəʊpən/",
-      "meaningVi": "mở sách",
-      "lesson": 2,
-      "imageUrl": "/media/e3/vocab/unit-07/open.webp",
-      "audioUrl": "/media/e3/audio/vocab/unit-07/open-the-book.mp3",
-      "exampleEn": "May I open the book?",
-      "exampleVi": "Em có thể mở sách được không ạ?",
-      "tags": [
-        "hk1",
-        "unit-07"
-      ],
-      "exampleAudioUrl": "/media/e3/audio/patterns/unit-07/l2-p03.mp3"
-    },
-    {
-      "id": "e3-u07-sit-down-l2",
-      "word": "sit down",
-      "partOfSpeech": "v",
-      "ipa": "/ˈsɪt daʊn/",
-      "meaningVi": "ngồi xuống",
-      "lesson": 2,
-      "imageUrl": "/media/e3/vocab/unit-07/sit-down.webp",
-      "audioUrl": "/media/e3/audio/vocab/unit-07/sit-down.mp3",
-      "exampleEn": "May I sit down?",
-      "exampleVi": "Em có thể ngồi xuống được không ạ?",
-      "tags": [
-        "hk1",
-        "unit-07"
-      ]
     }
   ],
   "patterns": [
@@ -267,7 +234,6 @@
               "questionEn": "May I open the book?",
               "answerEn": "Yes, you can.",
               "imageUrl": "/media/e3/vocab/unit-07/open.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-07/l2-p04.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-07/l2-p01.mp3"
             },
             {
@@ -277,7 +243,6 @@
               "questionEn": "May I sit down?",
               "answerEn": "Yes, you can.",
               "imageUrl": "/media/e3/vocab/unit-07/sit-down.webp",
-              "audioUrl": "/media/e3/audio/patterns/unit-07/l2-p04.mp3",
               "questionAudioUrl": "/media/e3/audio/patterns/unit-07/l2-p01.mp3"
             }
           ]
@@ -533,25 +498,18 @@
       "unitRef": "unit-07",
       "promptEn": "Arrange the letters to make the correct word.",
       "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
-      "imageUrl": "/media/e3/vocab/unit-07/open.webp",
-      "audioUrl": "/media/e3/audio/vocab/unit-07/open-your-book.mp3",
-      "meaningVi": "mở (sách)",
-      "answer": "open your book",
+      "imageUrl": "/media/e3/vocab/unit-07/go-out.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-07/go-out.mp3",
+      "meaningVi": "đi ra ngoài",
+      "answer": "go out",
       "scrambledLetters": [
-        "o",
-        "n",
         "u",
-        "e",
+        "g",
+        "t",
         "o",
-        "y",
-        "o",
-        "o",
-        "k",
-        "r",
-        "p",
-        "b"
+        "o"
       ],
-      "explanationVi": "Đáp án đúng là \"open your book\" (mở (sách))."
+      "explanationVi": "Đáp án đúng là \"go out\" (đi ra ngoài)."
     },
     {
       "id": "e3-u07-std-10",
@@ -561,26 +519,20 @@
       "unitRef": "unit-07",
       "promptEn": "Arrange the letters to make the correct word.",
       "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
-      "imageUrl": "/media/e3/vocab/unit-07/close.webp",
-      "audioUrl": "/media/e3/audio/vocab/unit-07/close-your-book.mp3",
-      "meaningVi": "đóng, gấp (sách)",
-      "answer": "close your book",
+      "imageUrl": "/media/e3/vocab/unit-07/stand-up.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-07/stand-up.mp3",
+      "meaningVi": "đứng lên",
+      "answer": "stand up",
       "scrambledLetters": [
-        "c",
-        "o",
-        "o",
-        "y",
-        "e",
-        "r",
-        "o",
+        "d",
+        "n",
         "u",
         "s",
-        "l",
-        "k",
-        "o",
-        "b"
+        "a",
+        "p",
+        "t"
       ],
-      "explanationVi": "Đáp án đúng là \"close your book\" (đóng, gấp (sách))."
+      "explanationVi": "Đáp án đúng là \"stand up\" (đứng lên)."
     },
     {
       "id": "e3-u07-adv-01",

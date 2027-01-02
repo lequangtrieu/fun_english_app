@@ -89,9 +89,7 @@
               "vi": "Bánh pizza ngon lắm.",
               "questionEn": "The pizza is yummy.",
               "answerEn": "The pizza is yummy.",
-              "imageUrl": "/media/e2/vocab/unit-01/pizza.webp",
-              "audioUrl": "/media/e2/audio/vocab/unit-01/pizza.mp3",
-              "questionAudioUrl": "/media/e2/audio/vocab/unit-01/pizza.mp3"
+              "imageUrl": "/media/e2/vocab/unit-01/pizza.webp"
             },
             {
               "id": "opt-3",
@@ -109,7 +107,28 @@
       "dialogues": []
     }
   ],
-  "phonics": [],
+  "phonics": [
+    {
+      "id": "e2-u01-ph-01",
+      "type": "letter_sound",
+      "titleVi": "Âm chữ cái bài học: P",
+      "ruleVi": "Bấm vào loa để nghe và đọc to theo giọng chuẩn SGK nhé!",
+      "items": [
+        {
+          "text": "P",
+          "ipa": "",
+          "audioUrl": "/media/e2/audio/phonics/unit-01/ph-01.mp3",
+          "highlight": "P"
+        },
+        {
+          "text": "p",
+          "ipa": "/p/",
+          "audioUrl": "/media/e2/audio/phonics/unit-01/ph-02.mp3",
+          "highlight": "p"
+        }
+      ]
+    }
+  ],
   "exercises": [
     {
       "id": "e2-u01-std-01",

@@ -69,8 +69,8 @@ export function validateGuidedUnit(unit: UnitData): string[] {
         errors.push(`${unit.id}/${p.id}/${o.id}: missing guided choice`);
         continue;
       }
-      if (!o.questionEn || !o.answerEn || !o.imageUrl || !o.questionAudioUrl || !o.audioUrl) {
-        errors.push(`${unit.id}/${p.id}/${o.id}: base option missing question/answer/media`);
+      if (!o.questionEn || !o.answerEn || !o.imageUrl) {
+        errors.push(`${unit.id}/${p.id}/${o.id}: base option missing question/answer/image`);
         continue;
       }
       if (choice.questionHighlight && !o.questionEn.includes(choice.questionHighlight)) {

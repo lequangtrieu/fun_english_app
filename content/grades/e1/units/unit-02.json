@@ -97,8 +97,7 @@
               "questionEn": "I have a car.",
               "answerEn": "I have a car.",
               "imageUrl": "/media/e1/vocab/unit-02/car.webp",
-              "audioUrl": "/media/e1/audio/patterns/unit-02/l3-p01.mp3",
-              "questionAudioUrl": "/media/e1/audio/patterns/unit-02/l3-p01.mp3"
+              "audioUrl": "/media/e1/audio/patterns/unit-02/l3-p01.mp3"
             },
             {
               "id": "opt-2",
@@ -107,8 +106,7 @@
               "questionEn": "A cake.",
               "answerEn": "A cake.",
               "imageUrl": "/media/e1/vocab/unit-02/cake.webp",
-              "audioUrl": "/media/e1/audio/patterns/unit-02/l2-p02.mp3",
-              "questionAudioUrl": "/media/e1/audio/patterns/unit-02/l2-p02.mp3"
+              "audioUrl": "/media/e1/audio/patterns/unit-02/l2-p02.mp3"
             },
             {
               "id": "opt-3",
@@ -117,8 +115,7 @@
               "questionEn": "A cat.",
               "answerEn": "A cat.",
               "imageUrl": "/media/e1/vocab/unit-02/cat.webp",
-              "audioUrl": "/media/e1/audio/patterns/unit-02/l2-p01.mp3",
-              "questionAudioUrl": "/media/e1/audio/patterns/unit-02/l2-p01.mp3"
+              "audioUrl": "/media/e1/audio/patterns/unit-02/l2-p01.mp3"
             },
             {
               "id": "opt-4",
@@ -126,9 +123,7 @@
               "vi": "Mình có một cái tách.",
               "questionEn": "I have a cup.",
               "answerEn": "I have a cup.",
-              "imageUrl": "/media/e1/vocab/unit-02/cup.webp",
-              "audioUrl": "/media/e1/audio/vocab/unit-02/cup.mp3",
-              "questionAudioUrl": "/media/e1/audio/vocab/unit-02/cup.mp3"
+              "imageUrl": "/media/e1/vocab/unit-02/cup.webp"
             }
           ]
         }
@@ -136,7 +131,28 @@
       "dialogues": []
     }
   ],
-  "phonics": [],
+  "phonics": [
+    {
+      "id": "e1-u02-ph-01",
+      "type": "letter_sound",
+      "titleVi": "Âm chữ cái bài học: C",
+      "ruleVi": "Bấm vào loa để nghe và đọc to theo giọng chuẩn SGK nhé!",
+      "items": [
+        {
+          "text": "C",
+          "ipa": "",
+          "audioUrl": "/media/e1/audio/phonics/unit-02/ph-01.mp3",
+          "highlight": "C"
+        },
+        {
+          "text": "c",
+          "ipa": "/k/",
+          "audioUrl": "/media/e1/audio/phonics/unit-02/ph-02.mp3",
+          "highlight": "c"
+        }
+      ]
+    }
+  ],
   "exercises": [
     {
       "id": "e1-u02-std-01",

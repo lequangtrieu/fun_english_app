@@ -90,8 +90,7 @@
               "questionEn": "A bike.",
               "answerEn": "A bike.",
               "imageUrl": "/media/e1/vocab/unit-01/bike.webp",
-              "audioUrl": "/media/e1/audio/patterns/unit-01/l2-p01.mp3",
-              "questionAudioUrl": "/media/e1/audio/patterns/unit-01/l2-p01.mp3"
+              "audioUrl": "/media/e1/audio/patterns/unit-01/l2-p01.mp3"
             },
             {
               "id": "opt-3",
@@ -100,8 +99,7 @@
               "questionEn": "A book.",
               "answerEn": "A book.",
               "imageUrl": "/media/e1/vocab/unit-01/book.webp",
-              "audioUrl": "/media/e1/audio/patterns/unit-01/l2-p02.mp3",
-              "questionAudioUrl": "/media/e1/audio/patterns/unit-01/l2-p02.mp3"
+              "audioUrl": "/media/e1/audio/patterns/unit-01/l2-p02.mp3"
             },
             {
               "id": "opt-4",
@@ -109,9 +107,7 @@
               "vi": "Một quả bóng.",
               "questionEn": "A ball.",
               "answerEn": "A ball.",
-              "imageUrl": "/media/e1/vocab/unit-01/ball.webp",
-              "audioUrl": "/media/e1/audio/vocab/unit-01/ball.mp3",
-              "questionAudioUrl": "/media/e1/audio/vocab/unit-01/ball.mp3"
+              "imageUrl": "/media/e1/vocab/unit-01/ball.webp"
             }
           ]
         }
@@ -141,7 +137,28 @@
       ]
     }
   ],
-  "phonics": [],
+  "phonics": [
+    {
+      "id": "e1-u01-ph-01",
+      "type": "letter_sound",
+      "titleVi": "Âm chữ cái bài học: B",
+      "ruleVi": "Bấm vào loa để nghe và đọc to theo giọng chuẩn SGK nhé!",
+      "items": [
+        {
+          "text": "B",
+          "ipa": "",
+          "audioUrl": "/media/e1/audio/phonics/unit-01/ph-01.mp3",
+          "highlight": "B"
+        },
+        {
+          "text": "b",
+          "ipa": "/b/",
+          "audioUrl": "/media/e1/audio/phonics/unit-01/ph-02.mp3",
+          "highlight": "b"
+        }
+      ]
+    }
+  ],
   "exercises": [
     {
       "id": "e1-u01-std-01",
