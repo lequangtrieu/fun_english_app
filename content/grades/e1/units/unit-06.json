@@ -1,0 +1,341 @@
+{
+  "id": "unit-06",
+  "grade": "e1",
+  "semester": "hk1",
+  "number": 6,
+  "titleEn": "In the classroom",
+  "titleVi": "Trong lớp học",
+  "summaryVi": "Bé làm quen âm /e/ qua các từ bell, pen, pencil, red và tập nói đồ vật màu đỏ với \"It's a red...\".",
+  "icon": "✏️",
+  "themeColor": "#0EA5E9",
+  "vocab": [
+    {
+      "id": "e1-u06-bell",
+      "word": "bell",
+      "partOfSpeech": "n",
+      "ipa": "/bel/",
+      "meaningVi": "cái chuông",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-06/bell.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-06/bell.mp3",
+      "exampleEn": "I have a red bell.",
+      "exampleVi": "Mình có một cái chuông màu đỏ.",
+      "tags": [
+        "hk1",
+        "unit-06"
+      ],
+      "exampleAudioUrl": "/media/e1/audio/patterns/unit-06/l2-p01.mp3"
+    },
+    {
+      "id": "e1-u06-pen",
+      "word": "pen",
+      "partOfSpeech": "n",
+      "ipa": "/pen/",
+      "meaningVi": "bút mực",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-06/pen.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-06/pen.mp3",
+      "exampleEn": "It's a red pen.",
+      "exampleVi": "Đó là một cây bút mực màu đỏ.",
+      "tags": [
+        "hk1",
+        "unit-06"
+      ],
+      "exampleAudioUrl": "/media/e1/audio/patterns/unit-06/l3-p01.mp3"
+    },
+    {
+      "id": "e1-u06-pencil",
+      "word": "pencil",
+      "partOfSpeech": "n",
+      "ipa": "/ˈpensl/",
+      "meaningVi": "bút chì",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-06/pencil.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-06/pencil.mp3",
+      "exampleEn": "I have a red pencil.",
+      "exampleVi": "Mình có một cây bút chì màu đỏ.",
+      "tags": [
+        "hk1",
+        "unit-06"
+      ],
+      "exampleAudioUrl": "/media/e1/audio/patterns/unit-06/l2-p02.mp3"
+    },
+    {
+      "id": "e1-u06-red",
+      "word": "red",
+      "partOfSpeech": "adj",
+      "ipa": "/red/",
+      "meaningVi": "màu đỏ",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-06/red.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-06/red.mp3",
+      "exampleEn": "I have a red bell.",
+      "exampleVi": "Mình có một cái chuông màu đỏ.",
+      "tags": [
+        "hk1",
+        "unit-06"
+      ],
+      "exampleAudioUrl": "/media/e1/audio/patterns/unit-06/l2-p01.mp3"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e1-u06-l1-p1",
+      "lesson": 1,
+      "titleVi": "Nói đồ vật màu đỏ trong lớp học",
+      "questionTemplate": "It's a red _______.",
+      "answerTemplate": "It's a red pen.",
+      "grammarTipVi": "Bé đặt từ chỉ màu sắc \"red\" đứng trước tên đồ vật: \"a red pen\", \"a red bell\" nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh để nghe và nói theo",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "pen",
+              "vi": "Đó là một cây bút mực màu đỏ.",
+              "questionEn": "It's a red pen.",
+              "answerEn": "It's a red pen.",
+              "imageUrl": "/media/e1/vocab/unit-06/pen.webp",
+              "audioUrl": "/media/e1/audio/patterns/unit-06/l3-p01.mp3",
+              "questionAudioUrl": "/media/e1/audio/patterns/unit-06/l3-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "bell",
+              "vi": "Mình có một cái chuông màu đỏ.",
+              "questionEn": "I have a red bell.",
+              "answerEn": "I have a red bell.",
+              "imageUrl": "/media/e1/vocab/unit-06/bell.webp",
+              "audioUrl": "/media/e1/audio/patterns/unit-06/l2-p01.mp3",
+              "questionAudioUrl": "/media/e1/audio/patterns/unit-06/l2-p01.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "pencil",
+              "vi": "Mình có một cây bút chì màu đỏ.",
+              "questionEn": "I have a red pencil.",
+              "answerEn": "I have a red pencil.",
+              "imageUrl": "/media/e1/vocab/unit-06/pencil.webp",
+              "audioUrl": "/media/e1/audio/patterns/unit-06/l2-p02.mp3",
+              "questionAudioUrl": "/media/e1/audio/patterns/unit-06/l2-p02.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "red",
+              "vi": "Màu đỏ.",
+              "questionEn": "It's red.",
+              "answerEn": "It's red.",
+              "imageUrl": "/media/e1/vocab/unit-06/red.webp",
+              "audioUrl": "/media/e1/audio/vocab/unit-06/red.mp3",
+              "questionAudioUrl": "/media/e1/audio/vocab/unit-06/red.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": []
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e1-u06-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-06",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-06/pencil.mp3",
+      "transcript": "pencil",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-06/pencil.webp",
+          "label": "pencil"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-06/pen.webp",
+          "label": "pen"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-06/red.webp",
+          "label": "red"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Giỏi lắm! Băng đọc \"pencil\" nghĩa là \"bút chì\"."
+    },
+    {
+      "id": "e1-u06-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-06",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-06/pen.mp3",
+      "transcript": "pen",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-06/bell.webp",
+          "label": "bell"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-06/pencil.webp",
+          "label": "pencil"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-06/pen.webp",
+          "label": "pen"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Đúng rồi! Băng đọc \"pen\" nghĩa là \"bút mực\"."
+    },
+    {
+      "id": "e1-u06-std-03",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-06",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-06/red.mp3",
+      "transcript": "red",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-06/pen.webp",
+          "label": "pen"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-06/pencil.webp",
+          "label": "pencil"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-06/red.webp",
+          "label": "red"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Chính xác! Băng đọc \"red\" nghĩa là \"màu đỏ\"."
+    },
+    {
+      "id": "e1-u06-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-06",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-06/pen.mp3",
+      "transcript": "pen",
+      "imageUrl": "/media/e1/vocab/unit-06/pen.webp",
+      "pictureLabel": "pen",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"pen\" (bút mực) khớp với tranh."
+    },
+    {
+      "id": "e1-u06-std-05",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-06",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-06/bell.mp3",
+      "transcript": "bell",
+      "imageUrl": "/media/e1/vocab/unit-06/red.webp",
+      "pictureLabel": "red",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp rồi bé ơi! Băng đọc \"bell\" (cái chuông), còn tranh là \"red\" (màu đỏ)."
+    },
+    {
+      "id": "e1-u06-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-06",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e1/vocab/unit-06/pen.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-06/pen.mp3",
+      "options": [
+        "pencil",
+        "pen",
+        "bell",
+        "red"
+      ],
+      "answer": "pen",
+      "explanationVi": "Hay quá! Bức tranh vẽ \"pen\" (bút mực)."
+    },
+    {
+      "id": "e1-u06-std-07",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-06",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e1/vocab/unit-06/pencil.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-06/pencil.mp3",
+      "options": [
+        "red",
+        "pen",
+        "pencil",
+        "bell"
+      ],
+      "answer": "pencil",
+      "explanationVi": "Chuẩn rồi! Bức tranh vẽ \"pencil\" (bút chì)."
+    },
+    {
+      "id": "e1-u06-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-06",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "bell",
+          "right": "cái chuông",
+          "leftImageUrl": "/media/e1/vocab/unit-06/bell.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-06/bell.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "pen",
+          "right": "bút mực",
+          "leftImageUrl": "/media/e1/vocab/unit-06/pen.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-06/pen.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "pencil",
+          "right": "bút chì",
+          "leftImageUrl": "/media/e1/vocab/unit-06/pencil.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-06/pencil.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "red",
+          "right": "màu đỏ",
+          "leftImageUrl": "/media/e1/vocab/unit-06/red.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-06/red.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    }
+  ]
+}

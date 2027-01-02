@@ -1,0 +1,346 @@
+{
+  "id": "unit-15",
+  "grade": "e1",
+  "semester": "hk2",
+  "number": 15,
+  "titleEn": "At the football match",
+  "titleVi": "Ở trận đấu bóng đá",
+  "summaryVi": "Bé học 4 từ vựng bắt đầu bằng chữ F (face, father, foot, football) và thực hành câu mệnh lệnh Point to your ....",
+  "icon": "⚽",
+  "themeColor": "#F59E0B",
+  "vocab": [
+    {
+      "id": "e1-u15-face",
+      "word": "face",
+      "partOfSpeech": "n",
+      "ipa": "/feɪs/",
+      "meaningVi": "khuôn mặt",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-15/face.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-15/face.mp3",
+      "exampleEn": "Point to your face.",
+      "exampleVi": "Hãy chỉ vào khuôn mặt của con.",
+      "tags": [
+        "hk2",
+        "unit-15"
+      ]
+    },
+    {
+      "id": "e1-u15-father",
+      "word": "father",
+      "partOfSpeech": "n",
+      "ipa": "/ˈfɑːðə(r)/",
+      "meaningVi": "bố",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-15/father.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-15/father.mp3",
+      "exampleEn": "That's my father.",
+      "exampleVi": "Kia là bố của mình.",
+      "exampleAudioUrl": "/media/e1/audio/patterns/unit-15/l2-p02.mp3",
+      "tags": [
+        "hk2",
+        "unit-15"
+      ]
+    },
+    {
+      "id": "e1-u15-foot",
+      "word": "foot",
+      "partOfSpeech": "n",
+      "ipa": "/fʊt/",
+      "meaningVi": "bàn chân",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-15/foot.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-15/foot.mp3",
+      "exampleEn": "It's a foot.",
+      "exampleVi": "Đó là một bàn chân.",
+      "exampleAudioUrl": "/media/e1/audio/patterns/unit-15/l2-p01.mp3",
+      "tags": [
+        "hk2",
+        "unit-15"
+      ]
+    },
+    {
+      "id": "e1-u15-football",
+      "word": "football",
+      "partOfSpeech": "n",
+      "ipa": "/ˈfʊtbɔːl/",
+      "meaningVi": "quả bóng đá",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-15/football.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-15/football.mp3",
+      "exampleEn": "It's a football.",
+      "exampleVi": "Đó là một quả bóng đá.",
+      "tags": [
+        "hk2",
+        "unit-15"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e1-u15-l1-p1",
+      "lesson": 1,
+      "titleVi": "Chỉ bộ phận cơ thể và giới thiệu người thân",
+      "questionTemplate": "Point to your _______.",
+      "answerTemplate": "It's a _______. / That's my _______.",
+      "grammarTipVi": "Con dùng \"Point to your + bộ phận cơ thể.\" để đố bạn chỉ đúng khuôn mặt, bàn tay hay bàn chân nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh hoạ",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "face",
+              "vi": "khuôn mặt",
+              "answerEn": "face",
+              "imageUrl": "/media/e1/vocab/unit-15/face.webp",
+              "audioUrl": "/media/e1/audio/vocab/unit-15/face.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "father",
+              "vi": "Kia là bố của mình.",
+              "answerEn": "That's my father.",
+              "imageUrl": "/media/e1/vocab/unit-15/father.webp",
+              "audioUrl": "/media/e1/audio/patterns/unit-15/l2-p02.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "foot",
+              "vi": "Đó là một bàn chân.",
+              "answerEn": "It's a foot.",
+              "imageUrl": "/media/e1/vocab/unit-15/foot.webp",
+              "audioUrl": "/media/e1/audio/patterns/unit-15/l2-p01.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "football",
+              "vi": "quả bóng đá",
+              "answerEn": "football",
+              "imageUrl": "/media/e1/vocab/unit-15/football.webp",
+              "audioUrl": "/media/e1/audio/vocab/unit-15/football.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "Point to your hand.",
+          "vi": "Hãy chỉ vào bàn tay của bạn.",
+          "audioUrl": "/media/e1/audio/patterns/unit-15/l3-p01.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "It's a foot.",
+          "vi": "Đó là một bàn chân.",
+          "audioUrl": "/media/e1/audio/patterns/unit-15/l2-p01.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e1-u15-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-15",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-15/father.mp3",
+      "transcript": "father",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-15/foot.webp",
+          "label": "foot"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-15/football.webp",
+          "label": "football"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-15/father.webp",
+          "label": "father"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Giỏi lắm! Băng đọc \"father\" nghĩa là \"bố\" đấy!"
+    },
+    {
+      "id": "e1-u15-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-15",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-15/foot.mp3",
+      "transcript": "foot",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-15/father.webp",
+          "label": "father"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-15/foot.webp",
+          "label": "foot"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-15/football.webp",
+          "label": "football"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Tuyệt vời! Băng đọc \"foot\" nghĩa là \"bàn chân\"."
+    },
+    {
+      "id": "e1-u15-std-03",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-15",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-15/face.mp3",
+      "transcript": "face",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-15/foot.webp",
+          "label": "foot"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-15/father.webp",
+          "label": "father"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-15/face.webp",
+          "label": "face"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Chính xác! Băng đọc \"face\" nghĩa là \"khuôn mặt\"."
+    },
+    {
+      "id": "e1-u15-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-15",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-15/face.mp3",
+      "transcript": "face",
+      "imageUrl": "/media/e1/vocab/unit-15/face.webp",
+      "pictureLabel": "face",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"face\" (khuôn mặt) khớp với bức tranh."
+    },
+    {
+      "id": "e1-u15-std-05",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-15",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-15/football.mp3",
+      "transcript": "football",
+      "imageUrl": "/media/e1/vocab/unit-15/foot.webp",
+      "pictureLabel": "foot",
+      "expectedTick": false,
+      "explanationVi": "Con tinh mắt lắm! Băng đọc \"football\" (quả bóng đá), còn tranh là \"foot\" (bàn chân)."
+    },
+    {
+      "id": "e1-u15-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-15",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e1/vocab/unit-15/father.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-15/father.mp3",
+      "options": [
+        "face",
+        "football",
+        "foot",
+        "father"
+      ],
+      "answer": "father",
+      "explanationVi": "Hoan hô! Bức tranh là \"father\" (bố)."
+    },
+    {
+      "id": "e1-u15-std-07",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-15",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e1/vocab/unit-15/face.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-15/face.mp3",
+      "options": [
+        "football",
+        "face",
+        "foot",
+        "father"
+      ],
+      "answer": "face",
+      "explanationVi": "Giỏi lắm! Bức tranh là \"face\" (khuôn mặt)."
+    },
+    {
+      "id": "e1-u15-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-15",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "face",
+          "right": "khuôn mặt",
+          "leftImageUrl": "/media/e1/vocab/unit-15/face.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-15/face.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "father",
+          "right": "bố",
+          "leftImageUrl": "/media/e1/vocab/unit-15/father.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-15/father.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "foot",
+          "right": "bàn chân",
+          "leftImageUrl": "/media/e1/vocab/unit-15/foot.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-15/foot.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "football",
+          "right": "quả bóng đá",
+          "leftImageUrl": "/media/e1/vocab/unit-15/football.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-15/football.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ 4 từ vựng của bài học."
+    }
+  ]
+}

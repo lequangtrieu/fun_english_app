@@ -1,0 +1,340 @@
+{
+  "id": "unit-02",
+  "grade": "e1",
+  "semester": "hk1",
+  "number": 2,
+  "titleEn": "In the dining room",
+  "titleVi": "Trong phòng ăn",
+  "summaryVi": "Bé làm quen âm /k/ qua các từ cake, car, cat, cup và tập nói mẫu câu \"I have a...\" (Mình có một...).",
+  "icon": "🎂",
+  "themeColor": "#FF8A3D",
+  "vocab": [
+    {
+      "id": "e1-u02-cake",
+      "word": "cake",
+      "partOfSpeech": "n",
+      "ipa": "/keɪk/",
+      "meaningVi": "cái bánh",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-02/cake.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-02/cake.mp3",
+      "exampleEn": "A cake.",
+      "exampleVi": "Một cái bánh.",
+      "tags": [
+        "hk1",
+        "unit-02"
+      ],
+      "exampleAudioUrl": "/media/e1/audio/patterns/unit-02/l2-p02.mp3"
+    },
+    {
+      "id": "e1-u02-car",
+      "word": "car",
+      "partOfSpeech": "n",
+      "ipa": "/kɑː(r)/",
+      "meaningVi": "xe ô tô",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-02/car.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-02/car.mp3",
+      "exampleEn": "I have a car.",
+      "exampleVi": "Mình có một chiếc xe ô tô.",
+      "tags": [
+        "hk1",
+        "unit-02"
+      ],
+      "exampleAudioUrl": "/media/e1/audio/patterns/unit-02/l3-p01.mp3"
+    },
+    {
+      "id": "e1-u02-cat",
+      "word": "cat",
+      "partOfSpeech": "n",
+      "ipa": "/kæt/",
+      "meaningVi": "con mèo",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-02/cat.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-02/cat.mp3",
+      "exampleEn": "A cat.",
+      "exampleVi": "Một con mèo.",
+      "tags": [
+        "hk1",
+        "unit-02"
+      ],
+      "exampleAudioUrl": "/media/e1/audio/patterns/unit-02/l2-p01.mp3"
+    },
+    {
+      "id": "e1-u02-cup",
+      "word": "cup",
+      "partOfSpeech": "n",
+      "ipa": "/kʌp/",
+      "meaningVi": "cái chén, tách",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-02/cup.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-02/cup.mp3",
+      "exampleEn": "I have a cup.",
+      "exampleVi": "Mình có một cái tách.",
+      "tags": [
+        "hk1",
+        "unit-02"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e1-u02-l1-p1",
+      "lesson": 1,
+      "titleVi": "Nói mình có đồ vật hoặc con vật gì",
+      "questionTemplate": "I have a _______.",
+      "answerTemplate": "I have a car.",
+      "grammarTipVi": "Bé dùng \"I have a + đồ vật/con vật.\" để khoe món đồ mình có nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh để nghe và nói theo",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "car",
+              "vi": "Mình có một chiếc xe ô tô.",
+              "questionEn": "I have a car.",
+              "answerEn": "I have a car.",
+              "imageUrl": "/media/e1/vocab/unit-02/car.webp",
+              "audioUrl": "/media/e1/audio/patterns/unit-02/l3-p01.mp3",
+              "questionAudioUrl": "/media/e1/audio/patterns/unit-02/l3-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "cake",
+              "vi": "Một cái bánh.",
+              "questionEn": "A cake.",
+              "answerEn": "A cake.",
+              "imageUrl": "/media/e1/vocab/unit-02/cake.webp",
+              "audioUrl": "/media/e1/audio/patterns/unit-02/l2-p02.mp3",
+              "questionAudioUrl": "/media/e1/audio/patterns/unit-02/l2-p02.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "cat",
+              "vi": "Một con mèo.",
+              "questionEn": "A cat.",
+              "answerEn": "A cat.",
+              "imageUrl": "/media/e1/vocab/unit-02/cat.webp",
+              "audioUrl": "/media/e1/audio/patterns/unit-02/l2-p01.mp3",
+              "questionAudioUrl": "/media/e1/audio/patterns/unit-02/l2-p01.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "cup",
+              "vi": "Mình có một cái tách.",
+              "questionEn": "I have a cup.",
+              "answerEn": "I have a cup.",
+              "imageUrl": "/media/e1/vocab/unit-02/cup.webp",
+              "audioUrl": "/media/e1/audio/vocab/unit-02/cup.mp3",
+              "questionAudioUrl": "/media/e1/audio/vocab/unit-02/cup.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": []
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e1-u02-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-02",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-02/cake.mp3",
+      "transcript": "cake",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-02/car.webp",
+          "label": "car"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-02/cat.webp",
+          "label": "cat"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-02/cake.webp",
+          "label": "cake"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Giỏi lắm! Băng đọc \"cake\" nghĩa là \"cái bánh\"."
+    },
+    {
+      "id": "e1-u02-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-02",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-02/cat.mp3",
+      "transcript": "cat",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-02/cat.webp",
+          "label": "cat"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-02/cup.webp",
+          "label": "cup"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-02/car.webp",
+          "label": "car"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Đúng rồi! Băng đọc \"cat\" nghĩa là \"con mèo\"."
+    },
+    {
+      "id": "e1-u02-std-03",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-02",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-02/cup.mp3",
+      "transcript": "cup",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-02/cat.webp",
+          "label": "cat"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-02/car.webp",
+          "label": "car"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-02/cup.webp",
+          "label": "cup"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Chính xác! Băng đọc \"cup\" nghĩa là \"cái chén, tách\"."
+    },
+    {
+      "id": "e1-u02-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-02",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-02/cup.mp3",
+      "transcript": "cup",
+      "imageUrl": "/media/e1/vocab/unit-02/cup.webp",
+      "pictureLabel": "cup",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"cup\" (cái chén, tách) khớp với tranh."
+    },
+    {
+      "id": "e1-u02-std-05",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-02",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-02/cat.mp3",
+      "transcript": "cat",
+      "imageUrl": "/media/e1/vocab/unit-02/cake.webp",
+      "pictureLabel": "cake",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp rồi bé ơi! Băng đọc \"cat\" (con mèo), còn tranh là \"cake\" (cái bánh)."
+    },
+    {
+      "id": "e1-u02-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-02",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e1/vocab/unit-02/cup.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-02/cup.mp3",
+      "options": [
+        "cat",
+        "cup",
+        "cake",
+        "car"
+      ],
+      "answer": "cup",
+      "explanationVi": "Hay quá! Bức tranh vẽ \"cup\" (cái chén, tách)."
+    },
+    {
+      "id": "e1-u02-std-07",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-02",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e1/vocab/unit-02/cake.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-02/cake.mp3",
+      "options": [
+        "car",
+        "cup",
+        "cake",
+        "cat"
+      ],
+      "answer": "cake",
+      "explanationVi": "Chuẩn rồi! Bức tranh vẽ \"cake\" (cái bánh)."
+    },
+    {
+      "id": "e1-u02-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-02",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "cake",
+          "right": "cái bánh",
+          "leftImageUrl": "/media/e1/vocab/unit-02/cake.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-02/cake.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "car",
+          "right": "xe ô tô",
+          "leftImageUrl": "/media/e1/vocab/unit-02/car.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-02/car.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "cat",
+          "right": "con mèo",
+          "leftImageUrl": "/media/e1/vocab/unit-02/cat.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-02/cat.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "cup",
+          "right": "cái chén, tách",
+          "leftImageUrl": "/media/e1/vocab/unit-02/cup.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-02/cup.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    }
+  ]
+}

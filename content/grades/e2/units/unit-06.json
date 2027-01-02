@@ -1,0 +1,333 @@
+{
+  "id": "unit-06",
+  "grade": "e2",
+  "semester": "hk1",
+  "number": 6,
+  "titleEn": "On the farm",
+  "titleVi": "Ở nông trại",
+  "summaryVi": "Làm quen chữ cái X/x với các từ vựng ở nông trại (box, fox, ox) và mẫu câu hỏi có vật hay con vật nào không.",
+  "icon": "🚜",
+  "themeColor": "#0EA5E9",
+  "vocab": [
+    {
+      "id": "e2-u06-box",
+      "word": "box",
+      "partOfSpeech": "n",
+      "ipa": "/bɒks/",
+      "meaningVi": "cái hộp",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-06/box.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-06/box.mp3",
+      "exampleEn": "Is there a box?",
+      "exampleVi": "Có một cái hộp ở đó không?",
+      "tags": [
+        "hk1",
+        "unit-06"
+      ]
+    },
+    {
+      "id": "e2-u06-fox",
+      "word": "fox",
+      "partOfSpeech": "n",
+      "ipa": "/fɒks/",
+      "meaningVi": "con cáo",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-06/fox.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-06/fox.mp3",
+      "exampleEn": "I can see a fox.",
+      "exampleVi": "Mình có thể thấy một con cáo.",
+      "tags": [
+        "hk1",
+        "unit-06"
+      ],
+      "exampleAudioUrl": "/media/e2/audio/patterns/unit-06/l2-p02.mp3"
+    },
+    {
+      "id": "e2-u06-ox",
+      "word": "ox",
+      "partOfSpeech": "n",
+      "ipa": "/ɒks/",
+      "meaningVi": "con bò",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-06/ox.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-06/ox.mp3",
+      "exampleEn": "I can see an ox.",
+      "exampleVi": "Mình có thể thấy một con bò.",
+      "tags": [
+        "hk1",
+        "unit-06"
+      ],
+      "exampleAudioUrl": "/media/e2/audio/patterns/unit-06/l2-p01.mp3"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e2-u06-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi xem có con vật hay đồ vật nào không",
+      "questionTemplate": "Is there a / an _______?",
+      "answerTemplate": "Yes, there is. / No, there isn't.",
+      "grammarTipVi": "Con dùng \"Is there a ...?\" (hoặc \"an ox\") để hỏi có hay không. Nếu có trả lời \"Yes, there is.\", không có trả lời \"No, there isn't.\" nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "box",
+              "vi": "Có một cái hộp ở đó không?",
+              "questionEn": "Is there a box?",
+              "answerEn": "Is there a box?",
+              "imageUrl": "/media/e2/vocab/unit-06/box.webp",
+              "audioUrl": "/media/e2/audio/vocab/unit-06/box.mp3",
+              "questionAudioUrl": "/media/e2/audio/vocab/unit-06/box.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "fox",
+              "vi": "Mình có thể thấy một con cáo.",
+              "questionEn": "Is there a fox?",
+              "answerEn": "I can see a fox.",
+              "imageUrl": "/media/e2/vocab/unit-06/fox.webp",
+              "audioUrl": "/media/e2/audio/patterns/unit-06/l2-p02.mp3",
+              "questionAudioUrl": "/media/e2/audio/dialogues/unit-06/l3-d01.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "ox",
+              "vi": "Mình có thể thấy một con bò.",
+              "questionEn": "Is there an ox?",
+              "answerEn": "I can see an ox.",
+              "imageUrl": "/media/e2/vocab/unit-06/ox.webp",
+              "audioUrl": "/media/e2/audio/patterns/unit-06/l2-p01.mp3",
+              "questionAudioUrl": "/media/e2/audio/vocab/unit-06/ox.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Girl 1",
+          "gender": "girl",
+          "en": "Is there a fox?",
+          "vi": "Có một con cáo ở đó không?",
+          "audioUrl": "/media/e2/audio/dialogues/unit-06/l3-d01.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "Yes, there is.",
+          "vi": "Có đấy.",
+          "audioUrl": "/media/e2/audio/dialogues/unit-06/l3-d02.mp3"
+        },
+        {
+          "speaker": "Girl 1",
+          "gender": "girl",
+          "en": "Is there a fox?",
+          "vi": "Có một con cáo ở đó không?",
+          "audioUrl": "/media/e2/audio/dialogues/unit-06/l3-d03.mp3"
+        },
+        {
+          "speaker": "Girl 2",
+          "gender": "girl",
+          "en": "No, there isn't.",
+          "vi": "Không có đâu.",
+          "audioUrl": "/media/e2/audio/dialogues/unit-06/l3-d04.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e2-u06-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-06",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-06/fox.mp3",
+      "transcript": "fox",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-06/fox.webp",
+          "label": "fox"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-06/ox.webp",
+          "label": "ox"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-06/box.webp",
+          "label": "box"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"fox\" nghĩa là \"con cáo\"."
+    },
+    {
+      "id": "e2-u06-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-06",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-06/box.mp3",
+      "transcript": "box",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-06/ox.webp",
+          "label": "ox"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-06/box.webp",
+          "label": "box"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-06/fox.webp",
+          "label": "fox"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"box\" nghĩa là \"cái hộp\"."
+    },
+    {
+      "id": "e2-u06-std-03",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-06",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-06/ox.mp3",
+      "transcript": "ox",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-06/box.webp",
+          "label": "box"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-06/fox.webp",
+          "label": "fox"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-06/ox.webp",
+          "label": "ox"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"ox\" nghĩa là \"con bò\"."
+    },
+    {
+      "id": "e2-u06-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-06",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-06/ox.mp3",
+      "transcript": "ox",
+      "imageUrl": "/media/e2/vocab/unit-06/ox.webp",
+      "pictureLabel": "ox",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"ox\" (con bò) khớp với tranh."
+    },
+    {
+      "id": "e2-u06-std-05",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-06",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-06/fox.mp3",
+      "transcript": "fox",
+      "imageUrl": "/media/e2/vocab/unit-06/box.webp",
+      "pictureLabel": "box",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"fox\" (con cáo), còn tranh là \"box\" (cái hộp)."
+    },
+    {
+      "id": "e2-u06-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-06",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e2/vocab/unit-06/ox.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-06/ox.mp3",
+      "options": [
+        "box",
+        "fox",
+        "ox"
+      ],
+      "answer": "ox",
+      "explanationVi": "Bức tranh minh họa cho \"ox\" (con bò)."
+    },
+    {
+      "id": "e2-u06-std-07",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-06",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e2/vocab/unit-06/box.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-06/box.mp3",
+      "options": [
+        "box",
+        "ox",
+        "fox"
+      ],
+      "answer": "box",
+      "explanationVi": "Bức tranh minh họa cho \"box\" (cái hộp)."
+    },
+    {
+      "id": "e2-u06-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-06",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "box",
+          "right": "cái hộp",
+          "leftImageUrl": "/media/e2/vocab/unit-06/box.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-06/box.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "fox",
+          "right": "con cáo",
+          "leftImageUrl": "/media/e2/vocab/unit-06/fox.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-06/fox.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "ox",
+          "right": "con bò",
+          "leftImageUrl": "/media/e2/vocab/unit-06/ox.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-06/ox.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    }
+  ]
+}

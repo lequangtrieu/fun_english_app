@@ -1,0 +1,333 @@
+{
+  "id": "unit-05",
+  "grade": "e2",
+  "semester": "hk1",
+  "number": 5,
+  "titleEn": "In the classroom",
+  "titleVi": "Trong lớp học",
+  "summaryVi": "Làm quen chữ cái Q/q với các hoạt động trong lớp học (question, quiz, square) và mẫu câu hỏi bạn đang làm gì.",
+  "icon": "🏫",
+  "themeColor": "#F59E0B",
+  "vocab": [
+    {
+      "id": "e2-u05-question",
+      "word": "question",
+      "partOfSpeech": "n",
+      "ipa": "/ˈkwestʃən/",
+      "meaningVi": "câu hỏi",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-05/question.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-05/question.mp3",
+      "exampleEn": "He's answering a maths question.",
+      "exampleVi": "Bạn ấy đang trả lời một câu hỏi toán.",
+      "tags": [
+        "hk1",
+        "unit-05"
+      ]
+    },
+    {
+      "id": "e2-u05-quiz",
+      "word": "quiz",
+      "partOfSpeech": "n",
+      "ipa": "/kwɪz/",
+      "meaningVi": "câu đố",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-05/quiz.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-05/quiz.mp3",
+      "exampleEn": "She's doing a quiz.",
+      "exampleVi": "Bạn ấy đang giải câu đố.",
+      "tags": [
+        "hk1",
+        "unit-05"
+      ],
+      "exampleAudioUrl": "/media/e2/audio/patterns/unit-05/l2-p02.mp3"
+    },
+    {
+      "id": "e2-u05-square",
+      "word": "square",
+      "partOfSpeech": "n",
+      "ipa": "/skweə/",
+      "meaningVi": "hình vuông",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-05/square.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-05/square.mp3",
+      "exampleEn": "He's colouring a square.",
+      "exampleVi": "Bạn ấy đang tô màu một hình vuông.",
+      "tags": [
+        "hk1",
+        "unit-05"
+      ],
+      "exampleAudioUrl": "/media/e2/audio/patterns/unit-05/l2-p01.mp3"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e2-u05-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi xem bạn ấy đang làm gì",
+      "questionTemplate": "What's he / she doing?",
+      "answerTemplate": "He's / She's _______.",
+      "grammarTipVi": "Dùng \"he\" cho bạn nam và \"she\" cho bạn nữ. Thêm \"-ing\" sau động từ để tả việc đang diễn ra nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "question",
+              "vi": "Bạn ấy đang trả lời câu hỏi toán.",
+              "questionEn": "What's he doing?",
+              "answerEn": "He's answering a maths question.",
+              "imageUrl": "/media/e2/vocab/unit-05/question.webp",
+              "audioUrl": "/media/e2/audio/vocab/unit-05/question.mp3",
+              "questionAudioUrl": "/media/e2/audio/dialogues/unit-05/l3-d03.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "quiz",
+              "vi": "Bạn ấy đang giải câu đố.",
+              "questionEn": "What's he doing?",
+              "answerEn": "He's doing a quiz.",
+              "imageUrl": "/media/e2/vocab/unit-05/quiz.webp",
+              "audioUrl": "/media/e2/audio/dialogues/unit-05/l3-d04.mp3",
+              "questionAudioUrl": "/media/e2/audio/dialogues/unit-05/l3-d03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "square",
+              "vi": "Bạn ấy đang tô màu một hình vuông.",
+              "questionEn": "What's she doing?",
+              "answerEn": "She's colouring a square.",
+              "imageUrl": "/media/e2/vocab/unit-05/square.webp",
+              "audioUrl": "/media/e2/audio/dialogues/unit-05/l3-d02.mp3",
+              "questionAudioUrl": "/media/e2/audio/dialogues/unit-05/l3-d01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "What's she doing?",
+          "vi": "Bạn nữ ấy đang làm gì vậy?",
+          "audioUrl": "/media/e2/audio/dialogues/unit-05/l3-d01.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "She's colouring a square.",
+          "vi": "Bạn ấy đang tô màu một hình vuông.",
+          "audioUrl": "/media/e2/audio/dialogues/unit-05/l3-d02.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "What's he doing?",
+          "vi": "Bạn nam ấy đang làm gì vậy?",
+          "audioUrl": "/media/e2/audio/dialogues/unit-05/l3-d03.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "He's doing a quiz.",
+          "vi": "Bạn ấy đang giải câu đố.",
+          "audioUrl": "/media/e2/audio/dialogues/unit-05/l3-d04.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e2-u05-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-05",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-05/square.mp3",
+      "transcript": "square",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-05/square.webp",
+          "label": "square"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-05/question.webp",
+          "label": "question"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-05/quiz.webp",
+          "label": "quiz"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"square\" nghĩa là \"hình vuông\"."
+    },
+    {
+      "id": "e2-u05-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-05",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-05/question.mp3",
+      "transcript": "question",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-05/square.webp",
+          "label": "square"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-05/quiz.webp",
+          "label": "quiz"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-05/question.webp",
+          "label": "question"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"question\" nghĩa là \"câu hỏi\"."
+    },
+    {
+      "id": "e2-u05-std-03",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-05",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-05/quiz.mp3",
+      "transcript": "quiz",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-05/square.webp",
+          "label": "square"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-05/quiz.webp",
+          "label": "quiz"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-05/question.webp",
+          "label": "question"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"quiz\" nghĩa là \"câu đố\"."
+    },
+    {
+      "id": "e2-u05-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-05",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-05/question.mp3",
+      "transcript": "question",
+      "imageUrl": "/media/e2/vocab/unit-05/question.webp",
+      "pictureLabel": "question",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"question\" (câu hỏi) khớp với tranh."
+    },
+    {
+      "id": "e2-u05-std-05",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-05",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-05/quiz.mp3",
+      "transcript": "quiz",
+      "imageUrl": "/media/e2/vocab/unit-05/question.webp",
+      "pictureLabel": "question",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"quiz\" (câu đố), còn tranh là \"question\" (câu hỏi)."
+    },
+    {
+      "id": "e2-u05-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-05",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e2/vocab/unit-05/question.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-05/question.mp3",
+      "options": [
+        "quiz",
+        "square",
+        "question"
+      ],
+      "answer": "question",
+      "explanationVi": "Bức tranh minh họa cho \"question\" (câu hỏi)."
+    },
+    {
+      "id": "e2-u05-std-07",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-05",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e2/vocab/unit-05/quiz.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-05/quiz.mp3",
+      "options": [
+        "quiz",
+        "question",
+        "square"
+      ],
+      "answer": "quiz",
+      "explanationVi": "Bức tranh minh họa cho \"quiz\" (câu đố)."
+    },
+    {
+      "id": "e2-u05-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-05",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "question",
+          "right": "câu hỏi",
+          "leftImageUrl": "/media/e2/vocab/unit-05/question.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-05/question.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "quiz",
+          "right": "câu đố",
+          "leftImageUrl": "/media/e2/vocab/unit-05/quiz.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-05/quiz.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "square",
+          "right": "hình vuông",
+          "leftImageUrl": "/media/e2/vocab/unit-05/square.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-05/square.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    }
+  ]
+}

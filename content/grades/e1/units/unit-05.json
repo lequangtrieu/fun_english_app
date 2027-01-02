@@ -1,0 +1,356 @@
+{
+  "id": "unit-05",
+  "grade": "e1",
+  "semester": "hk1",
+  "number": 5,
+  "titleEn": "At the fish and chip shop",
+  "titleVi": "Ở cửa hàng cá và khoai tây chiên",
+  "summaryVi": "Bé làm quen âm /ɪ/ qua các từ chicken, chips, fish, milk và tập nói món mình thích với \"I like...\".",
+  "icon": "🍟",
+  "themeColor": "#F59E0B",
+  "vocab": [
+    {
+      "id": "e1-u05-chicken",
+      "word": "chicken",
+      "partOfSpeech": "n",
+      "ipa": "/ˈtʃɪkɪn/",
+      "meaningVi": "thịt gà",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-05/chicken.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-05/chicken.mp3",
+      "exampleEn": "This is chicken.",
+      "exampleVi": "Đây là thịt gà.",
+      "tags": [
+        "hk1",
+        "unit-05"
+      ],
+      "exampleAudioUrl": "/media/e1/audio/patterns/unit-05/l2-p02.mp3"
+    },
+    {
+      "id": "e1-u05-chips",
+      "word": "chips",
+      "partOfSpeech": "n",
+      "ipa": "/tʃɪps/",
+      "meaningVi": "khoai tây chiên",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-05/chips.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-05/chips.mp3",
+      "exampleEn": "I like chips.",
+      "exampleVi": "Mình thích khoai tây chiên.",
+      "tags": [
+        "hk1",
+        "unit-05"
+      ]
+    },
+    {
+      "id": "e1-u05-fish",
+      "word": "fish",
+      "partOfSpeech": "n",
+      "ipa": "/fɪʃ/",
+      "meaningVi": "cá",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-05/fish.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-05/fish.mp3",
+      "exampleEn": "This is fish.",
+      "exampleVi": "Đây là món cá.",
+      "tags": [
+        "hk1",
+        "unit-05"
+      ],
+      "exampleAudioUrl": "/media/e1/audio/patterns/unit-05/l2-p01.mp3"
+    },
+    {
+      "id": "e1-u05-milk",
+      "word": "milk",
+      "partOfSpeech": "n",
+      "ipa": "/mɪlk/",
+      "meaningVi": "sữa",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-05/milk.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-05/milk.mp3",
+      "exampleEn": "I like milk.",
+      "exampleVi": "Mình thích sữa.",
+      "tags": [
+        "hk1",
+        "unit-05"
+      ],
+      "exampleAudioUrl": "/media/e1/audio/patterns/unit-05/l3-p01.mp3"
+    },
+    {
+      "id": "e1-u05-fish-and-chips",
+      "word": "fish and chips",
+      "partOfSpeech": "phrase",
+      "ipa": "/fɪʃ ən tʃɪps/",
+      "meaningVi": "món cá tẩm bột và khoai tây chiên",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-05/chips.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-05/fish.mp3",
+      "exampleEn": "I like fish and chips.",
+      "exampleVi": "Mình thích món cá và khoai tây chiên.",
+      "tags": [
+        "hk1",
+        "unit-05"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e1-u05-l1-p1",
+      "lesson": 1,
+      "titleVi": "Nói món ăn hoặc đồ uống mình thích",
+      "questionTemplate": "I like _______.",
+      "answerTemplate": "I like milk.",
+      "grammarTipVi": "Bé dùng \"I like + tên món ăn/đồ uống.\" để kể món mình yêu thích nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh để nghe và nói theo",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "milk",
+              "vi": "Mình thích sữa.",
+              "questionEn": "I like milk.",
+              "answerEn": "I like milk.",
+              "imageUrl": "/media/e1/vocab/unit-05/milk.webp",
+              "audioUrl": "/media/e1/audio/patterns/unit-05/l3-p01.mp3",
+              "questionAudioUrl": "/media/e1/audio/patterns/unit-05/l3-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "fish",
+              "vi": "Đây là món cá.",
+              "questionEn": "This is fish.",
+              "answerEn": "This is fish.",
+              "imageUrl": "/media/e1/vocab/unit-05/fish.webp",
+              "audioUrl": "/media/e1/audio/patterns/unit-05/l2-p01.mp3",
+              "questionAudioUrl": "/media/e1/audio/patterns/unit-05/l2-p01.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "chicken",
+              "vi": "Đây là thịt gà.",
+              "questionEn": "This is chicken.",
+              "answerEn": "This is chicken.",
+              "imageUrl": "/media/e1/vocab/unit-05/chicken.webp",
+              "audioUrl": "/media/e1/audio/patterns/unit-05/l2-p02.mp3",
+              "questionAudioUrl": "/media/e1/audio/patterns/unit-05/l2-p02.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "chips",
+              "vi": "Mình thích khoai tây chiên.",
+              "questionEn": "I like chips.",
+              "answerEn": "I like chips.",
+              "imageUrl": "/media/e1/vocab/unit-05/chips.webp",
+              "audioUrl": "/media/e1/audio/vocab/unit-05/chips.mp3",
+              "questionAudioUrl": "/media/e1/audio/vocab/unit-05/chips.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": []
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e1-u05-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-05",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-05/chips.mp3",
+      "transcript": "chips",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-05/fish.webp",
+          "label": "fish"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-05/milk.webp",
+          "label": "milk"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-05/chips.webp",
+          "label": "chips"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Giỏi lắm! Băng đọc \"chips\" nghĩa là \"khoai tây chiên\"."
+    },
+    {
+      "id": "e1-u05-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-05",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-05/fish.mp3",
+      "transcript": "fish",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-05/chips.webp",
+          "label": "chips"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-05/milk.webp",
+          "label": "milk"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-05/fish.webp",
+          "label": "fish"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Đúng rồi! Băng đọc \"fish\" nghĩa là \"cá\"."
+    },
+    {
+      "id": "e1-u05-std-03",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-05",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-05/chicken.mp3",
+      "transcript": "chicken",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-05/fish.webp",
+          "label": "fish"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-05/milk.webp",
+          "label": "milk"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-05/chicken.webp",
+          "label": "chicken"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Chính xác! Băng đọc \"chicken\" nghĩa là \"thịt gà\"."
+    },
+    {
+      "id": "e1-u05-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-05",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-05/chicken.mp3",
+      "transcript": "chicken",
+      "imageUrl": "/media/e1/vocab/unit-05/chicken.webp",
+      "pictureLabel": "chicken",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"chicken\" (thịt gà) khớp với tranh."
+    },
+    {
+      "id": "e1-u05-std-05",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-05",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-05/chips.mp3",
+      "transcript": "chips",
+      "imageUrl": "/media/e1/vocab/unit-05/fish.webp",
+      "pictureLabel": "fish",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp rồi bé ơi! Băng đọc \"chips\" (khoai tây chiên), còn tranh là \"fish\" (cá)."
+    },
+    {
+      "id": "e1-u05-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-05",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e1/vocab/unit-05/milk.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-05/milk.mp3",
+      "options": [
+        "chicken",
+        "milk",
+        "fish",
+        "chips"
+      ],
+      "answer": "milk",
+      "explanationVi": "Hay quá! Bức tranh vẽ \"milk\" (sữa)."
+    },
+    {
+      "id": "e1-u05-std-07",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-05",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e1/vocab/unit-05/chips.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-05/chips.mp3",
+      "options": [
+        "chips",
+        "milk",
+        "fish",
+        "chicken"
+      ],
+      "answer": "chips",
+      "explanationVi": "Chuẩn rồi! Bức tranh vẽ \"chips\" (khoai tây chiên)."
+    },
+    {
+      "id": "e1-u05-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-05",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "chicken",
+          "right": "thịt gà",
+          "leftImageUrl": "/media/e1/vocab/unit-05/chicken.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-05/chicken.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "chips",
+          "right": "khoai tây chiên",
+          "leftImageUrl": "/media/e1/vocab/unit-05/chips.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-05/chips.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "fish",
+          "right": "cá",
+          "leftImageUrl": "/media/e1/vocab/unit-05/fish.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-05/fish.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "milk",
+          "right": "sữa",
+          "leftImageUrl": "/media/e1/vocab/unit-05/milk.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-05/milk.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    }
+  ]
+}

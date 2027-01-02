@@ -1,0 +1,314 @@
+{
+  "id": "unit-15",
+  "grade": "e2",
+  "semester": "hk2",
+  "number": 15,
+  "titleEn": "In the clothes shop",
+  "titleVi": "Trong cửa hàng quần áo",
+  "summaryVi": "Làm quen với âm SH (/ʃ/), tên các trang phục quen thuộc và cách hỏi vị trí đồ vật trong cửa hàng.",
+  "icon": "👕",
+  "themeColor": "#F59E0B",
+  "vocab": [
+    {
+      "id": "e2-u15-shirt",
+      "word": "shirt",
+      "partOfSpeech": "n",
+      "ipa": "/ʃɜːt/",
+      "meaningVi": "áo sơ mi",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-15/shirts.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-15/shirts.mp3",
+      "exampleEn": "Look at the shirts.",
+      "exampleVi": "Hãy nhìn những chiếc áo sơ mi kìa.",
+      "tags": [
+        "hk2",
+        "unit-15"
+      ],
+      "exampleAudioUrl": "/media/e2/audio/patterns/unit-15/l2-p01.mp3"
+    },
+    {
+      "id": "e2-u15-shoes",
+      "word": "shoes",
+      "partOfSpeech": "n",
+      "ipa": "/ʃuːz/",
+      "meaningVi": "đôi giày",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-15/shoes.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-15/shoes.mp3",
+      "exampleEn": "Where are the shoes?",
+      "exampleVi": "Những đôi giày ở đâu vậy?",
+      "tags": [
+        "hk2",
+        "unit-15"
+      ],
+      "exampleAudioUrl": "/media/e2/audio/dialogues/unit-15/l3-d01.mp3"
+    },
+    {
+      "id": "e2-u15-shorts",
+      "word": "shorts",
+      "partOfSpeech": "n",
+      "ipa": "/ʃɔːts/",
+      "meaningVi": "quần soóc",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-15/shorts.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-15/shorts.mp3",
+      "exampleEn": "Look at the shorts.",
+      "exampleVi": "Hãy nhìn những chiếc quần soóc kìa.",
+      "tags": [
+        "hk2",
+        "unit-15"
+      ],
+      "exampleAudioUrl": "/media/e2/audio/patterns/unit-15/l2-p02.mp3"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e2-u15-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi vị trí trang phục trong cửa hàng",
+      "questionTemplate": "Where are the _______?",
+      "answerTemplate": "Over there.",
+      "grammarTipVi": "Dùng \"Where are the ...?\" để hỏi vị trí các trang phục số nhiều (shirts, shoes, shorts) và đáp \"Over there.\" (Ở đằng kia kìa.). Dùng \"Look at the ...\" để mời bạn nhìn một món đồ nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "shirts",
+              "vi": "Hãy nhìn những chiếc áo sơ mi kìa.",
+              "answerEn": "Look at the shirts.",
+              "imageUrl": "/media/e2/vocab/unit-15/shirts.webp",
+              "audioUrl": "/media/e2/audio/patterns/unit-15/l2-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "shoes",
+              "vi": "Những đôi giày ở đâu vậy?",
+              "answerEn": "Where are the shoes?",
+              "imageUrl": "/media/e2/vocab/unit-15/shoes.webp",
+              "audioUrl": "/media/e2/audio/dialogues/unit-15/l3-d01.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "shorts",
+              "vi": "Hãy nhìn những chiếc quần soóc kìa.",
+              "answerEn": "Look at the shorts.",
+              "imageUrl": "/media/e2/vocab/unit-15/shorts.webp",
+              "audioUrl": "/media/e2/audio/patterns/unit-15/l2-p02.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Woman 1",
+          "gender": "woman",
+          "en": "Where are the shoes?",
+          "vi": "Những đôi giày ở đâu vậy?",
+          "audioUrl": "/media/e2/audio/dialogues/unit-15/l3-d01.mp3"
+        },
+        {
+          "speaker": "Woman 2",
+          "gender": "woman",
+          "en": "Over there.",
+          "vi": "Ở đằng kia kìa.",
+          "audioUrl": "/media/e2/audio/dialogues/unit-15/l3-d02.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e2-u15-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-15",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-15/shoes.mp3",
+      "transcript": "shoes",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-15/shorts.webp",
+          "label": "shorts"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-15/shirts.webp",
+          "label": "shirt"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-15/shoes.webp",
+          "label": "shoes"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"shoes\" nghĩa là \"đôi giày\"."
+    },
+    {
+      "id": "e2-u15-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-15",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-15/shorts.mp3",
+      "transcript": "shorts",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-15/shorts.webp",
+          "label": "shorts"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-15/shirts.webp",
+          "label": "shirt"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-15/shoes.webp",
+          "label": "shoes"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"shorts\" nghĩa là \"quần soóc\"."
+    },
+    {
+      "id": "e2-u15-std-03",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-15",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-15/shirts.mp3",
+      "transcript": "shirt",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-15/shorts.webp",
+          "label": "shorts"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-15/shoes.webp",
+          "label": "shoes"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-15/shirts.webp",
+          "label": "shirt"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"shirt\" nghĩa là \"áo sơ mi\"."
+    },
+    {
+      "id": "e2-u15-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-15",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-15/shirts.mp3",
+      "transcript": "shirt",
+      "imageUrl": "/media/e2/vocab/unit-15/shirts.webp",
+      "pictureLabel": "shirt",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"shirt\" (áo sơ mi) khớp với tranh."
+    },
+    {
+      "id": "e2-u15-std-05",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-15",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-15/shorts.mp3",
+      "transcript": "shorts",
+      "imageUrl": "/media/e2/vocab/unit-15/shirts.webp",
+      "pictureLabel": "shirt",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"shorts\" (quần soóc), còn tranh là \"shirt\" (áo sơ mi)."
+    },
+    {
+      "id": "e2-u15-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-15",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e2/vocab/unit-15/shoes.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-15/shoes.mp3",
+      "options": [
+        "shoes",
+        "shirt",
+        "shorts"
+      ],
+      "answer": "shoes",
+      "explanationVi": "Bức tranh minh họa cho \"shoes\" (đôi giày)."
+    },
+    {
+      "id": "e2-u15-std-07",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-15",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e2/vocab/unit-15/shorts.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-15/shorts.mp3",
+      "options": [
+        "shoes",
+        "shorts",
+        "shirt"
+      ],
+      "answer": "shorts",
+      "explanationVi": "Bức tranh minh họa cho \"shorts\" (quần soóc)."
+    },
+    {
+      "id": "e2-u15-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-15",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "shirt",
+          "right": "áo sơ mi",
+          "leftImageUrl": "/media/e2/vocab/unit-15/shirts.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-15/shirts.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "shoes",
+          "right": "đôi giày",
+          "leftImageUrl": "/media/e2/vocab/unit-15/shoes.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-15/shoes.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "shorts",
+          "right": "quần soóc",
+          "leftImageUrl": "/media/e2/vocab/unit-15/shorts.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-15/shorts.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    }
+  ]
+}

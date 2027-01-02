@@ -1,0 +1,340 @@
+{
+  "id": "unit-07",
+  "grade": "e1",
+  "semester": "hk1",
+  "number": 7,
+  "titleEn": "In the garden",
+  "titleVi": "Trong khu vườn",
+  "summaryVi": "Bé làm quen âm /ɡ/ qua các từ garden, gate, girl, goat và tập giới thiệu cảnh vật với \"There's a...\".",
+  "icon": "🌻",
+  "themeColor": "#EC4899",
+  "vocab": [
+    {
+      "id": "e1-u07-garden",
+      "word": "garden",
+      "partOfSpeech": "n",
+      "ipa": "/ˈɡɑːdn/",
+      "meaningVi": "khu vườn",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-07/garden.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-07/garden.mp3",
+      "exampleEn": "There's a garden.",
+      "exampleVi": "Có một khu vườn.",
+      "tags": [
+        "hk1",
+        "unit-07"
+      ],
+      "exampleAudioUrl": "/media/e1/audio/patterns/unit-07/l3-p01.mp3"
+    },
+    {
+      "id": "e1-u07-gate",
+      "word": "gate",
+      "partOfSpeech": "n",
+      "ipa": "/ɡeɪt/",
+      "meaningVi": "cổng ra vào",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-07/gate.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-07/gate.mp3",
+      "exampleEn": "There's a gate.",
+      "exampleVi": "Có một cái cổng.",
+      "tags": [
+        "hk1",
+        "unit-07"
+      ],
+      "exampleAudioUrl": "/media/e1/audio/patterns/unit-07/l2-p01.mp3"
+    },
+    {
+      "id": "e1-u07-girl",
+      "word": "girl",
+      "partOfSpeech": "n",
+      "ipa": "/ɡɜːl/",
+      "meaningVi": "cô bé",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-07/girl.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-07/girl.mp3",
+      "exampleEn": "There's a girl.",
+      "exampleVi": "Có một cô bé.",
+      "tags": [
+        "hk1",
+        "unit-07"
+      ],
+      "exampleAudioUrl": "/media/e1/audio/patterns/unit-07/l2-p02.mp3"
+    },
+    {
+      "id": "e1-u07-goat",
+      "word": "goat",
+      "partOfSpeech": "n",
+      "ipa": "/ɡəʊt/",
+      "meaningVi": "con dê",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-07/goat.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-07/goat.mp3",
+      "exampleEn": "There's a goat.",
+      "exampleVi": "Có một con dê.",
+      "tags": [
+        "hk1",
+        "unit-07"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e1-u07-l1-p1",
+      "lesson": 1,
+      "titleVi": "Nói có người, con vật hoặc cảnh vật nào đó",
+      "questionTemplate": "There's a _______.",
+      "answerTemplate": "There's a garden.",
+      "grammarTipVi": "Bé dùng \"There's a + người/vật.\" để kể xem trong khu vườn có gì nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh để nghe và nói theo",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "garden",
+              "vi": "Có một khu vườn.",
+              "questionEn": "There's a garden.",
+              "answerEn": "There's a garden.",
+              "imageUrl": "/media/e1/vocab/unit-07/garden.webp",
+              "audioUrl": "/media/e1/audio/patterns/unit-07/l3-p01.mp3",
+              "questionAudioUrl": "/media/e1/audio/patterns/unit-07/l3-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "gate",
+              "vi": "Có một cái cổng.",
+              "questionEn": "There's a gate.",
+              "answerEn": "There's a gate.",
+              "imageUrl": "/media/e1/vocab/unit-07/gate.webp",
+              "audioUrl": "/media/e1/audio/patterns/unit-07/l2-p01.mp3",
+              "questionAudioUrl": "/media/e1/audio/patterns/unit-07/l2-p01.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "girl",
+              "vi": "Có một cô bé.",
+              "questionEn": "There's a girl.",
+              "answerEn": "There's a girl.",
+              "imageUrl": "/media/e1/vocab/unit-07/girl.webp",
+              "audioUrl": "/media/e1/audio/patterns/unit-07/l2-p02.mp3",
+              "questionAudioUrl": "/media/e1/audio/patterns/unit-07/l2-p02.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "goat",
+              "vi": "Có một con dê.",
+              "questionEn": "There's a goat.",
+              "answerEn": "There's a goat.",
+              "imageUrl": "/media/e1/vocab/unit-07/goat.webp",
+              "audioUrl": "/media/e1/audio/vocab/unit-07/goat.mp3",
+              "questionAudioUrl": "/media/e1/audio/vocab/unit-07/goat.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": []
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e1-u07-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-07",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-07/garden.mp3",
+      "transcript": "garden",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-07/garden.webp",
+          "label": "garden"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-07/girl.webp",
+          "label": "girl"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-07/gate.webp",
+          "label": "gate"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Giỏi lắm! Băng đọc \"garden\" nghĩa là \"khu vườn\"."
+    },
+    {
+      "id": "e1-u07-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-07",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-07/gate.mp3",
+      "transcript": "gate",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-07/gate.webp",
+          "label": "gate"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-07/garden.webp",
+          "label": "garden"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-07/goat.webp",
+          "label": "goat"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Đúng rồi! Băng đọc \"gate\" nghĩa là \"cổng ra vào\"."
+    },
+    {
+      "id": "e1-u07-std-03",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-07",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-07/goat.mp3",
+      "transcript": "goat",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-07/garden.webp",
+          "label": "garden"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-07/goat.webp",
+          "label": "goat"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-07/gate.webp",
+          "label": "gate"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Chính xác! Băng đọc \"goat\" nghĩa là \"con dê\"."
+    },
+    {
+      "id": "e1-u07-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-07",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-07/girl.mp3",
+      "transcript": "girl",
+      "imageUrl": "/media/e1/vocab/unit-07/girl.webp",
+      "pictureLabel": "girl",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"girl\" (cô bé) khớp với tranh."
+    },
+    {
+      "id": "e1-u07-std-05",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-07",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-07/garden.mp3",
+      "transcript": "garden",
+      "imageUrl": "/media/e1/vocab/unit-07/goat.webp",
+      "pictureLabel": "goat",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp rồi bé ơi! Băng đọc \"garden\" (khu vườn), còn tranh là \"goat\" (con dê)."
+    },
+    {
+      "id": "e1-u07-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-07",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e1/vocab/unit-07/garden.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-07/garden.mp3",
+      "options": [
+        "girl",
+        "garden",
+        "goat",
+        "gate"
+      ],
+      "answer": "garden",
+      "explanationVi": "Hay quá! Bức tranh vẽ \"garden\" (khu vườn)."
+    },
+    {
+      "id": "e1-u07-std-07",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-07",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e1/vocab/unit-07/gate.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-07/gate.mp3",
+      "options": [
+        "girl",
+        "garden",
+        "gate",
+        "goat"
+      ],
+      "answer": "gate",
+      "explanationVi": "Chuẩn rồi! Bức tranh vẽ \"gate\" (cổng ra vào)."
+    },
+    {
+      "id": "e1-u07-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-07",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "garden",
+          "right": "khu vườn",
+          "leftImageUrl": "/media/e1/vocab/unit-07/garden.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-07/garden.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "gate",
+          "right": "cổng ra vào",
+          "leftImageUrl": "/media/e1/vocab/unit-07/gate.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-07/gate.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "girl",
+          "right": "cô bé",
+          "leftImageUrl": "/media/e1/vocab/unit-07/girl.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-07/girl.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "goat",
+          "right": "con dê",
+          "leftImageUrl": "/media/e1/vocab/unit-07/goat.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-07/goat.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    }
+  ]
+}

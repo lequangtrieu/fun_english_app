@@ -1,0 +1,334 @@
+{
+  "id": "unit-02",
+  "grade": "e2",
+  "semester": "hk1",
+  "number": 2,
+  "titleEn": "In the backyard",
+  "titleVi": "Ở sân sau",
+  "summaryVi": "Làm quen chữ cái K/k với đồ chơi và thú cưng ở sân sau (bike, kite, kitten) cùng mẫu câu hỏi bạn đang làm gì.",
+  "icon": "🪁",
+  "themeColor": "#FF8A3D",
+  "vocab": [
+    {
+      "id": "e2-u02-bike",
+      "word": "bike",
+      "partOfSpeech": "n",
+      "ipa": "/baɪk/",
+      "meaningVi": "xe đạp",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-02/bike.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-02/bike.mp3",
+      "exampleEn": "I have a bike.",
+      "exampleVi": "Mình có một chiếc xe đạp.",
+      "tags": [
+        "hk1",
+        "unit-02"
+      ],
+      "exampleAudioUrl": "/media/e2/audio/patterns/unit-02/l2-p01.mp3"
+    },
+    {
+      "id": "e2-u02-kite",
+      "word": "kite",
+      "partOfSpeech": "n",
+      "ipa": "/kaɪt/",
+      "meaningVi": "cái diều",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-02/kite.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-02/kite.mp3",
+      "exampleEn": "Is she flying a kite?",
+      "exampleVi": "Bạn ấy đang thả diều phải không?",
+      "tags": [
+        "hk1",
+        "unit-02"
+      ],
+      "exampleAudioUrl": "/media/e2/audio/dialogues/unit-02/l3-d01.mp3"
+    },
+    {
+      "id": "e2-u02-kitten",
+      "word": "kitten",
+      "partOfSpeech": "n",
+      "ipa": "/ˈkɪtn/",
+      "meaningVi": "con mèo con",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-02/kitten.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-02/kitten.mp3",
+      "exampleEn": "I have a kitten.",
+      "exampleVi": "Mình có một chú mèo con.",
+      "tags": [
+        "hk1",
+        "unit-02"
+      ],
+      "exampleAudioUrl": "/media/e2/audio/patterns/unit-02/l2-p02.mp3"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e2-u02-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi xem bạn ấy có đang làm gì không",
+      "questionTemplate": "Is she / he _______?",
+      "answerTemplate": "Yes, she / he is. / No, she / he isn't.",
+      "grammarTipVi": "Dùng \"Is she ...?\" để hỏi về bạn nữ, \"Is he ...?\" để hỏi về bạn nam. Đúng trả lời \"Yes\", sai trả lời \"No\" nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "bike",
+              "vi": "Mình có một chiếc xe đạp.",
+              "questionEn": "Is he riding a bike?",
+              "answerEn": "I have a bike.",
+              "imageUrl": "/media/e2/vocab/unit-02/bike.webp",
+              "audioUrl": "/media/e2/audio/patterns/unit-02/l2-p01.mp3",
+              "questionAudioUrl": "/media/e2/audio/vocab/unit-02/bike.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "kite",
+              "vi": "Bạn ấy đang thả diều phải không? — Đúng rồi.",
+              "questionEn": "Is she flying a kite?",
+              "answerEn": "Is she flying a kite? — Yes, she is.",
+              "imageUrl": "/media/e2/vocab/unit-02/kite.webp",
+              "audioUrl": "/media/e2/audio/dialogues/unit-02/l3-d01.mp3",
+              "questionAudioUrl": "/media/e2/audio/dialogues/unit-02/l3-d02.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "kitten",
+              "vi": "Mình có một chú mèo con.",
+              "questionEn": "Is she playing with a kitten?",
+              "answerEn": "I have a kitten.",
+              "imageUrl": "/media/e2/vocab/unit-02/kitten.webp",
+              "audioUrl": "/media/e2/audio/patterns/unit-02/l2-p02.mp3",
+              "questionAudioUrl": "/media/e2/audio/vocab/unit-02/kitten.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "Is she flying a kite?",
+          "vi": "Bạn nữ ấy đang thả diều phải không?",
+          "audioUrl": "/media/e2/audio/dialogues/unit-02/l3-d01.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "Yes, she is.",
+          "vi": "Đúng rồi, bạn ấy đang thả diều.",
+          "audioUrl": "/media/e2/audio/dialogues/unit-02/l3-d02.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "Is he flying a kite?",
+          "vi": "Bạn nam ấy đang thả diều phải không?",
+          "audioUrl": "/media/e2/audio/dialogues/unit-02/l3-d03.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "No, he isn't.",
+          "vi": "Không phải đâu.",
+          "audioUrl": "/media/e2/audio/dialogues/unit-02/l3-d04.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e2-u02-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-02",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-02/kite.mp3",
+      "transcript": "kite",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-02/kitten.webp",
+          "label": "kitten"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-02/bike.webp",
+          "label": "bike"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-02/kite.webp",
+          "label": "kite"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"kite\" nghĩa là \"cái diều\"."
+    },
+    {
+      "id": "e2-u02-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-02",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-02/kitten.mp3",
+      "transcript": "kitten",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-02/kite.webp",
+          "label": "kite"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-02/bike.webp",
+          "label": "bike"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-02/kitten.webp",
+          "label": "kitten"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"kitten\" nghĩa là \"con mèo con\"."
+    },
+    {
+      "id": "e2-u02-std-03",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-02",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-02/bike.mp3",
+      "transcript": "bike",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-02/bike.webp",
+          "label": "bike"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-02/kitten.webp",
+          "label": "kitten"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-02/kite.webp",
+          "label": "kite"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"bike\" nghĩa là \"xe đạp\"."
+    },
+    {
+      "id": "e2-u02-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-02",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-02/kitten.mp3",
+      "transcript": "kitten",
+      "imageUrl": "/media/e2/vocab/unit-02/kitten.webp",
+      "pictureLabel": "kitten",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"kitten\" (con mèo con) khớp với tranh."
+    },
+    {
+      "id": "e2-u02-std-05",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-02",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-02/kite.mp3",
+      "transcript": "kite",
+      "imageUrl": "/media/e2/vocab/unit-02/bike.webp",
+      "pictureLabel": "bike",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"kite\" (cái diều), còn tranh là \"bike\" (xe đạp)."
+    },
+    {
+      "id": "e2-u02-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-02",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e2/vocab/unit-02/bike.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-02/bike.mp3",
+      "options": [
+        "kitten",
+        "bike",
+        "kite"
+      ],
+      "answer": "bike",
+      "explanationVi": "Bức tranh minh họa cho \"bike\" (xe đạp)."
+    },
+    {
+      "id": "e2-u02-std-07",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-02",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e2/vocab/unit-02/kitten.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-02/kitten.mp3",
+      "options": [
+        "kitten",
+        "kite",
+        "bike"
+      ],
+      "answer": "kitten",
+      "explanationVi": "Bức tranh minh họa cho \"kitten\" (con mèo con)."
+    },
+    {
+      "id": "e2-u02-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-02",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "bike",
+          "right": "xe đạp",
+          "leftImageUrl": "/media/e2/vocab/unit-02/bike.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-02/bike.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "kite",
+          "right": "cái diều",
+          "leftImageUrl": "/media/e2/vocab/unit-02/kite.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-02/kite.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "kitten",
+          "right": "con mèo con",
+          "leftImageUrl": "/media/e2/vocab/unit-02/kitten.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-02/kitten.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    }
+  ]
+}

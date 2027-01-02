@@ -1,0 +1,197 @@
+{
+  "id": "e2",
+  "nameVi": "Tiếng Anh Lớp 2",
+  "bookTitle": "Tiếng Anh 2 — Global Success",
+  "semesters": [
+    {
+      "id": "hk1",
+      "nameVi": "Học kỳ 1 (Unit 1 – Unit 8)",
+      "unitSlugs": [
+        "unit-01",
+        "unit-02",
+        "unit-03",
+        "unit-04",
+        "unit-05",
+        "unit-06",
+        "unit-07",
+        "unit-08"
+      ]
+    },
+    {
+      "id": "hk2",
+      "nameVi": "Học kỳ 2 (Unit 9 – Unit 16)",
+      "unitSlugs": [
+        "unit-09",
+        "unit-10",
+        "unit-11",
+        "unit-12",
+        "unit-13",
+        "unit-14",
+        "unit-15",
+        "unit-16"
+      ]
+    }
+  ],
+  "units": [
+    {
+      "slug": "unit-01",
+      "number": 1,
+      "semester": "hk1",
+      "titleEn": "At my birthday party",
+      "titleVi": "Tiệc sinh nhật của mình",
+      "icon": "🎂",
+      "themeColor": "#1CB0F6",
+      "ready": true
+    },
+    {
+      "slug": "unit-02",
+      "number": 2,
+      "semester": "hk1",
+      "titleEn": "In the backyard",
+      "titleVi": "Ở sân sau",
+      "icon": "🪁",
+      "themeColor": "#FF8A3D",
+      "ready": true
+    },
+    {
+      "slug": "unit-03",
+      "number": 3,
+      "semester": "hk1",
+      "titleEn": "At the seaside",
+      "titleVi": "Ở bờ biển",
+      "icon": "🏖️",
+      "themeColor": "#58CC02",
+      "ready": true
+    },
+    {
+      "slug": "unit-04",
+      "number": 4,
+      "semester": "hk1",
+      "titleEn": "In the countryside",
+      "titleVi": "Ở vùng quê",
+      "icon": "🌈",
+      "themeColor": "#A855F7",
+      "ready": true
+    },
+    {
+      "slug": "unit-05",
+      "number": 5,
+      "semester": "hk1",
+      "titleEn": "In the classroom",
+      "titleVi": "Trong lớp học",
+      "icon": "🏫",
+      "themeColor": "#F59E0B",
+      "ready": true
+    },
+    {
+      "slug": "unit-06",
+      "number": 6,
+      "semester": "hk1",
+      "titleEn": "On the farm",
+      "titleVi": "Ở nông trại",
+      "icon": "🚜",
+      "themeColor": "#0EA5E9",
+      "ready": true
+    },
+    {
+      "slug": "unit-07",
+      "number": 7,
+      "semester": "hk1",
+      "titleEn": "In the kitchen",
+      "titleVi": "Trong nhà bếp",
+      "icon": "🍓",
+      "themeColor": "#EC4899",
+      "ready": true
+    },
+    {
+      "slug": "unit-08",
+      "number": 8,
+      "semester": "hk1",
+      "titleEn": "In the village",
+      "titleVi": "Ở ngôi làng",
+      "icon": "🏘️",
+      "themeColor": "#10B981",
+      "ready": true
+    },
+    {
+      "slug": "unit-09",
+      "number": 9,
+      "semester": "hk2",
+      "titleEn": "In the grocery store",
+      "titleVi": "Trong cửa hàng tạp hoá",
+      "icon": "🛒",
+      "themeColor": "#F97316",
+      "ready": true
+    },
+    {
+      "slug": "unit-10",
+      "number": 10,
+      "semester": "hk2",
+      "titleEn": "At the zoo",
+      "titleVi": "Ở vườn thú",
+      "icon": "🦓",
+      "themeColor": "#6366F1",
+      "ready": true
+    },
+    {
+      "slug": "unit-11",
+      "number": 11,
+      "semester": "hk2",
+      "titleEn": "In the playground",
+      "titleVi": "Ở sân chơi",
+      "icon": "🛝",
+      "themeColor": "#1CB0F6",
+      "ready": true
+    },
+    {
+      "slug": "unit-12",
+      "number": 12,
+      "semester": "hk2",
+      "titleEn": "At the café",
+      "titleVi": "Ở quán cà phê",
+      "icon": "🍰",
+      "themeColor": "#FF8A3D",
+      "ready": true
+    },
+    {
+      "slug": "unit-13",
+      "number": 13,
+      "semester": "hk2",
+      "titleEn": "In the maths class",
+      "titleVi": "Trong giờ học toán",
+      "icon": "🔢",
+      "themeColor": "#58CC02",
+      "ready": true
+    },
+    {
+      "slug": "unit-14",
+      "number": 14,
+      "semester": "hk2",
+      "titleEn": "At home",
+      "titleVi": "Ở nhà",
+      "icon": "🏡",
+      "themeColor": "#A855F7",
+      "ready": true
+    },
+    {
+      "slug": "unit-15",
+      "number": 15,
+      "semester": "hk2",
+      "titleEn": "In the clothes shop",
+      "titleVi": "Trong cửa hàng quần áo",
+      "icon": "👕",
+      "themeColor": "#F59E0B",
+      "ready": true
+    },
+    {
+      "slug": "unit-16",
+      "number": 16,
+      "semester": "hk2",
+      "titleEn": "At the campsite",
+      "titleVi": "Ở khu cắm trại",
+      "icon": "⛺",
+      "themeColor": "#0EA5E9",
+      "ready": true
+    }
+  ]
+}

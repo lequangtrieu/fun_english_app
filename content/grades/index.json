@@ -27,17 +27,17 @@
     {
       "id": "e2",
       "nameVi": "Tiếng Anh Lớp 2",
-      "subtitleVi": "Global Success • 16 Unit (Sắp ra mắt)",
+      "subtitleVi": "Global Success • 16 Unit (HK1 & HK2)",
       "totalUnits": 16,
-      "status": "coming_soon",
+      "status": "active",
       "accentColor": "#FFC800"
     },
     {
       "id": "e1",
       "nameVi": "Tiếng Anh Lớp 1",
-      "subtitleVi": "Global Success • 16 Unit (Sắp ra mắt)",
+      "subtitleVi": "Global Success • 16 Unit (HK1 & HK2)",
       "totalUnits": 16,
-      "status": "coming_soon",
+      "status": "active",
       "accentColor": "#FF5C6C"
     }
   ]

@@ -1,0 +1,304 @@
+{
+  "id": "unit-01",
+  "grade": "e2",
+  "semester": "hk1",
+  "number": 1,
+  "titleEn": "At my birthday party",
+  "titleVi": "Tiệc sinh nhật của mình",
+  "summaryVi": "Làm quen chữ cái P/p với các món ăn tiệc sinh nhật (pasta, pizza, popcorn) và mẫu câu khen món ăn ngon.",
+  "icon": "🎂",
+  "themeColor": "#1CB0F6",
+  "vocab": [
+    {
+      "id": "e2-u01-pasta",
+      "word": "pasta",
+      "partOfSpeech": "n",
+      "ipa": "/ˈpæstə/",
+      "meaningVi": "mì ống, mì sợi",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-01/pasta.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-01/pasta.mp3",
+      "exampleEn": "I like pasta.",
+      "exampleVi": "Mình thích mì ống.",
+      "tags": [
+        "hk1",
+        "unit-01"
+      ],
+      "exampleAudioUrl": "/media/e2/audio/patterns/unit-01/l2-p02.mp3"
+    },
+    {
+      "id": "e2-u01-pizza",
+      "word": "pizza",
+      "partOfSpeech": "n",
+      "ipa": "/ˈpiːtsə/",
+      "meaningVi": "bánh pizza",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-01/pizza.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-01/pizza.mp3",
+      "exampleEn": "The pizza is yummy.",
+      "exampleVi": "Bánh pizza ngon lắm.",
+      "tags": [
+        "hk1",
+        "unit-01"
+      ]
+    },
+    {
+      "id": "e2-u01-popcorn",
+      "word": "popcorn",
+      "partOfSpeech": "n",
+      "ipa": "/ˈpɒpkɔːn/",
+      "meaningVi": "bỏng ngô",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-01/popcorn.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-01/popcorn.mp3",
+      "exampleEn": "I like popcorn.",
+      "exampleVi": "Mình thích bỏng ngô.",
+      "tags": [
+        "hk1",
+        "unit-01"
+      ],
+      "exampleAudioUrl": "/media/e2/audio/patterns/unit-01/l2-p01.mp3"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e2-u01-l1-p1",
+      "lesson": 1,
+      "titleVi": "Khen món ăn ngon",
+      "questionTemplate": "The _______ is yummy.",
+      "answerTemplate": "I like _______.",
+      "grammarTipVi": "Con dùng \"The ... is yummy.\" để khen món ăn ngon và \"I like ...\" để nói món mình thích nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "pasta",
+              "vi": "Mình thích mì ống.",
+              "questionEn": "The pasta is yummy.",
+              "answerEn": "I like pasta.",
+              "imageUrl": "/media/e2/vocab/unit-01/pasta.webp",
+              "audioUrl": "/media/e2/audio/patterns/unit-01/l2-p02.mp3",
+              "questionAudioUrl": "/media/e2/audio/vocab/unit-01/pasta.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "pizza",
+              "vi": "Bánh pizza ngon lắm.",
+              "questionEn": "The pizza is yummy.",
+              "answerEn": "The pizza is yummy.",
+              "imageUrl": "/media/e2/vocab/unit-01/pizza.webp",
+              "audioUrl": "/media/e2/audio/vocab/unit-01/pizza.mp3",
+              "questionAudioUrl": "/media/e2/audio/vocab/unit-01/pizza.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "popcorn",
+              "vi": "Bỏng ngô ngon lắm.",
+              "questionEn": "I like popcorn.",
+              "answerEn": "The popcorn is yummy.",
+              "imageUrl": "/media/e2/vocab/unit-01/popcorn.webp",
+              "audioUrl": "/media/e2/audio/patterns/unit-01/l3-p01.mp3",
+              "questionAudioUrl": "/media/e2/audio/patterns/unit-01/l2-p01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": []
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e2-u01-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-01",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-01/pasta.mp3",
+      "transcript": "pasta",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-01/pasta.webp",
+          "label": "pasta"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-01/pizza.webp",
+          "label": "pizza"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-01/popcorn.webp",
+          "label": "popcorn"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"pasta\" nghĩa là \"mì ống, mì sợi\"."
+    },
+    {
+      "id": "e2-u01-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-01",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-01/pizza.mp3",
+      "transcript": "pizza",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-01/pizza.webp",
+          "label": "pizza"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-01/pasta.webp",
+          "label": "pasta"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-01/popcorn.webp",
+          "label": "popcorn"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"pizza\" nghĩa là \"bánh pizza\"."
+    },
+    {
+      "id": "e2-u01-std-03",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-01",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-01/popcorn.mp3",
+      "transcript": "popcorn",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-01/popcorn.webp",
+          "label": "popcorn"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-01/pasta.webp",
+          "label": "pasta"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-01/pizza.webp",
+          "label": "pizza"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"popcorn\" nghĩa là \"bỏng ngô\"."
+    },
+    {
+      "id": "e2-u01-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-01",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-01/pasta.mp3",
+      "transcript": "pasta",
+      "imageUrl": "/media/e2/vocab/unit-01/pasta.webp",
+      "pictureLabel": "pasta",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"pasta\" (mì ống, mì sợi) khớp với tranh."
+    },
+    {
+      "id": "e2-u01-std-05",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-01",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-01/popcorn.mp3",
+      "transcript": "popcorn",
+      "imageUrl": "/media/e2/vocab/unit-01/pasta.webp",
+      "pictureLabel": "pasta",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"popcorn\" (bỏng ngô), còn tranh là \"pasta\" (mì ống, mì sợi)."
+    },
+    {
+      "id": "e2-u01-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-01",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e2/vocab/unit-01/pasta.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-01/pasta.mp3",
+      "options": [
+        "popcorn",
+        "pizza",
+        "pasta"
+      ],
+      "answer": "pasta",
+      "explanationVi": "Bức tranh minh họa cho \"pasta\" (mì ống, mì sợi)."
+    },
+    {
+      "id": "e2-u01-std-07",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-01",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e2/vocab/unit-01/pizza.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-01/pizza.mp3",
+      "options": [
+        "popcorn",
+        "pasta",
+        "pizza"
+      ],
+      "answer": "pizza",
+      "explanationVi": "Bức tranh minh họa cho \"pizza\" (bánh pizza)."
+    },
+    {
+      "id": "e2-u01-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-01",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "pasta",
+          "right": "mì ống, mì sợi",
+          "leftImageUrl": "/media/e2/vocab/unit-01/pasta.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-01/pasta.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "pizza",
+          "right": "bánh pizza",
+          "leftImageUrl": "/media/e2/vocab/unit-01/pizza.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-01/pizza.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "popcorn",
+          "right": "bỏng ngô",
+          "leftImageUrl": "/media/e2/vocab/unit-01/popcorn.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-01/popcorn.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "id": "unit-03",
+  "grade": "e2",
+  "semester": "hk1",
+  "number": 3,
+  "titleEn": "At the seaside",
+  "titleVi": "Ở bờ biển",
+  "summaryVi": "Làm quen chữ cái S/s với cảnh đẹp bờ biển (sail, sand, sea) và mẫu câu rủ bạn cùng ngắm nhìn.",
+  "icon": "🏖️",
+  "themeColor": "#58CC02",
+  "vocab": [
+    {
+      "id": "e2-u03-sail",
+      "word": "sail",
+      "partOfSpeech": "n",
+      "ipa": "/seɪl/",
+      "meaningVi": "cánh buồm",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-03/sail.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-03/sail.mp3",
+      "exampleEn": "I can see the sail.",
+      "exampleVi": "Mình có thể thấy cánh buồm.",
+      "tags": [
+        "hk1",
+        "unit-03"
+      ],
+      "exampleAudioUrl": "/media/e2/audio/patterns/unit-03/l2-p01.mp3"
+    },
+    {
+      "id": "e2-u03-sand",
+      "word": "sand",
+      "partOfSpeech": "n",
+      "ipa": "/sænd/",
+      "meaningVi": "cát",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-03/sand.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-03/sand.mp3",
+      "exampleEn": "I can see the sand.",
+      "exampleVi": "Mình có thể thấy bãi cát.",
+      "tags": [
+        "hk1",
+        "unit-03"
+      ],
+      "exampleAudioUrl": "/media/e2/audio/patterns/unit-03/l2-p02.mp3"
+    },
+    {
+      "id": "e2-u03-sea",
+      "word": "sea",
+      "partOfSpeech": "n",
+      "ipa": "/siː/",
+      "meaningVi": "biển",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-03/sea.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-03/sea.mp3",
+      "exampleEn": "Let's look at the sea!",
+      "exampleVi": "Chúng mình cùng ngắm biển nhé!",
+      "tags": [
+        "hk1",
+        "unit-03"
+      ],
+      "exampleAudioUrl": "/media/e2/audio/patterns/unit-03/l3-p01.mp3"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e2-u03-l1-p1",
+      "lesson": 1,
+      "titleVi": "Rủ bạn cùng ngắm cảnh biển",
+      "questionTemplate": "Let's look at the _______!",
+      "answerTemplate": "I can see the _______.",
+      "grammarTipVi": "Con dùng \"Let's look at the ...!\" để rủ bạn cùng nhìn, và \"I can see the ...\" để nói mình nhìn thấy gì nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "sail",
+              "vi": "Mình có thể thấy cánh buồm.",
+              "questionEn": "Let's look at the sail!",
+              "answerEn": "I can see the sail.",
+              "imageUrl": "/media/e2/vocab/unit-03/sail.webp",
+              "audioUrl": "/media/e2/audio/patterns/unit-03/l2-p01.mp3",
+              "questionAudioUrl": "/media/e2/audio/vocab/unit-03/sail.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "sand",
+              "vi": "Mình có thể thấy bãi cát.",
+              "questionEn": "Let's look at the sand!",
+              "answerEn": "I can see the sand.",
+              "imageUrl": "/media/e2/vocab/unit-03/sand.webp",
+              "audioUrl": "/media/e2/audio/patterns/unit-03/l2-p02.mp3",
+              "questionAudioUrl": "/media/e2/audio/vocab/unit-03/sand.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "sea",
+              "vi": "Chúng mình cùng ngắm biển nhé!",
+              "questionEn": "Let's look at the sea!",
+              "answerEn": "Let's look at the sea!",
+              "imageUrl": "/media/e2/vocab/unit-03/sea.webp",
+              "audioUrl": "/media/e2/audio/patterns/unit-03/l3-p01.mp3",
+              "questionAudioUrl": "/media/e2/audio/vocab/unit-03/sea.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": []
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e2-u03-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-03",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-03/sea.mp3",
+      "transcript": "sea",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-03/sand.webp",
+          "label": "sand"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-03/sail.webp",
+          "label": "sail"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-03/sea.webp",
+          "label": "sea"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"sea\" nghĩa là \"biển\"."
+    },
+    {
+      "id": "e2-u03-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-03",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-03/sail.mp3",
+      "transcript": "sail",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-03/sea.webp",
+          "label": "sea"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-03/sail.webp",
+          "label": "sail"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-03/sand.webp",
+          "label": "sand"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"sail\" nghĩa là \"cánh buồm\"."
+    },
+    {
+      "id": "e2-u03-std-03",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-03",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-03/sand.mp3",
+      "transcript": "sand",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-03/sail.webp",
+          "label": "sail"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-03/sea.webp",
+          "label": "sea"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-03/sand.webp",
+          "label": "sand"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"sand\" nghĩa là \"cát\"."
+    },
+    {
+      "id": "e2-u03-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-03",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-03/sand.mp3",
+      "transcript": "sand",
+      "imageUrl": "/media/e2/vocab/unit-03/sand.webp",
+      "pictureLabel": "sand",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"sand\" (cát) khớp với tranh."
+    },
+    {
+      "id": "e2-u03-std-05",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-03",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-03/sea.mp3",
+      "transcript": "sea",
+      "imageUrl": "/media/e2/vocab/unit-03/sail.webp",
+      "pictureLabel": "sail",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"sea\" (biển), còn tranh là \"sail\" (cánh buồm)."
+    },
+    {
+      "id": "e2-u03-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-03",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e2/vocab/unit-03/sea.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-03/sea.mp3",
+      "options": [
+        "sea",
+        "sail",
+        "sand"
+      ],
+      "answer": "sea",
+      "explanationVi": "Bức tranh minh họa cho \"sea\" (biển)."
+    },
+    {
+      "id": "e2-u03-std-07",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-03",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e2/vocab/unit-03/sand.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-03/sand.mp3",
+      "options": [
+        "sail",
+        "sand",
+        "sea"
+      ],
+      "answer": "sand",
+      "explanationVi": "Bức tranh minh họa cho \"sand\" (cát)."
+    },
+    {
+      "id": "e2-u03-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-03",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "sail",
+          "right": "cánh buồm",
+          "leftImageUrl": "/media/e2/vocab/unit-03/sail.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-03/sail.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "sand",
+          "right": "cát",
+          "leftImageUrl": "/media/e2/vocab/unit-03/sand.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-03/sand.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "sea",
+          "right": "biển",
+          "leftImageUrl": "/media/e2/vocab/unit-03/sea.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-03/sea.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    }
+  ]
+}

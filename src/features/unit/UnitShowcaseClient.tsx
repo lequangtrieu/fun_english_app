@@ -18,6 +18,7 @@ import type { UnitData } from '@/types/schema';
 import { FEATURE_FLAGS } from '@/config/featureFlags';
 import { getGradeProfile } from '@/config/gradeProfiles';
 import { audioManager } from '@/lib/audio/AudioManager';
+import { getMediaUrl } from '@/lib/media/mediaUrl';
 import { useProgressStore } from '@/lib/storage/useProgressStore';
 import { getUnitProgress } from '@/lib/storage/progressKeys';
 import { FlashcardDeck } from '@/features/vocab/FlashcardDeck';
@@ -298,11 +299,21 @@ function UnitShowcaseInner({ unit }: { unit: UnitData }) {
                             key={opt.id}
                             className="rounded-2xl bg-[#F8FAFC] border-2 border-[#E6ECF5] p-3 flex items-center justify-between gap-3"
                           >
-                            <div className="min-w-0">
-                              <p className="font-display font-extrabold text-base sm:text-lg text-[#1E293B]" lang="en-GB">
-                                {opt.answerEn ?? opt.en}
-                              </p>
-                              <p className="text-sm font-semibold text-[#64748B]">{opt.vi}</p>
+                            <div className="flex items-center gap-3 min-w-0">
+                              {opt.imageUrl && (
+                                /* eslint-disable-next-line @next/next/no-img-element */
+                                <img
+                                  src={getMediaUrl(opt.imageUrl)}
+                                  alt={opt.en}
+                                  className="w-14 h-14 sm:w-16 sm:h-16 rounded-xl object-contain bg-white border border-[#E2E8F0] p-1 shrink-0"
+                                />
+                              )}
+                              <div className="min-w-0">
+                                <p className="font-display font-extrabold text-base sm:text-lg text-[#1E293B]" lang="en-GB">
+                                  {opt.answerEn ?? opt.en}
+                                </p>
+                                <p className="text-sm font-semibold text-[#64748B]">{opt.vi}</p>
+                              </div>
                             </div>
                             {opt.audioUrl && (
                               <AudioPlayButton

@@ -1,0 +1,320 @@
+{
+  "id": "unit-04",
+  "grade": "e2",
+  "semester": "hk1",
+  "number": 4,
+  "titleEn": "In the countryside",
+  "titleVi": "Ở vùng quê",
+  "summaryVi": "Làm quen chữ cái R/r với cảnh đẹp vùng quê (rainbow, river, road) và mẫu câu hỏi đáp về điều con nhìn thấy.",
+  "icon": "🌈",
+  "themeColor": "#A855F7",
+  "vocab": [
+    {
+      "id": "e2-u04-rainbow",
+      "word": "rainbow",
+      "partOfSpeech": "n",
+      "ipa": "/ˈreɪnbəʊ/",
+      "meaningVi": "cầu vồng",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-04/rainbow.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-04/rainbow.mp3",
+      "exampleEn": "I can see a rainbow.",
+      "exampleVi": "Mình có thể thấy một chiếc cầu vồng.",
+      "tags": [
+        "hk1",
+        "unit-04"
+      ],
+      "exampleAudioUrl": "/media/e2/audio/dialogues/unit-04/l3-d02.mp3"
+    },
+    {
+      "id": "e2-u04-river",
+      "word": "river",
+      "partOfSpeech": "n",
+      "ipa": "/ˈrɪvə/",
+      "meaningVi": "dòng sông",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-04/river.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-04/river.mp3",
+      "exampleEn": "There's a river.",
+      "exampleVi": "Có một dòng sông.",
+      "tags": [
+        "hk1",
+        "unit-04"
+      ],
+      "exampleAudioUrl": "/media/e2/audio/patterns/unit-04/l2-p01.mp3"
+    },
+    {
+      "id": "e2-u04-road",
+      "word": "road",
+      "partOfSpeech": "n",
+      "ipa": "/rəʊd/",
+      "meaningVi": "con đường",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-04/road.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-04/road.mp3",
+      "exampleEn": "There's a road.",
+      "exampleVi": "Có một con đường.",
+      "tags": [
+        "hk1",
+        "unit-04"
+      ],
+      "exampleAudioUrl": "/media/e2/audio/patterns/unit-04/l2-p02.mp3"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e2-u04-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi và nói xem con nhìn thấy gì",
+      "questionTemplate": "What can you see?",
+      "answerTemplate": "I can see a _______.",
+      "grammarTipVi": "Khi bạn hỏi \"What can you see?\" (Bạn thấy gì?), con trả lời \"I can see a ...\" kèm tên sự vật nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "rainbow",
+              "vi": "Mình có thể thấy một chiếc cầu vồng.",
+              "questionEn": "What can you see?",
+              "answerEn": "I can see a rainbow.",
+              "imageUrl": "/media/e2/vocab/unit-04/rainbow.webp",
+              "audioUrl": "/media/e2/audio/dialogues/unit-04/l3-d02.mp3",
+              "questionAudioUrl": "/media/e2/audio/dialogues/unit-04/l3-d01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "river",
+              "vi": "Có một dòng sông.",
+              "questionEn": "What can you see?",
+              "answerEn": "There's a river.",
+              "imageUrl": "/media/e2/vocab/unit-04/river.webp",
+              "audioUrl": "/media/e2/audio/patterns/unit-04/l2-p01.mp3",
+              "questionAudioUrl": "/media/e2/audio/dialogues/unit-04/l3-d01.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "road",
+              "vi": "Có một con đường.",
+              "questionEn": "What can you see?",
+              "answerEn": "There's a road.",
+              "imageUrl": "/media/e2/vocab/unit-04/road.webp",
+              "audioUrl": "/media/e2/audio/patterns/unit-04/l2-p02.mp3",
+              "questionAudioUrl": "/media/e2/audio/dialogues/unit-04/l3-d01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "What can you see?",
+          "vi": "Bạn có thể thấy gì?",
+          "audioUrl": "/media/e2/audio/dialogues/unit-04/l3-d01.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "I can see a rainbow.",
+          "vi": "Mình có thể thấy một chiếc cầu vồng.",
+          "audioUrl": "/media/e2/audio/dialogues/unit-04/l3-d02.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e2-u04-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-04",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-04/rainbow.mp3",
+      "transcript": "rainbow",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-04/river.webp",
+          "label": "river"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-04/road.webp",
+          "label": "road"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-04/rainbow.webp",
+          "label": "rainbow"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"rainbow\" nghĩa là \"cầu vồng\"."
+    },
+    {
+      "id": "e2-u04-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-04",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-04/road.mp3",
+      "transcript": "road",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-04/road.webp",
+          "label": "road"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-04/river.webp",
+          "label": "river"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-04/rainbow.webp",
+          "label": "rainbow"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"road\" nghĩa là \"con đường\"."
+    },
+    {
+      "id": "e2-u04-std-03",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-04",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-04/river.mp3",
+      "transcript": "river",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-04/rainbow.webp",
+          "label": "rainbow"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-04/road.webp",
+          "label": "road"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-04/river.webp",
+          "label": "river"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"river\" nghĩa là \"dòng sông\"."
+    },
+    {
+      "id": "e2-u04-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-04",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-04/rainbow.mp3",
+      "transcript": "rainbow",
+      "imageUrl": "/media/e2/vocab/unit-04/rainbow.webp",
+      "pictureLabel": "rainbow",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"rainbow\" (cầu vồng) khớp với tranh."
+    },
+    {
+      "id": "e2-u04-std-05",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-04",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-04/road.mp3",
+      "transcript": "road",
+      "imageUrl": "/media/e2/vocab/unit-04/rainbow.webp",
+      "pictureLabel": "rainbow",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"road\" (con đường), còn tranh là \"rainbow\" (cầu vồng)."
+    },
+    {
+      "id": "e2-u04-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-04",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e2/vocab/unit-04/rainbow.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-04/rainbow.mp3",
+      "options": [
+        "rainbow",
+        "river",
+        "road"
+      ],
+      "answer": "rainbow",
+      "explanationVi": "Bức tranh minh họa cho \"rainbow\" (cầu vồng)."
+    },
+    {
+      "id": "e2-u04-std-07",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-04",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e2/vocab/unit-04/river.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-04/river.mp3",
+      "options": [
+        "rainbow",
+        "road",
+        "river"
+      ],
+      "answer": "river",
+      "explanationVi": "Bức tranh minh họa cho \"river\" (dòng sông)."
+    },
+    {
+      "id": "e2-u04-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-04",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "rainbow",
+          "right": "cầu vồng",
+          "leftImageUrl": "/media/e2/vocab/unit-04/rainbow.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-04/rainbow.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "river",
+          "right": "dòng sông",
+          "leftImageUrl": "/media/e2/vocab/unit-04/river.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-04/river.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "road",
+          "right": "con đường",
+          "leftImageUrl": "/media/e2/vocab/unit-04/road.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-04/road.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    }
+  ]
+}

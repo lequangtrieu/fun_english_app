@@ -1,0 +1,315 @@
+{
+  "id": "unit-14",
+  "grade": "e2",
+  "semester": "hk2",
+  "number": 14,
+  "titleEn": "At home",
+  "titleVi": "Ở nhà",
+  "summaryVi": "Làm quen với âm ER (/ə/), các thành viên trong gia đình và cách hỏi – đáp tuổi của anh chị em.",
+  "icon": "🏡",
+  "themeColor": "#A855F7",
+  "vocab": [
+    {
+      "id": "e2-u14-brother",
+      "word": "brother",
+      "partOfSpeech": "n",
+      "ipa": "/ˈbrʌðə/",
+      "meaningVi": "anh, em trai",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-14/brother.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-14/brother.mp3",
+      "exampleEn": "My brother is seventeen.",
+      "exampleVi": "Anh trai mình mười bảy tuổi.",
+      "tags": [
+        "hk2",
+        "unit-14"
+      ],
+      "exampleAudioUrl": "/media/e2/audio/patterns/unit-14/l2-p01.mp3"
+    },
+    {
+      "id": "e2-u14-grandmother",
+      "word": "grandmother",
+      "partOfSpeech": "n",
+      "ipa": "/ˈɡrænmʌðə/",
+      "meaningVi": "bà",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-14/grandmother.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-14/grandmother.mp3",
+      "exampleEn": "This is my grandmother.",
+      "exampleVi": "Đây là bà của mình.",
+      "tags": [
+        "hk2",
+        "unit-14"
+      ]
+    },
+    {
+      "id": "e2-u14-sister",
+      "word": "sister",
+      "partOfSpeech": "n",
+      "ipa": "/ˈsɪstə/",
+      "meaningVi": "chị, em gái",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-14/sister.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-14/sister.mp3",
+      "exampleEn": "My sister is twenty.",
+      "exampleVi": "Chị gái mình hai mươi tuổi.",
+      "tags": [
+        "hk2",
+        "unit-14"
+      ],
+      "exampleAudioUrl": "/media/e2/audio/patterns/unit-14/l2-p02.mp3"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e2-u14-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi và nói tuổi của người thân trong gia đình",
+      "questionTemplate": "How old is your _______?",
+      "answerTemplate": "He's / She's _______.",
+      "grammarTipVi": "Dùng \"How old is your ...?\" để hỏi tuổi người thân. Trả lời \"He's + tuổi\" (anh/em trai) hoặc \"She's + tuổi\" (chị/em gái), hay nói \"My brother / sister is ...\" nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "brother",
+              "vi": "Anh trai mình mười bảy tuổi.",
+              "questionEn": "How old is your brother?",
+              "answerEn": "My brother is seventeen.",
+              "imageUrl": "/media/e2/vocab/unit-14/brother.webp",
+              "audioUrl": "/media/e2/audio/patterns/unit-14/l2-p01.mp3",
+              "questionAudioUrl": "/media/e2/audio/dialogues/unit-14/l3-d01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "sister",
+              "vi": "Chị gái mình hai mươi tuổi.",
+              "answerEn": "My sister is twenty.",
+              "imageUrl": "/media/e2/vocab/unit-14/sister.webp",
+              "audioUrl": "/media/e2/audio/patterns/unit-14/l2-p02.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "grandmother",
+              "vi": "Bà.",
+              "answerEn": "Grandmother.",
+              "imageUrl": "/media/e2/vocab/unit-14/grandmother.webp",
+              "audioUrl": "/media/e2/audio/vocab/unit-14/grandmother.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Boy 1",
+          "gender": "boy",
+          "en": "How old is your brother?",
+          "vi": "Anh trai bạn bao nhiêu tuổi?",
+          "audioUrl": "/media/e2/audio/dialogues/unit-14/l3-d01.mp3"
+        },
+        {
+          "speaker": "Boy 2",
+          "gender": "boy",
+          "en": "He's nineteen.",
+          "vi": "Anh ấy mười chín tuổi.",
+          "audioUrl": "/media/e2/audio/dialogues/unit-14/l3-d02.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e2-u14-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-14",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-14/sister.mp3",
+      "transcript": "sister",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-14/sister.webp",
+          "label": "sister"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-14/grandmother.webp",
+          "label": "grandmother"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-14/brother.webp",
+          "label": "brother"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"sister\" nghĩa là \"chị, em gái\"."
+    },
+    {
+      "id": "e2-u14-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-14",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-14/grandmother.mp3",
+      "transcript": "grandmother",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-14/sister.webp",
+          "label": "sister"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-14/grandmother.webp",
+          "label": "grandmother"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-14/brother.webp",
+          "label": "brother"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"grandmother\" nghĩa là \"bà\"."
+    },
+    {
+      "id": "e2-u14-std-03",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-14",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-14/brother.mp3",
+      "transcript": "brother",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-14/brother.webp",
+          "label": "brother"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-14/sister.webp",
+          "label": "sister"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-14/grandmother.webp",
+          "label": "grandmother"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"brother\" nghĩa là \"anh, em trai\"."
+    },
+    {
+      "id": "e2-u14-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-14",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-14/grandmother.mp3",
+      "transcript": "grandmother",
+      "imageUrl": "/media/e2/vocab/unit-14/grandmother.webp",
+      "pictureLabel": "grandmother",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"grandmother\" (bà) khớp với tranh."
+    },
+    {
+      "id": "e2-u14-std-05",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-14",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-14/sister.mp3",
+      "transcript": "sister",
+      "imageUrl": "/media/e2/vocab/unit-14/grandmother.webp",
+      "pictureLabel": "grandmother",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"sister\" (chị, em gái), còn tranh là \"grandmother\" (bà)."
+    },
+    {
+      "id": "e2-u14-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-14",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e2/vocab/unit-14/brother.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-14/brother.mp3",
+      "options": [
+        "brother",
+        "sister",
+        "grandmother"
+      ],
+      "answer": "brother",
+      "explanationVi": "Bức tranh minh họa cho \"brother\" (anh, em trai)."
+    },
+    {
+      "id": "e2-u14-std-07",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-14",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e2/vocab/unit-14/grandmother.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-14/grandmother.mp3",
+      "options": [
+        "brother",
+        "grandmother",
+        "sister"
+      ],
+      "answer": "grandmother",
+      "explanationVi": "Bức tranh minh họa cho \"grandmother\" (bà)."
+    },
+    {
+      "id": "e2-u14-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-14",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "brother",
+          "right": "anh, em trai",
+          "leftImageUrl": "/media/e2/vocab/unit-14/brother.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-14/brother.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "grandmother",
+          "right": "bà",
+          "leftImageUrl": "/media/e2/vocab/unit-14/grandmother.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-14/grandmother.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "sister",
+          "right": "chị, em gái",
+          "leftImageUrl": "/media/e2/vocab/unit-14/sister.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-14/sister.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    }
+  ]
+}

@@ -1,0 +1,346 @@
+{
+  "id": "unit-14",
+  "grade": "e1",
+  "semester": "hk2",
+  "number": 14,
+  "titleEn": "In the toy shop",
+  "titleVi": "Trong cửa hàng đồ chơi",
+  "summaryVi": "Bé học 4 từ vựng đồ chơi bắt đầu bằng chữ T (teddy bear, tiger, top, turtle) và nói điều mình nhìn thấy với mẫu câu I can see a ....",
+  "icon": "🧸",
+  "themeColor": "#A855F7",
+  "vocab": [
+    {
+      "id": "e1-u14-teddy-bear",
+      "word": "teddy bear",
+      "partOfSpeech": "phrase",
+      "ipa": "/ˈtedi beə(r)/",
+      "meaningVi": "con gấu bông",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-14/teddy-bear.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-14/teddy-bear.mp3",
+      "exampleEn": "I can see a teddy bear.",
+      "exampleVi": "Mình nhìn thấy một con gấu bông.",
+      "exampleAudioUrl": "/media/e1/audio/patterns/unit-14/l2-p01.mp3",
+      "tags": [
+        "hk2",
+        "unit-14"
+      ]
+    },
+    {
+      "id": "e1-u14-tiger",
+      "word": "tiger",
+      "partOfSpeech": "n",
+      "ipa": "/ˈtaɪɡə(r)/",
+      "meaningVi": "con hổ",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-14/tiger.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-14/tiger.mp3",
+      "exampleEn": "I can see a tiger.",
+      "exampleVi": "Mình nhìn thấy một con hổ.",
+      "exampleAudioUrl": "/media/e1/audio/patterns/unit-14/l2-p02.mp3",
+      "tags": [
+        "hk2",
+        "unit-14"
+      ]
+    },
+    {
+      "id": "e1-u14-top",
+      "word": "top",
+      "partOfSpeech": "n",
+      "ipa": "/tɒp/",
+      "meaningVi": "con quay",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-14/top.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-14/top.mp3",
+      "exampleEn": "I can see a top.",
+      "exampleVi": "Mình nhìn thấy một con quay.",
+      "tags": [
+        "hk2",
+        "unit-14"
+      ]
+    },
+    {
+      "id": "e1-u14-turtle",
+      "word": "turtle",
+      "partOfSpeech": "n",
+      "ipa": "/ˈtɜːtl/",
+      "meaningVi": "con rùa",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-14/turtle.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-14/turtle.mp3",
+      "exampleEn": "I can see a turtle.",
+      "exampleVi": "Mình nhìn thấy một con rùa.",
+      "tags": [
+        "hk2",
+        "unit-14"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e1-u14-l1-p1",
+      "lesson": 1,
+      "titleVi": "Nói con nhìn thấy đồ chơi gì",
+      "questionTemplate": "I can see a _______.",
+      "answerTemplate": "I can see a teddy bear / tiger.",
+      "grammarTipVi": "Con dùng \"I can see a + tên đồ chơi.\" để nói mình nhìn thấy một món đồ chơi trong cửa hàng nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh hoạ",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "teddy bear",
+              "vi": "Mình nhìn thấy một con gấu bông.",
+              "answerEn": "I can see a teddy bear.",
+              "imageUrl": "/media/e1/vocab/unit-14/teddy-bear.webp",
+              "audioUrl": "/media/e1/audio/patterns/unit-14/l2-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "tiger",
+              "vi": "Mình nhìn thấy một con hổ.",
+              "answerEn": "I can see a tiger.",
+              "imageUrl": "/media/e1/vocab/unit-14/tiger.webp",
+              "audioUrl": "/media/e1/audio/patterns/unit-14/l3-p01.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "top",
+              "vi": "con quay",
+              "answerEn": "top",
+              "imageUrl": "/media/e1/vocab/unit-14/top.webp",
+              "audioUrl": "/media/e1/audio/vocab/unit-14/top.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "turtle",
+              "vi": "con rùa",
+              "answerEn": "turtle",
+              "imageUrl": "/media/e1/vocab/unit-14/turtle.webp",
+              "audioUrl": "/media/e1/audio/vocab/unit-14/turtle.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "I can see a teddy bear.",
+          "vi": "Mình nhìn thấy một con gấu bông.",
+          "audioUrl": "/media/e1/audio/patterns/unit-14/l2-p01.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "I can see a tiger.",
+          "vi": "Mình nhìn thấy một con hổ.",
+          "audioUrl": "/media/e1/audio/patterns/unit-14/l3-p01.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e1-u14-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-14",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-14/top.mp3",
+      "transcript": "top",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-14/teddy-bear.webp",
+          "label": "teddy bear"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-14/turtle.webp",
+          "label": "turtle"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-14/top.webp",
+          "label": "top"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Giỏi lắm! Băng đọc \"top\" nghĩa là \"con quay\" đấy!"
+    },
+    {
+      "id": "e1-u14-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-14",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-14/teddy-bear.mp3",
+      "transcript": "teddy bear",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-14/teddy-bear.webp",
+          "label": "teddy bear"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-14/turtle.webp",
+          "label": "turtle"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-14/top.webp",
+          "label": "top"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Tuyệt vời! Băng đọc \"teddy bear\" nghĩa là \"con gấu bông\"."
+    },
+    {
+      "id": "e1-u14-std-03",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-14",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-14/turtle.mp3",
+      "transcript": "turtle",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-14/turtle.webp",
+          "label": "turtle"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-14/tiger.webp",
+          "label": "tiger"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-14/teddy-bear.webp",
+          "label": "teddy bear"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Chính xác! Băng đọc \"turtle\" nghĩa là \"con rùa\"."
+    },
+    {
+      "id": "e1-u14-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-14",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-14/tiger.mp3",
+      "transcript": "tiger",
+      "imageUrl": "/media/e1/vocab/unit-14/tiger.webp",
+      "pictureLabel": "tiger",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"tiger\" (con hổ) khớp với bức tranh."
+    },
+    {
+      "id": "e1-u14-std-05",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-14",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-14/top.mp3",
+      "transcript": "top",
+      "imageUrl": "/media/e1/vocab/unit-14/teddy-bear.webp",
+      "pictureLabel": "teddy bear",
+      "expectedTick": false,
+      "explanationVi": "Con tinh mắt lắm! Băng đọc \"top\" (con quay), còn tranh là \"teddy bear\" (con gấu bông)."
+    },
+    {
+      "id": "e1-u14-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-14",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e1/vocab/unit-14/top.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-14/top.mp3",
+      "options": [
+        "top",
+        "teddy bear",
+        "turtle",
+        "tiger"
+      ],
+      "answer": "top",
+      "explanationVi": "Hoan hô! Bức tranh là \"top\" (con quay)."
+    },
+    {
+      "id": "e1-u14-std-07",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-14",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e1/vocab/unit-14/turtle.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-14/turtle.mp3",
+      "options": [
+        "tiger",
+        "top",
+        "turtle",
+        "teddy bear"
+      ],
+      "answer": "turtle",
+      "explanationVi": "Giỏi lắm! Bức tranh là \"turtle\" (con rùa)."
+    },
+    {
+      "id": "e1-u14-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-14",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "teddy bear",
+          "right": "con gấu bông",
+          "leftImageUrl": "/media/e1/vocab/unit-14/teddy-bear.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-14/teddy-bear.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "tiger",
+          "right": "con hổ",
+          "leftImageUrl": "/media/e1/vocab/unit-14/tiger.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-14/tiger.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "top",
+          "right": "con quay",
+          "leftImageUrl": "/media/e1/vocab/unit-14/top.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-14/top.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "turtle",
+          "right": "con rùa",
+          "leftImageUrl": "/media/e1/vocab/unit-14/turtle.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-14/turtle.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ 4 từ vựng của bài học."
+    }
+  ]
+}

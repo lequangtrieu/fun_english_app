@@ -1,0 +1,338 @@
+{
+  "id": "unit-03",
+  "grade": "e1",
+  "semester": "hk1",
+  "number": 3,
+  "titleEn": "At the street market",
+  "titleVi": "Ở khu chợ đường phố",
+  "summaryVi": "Bé làm quen âm /æ/ qua các từ apple, bag, can, hat và tập giới thiệu đồ của mình với \"This is my...\".",
+  "icon": "🍎",
+  "themeColor": "#58CC02",
+  "vocab": [
+    {
+      "id": "e1-u03-apple",
+      "word": "apple",
+      "partOfSpeech": "n",
+      "ipa": "/ˈæpl/",
+      "meaningVi": "quả táo",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-03/apple.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-03/apple.mp3",
+      "exampleEn": "This is my apple.",
+      "exampleVi": "Đây là quả táo của mình.",
+      "tags": [
+        "hk1",
+        "unit-03"
+      ]
+    },
+    {
+      "id": "e1-u03-bag",
+      "word": "bag",
+      "partOfSpeech": "n",
+      "ipa": "/bæɡ/",
+      "meaningVi": "cái túi",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-03/bag.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-03/bag.mp3",
+      "exampleEn": "This is my bag.",
+      "exampleVi": "Đây là cái túi của mình.",
+      "tags": [
+        "hk1",
+        "unit-03"
+      ],
+      "exampleAudioUrl": "/media/e1/audio/patterns/unit-03/l3-p01.mp3"
+    },
+    {
+      "id": "e1-u03-can",
+      "word": "can",
+      "partOfSpeech": "n",
+      "ipa": "/kæn/",
+      "meaningVi": "lon đồ uống",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-03/can.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-03/can.mp3",
+      "exampleEn": "This is my can.",
+      "exampleVi": "Đây là lon đồ uống của mình.",
+      "tags": [
+        "hk1",
+        "unit-03"
+      ]
+    },
+    {
+      "id": "e1-u03-hat",
+      "word": "hat",
+      "partOfSpeech": "n",
+      "ipa": "/hæt/",
+      "meaningVi": "cái mũ",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-03/hat.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-03/hat.mp3",
+      "exampleEn": "This is my hat.",
+      "exampleVi": "Đây là cái mũ của mình.",
+      "tags": [
+        "hk1",
+        "unit-03"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e1-u03-l1-p1",
+      "lesson": 1,
+      "titleVi": "Giới thiệu đồ vật của mình",
+      "questionTemplate": "This is my _______.",
+      "answerTemplate": "This is my bag.",
+      "grammarTipVi": "Bé dùng \"This is my + đồ vật.\" để giới thiệu món đồ của riêng mình nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh để nghe và nói theo",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "bag",
+              "vi": "Đây là cái túi của mình.",
+              "questionEn": "This is my bag.",
+              "answerEn": "This is my bag.",
+              "imageUrl": "/media/e1/vocab/unit-03/bag.webp",
+              "audioUrl": "/media/e1/audio/patterns/unit-03/l3-p01.mp3",
+              "questionAudioUrl": "/media/e1/audio/patterns/unit-03/l3-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "apple",
+              "vi": "Đây là quả táo của mình.",
+              "questionEn": "This is my apple.",
+              "answerEn": "This is my apple.",
+              "imageUrl": "/media/e1/vocab/unit-03/apple.webp",
+              "audioUrl": "/media/e1/audio/vocab/unit-03/apple.mp3",
+              "questionAudioUrl": "/media/e1/audio/vocab/unit-03/apple.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "can",
+              "vi": "Đây là lon đồ uống của mình.",
+              "questionEn": "This is my can.",
+              "answerEn": "This is my can.",
+              "imageUrl": "/media/e1/vocab/unit-03/can.webp",
+              "audioUrl": "/media/e1/audio/vocab/unit-03/can.mp3",
+              "questionAudioUrl": "/media/e1/audio/vocab/unit-03/can.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "hat",
+              "vi": "Đây là cái mũ của mình.",
+              "questionEn": "This is my hat.",
+              "answerEn": "This is my hat.",
+              "imageUrl": "/media/e1/vocab/unit-03/hat.webp",
+              "audioUrl": "/media/e1/audio/vocab/unit-03/hat.mp3",
+              "questionAudioUrl": "/media/e1/audio/vocab/unit-03/hat.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": []
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e1-u03-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-03",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-03/hat.mp3",
+      "transcript": "hat",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-03/bag.webp",
+          "label": "bag"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-03/apple.webp",
+          "label": "apple"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-03/hat.webp",
+          "label": "hat"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Giỏi lắm! Băng đọc \"hat\" nghĩa là \"cái mũ\"."
+    },
+    {
+      "id": "e1-u03-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-03",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-03/can.mp3",
+      "transcript": "can",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-03/bag.webp",
+          "label": "bag"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-03/apple.webp",
+          "label": "apple"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-03/can.webp",
+          "label": "can"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Đúng rồi! Băng đọc \"can\" nghĩa là \"lon đồ uống\"."
+    },
+    {
+      "id": "e1-u03-std-03",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-03",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-03/apple.mp3",
+      "transcript": "apple",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-03/apple.webp",
+          "label": "apple"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-03/bag.webp",
+          "label": "bag"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-03/can.webp",
+          "label": "can"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Chính xác! Băng đọc \"apple\" nghĩa là \"quả táo\"."
+    },
+    {
+      "id": "e1-u03-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-03",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-03/hat.mp3",
+      "transcript": "hat",
+      "imageUrl": "/media/e1/vocab/unit-03/hat.webp",
+      "pictureLabel": "hat",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"hat\" (cái mũ) khớp với tranh."
+    },
+    {
+      "id": "e1-u03-std-05",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-03",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-03/can.mp3",
+      "transcript": "can",
+      "imageUrl": "/media/e1/vocab/unit-03/hat.webp",
+      "pictureLabel": "hat",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp rồi bé ơi! Băng đọc \"can\" (lon đồ uống), còn tranh là \"hat\" (cái mũ)."
+    },
+    {
+      "id": "e1-u03-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-03",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e1/vocab/unit-03/hat.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-03/hat.mp3",
+      "options": [
+        "apple",
+        "hat",
+        "bag",
+        "can"
+      ],
+      "answer": "hat",
+      "explanationVi": "Hay quá! Bức tranh vẽ \"hat\" (cái mũ)."
+    },
+    {
+      "id": "e1-u03-std-07",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-03",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e1/vocab/unit-03/bag.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-03/bag.mp3",
+      "options": [
+        "can",
+        "hat",
+        "apple",
+        "bag"
+      ],
+      "answer": "bag",
+      "explanationVi": "Chuẩn rồi! Bức tranh vẽ \"bag\" (cái túi)."
+    },
+    {
+      "id": "e1-u03-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-03",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "apple",
+          "right": "quả táo",
+          "leftImageUrl": "/media/e1/vocab/unit-03/apple.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-03/apple.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "bag",
+          "right": "cái túi",
+          "leftImageUrl": "/media/e1/vocab/unit-03/bag.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-03/bag.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "can",
+          "right": "lon đồ uống",
+          "leftImageUrl": "/media/e1/vocab/unit-03/can.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-03/can.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "hat",
+          "right": "cái mũ",
+          "leftImageUrl": "/media/e1/vocab/unit-03/hat.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-03/hat.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    }
+  ]
+}

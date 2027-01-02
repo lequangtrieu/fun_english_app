@@ -1,0 +1,320 @@
+{
+  "id": "unit-07",
+  "grade": "e2",
+  "semester": "hk1",
+  "number": 7,
+  "titleEn": "In the kitchen",
+  "titleVi": "Trong nhà bếp",
+  "summaryVi": "Làm quen chữ cái J/j với đồ ăn thức uống trong bếp (jam, jelly, juice) và mẫu câu nhờ chuyển đồ thật lịch sự.",
+  "icon": "🍓",
+  "themeColor": "#EC4899",
+  "vocab": [
+    {
+      "id": "e2-u07-jam",
+      "word": "jam",
+      "partOfSpeech": "n",
+      "ipa": "/dʒæm/",
+      "meaningVi": "mứt",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-07/jam.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-07/jam.mp3",
+      "exampleEn": "Pass me the jam, please.",
+      "exampleVi": "Làm ơn chuyển cho mình lọ mứt nhé.",
+      "tags": [
+        "hk1",
+        "unit-07"
+      ],
+      "exampleAudioUrl": "/media/e2/audio/dialogues/unit-07/l3-d01.mp3"
+    },
+    {
+      "id": "e2-u07-jelly",
+      "word": "jelly",
+      "partOfSpeech": "n",
+      "ipa": "/ˈdʒeli/",
+      "meaningVi": "thạch",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-07/jelly.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-07/jelly.mp3",
+      "exampleEn": "I like jelly.",
+      "exampleVi": "Mình thích thạch.",
+      "tags": [
+        "hk1",
+        "unit-07"
+      ],
+      "exampleAudioUrl": "/media/e2/audio/patterns/unit-07/l2-p01.mp3"
+    },
+    {
+      "id": "e2-u07-juice",
+      "word": "juice",
+      "partOfSpeech": "n",
+      "ipa": "/dʒuːs/",
+      "meaningVi": "nước ép",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-07/juice.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-07/juice.mp3",
+      "exampleEn": "I like juice.",
+      "exampleVi": "Mình thích nước ép.",
+      "tags": [
+        "hk1",
+        "unit-07"
+      ],
+      "exampleAudioUrl": "/media/e2/audio/patterns/unit-07/l2-p02.mp3"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e2-u07-l1-p1",
+      "lesson": 1,
+      "titleVi": "Nhờ ai đó chuyển đồ ăn lịch sự",
+      "questionTemplate": "Pass me the _______, please.",
+      "answerTemplate": "Here you are.",
+      "grammarTipVi": "Thêm từ \"please\" ở cuối câu để nhờ thật lịch sự. Khi đưa đồ cho ai, con nói \"Here you are.\" (Của bạn đây) nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "jam",
+              "vi": "Làm ơn chuyển cho mình lọ mứt nhé.",
+              "questionEn": "Pass me the jam, please.",
+              "answerEn": "Pass me the jam, please.",
+              "imageUrl": "/media/e2/vocab/unit-07/jam.webp",
+              "audioUrl": "/media/e2/audio/dialogues/unit-07/l3-d01.mp3",
+              "questionAudioUrl": "/media/e2/audio/dialogues/unit-07/l3-d01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "jelly",
+              "vi": "Mình thích thạch.",
+              "questionEn": "Pass me the jelly, please.",
+              "answerEn": "I like jelly.",
+              "imageUrl": "/media/e2/vocab/unit-07/jelly.webp",
+              "audioUrl": "/media/e2/audio/patterns/unit-07/l2-p01.mp3",
+              "questionAudioUrl": "/media/e2/audio/vocab/unit-07/jelly.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "juice",
+              "vi": "Mình thích nước ép.",
+              "questionEn": "Pass me the juice, please.",
+              "answerEn": "I like juice.",
+              "imageUrl": "/media/e2/vocab/unit-07/juice.webp",
+              "audioUrl": "/media/e2/audio/patterns/unit-07/l2-p02.mp3",
+              "questionAudioUrl": "/media/e2/audio/vocab/unit-07/juice.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Woman",
+          "gender": "woman",
+          "en": "Pass me the jam, please.",
+          "vi": "Làm ơn chuyển cho mẹ lọ mứt nhé.",
+          "audioUrl": "/media/e2/audio/dialogues/unit-07/l3-d01.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "Here you are.",
+          "vi": "Của mẹ đây ạ.",
+          "audioUrl": "/media/e2/audio/dialogues/unit-07/l3-d02.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e2-u07-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-07",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-07/jam.mp3",
+      "transcript": "jam",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-07/jelly.webp",
+          "label": "jelly"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-07/jam.webp",
+          "label": "jam"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-07/juice.webp",
+          "label": "juice"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"jam\" nghĩa là \"mứt\"."
+    },
+    {
+      "id": "e2-u07-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-07",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-07/juice.mp3",
+      "transcript": "juice",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-07/jelly.webp",
+          "label": "jelly"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-07/jam.webp",
+          "label": "jam"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-07/juice.webp",
+          "label": "juice"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"juice\" nghĩa là \"nước ép\"."
+    },
+    {
+      "id": "e2-u07-std-03",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-07",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-07/jelly.mp3",
+      "transcript": "jelly",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-07/jam.webp",
+          "label": "jam"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-07/juice.webp",
+          "label": "juice"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-07/jelly.webp",
+          "label": "jelly"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"jelly\" nghĩa là \"thạch\"."
+    },
+    {
+      "id": "e2-u07-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-07",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-07/jam.mp3",
+      "transcript": "jam",
+      "imageUrl": "/media/e2/vocab/unit-07/jam.webp",
+      "pictureLabel": "jam",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"jam\" (mứt) khớp với tranh."
+    },
+    {
+      "id": "e2-u07-std-05",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-07",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-07/juice.mp3",
+      "transcript": "juice",
+      "imageUrl": "/media/e2/vocab/unit-07/jelly.webp",
+      "pictureLabel": "jelly",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"juice\" (nước ép), còn tranh là \"jelly\" (thạch)."
+    },
+    {
+      "id": "e2-u07-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-07",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e2/vocab/unit-07/jelly.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-07/jelly.mp3",
+      "options": [
+        "jam",
+        "juice",
+        "jelly"
+      ],
+      "answer": "jelly",
+      "explanationVi": "Bức tranh minh họa cho \"jelly\" (thạch)."
+    },
+    {
+      "id": "e2-u07-std-07",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-07",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e2/vocab/unit-07/jam.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-07/jam.mp3",
+      "options": [
+        "juice",
+        "jam",
+        "jelly"
+      ],
+      "answer": "jam",
+      "explanationVi": "Bức tranh minh họa cho \"jam\" (mứt)."
+    },
+    {
+      "id": "e2-u07-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-07",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "jam",
+          "right": "mứt",
+          "leftImageUrl": "/media/e2/vocab/unit-07/jam.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-07/jam.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "jelly",
+          "right": "thạch",
+          "leftImageUrl": "/media/e2/vocab/unit-07/jelly.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-07/jelly.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "juice",
+          "right": "nước ép",
+          "leftImageUrl": "/media/e2/vocab/unit-07/juice.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-07/juice.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    }
+  ]
+}

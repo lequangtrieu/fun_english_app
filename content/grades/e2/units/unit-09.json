@@ -1,0 +1,316 @@
+{
+  "id": "unit-09",
+  "grade": "e2",
+  "semester": "hk2",
+  "number": 9,
+  "titleEn": "In the grocery store",
+  "titleVi": "Trong cửa hàng tạp hoá",
+  "summaryVi": "Làm quen với âm Y (/j/), các món đồ trong cửa hàng tạp hoá và cách nói món đồ mình muốn mua.",
+  "icon": "🛒",
+  "themeColor": "#F97316",
+  "vocab": [
+    {
+      "id": "e2-u09-yam",
+      "word": "yam",
+      "partOfSpeech": "n",
+      "ipa": "/jæm/",
+      "meaningVi": "củ khoai sọ",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-09/yams.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-09/yams.mp3",
+      "exampleEn": "I want some yams.",
+      "exampleVi": "Mình muốn một ít khoai sọ.",
+      "tags": [
+        "hk2",
+        "unit-09"
+      ],
+      "exampleAudioUrl": "/media/e2/audio/dialogues/unit-09/l3-d02.mp3"
+    },
+    {
+      "id": "e2-u09-yo-yo",
+      "word": "yo-yo",
+      "partOfSpeech": "n",
+      "ipa": "/ˈjəʊ jəʊ/",
+      "meaningVi": "cái yo-yo",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-09/yo-yos.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-09/yo-yos.mp3",
+      "exampleEn": "I can see some yo-yos.",
+      "exampleVi": "Mình có thể thấy vài cái yo-yo.",
+      "tags": [
+        "hk2",
+        "unit-09"
+      ],
+      "exampleAudioUrl": "/media/e2/audio/patterns/unit-09/l2-p01.mp3"
+    },
+    {
+      "id": "e2-u09-yogurt",
+      "word": "yogurt",
+      "partOfSpeech": "n",
+      "ipa": "/ˈjɒɡət/",
+      "meaningVi": "sữa chua",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-09/yogurt.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-09/yogurt.mp3",
+      "exampleEn": "I can see some yogurt.",
+      "exampleVi": "Mình có thể thấy một ít sữa chua.",
+      "tags": [
+        "hk2",
+        "unit-09"
+      ],
+      "exampleAudioUrl": "/media/e2/audio/patterns/unit-09/l2-p02.mp3"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e2-u09-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi và nói món đồ mình muốn mua",
+      "questionTemplate": "What do you want?",
+      "answerTemplate": "I want some _______.",
+      "grammarTipVi": "Dùng \"What do you want?\" để hỏi bạn muốn gì, và đáp \"I want some ...\" (Mình muốn một ít ...). Con cũng có thể nói \"I can see some ...\" để kể đồ vật mình nhìn thấy nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "yams",
+              "vi": "Mình muốn một ít khoai sọ.",
+              "questionEn": "What do you want?",
+              "answerEn": "I want some yams.",
+              "imageUrl": "/media/e2/vocab/unit-09/yams.webp",
+              "audioUrl": "/media/e2/audio/dialogues/unit-09/l3-d02.mp3",
+              "questionAudioUrl": "/media/e2/audio/dialogues/unit-09/l3-d01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "yo-yos",
+              "vi": "Mình có thể thấy vài cái yo-yo.",
+              "answerEn": "I can see some yo-yos.",
+              "imageUrl": "/media/e2/vocab/unit-09/yo-yos.webp",
+              "audioUrl": "/media/e2/audio/patterns/unit-09/l2-p01.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "yogurt",
+              "vi": "Mình có thể thấy một ít sữa chua.",
+              "answerEn": "I can see some yogurt.",
+              "imageUrl": "/media/e2/vocab/unit-09/yogurt.webp",
+              "audioUrl": "/media/e2/audio/patterns/unit-09/l2-p02.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Woman 1",
+          "gender": "woman",
+          "en": "What do you want?",
+          "vi": "Bạn muốn mua gì?",
+          "audioUrl": "/media/e2/audio/dialogues/unit-09/l3-d01.mp3"
+        },
+        {
+          "speaker": "Woman 2",
+          "gender": "woman",
+          "en": "I want some yams.",
+          "vi": "Mình muốn một ít khoai sọ.",
+          "audioUrl": "/media/e2/audio/dialogues/unit-09/l3-d02.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e2-u09-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-09",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-09/yogurt.mp3",
+      "transcript": "yogurt",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-09/yo-yos.webp",
+          "label": "yo-yo"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-09/yogurt.webp",
+          "label": "yogurt"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-09/yams.webp",
+          "label": "yam"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"yogurt\" nghĩa là \"sữa chua\"."
+    },
+    {
+      "id": "e2-u09-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-09",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-09/yams.mp3",
+      "transcript": "yam",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-09/yogurt.webp",
+          "label": "yogurt"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-09/yo-yos.webp",
+          "label": "yo-yo"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-09/yams.webp",
+          "label": "yam"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"yam\" nghĩa là \"củ khoai sọ\"."
+    },
+    {
+      "id": "e2-u09-std-03",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-09",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-09/yo-yos.mp3",
+      "transcript": "yo-yo",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-09/yo-yos.webp",
+          "label": "yo-yo"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-09/yogurt.webp",
+          "label": "yogurt"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-09/yams.webp",
+          "label": "yam"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"yo-yo\" nghĩa là \"cái yo-yo\"."
+    },
+    {
+      "id": "e2-u09-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-09",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-09/yo-yos.mp3",
+      "transcript": "yo-yo",
+      "imageUrl": "/media/e2/vocab/unit-09/yo-yos.webp",
+      "pictureLabel": "yo-yo",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"yo-yo\" (cái yo-yo) khớp với tranh."
+    },
+    {
+      "id": "e2-u09-std-05",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-09",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-09/yogurt.mp3",
+      "transcript": "yogurt",
+      "imageUrl": "/media/e2/vocab/unit-09/yo-yos.webp",
+      "pictureLabel": "yo-yo",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"yogurt\" (sữa chua), còn tranh là \"yo-yo\" (cái yo-yo)."
+    },
+    {
+      "id": "e2-u09-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-09",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e2/vocab/unit-09/yo-yos.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-09/yo-yos.mp3",
+      "options": [
+        "yam",
+        "yogurt",
+        "yo-yo"
+      ],
+      "answer": "yo-yo",
+      "explanationVi": "Bức tranh minh họa cho \"yo-yo\" (cái yo-yo)."
+    },
+    {
+      "id": "e2-u09-std-07",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-09",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e2/vocab/unit-09/yams.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-09/yams.mp3",
+      "options": [
+        "yogurt",
+        "yam",
+        "yo-yo"
+      ],
+      "answer": "yam",
+      "explanationVi": "Bức tranh minh họa cho \"yam\" (củ khoai sọ)."
+    },
+    {
+      "id": "e2-u09-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-09",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "yam",
+          "right": "củ khoai sọ",
+          "leftImageUrl": "/media/e2/vocab/unit-09/yams.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-09/yams.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "yo-yo",
+          "right": "cái yo-yo",
+          "leftImageUrl": "/media/e2/vocab/unit-09/yo-yos.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-09/yo-yos.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "yogurt",
+          "right": "sữa chua",
+          "leftImageUrl": "/media/e2/vocab/unit-09/yogurt.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-09/yogurt.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    }
+  ]
+}

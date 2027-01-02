@@ -1,0 +1,314 @@
+{
+  "id": "unit-13",
+  "grade": "e1",
+  "semester": "hk2",
+  "number": 13,
+  "titleEn": "In the school canteen",
+  "titleVi": "Ở căn-tin trường học",
+  "summaryVi": "Bé học 3 từ vựng về đồ ăn có chữ N (banana, noodles, nut) và cách nói bạn đang ăn món gì với mẫu câu He's/She's having ....",
+  "icon": "🍜",
+  "themeColor": "#58CC02",
+  "vocab": [
+    {
+      "id": "e1-u13-banana",
+      "word": "banana",
+      "partOfSpeech": "n",
+      "ipa": "/bəˈnɑːnə/",
+      "meaningVi": "quả chuối",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-13/bananas.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-13/bananas.mp3",
+      "exampleEn": "He's having bananas.",
+      "exampleVi": "Bạn ấy đang ăn chuối.",
+      "exampleAudioUrl": "/media/e1/audio/patterns/unit-13/l2-p02.mp3",
+      "tags": [
+        "hk2",
+        "unit-13"
+      ]
+    },
+    {
+      "id": "e1-u13-noodles",
+      "word": "noodles",
+      "partOfSpeech": "n",
+      "ipa": "/ˈnuːdlz/",
+      "meaningVi": "mì",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-13/noodles.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-13/noodles.mp3",
+      "exampleEn": "I like noodles.",
+      "exampleVi": "Mình thích ăn mì.",
+      "exampleAudioUrl": "/media/e1/audio/patterns/unit-13/l2-p01.mp3",
+      "tags": [
+        "hk2",
+        "unit-13"
+      ]
+    },
+    {
+      "id": "e1-u13-nut",
+      "word": "nut",
+      "partOfSpeech": "n",
+      "ipa": "/nʌt/",
+      "meaningVi": "hạt lạc",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-13/nuts.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-13/nuts.mp3",
+      "exampleEn": "He's having nuts.",
+      "exampleVi": "Bạn ấy đang ăn hạt lạc.",
+      "exampleAudioUrl": "/media/e1/audio/patterns/unit-13/l3-p01.mp3",
+      "tags": [
+        "hk2",
+        "unit-13"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e1-u13-l1-p1",
+      "lesson": 1,
+      "titleVi": "Nói bạn đang ăn món gì",
+      "questionTemplate": "He's having _______.",
+      "answerTemplate": "She's having _______.",
+      "grammarTipVi": "Con dùng \"He's having + món ăn.\" (Bạn trai ấy đang ăn...) và \"She's having + món ăn.\" (Bạn gái ấy đang ăn...) nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh hoạ",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "bananas",
+              "vi": "Bạn ấy đang ăn chuối.",
+              "answerEn": "He's having bananas.",
+              "imageUrl": "/media/e1/vocab/unit-13/bananas.webp",
+              "audioUrl": "/media/e1/audio/patterns/unit-13/l2-p02.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "noodles",
+              "vi": "Bạn gái ấy đang ăn mì.",
+              "answerEn": "She's having noodles.",
+              "imageUrl": "/media/e1/vocab/unit-13/noodles.webp",
+              "audioUrl": "/media/e1/audio/patterns/unit-13/l3-p02.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "nuts",
+              "vi": "Bạn trai ấy đang ăn hạt lạc.",
+              "answerEn": "He's having nuts.",
+              "imageUrl": "/media/e1/vocab/unit-13/nuts.webp",
+              "audioUrl": "/media/e1/audio/patterns/unit-13/l3-p01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "He's having nuts.",
+          "vi": "Bạn trai ấy đang ăn hạt lạc.",
+          "audioUrl": "/media/e1/audio/patterns/unit-13/l3-p01.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "She's having noodles.",
+          "vi": "Bạn gái ấy đang ăn mì.",
+          "audioUrl": "/media/e1/audio/patterns/unit-13/l3-p02.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e1-u13-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-13",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-13/noodles.mp3",
+      "transcript": "noodles",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-13/noodles.webp",
+          "label": "noodles"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-13/bananas.webp",
+          "label": "banana"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-13/nuts.webp",
+          "label": "nut"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Giỏi lắm! Băng đọc \"noodles\" nghĩa là \"mì\" đấy!"
+    },
+    {
+      "id": "e1-u13-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-13",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-13/nuts.mp3",
+      "transcript": "nut",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-13/noodles.webp",
+          "label": "noodles"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-13/nuts.webp",
+          "label": "nut"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-13/bananas.webp",
+          "label": "banana"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Tuyệt vời! Băng đọc \"nut\" nghĩa là \"hạt lạc\"."
+    },
+    {
+      "id": "e1-u13-std-03",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-13",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-13/bananas.mp3",
+      "transcript": "banana",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-13/noodles.webp",
+          "label": "noodles"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-13/bananas.webp",
+          "label": "banana"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-13/nuts.webp",
+          "label": "nut"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Chính xác! Băng đọc \"banana\" nghĩa là \"quả chuối\"."
+    },
+    {
+      "id": "e1-u13-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-13",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-13/nuts.mp3",
+      "transcript": "nut",
+      "imageUrl": "/media/e1/vocab/unit-13/nuts.webp",
+      "pictureLabel": "nut",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"nut\" (hạt lạc) khớp với bức tranh."
+    },
+    {
+      "id": "e1-u13-std-05",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-13",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-13/bananas.mp3",
+      "transcript": "banana",
+      "imageUrl": "/media/e1/vocab/unit-13/nuts.webp",
+      "pictureLabel": "nut",
+      "expectedTick": false,
+      "explanationVi": "Con tinh mắt lắm! Băng đọc \"banana\" (quả chuối), còn tranh là \"nut\" (hạt lạc)."
+    },
+    {
+      "id": "e1-u13-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-13",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e1/vocab/unit-13/bananas.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-13/bananas.mp3",
+      "options": [
+        "banana",
+        "noodles",
+        "nut"
+      ],
+      "answer": "banana",
+      "explanationVi": "Hoan hô! Bức tranh là \"banana\" (quả chuối)."
+    },
+    {
+      "id": "e1-u13-std-07",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-13",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e1/vocab/unit-13/noodles.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-13/noodles.mp3",
+      "options": [
+        "nut",
+        "banana",
+        "noodles"
+      ],
+      "answer": "noodles",
+      "explanationVi": "Giỏi lắm! Bức tranh là \"noodles\" (mì)."
+    },
+    {
+      "id": "e1-u13-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-13",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "banana",
+          "right": "quả chuối",
+          "leftImageUrl": "/media/e1/vocab/unit-13/bananas.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-13/bananas.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "noodles",
+          "right": "mì",
+          "leftImageUrl": "/media/e1/vocab/unit-13/noodles.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-13/noodles.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "nut",
+          "right": "hạt lạc",
+          "leftImageUrl": "/media/e1/vocab/unit-13/nuts.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-13/nuts.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ 3 từ vựng của bài học."
+    }
+  ]
+}

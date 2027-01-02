@@ -1,0 +1,321 @@
+{
+  "id": "unit-11",
+  "grade": "e2",
+  "semester": "hk2",
+  "number": 11,
+  "titleEn": "In the playground",
+  "titleVi": "Ở sân chơi",
+  "summaryVi": "Làm quen với âm I (/aɪ/), các hoạt động vui chơi ở sân chơi và cách nói mọi người đang làm gì.",
+  "icon": "🛝",
+  "themeColor": "#1CB0F6",
+  "vocab": [
+    {
+      "id": "e2-u11-drive",
+      "word": "drive",
+      "partOfSpeech": "v",
+      "ipa": "/draɪv/",
+      "meaningVi": "lái xe (ô tô)",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-11/driving.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-11/driving.mp3",
+      "exampleEn": "They're driving cars.",
+      "exampleVi": "Họ đang lái những chiếc xe ô tô.",
+      "tags": [
+        "hk2",
+        "unit-11"
+      ],
+      "exampleAudioUrl": "/media/e2/audio/patterns/unit-11/l3-p01.mp3"
+    },
+    {
+      "id": "e2-u11-ride",
+      "word": "ride",
+      "partOfSpeech": "v",
+      "ipa": "/raɪd/",
+      "meaningVi": "lái xe (xe đạp, xe máy)",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-11/riding.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-11/riding.mp3",
+      "exampleEn": "She's riding a bike.",
+      "exampleVi": "Bạn ấy đang đi xe đạp.",
+      "tags": [
+        "hk2",
+        "unit-11"
+      ],
+      "exampleAudioUrl": "/media/e2/audio/patterns/unit-11/l2-p02.mp3"
+    },
+    {
+      "id": "e2-u11-slide",
+      "word": "slide",
+      "partOfSpeech": "v",
+      "ipa": "/slaɪd/",
+      "meaningVi": "trượt",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-11/sliding.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-11/sliding.mp3",
+      "exampleEn": "They're sliding.",
+      "exampleVi": "Họ đang chơi cầu trượt.",
+      "tags": [
+        "hk2",
+        "unit-11"
+      ],
+      "exampleAudioUrl": "/media/e2/audio/patterns/unit-11/l2-p01.mp3"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e2-u11-l1-p1",
+      "lesson": 1,
+      "titleVi": "Nói về hoạt động đang diễn ra ở sân chơi",
+      "questionTemplate": "They're _______.",
+      "answerTemplate": "She's / He's _______.",
+      "grammarTipVi": "Dùng \"They're + động từ thêm -ing\" (They're = They are) khi kể nhiều bạn đang chơi, và \"She's / He's + động từ thêm -ing\" khi kể một bạn đang làm gì nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "driving",
+              "vi": "Họ đang lái những chiếc xe ô tô.",
+              "answerEn": "They're driving cars.",
+              "imageUrl": "/media/e2/vocab/unit-11/driving.webp",
+              "audioUrl": "/media/e2/audio/patterns/unit-11/l3-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "riding",
+              "vi": "Bạn ấy đang đi xe đạp.",
+              "answerEn": "She's riding a bike.",
+              "imageUrl": "/media/e2/vocab/unit-11/riding.webp",
+              "audioUrl": "/media/e2/audio/patterns/unit-11/l2-p02.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "sliding",
+              "vi": "Họ đang chơi cầu trượt.",
+              "answerEn": "They're sliding.",
+              "imageUrl": "/media/e2/vocab/unit-11/sliding.webp",
+              "audioUrl": "/media/e2/audio/patterns/unit-11/l2-p01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "They're driving cars.",
+          "vi": "Họ đang lái những chiếc xe ô tô.",
+          "audioUrl": "/media/e2/audio/patterns/unit-11/l3-p01.mp3"
+        },
+        {
+          "speaker": "Man",
+          "gender": "man",
+          "en": "They're sliding.",
+          "vi": "Họ đang chơi cầu trượt.",
+          "audioUrl": "/media/e2/audio/patterns/unit-11/l2-p01.mp3"
+        },
+        {
+          "speaker": "Man",
+          "gender": "man",
+          "en": "She's riding a bike.",
+          "vi": "Bạn ấy đang đi xe đạp.",
+          "audioUrl": "/media/e2/audio/patterns/unit-11/l2-p02.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e2-u11-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-11",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-11/riding.mp3",
+      "transcript": "ride",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-11/sliding.webp",
+          "label": "slide"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-11/driving.webp",
+          "label": "drive"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-11/riding.webp",
+          "label": "ride"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"ride\" nghĩa là \"lái xe (xe đạp, xe máy)\"."
+    },
+    {
+      "id": "e2-u11-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-11",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-11/driving.mp3",
+      "transcript": "drive",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-11/driving.webp",
+          "label": "drive"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-11/sliding.webp",
+          "label": "slide"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-11/riding.webp",
+          "label": "ride"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"drive\" nghĩa là \"lái xe (ô tô)\"."
+    },
+    {
+      "id": "e2-u11-std-03",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-11",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-11/sliding.mp3",
+      "transcript": "slide",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-11/riding.webp",
+          "label": "ride"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-11/driving.webp",
+          "label": "drive"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-11/sliding.webp",
+          "label": "slide"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"slide\" nghĩa là \"trượt\"."
+    },
+    {
+      "id": "e2-u11-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-11",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-11/sliding.mp3",
+      "transcript": "slide",
+      "imageUrl": "/media/e2/vocab/unit-11/sliding.webp",
+      "pictureLabel": "slide",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"slide\" (trượt) khớp với tranh."
+    },
+    {
+      "id": "e2-u11-std-05",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-11",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-11/driving.mp3",
+      "transcript": "drive",
+      "imageUrl": "/media/e2/vocab/unit-11/sliding.webp",
+      "pictureLabel": "slide",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"drive\" (lái xe ô tô), còn tranh là \"slide\" (trượt)."
+    },
+    {
+      "id": "e2-u11-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-11",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e2/vocab/unit-11/sliding.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-11/sliding.mp3",
+      "options": [
+        "drive",
+        "ride",
+        "slide"
+      ],
+      "answer": "slide",
+      "explanationVi": "Bức tranh minh họa cho \"slide\" (trượt)."
+    },
+    {
+      "id": "e2-u11-std-07",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-11",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e2/vocab/unit-11/driving.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-11/driving.mp3",
+      "options": [
+        "drive",
+        "slide",
+        "ride"
+      ],
+      "answer": "drive",
+      "explanationVi": "Bức tranh minh họa cho \"drive\" (lái xe ô tô)."
+    },
+    {
+      "id": "e2-u11-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-11",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "drive",
+          "right": "lái xe (ô tô)",
+          "leftImageUrl": "/media/e2/vocab/unit-11/driving.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-11/driving.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "ride",
+          "right": "lái xe (xe đạp, xe máy)",
+          "leftImageUrl": "/media/e2/vocab/unit-11/riding.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-11/riding.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "slide",
+          "right": "trượt",
+          "leftImageUrl": "/media/e2/vocab/unit-11/sliding.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-11/sliding.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    }
+  ]
+}

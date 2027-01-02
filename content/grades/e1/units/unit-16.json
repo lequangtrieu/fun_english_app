@@ -1,0 +1,312 @@
+{
+  "id": "unit-16",
+  "grade": "e1",
+  "semester": "hk2",
+  "number": 16,
+  "titleEn": "At home",
+  "titleVi": "Ở nhà",
+  "summaryVi": "Bé học 3 từ vựng bắt đầu bằng chữ W (wash, water, window) và hỏi đáp số lượng đồ vật nhìn thấy với mẫu câu How many ... can you see?.",
+  "icon": "🏠",
+  "themeColor": "#0EA5E9",
+  "vocab": [
+    {
+      "id": "e1-u16-wash",
+      "word": "wash",
+      "partOfSpeech": "v",
+      "ipa": "/wɒʃ/",
+      "meaningVi": "rửa / lau",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-16/wash.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-16/washing.mp3",
+      "exampleEn": "Wendy is washing the window.",
+      "exampleVi": "Bạn Wendy đang lau cửa sổ.",
+      "tags": [
+        "hk2",
+        "unit-16"
+      ]
+    },
+    {
+      "id": "e1-u16-water",
+      "word": "water",
+      "partOfSpeech": "n",
+      "ipa": "/ˈwɔːtə(r)/",
+      "meaningVi": "nước",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-16/water.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-16/water.mp3",
+      "exampleEn": "I like water.",
+      "exampleVi": "Mình thích uống nước.",
+      "tags": [
+        "hk2",
+        "unit-16"
+      ]
+    },
+    {
+      "id": "e1-u16-window",
+      "word": "window",
+      "partOfSpeech": "n",
+      "ipa": "/ˈwɪndəʊ/",
+      "meaningVi": "cửa sổ",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-16/window.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-16/window.mp3",
+      "exampleEn": "How many windows can you see?",
+      "exampleVi": "Bạn nhìn thấy bao nhiêu cái cửa sổ?",
+      "exampleAudioUrl": "/media/e1/audio/dialogues/unit-16/l3-d01.mp3",
+      "tags": [
+        "hk2",
+        "unit-16"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e1-u16-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi và trả lời số lượng đồ vật nhìn thấy",
+      "questionTemplate": "How many _______ can you see?",
+      "answerTemplate": "I can see _______.",
+      "grammarTipVi": "Con dùng \"How many + đồ vật (số nhiều) + can you see?\" để hỏi bạn nhìn thấy bao nhiêu đồ vật, và đáp \"I can see + số lượng.\" nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh hoạ",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "wash",
+              "vi": "rửa / lau",
+              "answerEn": "wash",
+              "imageUrl": "/media/e1/vocab/unit-16/wash.webp",
+              "audioUrl": "/media/e1/audio/vocab/unit-16/washing.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "water",
+              "vi": "nước",
+              "answerEn": "water",
+              "imageUrl": "/media/e1/vocab/unit-16/water.webp",
+              "audioUrl": "/media/e1/audio/vocab/unit-16/water.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "windows",
+              "vi": "Bạn nhìn thấy bao nhiêu cái cửa sổ?",
+              "answerEn": "How many windows can you see?",
+              "imageUrl": "/media/e1/vocab/unit-16/window.webp",
+              "audioUrl": "/media/e1/audio/dialogues/unit-16/l3-d01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "How many windows can you see?",
+          "vi": "Bạn nhìn thấy bao nhiêu cái cửa sổ?",
+          "audioUrl": "/media/e1/audio/dialogues/unit-16/l3-d01.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "I can see six.",
+          "vi": "Mình nhìn thấy sáu cái.",
+          "audioUrl": "/media/e1/audio/dialogues/unit-16/l3-d02.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e1-u16-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-16",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-16/washing.mp3",
+      "transcript": "wash",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-16/wash.webp",
+          "label": "wash"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-16/water.webp",
+          "label": "water"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-16/window.webp",
+          "label": "window"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Giỏi lắm! Băng đọc \"wash\" (washing) nghĩa là \"rửa / lau\" đấy!"
+    },
+    {
+      "id": "e1-u16-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-16",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-16/water.mp3",
+      "transcript": "water",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-16/wash.webp",
+          "label": "wash"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-16/water.webp",
+          "label": "water"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-16/window.webp",
+          "label": "window"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Tuyệt vời! Băng đọc \"water\" nghĩa là \"nước\"."
+    },
+    {
+      "id": "e1-u16-std-03",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-16",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-16/window.mp3",
+      "transcript": "window",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-16/wash.webp",
+          "label": "wash"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-16/water.webp",
+          "label": "water"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-16/window.webp",
+          "label": "window"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Chính xác! Băng đọc \"window\" nghĩa là \"cửa sổ\"."
+    },
+    {
+      "id": "e1-u16-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-16",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-16/window.mp3",
+      "transcript": "window",
+      "imageUrl": "/media/e1/vocab/unit-16/window.webp",
+      "pictureLabel": "window",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"window\" (cửa sổ) khớp với bức tranh."
+    },
+    {
+      "id": "e1-u16-std-05",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-16",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-16/washing.mp3",
+      "transcript": "wash",
+      "imageUrl": "/media/e1/vocab/unit-16/window.webp",
+      "pictureLabel": "window",
+      "expectedTick": false,
+      "explanationVi": "Con tinh mắt lắm! Băng đọc \"wash\" (rửa / lau), còn tranh là \"window\" (cửa sổ)."
+    },
+    {
+      "id": "e1-u16-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-16",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e1/vocab/unit-16/wash.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-16/washing.mp3",
+      "options": [
+        "wash",
+        "window",
+        "water"
+      ],
+      "answer": "wash",
+      "explanationVi": "Hoan hô! Bức tranh là \"wash\" (rửa / lau)."
+    },
+    {
+      "id": "e1-u16-std-07",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-16",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e1/vocab/unit-16/window.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-16/window.mp3",
+      "options": [
+        "wash",
+        "window",
+        "water"
+      ],
+      "answer": "window",
+      "explanationVi": "Giỏi lắm! Bức tranh là \"window\" (cửa sổ)."
+    },
+    {
+      "id": "e1-u16-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-16",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "wash",
+          "right": "rửa / lau",
+          "leftImageUrl": "/media/e1/vocab/unit-16/wash.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-16/washing.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "water",
+          "right": "nước",
+          "leftImageUrl": "/media/e1/vocab/unit-16/water.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-16/water.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "window",
+          "right": "cửa sổ",
+          "leftImageUrl": "/media/e1/vocab/unit-16/window.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-16/window.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ 3 từ vựng của bài học."
+    }
+  ]
+}

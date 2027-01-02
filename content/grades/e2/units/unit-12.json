@@ -1,0 +1,314 @@
+{
+  "id": "unit-12",
+  "grade": "e2",
+  "semester": "hk2",
+  "number": 12,
+  "titleEn": "At the café",
+  "titleVi": "Ở quán cà phê",
+  "summaryVi": "Làm quen với âm A (/eɪ/), đồ ăn ở quán cà phê và cách nói vị trí đồ vật trên bàn.",
+  "icon": "🍰",
+  "themeColor": "#FF8A3D",
+  "vocab": [
+    {
+      "id": "e2-u12-cake",
+      "word": "cake",
+      "partOfSpeech": "n",
+      "ipa": "/keɪk/",
+      "meaningVi": "cái bánh",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-12/cake.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-12/cake.mp3",
+      "exampleEn": "He's having a cake.",
+      "exampleVi": "Cậu ấy đang ăn một chiếc bánh.",
+      "tags": [
+        "hk2",
+        "unit-12"
+      ],
+      "exampleAudioUrl": "/media/e2/audio/patterns/unit-12/l2-p01.mp3"
+    },
+    {
+      "id": "e2-u12-grape",
+      "word": "grape",
+      "partOfSpeech": "n",
+      "ipa": "/ɡreɪp/",
+      "meaningVi": "quả nho",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-12/grapes.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-12/grapes.mp3",
+      "exampleEn": "She's having grapes.",
+      "exampleVi": "Cô ấy đang ăn nho.",
+      "tags": [
+        "hk2",
+        "unit-12"
+      ],
+      "exampleAudioUrl": "/media/e2/audio/patterns/unit-12/l2-p02.mp3"
+    },
+    {
+      "id": "e2-u12-table",
+      "word": "table",
+      "partOfSpeech": "n",
+      "ipa": "/ˈteɪbl/",
+      "meaningVi": "cái bàn",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-12/table.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-12/table.mp3",
+      "exampleEn": "The cake is on the table.",
+      "exampleVi": "Chiếc bánh ở trên bàn.",
+      "tags": [
+        "hk2",
+        "unit-12"
+      ],
+      "exampleAudioUrl": "/media/e2/audio/dialogues/unit-12/l3-d01.mp3"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e2-u12-l1-p1",
+      "lesson": 1,
+      "titleVi": "Nói vị trí đồ ăn trên bàn và ai đó đang ăn gì",
+      "questionTemplate": "The _______ is on the table.",
+      "answerTemplate": "The _______ are on the table.",
+      "grammarTipVi": "Với 1 đồ vật (số ít như cake), con dùng \"is on the table\". Với nhiều đồ vật (số nhiều như grapes), con dùng \"are on the table\" nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "cake",
+              "vi": "Cậu ấy đang ăn một chiếc bánh.",
+              "answerEn": "He's having a cake.",
+              "imageUrl": "/media/e2/vocab/unit-12/cake.webp",
+              "audioUrl": "/media/e2/audio/patterns/unit-12/l2-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "grapes",
+              "vi": "Cô ấy đang ăn nho.",
+              "answerEn": "She's having grapes.",
+              "imageUrl": "/media/e2/vocab/unit-12/grapes.webp",
+              "audioUrl": "/media/e2/audio/patterns/unit-12/l2-p02.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "table",
+              "vi": "Chiếc bánh ở trên bàn.",
+              "answerEn": "The cake is on the table.",
+              "imageUrl": "/media/e2/vocab/unit-12/table.webp",
+              "audioUrl": "/media/e2/audio/dialogues/unit-12/l3-d01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "The cake is on the table.",
+          "vi": "Chiếc bánh ở trên bàn.",
+          "audioUrl": "/media/e2/audio/dialogues/unit-12/l3-d01.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "The grapes are on the table.",
+          "vi": "Những quả nho ở trên bàn.",
+          "audioUrl": "/media/e2/audio/dialogues/unit-12/l3-d02.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e2-u12-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-12",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-12/table.mp3",
+      "transcript": "table",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-12/grapes.webp",
+          "label": "grape"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-12/cake.webp",
+          "label": "cake"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-12/table.webp",
+          "label": "table"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"table\" nghĩa là \"cái bàn\"."
+    },
+    {
+      "id": "e2-u12-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-12",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-12/cake.mp3",
+      "transcript": "cake",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-12/table.webp",
+          "label": "table"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-12/grapes.webp",
+          "label": "grape"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-12/cake.webp",
+          "label": "cake"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"cake\" nghĩa là \"cái bánh\"."
+    },
+    {
+      "id": "e2-u12-std-03",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-12",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-12/grapes.mp3",
+      "transcript": "grape",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-12/grapes.webp",
+          "label": "grape"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-12/table.webp",
+          "label": "table"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-12/cake.webp",
+          "label": "cake"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"grape\" nghĩa là \"quả nho\"."
+    },
+    {
+      "id": "e2-u12-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-12",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-12/table.mp3",
+      "transcript": "table",
+      "imageUrl": "/media/e2/vocab/unit-12/table.webp",
+      "pictureLabel": "table",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"table\" (cái bàn) khớp với tranh."
+    },
+    {
+      "id": "e2-u12-std-05",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-12",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-12/grapes.mp3",
+      "transcript": "grape",
+      "imageUrl": "/media/e2/vocab/unit-12/cake.webp",
+      "pictureLabel": "cake",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"grape\" (quả nho), còn tranh là \"cake\" (cái bánh)."
+    },
+    {
+      "id": "e2-u12-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-12",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e2/vocab/unit-12/table.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-12/table.mp3",
+      "options": [
+        "grape",
+        "table",
+        "cake"
+      ],
+      "answer": "table",
+      "explanationVi": "Bức tranh minh họa cho \"table\" (cái bàn)."
+    },
+    {
+      "id": "e2-u12-std-07",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-12",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e2/vocab/unit-12/grapes.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-12/grapes.mp3",
+      "options": [
+        "table",
+        "cake",
+        "grape"
+      ],
+      "answer": "grape",
+      "explanationVi": "Bức tranh minh họa cho \"grape\" (quả nho)."
+    },
+    {
+      "id": "e2-u12-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-12",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "cake",
+          "right": "cái bánh",
+          "leftImageUrl": "/media/e2/vocab/unit-12/cake.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-12/cake.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "grape",
+          "right": "quả nho",
+          "leftImageUrl": "/media/e2/vocab/unit-12/grapes.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-12/grapes.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "table",
+          "right": "cái bàn",
+          "leftImageUrl": "/media/e2/vocab/unit-12/table.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-12/table.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    }
+  ]
+}

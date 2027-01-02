@@ -1,0 +1,326 @@
+{
+  "id": "unit-08",
+  "grade": "e2",
+  "semester": "hk1",
+  "number": 8,
+  "titleEn": "In the village",
+  "titleVi": "Ở ngôi làng",
+  "summaryVi": "Làm quen chữ cái V/v với cảnh vật ở ngôi làng (van, village, volleyball) và mẫu câu hỏi xem bạn có biết vẽ không.",
+  "icon": "🏘️",
+  "themeColor": "#10B981",
+  "vocab": [
+    {
+      "id": "e2-u08-van",
+      "word": "van",
+      "partOfSpeech": "n",
+      "ipa": "/væn/",
+      "meaningVi": "xe tải",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-08/van.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-08/van.mp3",
+      "exampleEn": "This is a van.",
+      "exampleVi": "Đây là một chiếc xe tải.",
+      "tags": [
+        "hk1",
+        "unit-08"
+      ],
+      "exampleAudioUrl": "/media/e2/audio/patterns/unit-08/l2-p01.mp3"
+    },
+    {
+      "id": "e2-u08-village",
+      "word": "village",
+      "partOfSpeech": "n",
+      "ipa": "/ˈvɪlɪdʒ/",
+      "meaningVi": "làng",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-08/village.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-08/village.mp3",
+      "exampleEn": "This is a village.",
+      "exampleVi": "Đây là một ngôi làng.",
+      "tags": [
+        "hk1",
+        "unit-08"
+      ],
+      "exampleAudioUrl": "/media/e2/audio/patterns/unit-08/l2-p02.mp3"
+    },
+    {
+      "id": "e2-u08-volleyball",
+      "word": "volleyball",
+      "partOfSpeech": "n",
+      "ipa": "/ˈvɒlibɔːl/",
+      "meaningVi": "bóng chuyền",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-08/volleyball.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-08/volleyball.mp3",
+      "exampleEn": "Can you draw a volleyball?",
+      "exampleVi": "Bạn có thể vẽ một quả bóng chuyền không?",
+      "tags": [
+        "hk1",
+        "unit-08"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e2-u08-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi xem bạn có thể vẽ được không",
+      "questionTemplate": "Can you draw a _______?",
+      "answerTemplate": "Yes, I can. / No, I can't.",
+      "grammarTipVi": "Con dùng \"Can you draw a ...?\" để hỏi bạn có biết vẽ không. Biết vẽ trả lời \"Yes, I can.\", chưa biết nói \"No, I can't.\" nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "van",
+              "vi": "Đây là một chiếc xe tải.",
+              "questionEn": "Can you draw a van?",
+              "answerEn": "This is a van.",
+              "imageUrl": "/media/e2/vocab/unit-08/van.webp",
+              "audioUrl": "/media/e2/audio/patterns/unit-08/l2-p01.mp3",
+              "questionAudioUrl": "/media/e2/audio/dialogues/unit-08/l3-d01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "village",
+              "vi": "Đây là một ngôi làng.",
+              "questionEn": "Can you draw a village?",
+              "answerEn": "This is a village.",
+              "imageUrl": "/media/e2/vocab/unit-08/village.webp",
+              "audioUrl": "/media/e2/audio/patterns/unit-08/l2-p02.mp3",
+              "questionAudioUrl": "/media/e2/audio/vocab/unit-08/village.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "volleyball",
+              "vi": "Bạn có thể vẽ một quả bóng chuyền không?",
+              "questionEn": "Can you draw a volleyball?",
+              "answerEn": "Can you draw a volleyball?",
+              "imageUrl": "/media/e2/vocab/unit-08/volleyball.webp",
+              "audioUrl": "/media/e2/audio/vocab/unit-08/volleyball.mp3",
+              "questionAudioUrl": "/media/e2/audio/vocab/unit-08/volleyball.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Girl 1",
+          "gender": "girl",
+          "en": "Can you draw a van?",
+          "vi": "Bạn có thể vẽ một chiếc xe tải không?",
+          "audioUrl": "/media/e2/audio/dialogues/unit-08/l3-d01.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "Yes, I can.",
+          "vi": "Có, mình vẽ được.",
+          "audioUrl": "/media/e2/audio/dialogues/unit-08/l3-d02.mp3"
+        },
+        {
+          "speaker": "Girl 2",
+          "gender": "girl",
+          "en": "No, I can't.",
+          "vi": "Không, mình chưa vẽ được.",
+          "audioUrl": "/media/e2/audio/dialogues/unit-08/l3-d03.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e2-u08-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-08",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-08/volleyball.mp3",
+      "transcript": "volleyball",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-08/van.webp",
+          "label": "van"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-08/village.webp",
+          "label": "village"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-08/volleyball.webp",
+          "label": "volleyball"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"volleyball\" nghĩa là \"bóng chuyền\"."
+    },
+    {
+      "id": "e2-u08-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-08",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-08/van.mp3",
+      "transcript": "van",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-08/village.webp",
+          "label": "village"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-08/volleyball.webp",
+          "label": "volleyball"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-08/van.webp",
+          "label": "van"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"van\" nghĩa là \"xe tải\"."
+    },
+    {
+      "id": "e2-u08-std-03",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-08",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-08/village.mp3",
+      "transcript": "village",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-08/village.webp",
+          "label": "village"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-08/volleyball.webp",
+          "label": "volleyball"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-08/van.webp",
+          "label": "van"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"village\" nghĩa là \"làng\"."
+    },
+    {
+      "id": "e2-u08-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-08",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-08/van.mp3",
+      "transcript": "van",
+      "imageUrl": "/media/e2/vocab/unit-08/van.webp",
+      "pictureLabel": "van",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"van\" (xe tải) khớp với tranh."
+    },
+    {
+      "id": "e2-u08-std-05",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-08",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-08/volleyball.mp3",
+      "transcript": "volleyball",
+      "imageUrl": "/media/e2/vocab/unit-08/van.webp",
+      "pictureLabel": "van",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"volleyball\" (bóng chuyền), còn tranh là \"van\" (xe tải)."
+    },
+    {
+      "id": "e2-u08-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-08",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e2/vocab/unit-08/village.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-08/village.mp3",
+      "options": [
+        "village",
+        "volleyball",
+        "van"
+      ],
+      "answer": "village",
+      "explanationVi": "Bức tranh minh họa cho \"village\" (làng)."
+    },
+    {
+      "id": "e2-u08-std-07",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-08",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e2/vocab/unit-08/volleyball.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-08/volleyball.mp3",
+      "options": [
+        "van",
+        "village",
+        "volleyball"
+      ],
+      "answer": "volleyball",
+      "explanationVi": "Bức tranh minh họa cho \"volleyball\" (bóng chuyền)."
+    },
+    {
+      "id": "e2-u08-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-08",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "van",
+          "right": "xe tải",
+          "leftImageUrl": "/media/e2/vocab/unit-08/van.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-08/van.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "village",
+          "right": "làng",
+          "leftImageUrl": "/media/e2/vocab/unit-08/village.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-08/village.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "volleyball",
+          "right": "bóng chuyền",
+          "leftImageUrl": "/media/e2/vocab/unit-08/volleyball.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-08/volleyball.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    }
+  ]
+}

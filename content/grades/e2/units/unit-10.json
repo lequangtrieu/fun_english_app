@@ -1,0 +1,321 @@
+{
+  "id": "unit-10",
+  "grade": "e2",
+  "semester": "hk2",
+  "number": 10,
+  "titleEn": "At the zoo",
+  "titleVi": "Ở vườn thú",
+  "summaryVi": "Làm quen với âm Z (/z/), các con vật ở vườn thú và cách hỏi xem bạn có thích vườn thú không.",
+  "icon": "🦓",
+  "themeColor": "#6366F1",
+  "vocab": [
+    {
+      "id": "e2-u10-zebra",
+      "word": "zebra",
+      "partOfSpeech": "n",
+      "ipa": "/ˈzeːbrə/",
+      "meaningVi": "ngựa vằn",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-10/zebra.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-10/zebra.mp3",
+      "exampleEn": "That's a zebra.",
+      "exampleVi": "Kia là một con ngựa vằn.",
+      "tags": [
+        "hk2",
+        "unit-10"
+      ],
+      "exampleAudioUrl": "/media/e2/audio/patterns/unit-10/l2-p01.mp3"
+    },
+    {
+      "id": "e2-u10-zebu",
+      "word": "zebu",
+      "partOfSpeech": "n",
+      "ipa": "/ˈziːbuː/",
+      "meaningVi": "bò u",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-10/zebu.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-10/zebu.mp3",
+      "exampleEn": "That's a zebu.",
+      "exampleVi": "Kia là một con bò u.",
+      "tags": [
+        "hk2",
+        "unit-10"
+      ],
+      "exampleAudioUrl": "/media/e2/audio/patterns/unit-10/l2-p02.mp3"
+    },
+    {
+      "id": "e2-u10-zoo",
+      "word": "zoo",
+      "partOfSpeech": "n",
+      "ipa": "/zuː/",
+      "meaningVi": "vườn thú",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-10/zoo.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-10/zoo.mp3",
+      "exampleEn": "Do you like the zoo?",
+      "exampleVi": "Bạn có thích vườn thú không?",
+      "tags": [
+        "hk2",
+        "unit-10"
+      ],
+      "exampleAudioUrl": "/media/e2/audio/dialogues/unit-10/l3-d01.mp3"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e2-u10-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi xem bạn có thích nơi nào và gọi tên con vật ở vườn thú",
+      "questionTemplate": "Do you like the _______?",
+      "answerTemplate": "Yes, I do. / No, I don't.",
+      "grammarTipVi": "Dùng \"Do you like the ...?\" để hỏi bạn có thích không, đáp \"Yes, I do.\" (Có, mình thích) hoặc \"No, I don't.\" (Không, mình không thích). Khi chỉ con vật ở xa, con nói \"That's a ...\" nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "zebra",
+              "vi": "Kia là một con ngựa vằn.",
+              "answerEn": "That's a zebra.",
+              "imageUrl": "/media/e2/vocab/unit-10/zebra.webp",
+              "audioUrl": "/media/e2/audio/patterns/unit-10/l2-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "zebu",
+              "vi": "Kia là một con bò u.",
+              "answerEn": "That's a zebu.",
+              "imageUrl": "/media/e2/vocab/unit-10/zebu.webp",
+              "audioUrl": "/media/e2/audio/patterns/unit-10/l2-p02.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "zoo",
+              "vi": "Bạn có thích vườn thú không?",
+              "answerEn": "Do you like the zoo?",
+              "imageUrl": "/media/e2/vocab/unit-10/zoo.webp",
+              "audioUrl": "/media/e2/audio/dialogues/unit-10/l3-d01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Girl 1",
+          "gender": "girl",
+          "en": "Do you like the zoo?",
+          "vi": "Các bạn có thích vườn thú không?",
+          "audioUrl": "/media/e2/audio/dialogues/unit-10/l3-d01.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "Yes, I do.",
+          "vi": "Có, mình thích lắm.",
+          "audioUrl": "/media/e2/audio/dialogues/unit-10/l3-d02.mp3"
+        },
+        {
+          "speaker": "Girl 2",
+          "gender": "girl",
+          "en": "No, I don't.",
+          "vi": "Không, mình không thích.",
+          "audioUrl": "/media/e2/audio/dialogues/unit-10/l3-d03.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e2-u10-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-10",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-10/zoo.mp3",
+      "transcript": "zoo",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-10/zebu.webp",
+          "label": "zebu"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-10/zebra.webp",
+          "label": "zebra"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-10/zoo.webp",
+          "label": "zoo"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"zoo\" nghĩa là \"vườn thú\"."
+    },
+    {
+      "id": "e2-u10-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-10",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-10/zebu.mp3",
+      "transcript": "zebu",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-10/zoo.webp",
+          "label": "zoo"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-10/zebra.webp",
+          "label": "zebra"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-10/zebu.webp",
+          "label": "zebu"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"zebu\" nghĩa là \"bò u\"."
+    },
+    {
+      "id": "e2-u10-std-03",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-10",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-10/zebra.mp3",
+      "transcript": "zebra",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-10/zoo.webp",
+          "label": "zoo"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-10/zebu.webp",
+          "label": "zebu"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-10/zebra.webp",
+          "label": "zebra"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"zebra\" nghĩa là \"ngựa vằn\"."
+    },
+    {
+      "id": "e2-u10-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-10",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-10/zebu.mp3",
+      "transcript": "zebu",
+      "imageUrl": "/media/e2/vocab/unit-10/zebu.webp",
+      "pictureLabel": "zebu",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"zebu\" (bò u) khớp với tranh."
+    },
+    {
+      "id": "e2-u10-std-05",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-10",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-10/zoo.mp3",
+      "transcript": "zoo",
+      "imageUrl": "/media/e2/vocab/unit-10/zebra.webp",
+      "pictureLabel": "zebra",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"zoo\" (vườn thú), còn tranh là \"zebra\" (ngựa vằn)."
+    },
+    {
+      "id": "e2-u10-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-10",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e2/vocab/unit-10/zebu.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-10/zebu.mp3",
+      "options": [
+        "zebra",
+        "zoo",
+        "zebu"
+      ],
+      "answer": "zebu",
+      "explanationVi": "Bức tranh minh họa cho \"zebu\" (bò u)."
+    },
+    {
+      "id": "e2-u10-std-07",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-10",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e2/vocab/unit-10/zebra.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-10/zebra.mp3",
+      "options": [
+        "zebu",
+        "zoo",
+        "zebra"
+      ],
+      "answer": "zebra",
+      "explanationVi": "Bức tranh minh họa cho \"zebra\" (ngựa vằn)."
+    },
+    {
+      "id": "e2-u10-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-10",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "zebra",
+          "right": "ngựa vằn",
+          "leftImageUrl": "/media/e2/vocab/unit-10/zebra.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-10/zebra.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "zebu",
+          "right": "bò u",
+          "leftImageUrl": "/media/e2/vocab/unit-10/zebu.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-10/zebu.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "zoo",
+          "right": "vườn thú",
+          "leftImageUrl": "/media/e2/vocab/unit-10/zoo.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-10/zoo.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    }
+  ]
+}

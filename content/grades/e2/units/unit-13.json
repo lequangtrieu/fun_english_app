@@ -1,0 +1,363 @@
+{
+  "id": "unit-13",
+  "grade": "e2",
+  "semester": "hk2",
+  "number": 13,
+  "titleEn": "In the maths class",
+  "titleVi": "Trong giờ học toán",
+  "summaryVi": "Làm quen với âm N (/n/), các số đếm từ 11 đến 15 và cách hỏi – đáp đây là số mấy.",
+  "icon": "🔢",
+  "themeColor": "#58CC02",
+  "vocab": [
+    {
+      "id": "e2-u13-eleven",
+      "word": "eleven",
+      "partOfSpeech": "n",
+      "ipa": "/ɪˈlevn/",
+      "meaningVi": "mười một (11)",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-13/eleven.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-13/eleven.mp3",
+      "exampleEn": "It's eleven.",
+      "exampleVi": "Đó là số mười một.",
+      "tags": [
+        "hk2",
+        "unit-13"
+      ],
+      "exampleAudioUrl": "/media/e2/audio/dialogues/unit-13/l3-d02.mp3"
+    },
+    {
+      "id": "e2-u13-thirteen",
+      "word": "thirteen",
+      "partOfSpeech": "n",
+      "ipa": "/ˌθɜːˈtiːn/",
+      "meaningVi": "mười ba (13)",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-13/thirteen.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-13/thirteen.mp3",
+      "exampleEn": "Can you see the number thirteen?",
+      "exampleVi": "Bạn có thấy số mười ba không?",
+      "tags": [
+        "hk2",
+        "unit-13"
+      ],
+      "exampleAudioUrl": "/media/e2/audio/patterns/unit-13/l2-p01.mp3"
+    },
+    {
+      "id": "e2-u13-fourteen",
+      "word": "fourteen",
+      "partOfSpeech": "n",
+      "ipa": "/ˌfɔːˈtiːn/",
+      "meaningVi": "mười bốn (14)",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-13/fourteen.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-13/fourteen.mp3",
+      "exampleEn": "It's fourteen.",
+      "exampleVi": "Đó là số mười bốn.",
+      "tags": [
+        "hk2",
+        "unit-13"
+      ]
+    },
+    {
+      "id": "e2-u13-fifteen",
+      "word": "fifteen",
+      "partOfSpeech": "n",
+      "ipa": "/ˌfɪfˈtiːn/",
+      "meaningVi": "mười lăm (15)",
+      "lesson": 1,
+      "imageUrl": "/media/e2/vocab/unit-13/fifteen.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-13/fifteen.mp3",
+      "exampleEn": "Can you see the number fifteen?",
+      "exampleVi": "Bạn có thấy số mười lăm không?",
+      "tags": [
+        "hk2",
+        "unit-13"
+      ],
+      "exampleAudioUrl": "/media/e2/audio/patterns/unit-13/l2-p02.mp3"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e2-u13-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi và đáp về các con số",
+      "questionTemplate": "What number is it?",
+      "answerTemplate": "It's _______.",
+      "grammarTipVi": "Dùng \"What number is it?\" để hỏi \"Đó là số mấy?\" và trả lời \"It's + số đếm\" (ví dụ: It's eleven. / It's twelve.). Con cũng có thể hỏi \"Can you see the number ...?\" nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "eleven",
+              "vi": "Đó là số mười một (11).",
+              "questionEn": "What number is it?",
+              "answerEn": "It's eleven.",
+              "imageUrl": "/media/e2/vocab/unit-13/eleven.webp",
+              "audioUrl": "/media/e2/audio/dialogues/unit-13/l3-d02.mp3",
+              "questionAudioUrl": "/media/e2/audio/dialogues/unit-13/l3-d01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "thirteen",
+              "vi": "Bạn có thấy số mười ba (13) không?",
+              "answerEn": "Can you see the number thirteen?",
+              "imageUrl": "/media/e2/vocab/unit-13/thirteen.webp",
+              "audioUrl": "/media/e2/audio/patterns/unit-13/l2-p01.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "fourteen",
+              "vi": "Số mười bốn (14).",
+              "answerEn": "Fourteen.",
+              "imageUrl": "/media/e2/vocab/unit-13/fourteen.webp",
+              "audioUrl": "/media/e2/audio/vocab/unit-13/fourteen.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "fifteen",
+              "vi": "Bạn có thấy số mười lăm (15) không?",
+              "answerEn": "Can you see the number fifteen?",
+              "imageUrl": "/media/e2/vocab/unit-13/fifteen.webp",
+              "audioUrl": "/media/e2/audio/patterns/unit-13/l2-p02.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Boy 1",
+          "gender": "boy",
+          "en": "What number is it?",
+          "vi": "Đó là số mấy?",
+          "audioUrl": "/media/e2/audio/dialogues/unit-13/l3-d01.mp3"
+        },
+        {
+          "speaker": "Boy 2",
+          "gender": "boy",
+          "en": "It's eleven.",
+          "vi": "Đó là số mười một.",
+          "audioUrl": "/media/e2/audio/dialogues/unit-13/l3-d02.mp3"
+        },
+        {
+          "speaker": "Boy 2",
+          "gender": "boy",
+          "en": "What number is it?",
+          "vi": "Đó là số mấy?",
+          "audioUrl": "/media/e2/audio/dialogues/unit-13/l3-d03.mp3"
+        },
+        {
+          "speaker": "Boy 1",
+          "gender": "boy",
+          "en": "It's twelve.",
+          "vi": "Đó là số mười hai.",
+          "audioUrl": "/media/e2/audio/dialogues/unit-13/l3-d04.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e2-u13-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-13",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-13/fourteen.mp3",
+      "transcript": "fourteen",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-13/fifteen.webp",
+          "label": "fifteen"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-13/eleven.webp",
+          "label": "eleven"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-13/fourteen.webp",
+          "label": "fourteen"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"fourteen\" nghĩa là \"mười bốn (14)\"."
+    },
+    {
+      "id": "e2-u13-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-13",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-13/thirteen.mp3",
+      "transcript": "thirteen",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-13/fourteen.webp",
+          "label": "fourteen"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-13/thirteen.webp",
+          "label": "thirteen"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-13/fifteen.webp",
+          "label": "fifteen"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"thirteen\" nghĩa là \"mười ba (13)\"."
+    },
+    {
+      "id": "e2-u13-std-03",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-13",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-13/fifteen.mp3",
+      "transcript": "fifteen",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e2/vocab/unit-13/eleven.webp",
+          "label": "eleven"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e2/vocab/unit-13/fourteen.webp",
+          "label": "fourteen"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e2/vocab/unit-13/fifteen.webp",
+          "label": "fifteen"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"fifteen\" nghĩa là \"mười lăm (15)\"."
+    },
+    {
+      "id": "e2-u13-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-13",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-13/fourteen.mp3",
+      "transcript": "fourteen",
+      "imageUrl": "/media/e2/vocab/unit-13/fourteen.webp",
+      "pictureLabel": "fourteen",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"fourteen\" (số 14) khớp với tranh."
+    },
+    {
+      "id": "e2-u13-std-05",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-13",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e2/audio/vocab/unit-13/thirteen.mp3",
+      "transcript": "thirteen",
+      "imageUrl": "/media/e2/vocab/unit-13/eleven.webp",
+      "pictureLabel": "eleven",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"thirteen\" (số 13), còn tranh là \"eleven\" (số 11)."
+    },
+    {
+      "id": "e2-u13-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-13",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e2/vocab/unit-13/fifteen.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-13/fifteen.mp3",
+      "options": [
+        "thirteen",
+        "eleven",
+        "fifteen",
+        "fourteen"
+      ],
+      "answer": "fifteen",
+      "explanationVi": "Bức tranh minh họa cho \"fifteen\" (số 15)."
+    },
+    {
+      "id": "e2-u13-std-07",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-13",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e2/vocab/unit-13/fourteen.webp",
+      "audioUrl": "/media/e2/audio/vocab/unit-13/fourteen.mp3",
+      "options": [
+        "fourteen",
+        "eleven",
+        "fifteen",
+        "thirteen"
+      ],
+      "answer": "fourteen",
+      "explanationVi": "Bức tranh minh họa cho \"fourteen\" (số 14)."
+    },
+    {
+      "id": "e2-u13-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-13",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "eleven",
+          "right": "mười một (11)",
+          "leftImageUrl": "/media/e2/vocab/unit-13/eleven.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-13/eleven.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "thirteen",
+          "right": "mười ba (13)",
+          "leftImageUrl": "/media/e2/vocab/unit-13/thirteen.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-13/thirteen.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "fourteen",
+          "right": "mười bốn (14)",
+          "leftImageUrl": "/media/e2/vocab/unit-13/fourteen.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-13/fourteen.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "fifteen",
+          "right": "mười lăm (15)",
+          "leftImageUrl": "/media/e2/vocab/unit-13/fifteen.webp",
+          "leftAudioUrl": "/media/e2/audio/vocab/unit-13/fifteen.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    }
+  ]
+}

@@ -1,0 +1,336 @@
+{
+  "id": "unit-01",
+  "grade": "e1",
+  "semester": "hk1",
+  "number": 1,
+  "titleEn": "In the school playground",
+  "titleVi": "Ở sân trường",
+  "summaryVi": "Bé làm quen âm /b/ qua các từ ball, bike, book và học cách chào hỏi, tạm biệt bạn Bill thật vui.",
+  "icon": "⚽",
+  "themeColor": "#1CB0F6",
+  "vocab": [
+    {
+      "id": "e1-u01-ball",
+      "word": "ball",
+      "partOfSpeech": "n",
+      "ipa": "/bɔːl/",
+      "meaningVi": "quả bóng",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-01/ball.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-01/ball.mp3",
+      "exampleEn": "A ball.",
+      "exampleVi": "Một quả bóng.",
+      "tags": [
+        "hk1",
+        "unit-01"
+      ]
+    },
+    {
+      "id": "e1-u01-bike",
+      "word": "bike",
+      "partOfSpeech": "n",
+      "ipa": "/baɪk/",
+      "meaningVi": "xe đạp",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-01/bike.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-01/bike.mp3",
+      "exampleEn": "A bike.",
+      "exampleVi": "Một chiếc xe đạp.",
+      "tags": [
+        "hk1",
+        "unit-01"
+      ],
+      "exampleAudioUrl": "/media/e1/audio/patterns/unit-01/l2-p01.mp3"
+    },
+    {
+      "id": "e1-u01-book",
+      "word": "book",
+      "partOfSpeech": "n",
+      "ipa": "/bʊk/",
+      "meaningVi": "quyển sách",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-01/book.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-01/book.mp3",
+      "exampleEn": "A book.",
+      "exampleVi": "Một quyển sách.",
+      "tags": [
+        "hk1",
+        "unit-01"
+      ],
+      "exampleAudioUrl": "/media/e1/audio/patterns/unit-01/l2-p02.mp3"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e1-u01-l1-p1",
+      "lesson": 1,
+      "titleVi": "Chào hỏi, giới thiệu tên và gọi tên đồ vật",
+      "questionTemplate": "Hi, I'm _______.",
+      "answerTemplate": "Bye, _______.",
+      "grammarTipVi": "Bé nói \"Hi, I'm + tên.\" để chào và giới thiệu mình, nói \"Bye + tên.\" để tạm biệt bạn nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh để nghe và nói theo",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "Bill",
+              "vi": "Mình là Bill.",
+              "questionEn": "Hi!",
+              "answerEn": "I'm Bill.",
+              "imageUrl": "/media/e1/vocab/unit-01/bill.webp",
+              "audioUrl": "/media/e1/audio/dialogues/unit-01/l3-d02.mp3",
+              "questionAudioUrl": "/media/e1/audio/dialogues/unit-01/l3-d01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "bike",
+              "vi": "Một chiếc xe đạp.",
+              "questionEn": "A bike.",
+              "answerEn": "A bike.",
+              "imageUrl": "/media/e1/vocab/unit-01/bike.webp",
+              "audioUrl": "/media/e1/audio/patterns/unit-01/l2-p01.mp3",
+              "questionAudioUrl": "/media/e1/audio/patterns/unit-01/l2-p01.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "book",
+              "vi": "Một quyển sách.",
+              "questionEn": "A book.",
+              "answerEn": "A book.",
+              "imageUrl": "/media/e1/vocab/unit-01/book.webp",
+              "audioUrl": "/media/e1/audio/patterns/unit-01/l2-p02.mp3",
+              "questionAudioUrl": "/media/e1/audio/patterns/unit-01/l2-p02.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "ball",
+              "vi": "Một quả bóng.",
+              "questionEn": "A ball.",
+              "answerEn": "A ball.",
+              "imageUrl": "/media/e1/vocab/unit-01/ball.webp",
+              "audioUrl": "/media/e1/audio/vocab/unit-01/ball.mp3",
+              "questionAudioUrl": "/media/e1/audio/vocab/unit-01/ball.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "Hi!",
+          "vi": "Chào bạn!",
+          "audioUrl": "/media/e1/audio/dialogues/unit-01/l3-d01.mp3"
+        },
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "I'm Bill.",
+          "vi": "Mình là Bill.",
+          "audioUrl": "/media/e1/audio/dialogues/unit-01/l3-d02.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "Bye, Bill.",
+          "vi": "Tạm biệt Bill nhé!",
+          "audioUrl": "/media/e1/audio/dialogues/unit-01/l3-d03.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e1-u01-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-01",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-01/bike.mp3",
+      "transcript": "bike",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-01/ball.webp",
+          "label": "ball"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-01/bike.webp",
+          "label": "bike"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-01/book.webp",
+          "label": "book"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Giỏi lắm! Băng đọc \"bike\" nghĩa là \"xe đạp\"."
+    },
+    {
+      "id": "e1-u01-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-01",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-01/ball.mp3",
+      "transcript": "ball",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-01/ball.webp",
+          "label": "ball"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-01/book.webp",
+          "label": "book"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-01/bike.webp",
+          "label": "bike"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Đúng rồi! Băng đọc \"ball\" nghĩa là \"quả bóng\"."
+    },
+    {
+      "id": "e1-u01-std-03",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-01",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-01/book.mp3",
+      "transcript": "book",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-01/ball.webp",
+          "label": "ball"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-01/book.webp",
+          "label": "book"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-01/bike.webp",
+          "label": "bike"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Chính xác! Băng đọc \"book\" nghĩa là \"quyển sách\"."
+    },
+    {
+      "id": "e1-u01-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-01",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-01/bike.mp3",
+      "transcript": "bike",
+      "imageUrl": "/media/e1/vocab/unit-01/bike.webp",
+      "pictureLabel": "bike",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"bike\" (xe đạp) khớp với tranh."
+    },
+    {
+      "id": "e1-u01-std-05",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-01",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-01/ball.mp3",
+      "transcript": "ball",
+      "imageUrl": "/media/e1/vocab/unit-01/bike.webp",
+      "pictureLabel": "bike",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp rồi bé ơi! Băng đọc \"ball\" (quả bóng), còn tranh là \"bike\" (xe đạp)."
+    },
+    {
+      "id": "e1-u01-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-01",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e1/vocab/unit-01/ball.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-01/ball.mp3",
+      "options": [
+        "ball",
+        "bike",
+        "book"
+      ],
+      "answer": "ball",
+      "explanationVi": "Hay quá! Bức tranh vẽ \"ball\" (quả bóng)."
+    },
+    {
+      "id": "e1-u01-std-07",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-01",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e1/vocab/unit-01/bike.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-01/bike.mp3",
+      "options": [
+        "ball",
+        "bike",
+        "book"
+      ],
+      "answer": "bike",
+      "explanationVi": "Chuẩn rồi! Bức tranh vẽ \"bike\" (xe đạp)."
+    },
+    {
+      "id": "e1-u01-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-01",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "ball",
+          "right": "quả bóng",
+          "leftImageUrl": "/media/e1/vocab/unit-01/ball.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-01/ball.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "bike",
+          "right": "xe đạp",
+          "leftImageUrl": "/media/e1/vocab/unit-01/bike.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-01/bike.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "book",
+          "right": "quyển sách",
+          "leftImageUrl": "/media/e1/vocab/unit-01/book.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-01/book.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    }
+  ]
+}

@@ -1,0 +1,346 @@
+{
+  "id": "unit-10",
+  "grade": "e1",
+  "semester": "hk2",
+  "number": 10,
+  "titleEn": "At the zoo",
+  "titleVi": "Ở sở thú",
+  "summaryVi": "Bé học 4 từ vựng bắt đầu bằng chữ M (mango, monkey, mother, mouse) và cách chỉ con vật, đồ vật với mẫu câu That's a ... / There's a ....",
+  "icon": "🐒",
+  "themeColor": "#6366F1",
+  "vocab": [
+    {
+      "id": "e1-u10-mango",
+      "word": "mango",
+      "partOfSpeech": "n",
+      "ipa": "/ˈmæŋɡəʊ/",
+      "meaningVi": "quả xoài",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-10/mango.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-10/mango.mp3",
+      "exampleEn": "There's a mango.",
+      "exampleVi": "Có một quả xoài.",
+      "exampleAudioUrl": "/media/e1/audio/patterns/unit-10/l2-p02.mp3",
+      "tags": [
+        "hk2",
+        "unit-10"
+      ]
+    },
+    {
+      "id": "e1-u10-monkey",
+      "word": "monkey",
+      "partOfSpeech": "n",
+      "ipa": "/ˈmʌŋki/",
+      "meaningVi": "con khỉ",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-10/monkey.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-10/monkey.mp3",
+      "exampleEn": "That's a monkey.",
+      "exampleVi": "Kia là một con khỉ.",
+      "exampleAudioUrl": "/media/e1/audio/patterns/unit-10/l3-p01.mp3",
+      "tags": [
+        "hk2",
+        "unit-10"
+      ]
+    },
+    {
+      "id": "e1-u10-mother",
+      "word": "mother",
+      "partOfSpeech": "n",
+      "ipa": "/ˈmʌðə(r)/",
+      "meaningVi": "mẹ",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-10/mother.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-10/mother.mp3",
+      "exampleEn": "That's my mother.",
+      "exampleVi": "Kia là mẹ của mình.",
+      "tags": [
+        "hk2",
+        "unit-10"
+      ]
+    },
+    {
+      "id": "e1-u10-mouse",
+      "word": "mouse",
+      "partOfSpeech": "n",
+      "ipa": "/maʊs/",
+      "meaningVi": "con chuột",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-10/mouse.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-10/mouse.mp3",
+      "exampleEn": "That's a mouse.",
+      "exampleVi": "Kia là một con chuột.",
+      "tags": [
+        "hk2",
+        "unit-10"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e1-u10-l1-p1",
+      "lesson": 1,
+      "titleVi": "Giới thiệu con vật, đồ vật ở xa",
+      "questionTemplate": "That's a _______.",
+      "answerTemplate": "There's a _______.",
+      "grammarTipVi": "Con dùng \"That's a ...\" (Kia là một...) hoặc \"There's a ...\" (Có một...) khi chỉ vào con vật hay đồ vật ở sở thú nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh hoạ",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "mango",
+              "vi": "Có một quả xoài.",
+              "answerEn": "There's a mango.",
+              "imageUrl": "/media/e1/vocab/unit-10/mango.webp",
+              "audioUrl": "/media/e1/audio/patterns/unit-10/l2-p02.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "monkey",
+              "vi": "Kia là một con khỉ.",
+              "answerEn": "That's a monkey.",
+              "imageUrl": "/media/e1/vocab/unit-10/monkey.webp",
+              "audioUrl": "/media/e1/audio/patterns/unit-10/l3-p01.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "mother",
+              "vi": "mẹ",
+              "answerEn": "mother",
+              "imageUrl": "/media/e1/vocab/unit-10/mother.webp",
+              "audioUrl": "/media/e1/audio/vocab/unit-10/mother.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "mouse",
+              "vi": "con chuột",
+              "answerEn": "mouse",
+              "imageUrl": "/media/e1/vocab/unit-10/mouse.webp",
+              "audioUrl": "/media/e1/audio/vocab/unit-10/mouse.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "That's a monkey.",
+          "vi": "Kia là một con khỉ.",
+          "audioUrl": "/media/e1/audio/patterns/unit-10/l3-p01.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "There's a mango.",
+          "vi": "Có một quả xoài.",
+          "audioUrl": "/media/e1/audio/patterns/unit-10/l2-p02.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e1-u10-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-10",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-10/mother.mp3",
+      "transcript": "mother",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-10/mouse.webp",
+          "label": "mouse"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-10/mother.webp",
+          "label": "mother"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-10/mango.webp",
+          "label": "mango"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Giỏi lắm! Băng đọc \"mother\" nghĩa là \"mẹ\" đấy!"
+    },
+    {
+      "id": "e1-u10-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-10",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-10/monkey.mp3",
+      "transcript": "monkey",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-10/mouse.webp",
+          "label": "mouse"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-10/monkey.webp",
+          "label": "monkey"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-10/mother.webp",
+          "label": "mother"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Tuyệt vời! Băng đọc \"monkey\" nghĩa là \"con khỉ\"."
+    },
+    {
+      "id": "e1-u10-std-03",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-10",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-10/mouse.mp3",
+      "transcript": "mouse",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-10/mouse.webp",
+          "label": "mouse"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-10/monkey.webp",
+          "label": "monkey"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-10/mango.webp",
+          "label": "mango"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Chính xác! Băng đọc \"mouse\" nghĩa là \"con chuột\"."
+    },
+    {
+      "id": "e1-u10-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-10",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-10/mango.mp3",
+      "transcript": "mango",
+      "imageUrl": "/media/e1/vocab/unit-10/mango.webp",
+      "pictureLabel": "mango",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"mango\" (quả xoài) khớp với bức tranh."
+    },
+    {
+      "id": "e1-u10-std-05",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-10",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-10/monkey.mp3",
+      "transcript": "monkey",
+      "imageUrl": "/media/e1/vocab/unit-10/mango.webp",
+      "pictureLabel": "mango",
+      "expectedTick": false,
+      "explanationVi": "Con tinh mắt lắm! Băng đọc \"monkey\" (con khỉ), còn tranh là \"mango\" (quả xoài)."
+    },
+    {
+      "id": "e1-u10-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-10",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e1/vocab/unit-10/mother.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-10/mother.mp3",
+      "options": [
+        "mother",
+        "mouse",
+        "mango",
+        "monkey"
+      ],
+      "answer": "mother",
+      "explanationVi": "Hoan hô! Bức tranh là \"mother\" (mẹ)."
+    },
+    {
+      "id": "e1-u10-std-07",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-10",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e1/vocab/unit-10/monkey.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-10/monkey.mp3",
+      "options": [
+        "mouse",
+        "mother",
+        "monkey",
+        "mango"
+      ],
+      "answer": "monkey",
+      "explanationVi": "Giỏi lắm! Bức tranh là \"monkey\" (con khỉ)."
+    },
+    {
+      "id": "e1-u10-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-10",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "mango",
+          "right": "quả xoài",
+          "leftImageUrl": "/media/e1/vocab/unit-10/mango.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-10/mango.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "monkey",
+          "right": "con khỉ",
+          "leftImageUrl": "/media/e1/vocab/unit-10/monkey.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-10/monkey.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "mother",
+          "right": "mẹ",
+          "leftImageUrl": "/media/e1/vocab/unit-10/mother.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-10/mother.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "mouse",
+          "right": "con chuột",
+          "leftImageUrl": "/media/e1/vocab/unit-10/mouse.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-10/mouse.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ 4 từ vựng của bài học."
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "id": "unit-12",
+  "grade": "e1",
+  "semester": "hk2",
+  "number": 12,
+  "titleEn": "At the lake",
+  "titleVi": "Bên hồ nước",
+  "summaryVi": "Bé học 3 từ vựng bắt đầu bằng chữ L (lake, leaf, lemon) và cách mời bạn cùng quan sát với mẫu câu Look at the ....",
+  "icon": "🏞️",
+  "themeColor": "#FF8A3D",
+  "vocab": [
+    {
+      "id": "e1-u12-lake",
+      "word": "lake",
+      "partOfSpeech": "n",
+      "ipa": "/leɪk/",
+      "meaningVi": "hồ nước",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-12/lake.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-12/lake.mp3",
+      "exampleEn": "Look at the lake.",
+      "exampleVi": "Hãy nhìn hồ nước kìa.",
+      "exampleAudioUrl": "/media/e1/audio/patterns/unit-12/l2-p02.mp3",
+      "tags": [
+        "hk2",
+        "unit-12"
+      ]
+    },
+    {
+      "id": "e1-u12-leaf",
+      "word": "leaf",
+      "partOfSpeech": "n",
+      "ipa": "/liːf/",
+      "meaningVi": "chiếc lá",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-12/leaf.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-12/leaf.mp3",
+      "exampleEn": "Look at the leaf.",
+      "exampleVi": "Hãy nhìn chiếc lá kìa.",
+      "tags": [
+        "hk2",
+        "unit-12"
+      ]
+    },
+    {
+      "id": "e1-u12-lemon",
+      "word": "lemon",
+      "partOfSpeech": "n",
+      "ipa": "/ˈlemən/",
+      "meaningVi": "quả chanh",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-12/lemons.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-12/lemons.mp3",
+      "exampleEn": "Look at the lemons.",
+      "exampleVi": "Hãy nhìn những quả chanh kìa.",
+      "exampleAudioUrl": "/media/e1/audio/patterns/unit-12/l2-p01.mp3",
+      "tags": [
+        "hk2",
+        "unit-12"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e1-u12-l1-p1",
+      "lesson": 1,
+      "titleVi": "Mời bạn cùng nhìn một người hay vật",
+      "questionTemplate": "Look at _______.",
+      "answerTemplate": "Look at the _______.",
+      "grammarTipVi": "Con dùng \"Look at + tên người\" (Look at Lucy.) hoặc \"Look at the + đồ vật/cảnh vật\" (Look at the lake.) nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh hoạ",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "lake",
+              "vi": "Hãy nhìn hồ nước kìa.",
+              "answerEn": "Look at the lake.",
+              "imageUrl": "/media/e1/vocab/unit-12/lake.webp",
+              "audioUrl": "/media/e1/audio/patterns/unit-12/l2-p02.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "leaf",
+              "vi": "chiếc lá",
+              "answerEn": "leaf",
+              "imageUrl": "/media/e1/vocab/unit-12/leaf.webp",
+              "audioUrl": "/media/e1/audio/vocab/unit-12/leaf.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "lemons",
+              "vi": "Hãy nhìn những quả chanh kìa.",
+              "answerEn": "Look at the lemons.",
+              "imageUrl": "/media/e1/vocab/unit-12/lemons.webp",
+              "audioUrl": "/media/e1/audio/patterns/unit-12/l3-p02.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "Look at Lucy.",
+          "vi": "Hãy nhìn bạn Lucy kìa.",
+          "audioUrl": "/media/e1/audio/patterns/unit-12/l3-p01.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "Look at the lemons.",
+          "vi": "Hãy nhìn những quả chanh kìa.",
+          "audioUrl": "/media/e1/audio/patterns/unit-12/l3-p02.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e1-u12-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-12",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-12/lake.mp3",
+      "transcript": "lake",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-12/leaf.webp",
+          "label": "leaf"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-12/lemons.webp",
+          "label": "lemon"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-12/lake.webp",
+          "label": "lake"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Giỏi lắm! Băng đọc \"lake\" nghĩa là \"hồ nước\" đấy!"
+    },
+    {
+      "id": "e1-u12-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-12",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-12/lemons.mp3",
+      "transcript": "lemon",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-12/lake.webp",
+          "label": "lake"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-12/leaf.webp",
+          "label": "leaf"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-12/lemons.webp",
+          "label": "lemon"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Tuyệt vời! Băng đọc \"lemon\" nghĩa là \"quả chanh\"."
+    },
+    {
+      "id": "e1-u12-std-03",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-12",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-12/leaf.mp3",
+      "transcript": "leaf",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-12/leaf.webp",
+          "label": "leaf"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-12/lemons.webp",
+          "label": "lemon"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-12/lake.webp",
+          "label": "lake"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Chính xác! Băng đọc \"leaf\" nghĩa là \"chiếc lá\"."
+    },
+    {
+      "id": "e1-u12-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-12",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-12/leaf.mp3",
+      "transcript": "leaf",
+      "imageUrl": "/media/e1/vocab/unit-12/leaf.webp",
+      "pictureLabel": "leaf",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"leaf\" (chiếc lá) khớp với bức tranh."
+    },
+    {
+      "id": "e1-u12-std-05",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-12",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-12/lake.mp3",
+      "transcript": "lake",
+      "imageUrl": "/media/e1/vocab/unit-12/lemons.webp",
+      "pictureLabel": "lemon",
+      "expectedTick": false,
+      "explanationVi": "Con tinh mắt lắm! Băng đọc \"lake\" (hồ nước), còn tranh là \"lemon\" (quả chanh)."
+    },
+    {
+      "id": "e1-u12-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-12",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e1/vocab/unit-12/lake.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-12/lake.mp3",
+      "options": [
+        "lake",
+        "leaf",
+        "lemon"
+      ],
+      "answer": "lake",
+      "explanationVi": "Hoan hô! Bức tranh là \"lake\" (hồ nước)."
+    },
+    {
+      "id": "e1-u12-std-07",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-12",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e1/vocab/unit-12/lemons.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-12/lemons.mp3",
+      "options": [
+        "lemon",
+        "leaf",
+        "lake"
+      ],
+      "answer": "lemon",
+      "explanationVi": "Giỏi lắm! Bức tranh là \"lemon\" (quả chanh)."
+    },
+    {
+      "id": "e1-u12-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-12",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "lake",
+          "right": "hồ nước",
+          "leftImageUrl": "/media/e1/vocab/unit-12/lake.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-12/lake.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "leaf",
+          "right": "chiếc lá",
+          "leftImageUrl": "/media/e1/vocab/unit-12/leaf.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-12/leaf.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "lemon",
+          "right": "quả chanh",
+          "leftImageUrl": "/media/e1/vocab/unit-12/lemons.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-12/lemons.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ 3 từ vựng của bài học."
+    }
+  ]
+}

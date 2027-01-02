@@ -1,0 +1,347 @@
+{
+  "id": "unit-09",
+  "grade": "e1",
+  "semester": "hk2",
+  "number": 9,
+  "titleEn": "In the shop",
+  "titleVi": "Trong cửa hàng",
+  "summaryVi": "Bé học 4 từ vựng có âm /ɒ/ (clock, lock, mop, pot) và cách hỏi số lượng đồ vật trong cửa hàng với mẫu câu How many ...?.",
+  "icon": "🛍️",
+  "themeColor": "#F97316",
+  "vocab": [
+    {
+      "id": "e1-u09-clock",
+      "word": "clock",
+      "partOfSpeech": "n",
+      "ipa": "/klɒk/",
+      "meaningVi": "cái đồng hồ",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-09/clocks.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-09/clocks.mp3",
+      "exampleEn": "How many clocks?",
+      "exampleVi": "Có bao nhiêu cái đồng hồ?",
+      "exampleAudioUrl": "/media/e1/audio/dialogues/unit-09/l3-d01.mp3",
+      "tags": [
+        "hk2",
+        "unit-09"
+      ]
+    },
+    {
+      "id": "e1-u09-lock",
+      "word": "lock",
+      "partOfSpeech": "n",
+      "ipa": "/lɒk/",
+      "meaningVi": "ổ khoá",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-09/locks.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-09/locks.mp3",
+      "exampleEn": "How many locks?",
+      "exampleVi": "Có bao nhiêu ổ khoá?",
+      "tags": [
+        "hk2",
+        "unit-09"
+      ]
+    },
+    {
+      "id": "e1-u09-mop",
+      "word": "mop",
+      "partOfSpeech": "n",
+      "ipa": "/mɒp/",
+      "meaningVi": "cây lau nhà",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-09/mops.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-09/mops.mp3",
+      "exampleEn": "There are three mops.",
+      "exampleVi": "Có ba cây lau nhà.",
+      "exampleAudioUrl": "/media/e1/audio/patterns/unit-09/l2-p01.mp3",
+      "tags": [
+        "hk2",
+        "unit-09"
+      ]
+    },
+    {
+      "id": "e1-u09-pot",
+      "word": "pot",
+      "partOfSpeech": "n",
+      "ipa": "/pɒt/",
+      "meaningVi": "cái nồi",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-09/pots.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-09/pots.mp3",
+      "exampleEn": "There are two pots.",
+      "exampleVi": "Có hai cái nồi.",
+      "exampleAudioUrl": "/media/e1/audio/patterns/unit-09/l2-p02.mp3",
+      "tags": [
+        "hk2",
+        "unit-09"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e1-u09-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi và trả lời về số lượng đồ vật",
+      "questionTemplate": "How many _______?",
+      "answerTemplate": "Two. / Three.",
+      "grammarTipVi": "Con dùng \"How many + đồ vật (số nhiều)?\" để hỏi có bao nhiêu món đồ, rồi đếm và trả lời bằng số nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh hoạ",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "clocks",
+              "vi": "Có bao nhiêu cái đồng hồ?",
+              "answerEn": "How many clocks?",
+              "imageUrl": "/media/e1/vocab/unit-09/clocks.webp",
+              "audioUrl": "/media/e1/audio/dialogues/unit-09/l3-d01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "locks",
+              "vi": "những ổ khoá",
+              "answerEn": "locks",
+              "imageUrl": "/media/e1/vocab/unit-09/locks.webp",
+              "audioUrl": "/media/e1/audio/vocab/unit-09/locks.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "mops",
+              "vi": "Có ba cây lau nhà.",
+              "answerEn": "There are three mops.",
+              "imageUrl": "/media/e1/vocab/unit-09/mops.webp",
+              "audioUrl": "/media/e1/audio/patterns/unit-09/l2-p01.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "pots",
+              "vi": "Có hai cái nồi.",
+              "answerEn": "There are two pots.",
+              "imageUrl": "/media/e1/vocab/unit-09/pots.webp",
+              "audioUrl": "/media/e1/audio/patterns/unit-09/l2-p02.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Girl 1",
+          "gender": "girl",
+          "en": "How many clocks?",
+          "vi": "Có bao nhiêu cái đồng hồ vậy?",
+          "audioUrl": "/media/e1/audio/dialogues/unit-09/l3-d01.mp3"
+        },
+        {
+          "speaker": "Girl 2",
+          "gender": "girl",
+          "en": "Two.",
+          "vi": "Hai cái.",
+          "audioUrl": "/media/e1/audio/dialogues/unit-09/l3-d02.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e1-u09-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-09",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-09/clocks.mp3",
+      "transcript": "clock",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-09/mops.webp",
+          "label": "mop"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-09/pots.webp",
+          "label": "pot"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-09/clocks.webp",
+          "label": "clock"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Giỏi lắm! Băng đọc \"clock\" nghĩa là \"cái đồng hồ\" đấy!"
+    },
+    {
+      "id": "e1-u09-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-09",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-09/mops.mp3",
+      "transcript": "mop",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-09/mops.webp",
+          "label": "mop"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-09/locks.webp",
+          "label": "lock"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-09/clocks.webp",
+          "label": "clock"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Tuyệt vời! Băng đọc \"mop\" nghĩa là \"cây lau nhà\" nhé!"
+    },
+    {
+      "id": "e1-u09-std-03",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-09",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-09/pots.mp3",
+      "transcript": "pot",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-09/mops.webp",
+          "label": "mop"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-09/locks.webp",
+          "label": "lock"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-09/pots.webp",
+          "label": "pot"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Chính xác! Băng đọc \"pot\" nghĩa là \"cái nồi\"."
+    },
+    {
+      "id": "e1-u09-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-09",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-09/mops.mp3",
+      "transcript": "mop",
+      "imageUrl": "/media/e1/vocab/unit-09/mops.webp",
+      "pictureLabel": "mop",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"mop\" (cây lau nhà) khớp với bức tranh."
+    },
+    {
+      "id": "e1-u09-std-05",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-09",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-09/locks.mp3",
+      "transcript": "lock",
+      "imageUrl": "/media/e1/vocab/unit-09/pots.webp",
+      "pictureLabel": "pot",
+      "expectedTick": false,
+      "explanationVi": "Con tinh mắt lắm! Băng đọc \"lock\" (ổ khoá), còn tranh là \"pot\" (cái nồi)."
+    },
+    {
+      "id": "e1-u09-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-09",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e1/vocab/unit-09/pots.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-09/pots.mp3",
+      "options": [
+        "mop",
+        "lock",
+        "pot",
+        "clock"
+      ],
+      "answer": "pot",
+      "explanationVi": "Hoan hô! Bức tranh là \"pot\" (cái nồi)."
+    },
+    {
+      "id": "e1-u09-std-07",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-09",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e1/vocab/unit-09/locks.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-09/locks.mp3",
+      "options": [
+        "mop",
+        "pot",
+        "lock",
+        "clock"
+      ],
+      "answer": "lock",
+      "explanationVi": "Giỏi lắm! Bức tranh là \"lock\" (ổ khoá)."
+    },
+    {
+      "id": "e1-u09-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-09",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "clock",
+          "right": "cái đồng hồ",
+          "leftImageUrl": "/media/e1/vocab/unit-09/clocks.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-09/clocks.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "lock",
+          "right": "ổ khoá",
+          "leftImageUrl": "/media/e1/vocab/unit-09/locks.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-09/locks.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "mop",
+          "right": "cây lau nhà",
+          "leftImageUrl": "/media/e1/vocab/unit-09/mops.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-09/mops.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "pot",
+          "right": "cái nồi",
+          "leftImageUrl": "/media/e1/vocab/unit-09/pots.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-09/pots.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ 4 từ vựng của bài học."
+    }
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "id": "unit-08",
+  "grade": "e1",
+  "semester": "hk1",
+  "number": 8,
+  "titleEn": "In the park",
+  "titleVi": "Trong công viên",
+  "summaryVi": "Bé làm quen âm /h/ qua các từ hair, hand, head, horse và chơi trò làm theo hiệu lệnh \"Touch your...\".",
+  "icon": "🌳",
+  "themeColor": "#10B981",
+  "vocab": [
+    {
+      "id": "e1-u08-hair",
+      "word": "hair",
+      "partOfSpeech": "n",
+      "ipa": "/heə(r)/",
+      "meaningVi": "tóc",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-08/hair.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-08/hair.mp3",
+      "exampleEn": "Touch your hair.",
+      "exampleVi": "Hãy chạm vào tóc của con.",
+      "tags": [
+        "hk1",
+        "unit-08"
+      ],
+      "exampleAudioUrl": "/media/e1/audio/patterns/unit-08/l3-p01.mp3"
+    },
+    {
+      "id": "e1-u08-hand",
+      "word": "hand",
+      "partOfSpeech": "n",
+      "ipa": "/hænd/",
+      "meaningVi": "bàn tay",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-08/hand.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-08/hand.mp3",
+      "exampleEn": "It's a hand.",
+      "exampleVi": "Đó là một bàn tay.",
+      "tags": [
+        "hk1",
+        "unit-08"
+      ],
+      "exampleAudioUrl": "/media/e1/audio/patterns/unit-08/l2-p01.mp3"
+    },
+    {
+      "id": "e1-u08-head",
+      "word": "head",
+      "partOfSpeech": "n",
+      "ipa": "/hed/",
+      "meaningVi": "cái đầu",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-08/head.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-08/head.mp3",
+      "exampleEn": "Touch your head.",
+      "exampleVi": "Hãy chạm vào đầu của con.",
+      "tags": [
+        "hk1",
+        "unit-08"
+      ]
+    },
+    {
+      "id": "e1-u08-horse",
+      "word": "horse",
+      "partOfSpeech": "n",
+      "ipa": "/hɔːs/",
+      "meaningVi": "con ngựa",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-08/horse.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-08/horse.mp3",
+      "exampleEn": "It's a horse.",
+      "exampleVi": "Đó là một con ngựa.",
+      "tags": [
+        "hk1",
+        "unit-08"
+      ],
+      "exampleAudioUrl": "/media/e1/audio/patterns/unit-08/l2-p02.mp3"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e1-u08-l1-p1",
+      "lesson": 1,
+      "titleVi": "Nói hiệu lệnh chạm vào bộ phận cơ thể",
+      "questionTemplate": "Touch your _______.",
+      "answerTemplate": "Touch your hair.",
+      "grammarTipVi": "Bé dùng \"Touch your + bộ phận cơ thể.\" để chơi trò chạm tay thật vui nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh để nghe và nói theo",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "hair",
+              "vi": "Hãy chạm vào tóc của con.",
+              "questionEn": "Touch your hair.",
+              "answerEn": "Touch your hair.",
+              "imageUrl": "/media/e1/vocab/unit-08/hair.webp",
+              "audioUrl": "/media/e1/audio/patterns/unit-08/l3-p01.mp3",
+              "questionAudioUrl": "/media/e1/audio/patterns/unit-08/l3-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "hand",
+              "vi": "Đó là một bàn tay.",
+              "questionEn": "It's a hand.",
+              "answerEn": "It's a hand.",
+              "imageUrl": "/media/e1/vocab/unit-08/hand.webp",
+              "audioUrl": "/media/e1/audio/patterns/unit-08/l2-p01.mp3",
+              "questionAudioUrl": "/media/e1/audio/patterns/unit-08/l2-p01.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "horse",
+              "vi": "Đó là một con ngựa.",
+              "questionEn": "It's a horse.",
+              "answerEn": "It's a horse.",
+              "imageUrl": "/media/e1/vocab/unit-08/horse.webp",
+              "audioUrl": "/media/e1/audio/patterns/unit-08/l2-p02.mp3",
+              "questionAudioUrl": "/media/e1/audio/patterns/unit-08/l2-p02.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "head",
+              "vi": "Hãy chạm vào đầu của con.",
+              "questionEn": "Touch your head.",
+              "answerEn": "Touch your head.",
+              "imageUrl": "/media/e1/vocab/unit-08/head.webp",
+              "audioUrl": "/media/e1/audio/vocab/unit-08/head.mp3",
+              "questionAudioUrl": "/media/e1/audio/vocab/unit-08/head.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": []
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e1-u08-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-08",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-08/hand.mp3",
+      "transcript": "hand",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-08/hand.webp",
+          "label": "hand"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-08/head.webp",
+          "label": "head"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-08/horse.webp",
+          "label": "horse"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Giỏi lắm! Băng đọc \"hand\" nghĩa là \"bàn tay\"."
+    },
+    {
+      "id": "e1-u08-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-08",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-08/hair.mp3",
+      "transcript": "hair",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-08/hand.webp",
+          "label": "hand"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-08/head.webp",
+          "label": "head"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-08/hair.webp",
+          "label": "hair"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Đúng rồi! Băng đọc \"hair\" nghĩa là \"tóc\"."
+    },
+    {
+      "id": "e1-u08-std-03",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-08",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-08/head.mp3",
+      "transcript": "head",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-08/hair.webp",
+          "label": "hair"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-08/horse.webp",
+          "label": "horse"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-08/head.webp",
+          "label": "head"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Chính xác! Băng đọc \"head\" nghĩa là \"cái đầu\"."
+    },
+    {
+      "id": "e1-u08-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-08",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-08/horse.mp3",
+      "transcript": "horse",
+      "imageUrl": "/media/e1/vocab/unit-08/horse.webp",
+      "pictureLabel": "horse",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"horse\" (con ngựa) khớp với tranh."
+    },
+    {
+      "id": "e1-u08-std-05",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-08",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-08/head.mp3",
+      "transcript": "head",
+      "imageUrl": "/media/e1/vocab/unit-08/horse.webp",
+      "pictureLabel": "horse",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp rồi bé ơi! Băng đọc \"head\" (cái đầu), còn tranh là \"horse\" (con ngựa)."
+    },
+    {
+      "id": "e1-u08-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-08",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e1/vocab/unit-08/hand.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-08/hand.mp3",
+      "options": [
+        "horse",
+        "head",
+        "hair",
+        "hand"
+      ],
+      "answer": "hand",
+      "explanationVi": "Hay quá! Bức tranh vẽ \"hand\" (bàn tay)."
+    },
+    {
+      "id": "e1-u08-std-07",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-08",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e1/vocab/unit-08/hair.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-08/hair.mp3",
+      "options": [
+        "horse",
+        "hand",
+        "hair",
+        "head"
+      ],
+      "answer": "hair",
+      "explanationVi": "Chuẩn rồi! Bức tranh vẽ \"hair\" (tóc)."
+    },
+    {
+      "id": "e1-u08-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-08",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "hair",
+          "right": "tóc",
+          "leftImageUrl": "/media/e1/vocab/unit-08/hair.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-08/hair.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "hand",
+          "right": "bàn tay",
+          "leftImageUrl": "/media/e1/vocab/unit-08/hand.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-08/hand.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "head",
+          "right": "cái đầu",
+          "leftImageUrl": "/media/e1/vocab/unit-08/head.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-08/head.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "horse",
+          "right": "con ngựa",
+          "leftImageUrl": "/media/e1/vocab/unit-08/horse.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-08/horse.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    }
+  ]
+}

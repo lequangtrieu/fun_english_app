@@ -1,0 +1,339 @@
+{
+  "id": "unit-04",
+  "grade": "e1",
+  "semester": "hk1",
+  "number": 4,
+  "titleEn": "In the bedroom",
+  "titleVi": "Trong phòng ngủ",
+  "summaryVi": "Bé làm quen âm /d/ qua các từ desk, dog, door, duck và tập giới thiệu đồ vật, con vật với \"This is a...\".",
+  "icon": "🛏️",
+  "themeColor": "#A855F7",
+  "vocab": [
+    {
+      "id": "e1-u04-desk",
+      "word": "desk",
+      "partOfSpeech": "n",
+      "ipa": "/desk/",
+      "meaningVi": "cái bàn học sinh",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-04/desk.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-04/desk.mp3",
+      "exampleEn": "This is a desk.",
+      "exampleVi": "Đây là một cái bàn học.",
+      "tags": [
+        "hk1",
+        "unit-04"
+      ],
+      "exampleAudioUrl": "/media/e1/audio/patterns/unit-04/l2-p02.mp3"
+    },
+    {
+      "id": "e1-u04-dog",
+      "word": "dog",
+      "partOfSpeech": "n",
+      "ipa": "/dɒɡ/",
+      "meaningVi": "con chó",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-04/dog.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-04/dog.mp3",
+      "exampleEn": "This is a dog.",
+      "exampleVi": "Đây là một con chó.",
+      "tags": [
+        "hk1",
+        "unit-04"
+      ],
+      "exampleAudioUrl": "/media/e1/audio/patterns/unit-04/l2-p01.mp3"
+    },
+    {
+      "id": "e1-u04-door",
+      "word": "door",
+      "partOfSpeech": "n",
+      "ipa": "/dɔː(r)/",
+      "meaningVi": "cửa ra vào",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-04/door.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-04/door.mp3",
+      "exampleEn": "This is a door.",
+      "exampleVi": "Đây là một cái cửa ra vào.",
+      "tags": [
+        "hk1",
+        "unit-04"
+      ]
+    },
+    {
+      "id": "e1-u04-duck",
+      "word": "duck",
+      "partOfSpeech": "n",
+      "ipa": "/dʌk/",
+      "meaningVi": "con vịt",
+      "lesson": 1,
+      "imageUrl": "/media/e1/vocab/unit-04/duck.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-04/duck.mp3",
+      "exampleEn": "This is a duck.",
+      "exampleVi": "Đây là một con vịt.",
+      "tags": [
+        "hk1",
+        "unit-04"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e1-u04-l1-p1",
+      "lesson": 1,
+      "titleVi": "Giới thiệu một đồ vật hoặc con vật ở gần",
+      "questionTemplate": "This is a _______.",
+      "answerTemplate": "This is a dog.",
+      "grammarTipVi": "Bé dùng \"This is a + đồ vật/con vật.\" khi chỉ vào một thứ ở gần mình nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh để nghe và nói theo",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "dog",
+              "vi": "Đây là một con chó.",
+              "questionEn": "This is a dog.",
+              "answerEn": "This is a dog.",
+              "imageUrl": "/media/e1/vocab/unit-04/dog.webp",
+              "audioUrl": "/media/e1/audio/patterns/unit-04/l2-p01.mp3",
+              "questionAudioUrl": "/media/e1/audio/patterns/unit-04/l2-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "desk",
+              "vi": "Đây là một cái bàn học.",
+              "questionEn": "This is a desk.",
+              "answerEn": "This is a desk.",
+              "imageUrl": "/media/e1/vocab/unit-04/desk.webp",
+              "audioUrl": "/media/e1/audio/patterns/unit-04/l2-p02.mp3",
+              "questionAudioUrl": "/media/e1/audio/patterns/unit-04/l2-p02.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "door",
+              "vi": "Đây là một cái cửa ra vào.",
+              "questionEn": "This is a door.",
+              "answerEn": "This is a door.",
+              "imageUrl": "/media/e1/vocab/unit-04/door.webp",
+              "audioUrl": "/media/e1/audio/vocab/unit-04/door.mp3",
+              "questionAudioUrl": "/media/e1/audio/vocab/unit-04/door.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "duck",
+              "vi": "Đây là một con vịt.",
+              "questionEn": "This is a duck.",
+              "answerEn": "This is a duck.",
+              "imageUrl": "/media/e1/vocab/unit-04/duck.webp",
+              "audioUrl": "/media/e1/audio/vocab/unit-04/duck.mp3",
+              "questionAudioUrl": "/media/e1/audio/vocab/unit-04/duck.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": []
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e1-u04-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-04",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-04/duck.mp3",
+      "transcript": "duck",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-04/dog.webp",
+          "label": "dog"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-04/desk.webp",
+          "label": "desk"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-04/duck.webp",
+          "label": "duck"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Giỏi lắm! Băng đọc \"duck\" nghĩa là \"con vịt\"."
+    },
+    {
+      "id": "e1-u04-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-04",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-04/dog.mp3",
+      "transcript": "dog",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-04/duck.webp",
+          "label": "duck"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-04/dog.webp",
+          "label": "dog"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-04/door.webp",
+          "label": "door"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Đúng rồi! Băng đọc \"dog\" nghĩa là \"con chó\"."
+    },
+    {
+      "id": "e1-u04-std-03",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-04",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-04/desk.mp3",
+      "transcript": "desk",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e1/vocab/unit-04/door.webp",
+          "label": "door"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e1/vocab/unit-04/desk.webp",
+          "label": "desk"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e1/vocab/unit-04/duck.webp",
+          "label": "duck"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Chính xác! Băng đọc \"desk\" nghĩa là \"cái bàn học sinh\"."
+    },
+    {
+      "id": "e1-u04-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-04",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-04/door.mp3",
+      "transcript": "door",
+      "imageUrl": "/media/e1/vocab/unit-04/door.webp",
+      "pictureLabel": "door",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"door\" (cửa ra vào) khớp với tranh."
+    },
+    {
+      "id": "e1-u04-std-05",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-04",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e1/audio/vocab/unit-04/duck.mp3",
+      "transcript": "duck",
+      "imageUrl": "/media/e1/vocab/unit-04/desk.webp",
+      "pictureLabel": "desk",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp rồi bé ơi! Băng đọc \"duck\" (con vịt), còn tranh là \"desk\" (cái bàn học sinh)."
+    },
+    {
+      "id": "e1-u04-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-04",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e1/vocab/unit-04/desk.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-04/desk.mp3",
+      "options": [
+        "door",
+        "duck",
+        "desk",
+        "dog"
+      ],
+      "answer": "desk",
+      "explanationVi": "Hay quá! Bức tranh vẽ \"desk\" (cái bàn học sinh)."
+    },
+    {
+      "id": "e1-u04-std-07",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-04",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e1/vocab/unit-04/dog.webp",
+      "audioUrl": "/media/e1/audio/vocab/unit-04/dog.mp3",
+      "options": [
+        "dog",
+        "desk",
+        "duck",
+        "door"
+      ],
+      "answer": "dog",
+      "explanationVi": "Chuẩn rồi! Bức tranh vẽ \"dog\" (con chó)."
+    },
+    {
+      "id": "e1-u04-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-04",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "desk",
+          "right": "cái bàn học sinh",
+          "leftImageUrl": "/media/e1/vocab/unit-04/desk.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-04/desk.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "dog",
+          "right": "con chó",
+          "leftImageUrl": "/media/e1/vocab/unit-04/dog.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-04/dog.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "door",
+          "right": "cửa ra vào",
+          "leftImageUrl": "/media/e1/vocab/unit-04/door.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-04/door.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "duck",
+          "right": "con vịt",
+          "leftImageUrl": "/media/e1/vocab/unit-04/duck.webp",
+          "leftAudioUrl": "/media/e1/audio/vocab/unit-04/duck.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    }
+  ]
+}
