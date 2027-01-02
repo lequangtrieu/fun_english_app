@@ -299,14 +299,16 @@ export function ClassroomModeStage({
           if (idx < optCount) {
             setSlotIdx(idx);
             const opt = primarySlot?.options[idx];
-            if (opt?.audioUrl) {
-              void audioManager.playClip(opt.audioUrl, { fallbackText: opt.answerEn ?? opt.en });
+            if (opt) {
+              void audioManager.playClip(opt.audioUrl ?? opt.questionAudioUrl ?? '', {
+                fallbackText: opt.answerEn ?? opt.questionEn ?? opt.en,
+              });
             }
           }
-        } else if (lower === 'a' && currentOption?.audioUrl) {
+        } else if (lower === 'a' && currentOption) {
           e.preventDefault();
-          void audioManager.playClip(currentOption.audioUrl, {
-            fallbackText: currentOption.answerEn ?? currentOption.en,
+          void audioManager.playClip(currentOption.audioUrl ?? currentOption.questionAudioUrl ?? '', {
+            fallbackText: currentOption.answerEn ?? currentOption.questionEn ?? currentOption.en,
           });
         }
       } else if (stageMode === 'roleplay') {
@@ -697,20 +699,18 @@ export function ClassroomModeStage({
                       <p className="font-display font-extrabold text-lg sm:text-xl text-[#1E293B]" lang="en-GB">
                         &ldquo;{currentCard.exampleEn}&rdquo;
                       </p>
-                      {currentCard.exampleAudioUrl && (
-                        <button
-                          type="button"
-                          onClick={() =>
-                            void audioManager.playClip(currentCard.exampleAudioUrl!, {
-                              fallbackText: currentCard.exampleEn,
-                            })
-                          }
-                          className="w-10 h-10 rounded-xl bg-[#FF8A3D] text-white flex items-center justify-center shrink-0 cursor-pointer"
-                          aria-label="Nghe câu ví dụ"
-                        >
-                          <Volume2 className="w-5 h-5" />
-                        </button>
-                      )}
+                      <button
+                        type="button"
+                        onClick={() =>
+                          void audioManager.playClip(currentCard.exampleAudioUrl ?? '', {
+                            fallbackText: currentCard.exampleEn,
+                          })
+                        }
+                        className="w-10 h-10 rounded-xl bg-[#FF8A3D] text-white flex items-center justify-center shrink-0 cursor-pointer"
+                        aria-label="Nghe câu ví dụ"
+                      >
+                        <Volume2 className="w-5 h-5" />
+                      </button>
                     </div>
                     {showVi && (
                       <p className="text-sm sm:text-base font-bold text-[#64748B]">
@@ -827,11 +827,9 @@ export function ClassroomModeStage({
                       onClick={() => {
                         setSlotIdx(idx);
                         audioManager.playSfx('pop');
-                        if (opt.audioUrl) {
-                          void audioManager.playClip(opt.audioUrl, {
-                            fallbackText: opt.answerEn ?? opt.en,
-                          });
-                        }
+                        void audioManager.playClip(opt.audioUrl ?? opt.questionAudioUrl ?? '', {
+                          fallbackText: opt.answerEn ?? opt.questionEn ?? opt.en,
+                        });
                       }}
                       className={cn(
                         'rounded-2xl border-2 border-b-4 p-1.5 sm:p-2 bg-white transition-all cursor-pointer flex flex-col items-center gap-1',
@@ -874,90 +872,95 @@ export function ClassroomModeStage({
               </div>
             )}
 
-            <div className="rounded-3xl bg-white border-4 border-[#E6ECF5] shadow-md p-4 sm:p-6 space-y-3">
-              <div className="rounded-2xl bg-[#F0F9FF] border-2 border-[#BAE6FD] p-3.5 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-                <div className="space-y-1">
-                  <span className="text-xs font-extrabold uppercase text-[#0284C7]">
-                    ❓ CÂU HỎI (QUESTION)
-                  </span>
-                  <p
-                    className="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl text-[#0369A1] leading-tight"
-                    lang="en-GB"
-                  >
-                    <Emphasis
-                      text={currentOption.questionEn ?? currentPattern.questionTemplate}
-                      phrase={currentGuidedChoice?.questionHighlight}
-                    />
-                  </p>
-                  {patternShowVi && currentGuidedChoice?.questionVi && (
-                    <p className="text-base sm:text-lg font-bold text-[#64748B]">
-                      {currentGuidedChoice.questionVi}
-                    </p>
-                  )}
-                </div>
-                {currentOption.questionAudioUrl && (
-                  <AudioPlayButton
-                    audioUrl={currentOption.questionAudioUrl}
-                    fallbackText={currentOption.questionEn ?? currentPattern.questionTemplate}
-                    size="md"
-                    showSlow={false}
-                    label="Nghe câu hỏi"
-                  />
-                )}
-              </div>
-
-              <div className="rounded-2xl bg-[#F7FEE7] border-2 border-[#BBF7D0] p-3.5 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-                <div className="space-y-1 flex-1">
-                  <span className="text-xs font-extrabold uppercase text-[#15803D]">
-                    💬 CÂU TRẢ LỜI (ANSWER)
-                  </span>
-                  {hideAnswer ? (
-                    <button
-                      type="button"
-                      onClick={() => setHideAnswer(false)}
-                      className="block text-left font-display font-extrabold text-xl sm:text-2xl text-[#15803D]/70 hover:text-[#15803D] cursor-pointer py-1"
-                    >
-                      👀 Bấm vào đây hoặc Space để mở câu trả lời...
-                    </button>
-                  ) : (
-                    <>
-                      <p
-                        className="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl text-[#166534] leading-tight"
-                        lang="en-GB"
-                      >
-                        <Emphasis
-                          text={currentOption.answerEn ?? currentPattern.answerTemplate}
-                          phrase={currentGuidedChoice?.answerHighlight}
-                        />
-                      </p>
-                      {patternShowVi && (currentGuidedChoice?.answerVi || currentOption.vi) && (
-                        <p className="text-base sm:text-lg font-bold text-[#64748B]">
-                          {currentGuidedChoice?.answerVi ?? currentOption.vi}
+            {(() => {
+              const qText = currentOption.questionEn ?? currentPattern.questionTemplate;
+              const aText = currentOption.answerEn ?? currentPattern.answerTemplate;
+              const isSingleStatement = !aText || qText.trim() === aText.trim();
+              return (
+                <div className="rounded-3xl bg-white border-4 border-[#E6ECF5] shadow-md p-4 sm:p-6 space-y-3">
+                  {!isSingleStatement && (
+                    <div className="rounded-2xl bg-[#F0F9FF] border-2 border-[#BAE6FD] p-3.5 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                      <div className="space-y-1">
+                        <span className="text-xs font-extrabold uppercase text-[#0284C7]">
+                          ❓ CÂU HỎI (QUESTION)
+                        </span>
+                        <p
+                          className="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl text-[#0369A1] leading-tight"
+                          lang="en-GB"
+                        >
+                          <Emphasis
+                            text={qText}
+                            phrase={currentGuidedChoice?.questionHighlight}
+                          />
                         </p>
-                      )}
-                    </>
+                        {patternShowVi && currentGuidedChoice?.questionVi && (
+                          <p className="text-base sm:text-lg font-bold text-[#64748B]">
+                            {currentGuidedChoice.questionVi}
+                          </p>
+                        )}
+                      </div>
+                      <AudioPlayButton
+                        audioUrl={currentOption.questionAudioUrl ?? ''}
+                        fallbackText={qText}
+                        size="md"
+                        showSlow={false}
+                        label="Nghe câu hỏi"
+                      />
+                    </div>
                   )}
-                </div>
-                {currentOption.audioUrl && (
-                  <AudioPlayButton
-                    audioUrl={currentOption.audioUrl}
-                    fallbackText={currentOption.answerEn ?? currentPattern.answerTemplate}
-                    size="md"
-                    showSlow={true}
-                    label="Nghe đáp án"
-                  />
-                )}
-              </div>
 
-              <div className="flex flex-wrap items-center justify-between gap-2 rounded-2xl bg-[#FEFCE8] border-2 border-[#FEF08A] px-4 py-2.5 text-sm sm:text-base font-bold text-[#854D0E]">
-                <span>
-                  💡 <strong>Ghi nhớ:</strong> {currentGuidedLesson?.tip ?? currentPattern.grammarTipVi}
-                </span>
-                <span className="hidden lg:inline text-xs font-bold text-[#A16207]">
-                  Phím tắt: 1–4 hoặc ←/→ đổi tranh • Space che/mở đáp án • A nghe
-                </span>
-              </div>
-            </div>
+                  <div className="rounded-2xl bg-[#F7FEE7] border-2 border-[#BBF7D0] p-3.5 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div className="space-y-1 flex-1">
+                      <span className="text-xs font-extrabold uppercase text-[#15803D]">
+                        {isSingleStatement ? '💬 MẪU CÂU (SENTENCE)' : '💬 CÂU TRẢ LỜI (ANSWER)'}
+                      </span>
+                      {hideAnswer ? (
+                        <button
+                          type="button"
+                          onClick={() => setHideAnswer(false)}
+                          className="block text-left font-display font-extrabold text-xl sm:text-2xl text-[#15803D]/70 hover:text-[#15803D] cursor-pointer py-1"
+                        >
+                          👀 Bấm vào đây hoặc Space để mở {isSingleStatement ? 'mẫu câu' : 'câu trả lời'}...
+                        </button>
+                      ) : (
+                        <>
+                          <p
+                            className="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl text-[#166534] leading-tight"
+                            lang="en-GB"
+                          >
+                            <Emphasis
+                              text={aText || qText}
+                              phrase={currentGuidedChoice?.answerHighlight ?? currentGuidedChoice?.questionHighlight}
+                            />
+                          </p>
+                          {patternShowVi && (currentGuidedChoice?.answerVi || currentOption.vi) && (
+                            <p className="text-base sm:text-lg font-bold text-[#64748B]">
+                              {currentGuidedChoice?.answerVi ?? currentOption.vi}
+                            </p>
+                          )}
+                        </>
+                      )}
+                    </div>
+                    <AudioPlayButton
+                      audioUrl={currentOption.audioUrl ?? (isSingleStatement ? currentOption.questionAudioUrl ?? '' : '')}
+                      fallbackText={aText || qText}
+                      size="md"
+                      showSlow={true}
+                      label={isSingleStatement ? 'Nghe mẫu câu' : 'Nghe đáp án'}
+                    />
+                  </div>
+
+                  <div className="flex flex-wrap items-center justify-between gap-2 rounded-2xl bg-[#FEFCE8] border-2 border-[#FEF08A] px-4 py-2.5 text-sm sm:text-base font-bold text-[#854D0E]">
+                    <span>
+                      💡 <strong>Ghi nhớ:</strong> {currentGuidedLesson?.tip ?? currentPattern.grammarTipVi}
+                    </span>
+                    <span className="hidden lg:inline text-xs font-bold text-[#A16207]">
+                      Phím tắt: 1–4 hoặc ←/→ đổi tranh • Space che/mở đáp án • A nghe
+                    </span>
+                  </div>
+                </div>
+              );
+            })()}
           </div>
         )}
 

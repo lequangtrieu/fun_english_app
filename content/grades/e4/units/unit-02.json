@@ -566,22 +566,18 @@
       "unitRef": "unit-02",
       "promptEn": "Arrange the letters to make the correct word.",
       "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
-      "imageUrl": "/media/e4/vocab/unit-02/o-clock.webp",
-      "audioUrl": "/media/e4/audio/vocab/unit-02/six-o-clock.mp3",
-      "meaningVi": "6 giờ đúng",
-      "answer": "six o'clock",
+      "imageUrl": "/media/e4/vocab/unit-02/get-up.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-02/get-up.mp3",
+      "meaningVi": "thức dậy",
+      "answer": "get up",
       "scrambledLetters": [
-        "o",
-        "c",
-        "c",
-        "i",
-        "k",
-        "x",
-        "l",
-        "s",
-        "o"
+        "e",
+        "p",
+        "g",
+        "u",
+        "t"
       ],
-      "explanationVi": "Đáp án đúng là \"six o'clock\" (6 giờ đúng)."
+      "explanationVi": "Đáp án đúng là \"get up\" (thức dậy)."
     },
     {
       "id": "e4-u02-std-10",

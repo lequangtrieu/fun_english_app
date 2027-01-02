@@ -28,13 +28,13 @@ function Speech({
   text: string;
   translation: string;
   phrase?: string;
-  url: string;
+  url?: string;
 }) {
   return (
     <button
       type="button"
       aria-label={(answer ? 'Nghe câu đáp: ' : 'Nghe câu mở đầu: ') + text}
-      onClick={() => void audioManager.playClip(url)}
+      onClick={() => void audioManager.playClip(url ?? '', { fallbackText: text })}
       className={cn(
         'w-full text-left flex items-center gap-2.5 rounded-2xl px-3.5 py-2.5 sm:px-4 cursor-pointer transition-all active:scale-[0.99] focus-visible:outline-2 focus-visible:outline-blue-700',
         answer
@@ -151,7 +151,9 @@ export function GuidedPatterns({
   function selectOption(i: number) {
     setSelected(i);
     const opt = options[i];
-    void audioManager.playClip(opt.questionAudioUrl!);
+    const autoUrl = opt.questionAudioUrl ?? opt.audioUrl ?? '';
+    const autoText = opt.questionEn ?? opt.answerEn ?? opt.en;
+    void audioManager.playClip(autoUrl, { fallbackText: autoText });
     const key = `${pattern.id}:${opt.id}`;
     const nextExplored = { ...explored, [key]: true };
     setExplored(nextExplored);
@@ -174,11 +176,22 @@ export function GuidedPatterns({
     const [next, ...rest] = pool;
     setSpeakingQueue(rest);
     setAttempt({ index: next, shown: false });
-    if (speakRole === 'answer' && options[next].questionAudioUrl) {
-      void audioManager.playClip(options[next].questionAudioUrl!);
+    const nextOpt = options[next];
+    const nextIsSingle =
+      !nextOpt.answerEn ||
+      !nextOpt.questionEn ||
+      nextOpt.questionEn.trim() === nextOpt.answerEn.trim();
+    if (!nextIsSingle && speakRole === 'answer') {
+      void audioManager.playClip(nextOpt.questionAudioUrl ?? '', {
+        fallbackText: nextOpt.questionEn ?? pattern.questionTemplate,
+      });
     }
     requestAnimationFrame(() => stage.current?.scrollIntoView({ block: 'start' }));
   }
+
+  const isSingleStatement =
+    !item.answerEn || !item.questionEn || item.questionEn.trim() === item.answerEn.trim();
+  const isSingleFormula = info.question.trim() === info.answer.trim();
 
   return (
     <div className="space-y-4" data-speaking={attempt ? 'true' : undefined}>
@@ -243,7 +256,7 @@ export function GuidedPatterns({
         {!attempt && structureOpen && (
           <div className="mb-3.5 space-y-1.5 rounded-2xl border border-amber-200/80 bg-amber-50/90 p-3.5 sm:p-4">
             <StructureFormula text={info.question} role="question" />
-            <StructureFormula text={info.answer} role="answer" />
+            {!isSingleFormula && <StructureFormula text={info.answer} role="answer" />}
             <StructureTip text={info.tip} />
             {detail.verb && (
               <p className="pt-0.5 text-lg font-bold text-teal-800" lang="en-GB">
@@ -296,7 +309,21 @@ export function GuidedPatterns({
           )}
 
           <div className="space-y-3" aria-live="polite">
-            {hidden && speakRole === 'question' ? (
+            {isSingleStatement ? (
+              hidden ? (
+                <div className="rounded-2xl bg-amber-50 px-4 py-3 text-lg text-amber-900">
+                  {detail.speakingCueVi}
+                </div>
+              ) : (
+                <Speech
+                  answer
+                  text={item.answerEn ?? item.questionEn ?? item.en}
+                  translation={detail.answerVi || detail.questionVi}
+                  phrase={detail.answerHighlight ?? detail.questionHighlight}
+                  url={item.audioUrl ?? item.questionAudioUrl}
+                />
+              )
+            ) : hidden && speakRole === 'question' ? (
               <div className="rounded-2xl bg-amber-50 px-4 py-3 text-lg text-amber-900">
                 {detail.speakingCueVi}
               </div>
@@ -306,7 +333,7 @@ export function GuidedPatterns({
                   text={item.questionEn!}
                   translation={detail.questionVi}
                   phrase={detail.questionHighlight}
-                  url={item.questionAudioUrl!}
+                  url={item.questionAudioUrl}
                 />
                 {hidden ? (
                   <div className="rounded-2xl bg-amber-50 px-4 py-3 text-lg text-amber-900">
@@ -318,7 +345,7 @@ export function GuidedPatterns({
                     text={item.answerEn!}
                     translation={detail.answerVi}
                     phrase={detail.answerHighlight}
-                    url={item.audioUrl!}
+                    url={item.audioUrl}
                   />
                 )}
               </>
@@ -330,14 +357,18 @@ export function GuidedPatterns({
                   type="button"
                   className={cn(primary, 'w-full')}
                   onClick={() => {
-                    const revealUrl =
-                      speakRole === 'question' ? item.questionAudioUrl : item.audioUrl;
+                    const revealUrl = isSingleStatement
+                      ? (item.audioUrl ?? item.questionAudioUrl ?? '')
+                      : ((speakRole === 'question' ? item.questionAudioUrl : item.audioUrl) ?? '');
+                    const revealText = isSingleStatement
+                      ? (item.answerEn ?? item.questionEn ?? item.en)
+                      : speakRole === 'question'
+                        ? (item.questionEn ?? pattern.questionTemplate)
+                        : (item.answerEn ?? pattern.answerTemplate);
                     audioManager.stop();
                     setAttempt({ ...attempt, shown: true });
                     markPatternsDoneOnce();
-                    if (revealUrl) {
-                      void audioManager.playClip(revealUrl);
-                    }
+                    void audioManager.playClip(revealUrl, { fallbackText: revealText });
                   }}
                 >
                   <Eye size={21} /> Xem mẫu
