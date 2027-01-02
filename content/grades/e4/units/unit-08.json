@@ -1,0 +1,806 @@
+{
+  "id": "unit-08",
+  "grade": "e4",
+  "semester": "hk1",
+  "number": 8,
+  "titleEn": "My favourite subjects",
+  "titleVi": "Các môn học yêu thích của em",
+  "summaryVi": "Hỏi và trả lời về môn học yêu thích (Thể dục, Tin học, Mĩ thuật, Âm nhạc) và lí do yêu thích gắn với nghề nghiệp mơ ước.",
+  "icon": "🎨",
+  "themeColor": "#10B981",
+  "vocab": [
+    {
+      "id": "e4-u08-pe",
+      "word": "PE",
+      "partOfSpeech": "n",
+      "ipa": "/ˌpiː ˈiː/ (/ˌfɪzɪkl edʒuˈkeɪʃn/)",
+      "meaningVi": "môn Thể dục, môn Giáo dục thể chất",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-08/pe-physical-education.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-08/pe.mp3",
+      "exampleEn": "It's PE.",
+      "exampleVi": "Đó là môn Thể dục.",
+      "tags": [
+        "hk1",
+        "unit-08"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-08/l1-p06.mp3"
+    },
+    {
+      "id": "e4-u08-it",
+      "word": "IT",
+      "partOfSpeech": "n",
+      "ipa": "/aɪ ˈtiː/ (/ˌɪnfəˌmeɪʃn tekˈnɒlədʒi/)",
+      "meaningVi": "môn Tin học, môn Công nghệ thông tin",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-08/it-information-technology.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-08/it.mp3",
+      "exampleEn": "What's your favourite subject?",
+      "exampleVi": "Môn học yêu thích của bạn là gì?",
+      "tags": [
+        "hk1",
+        "unit-08"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-08/l1-p01.mp3"
+    },
+    {
+      "id": "e4-u08-art",
+      "word": "art",
+      "partOfSpeech": "n",
+      "ipa": "/ɑːt/",
+      "meaningVi": "môn Mĩ thuật",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-08/it-information-technology.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-08/art.mp3",
+      "exampleEn": "It's art.",
+      "exampleVi": "Đó là môn Mĩ thuật.",
+      "tags": [
+        "hk1",
+        "unit-08"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-08/l1-p02.mp3"
+    },
+    {
+      "id": "e4-u08-music",
+      "word": "music",
+      "partOfSpeech": "n",
+      "ipa": "/ˈmjuːzɪk/",
+      "meaningVi": "môn Âm nhạc",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-08/maths-teacher.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-08/music.mp3",
+      "exampleEn": "It's music.",
+      "exampleVi": "Đó là môn Âm nhạc.",
+      "tags": [
+        "hk1",
+        "unit-08"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-08/l1-p04.mp3"
+    },
+    {
+      "id": "e4-u08-english",
+      "word": "English",
+      "partOfSpeech": "n",
+      "ipa": "/ˈɪŋɡlɪʃ/",
+      "meaningVi": "môn Tiếng Anh",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-08/english-teacher.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-08/english.mp3",
+      "exampleEn": "Why do you like English?",
+      "exampleVi": "Tại sao bạn thích môn Tiếng Anh?",
+      "tags": [
+        "hk1",
+        "unit-08"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-08/l2-p01.mp3"
+    },
+    {
+      "id": "e4-u08-english-teacher",
+      "word": "English teacher",
+      "partOfSpeech": "n. phr.",
+      "ipa": "/(ˈɪŋɡlɪʃ) ˈtiːtʃə/",
+      "meaningVi": "giáo viên (dạy Tiếng Anh)",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-08/english-teacher.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-08/english-teacher.mp3",
+      "exampleEn": "Because I want to be an English teacher.",
+      "exampleVi": "Bởi vì mình muốn trở thành giáo viên Tiếng Anh.",
+      "tags": [
+        "hk1",
+        "unit-08"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-08/l2-p02.mp3"
+    },
+    {
+      "id": "e4-u08-maths",
+      "word": "maths",
+      "partOfSpeech": "n",
+      "ipa": "/mæθs/",
+      "meaningVi": "môn Toán",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-08/maths-teacher.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-08/maths.mp3",
+      "exampleEn": "Why do you like maths?",
+      "exampleVi": "Tại sao bạn thích môn Toán?",
+      "tags": [
+        "hk1",
+        "unit-08"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-08/l2-p07.mp3"
+    },
+    {
+      "id": "e4-u08-maths-teacher",
+      "word": "maths teacher",
+      "partOfSpeech": "n. phr.",
+      "ipa": "/(mæθs) ˈtiːtʃə/",
+      "meaningVi": "giáo viên (dạy Toán)",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-08/maths-teacher.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-08/maths-teacher.mp3",
+      "exampleEn": "Because I want to be a maths teacher.",
+      "exampleVi": "Bởi vì mình muốn trở thành giáo viên Toán.",
+      "tags": [
+        "hk1",
+        "unit-08"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-08/l2-p08.mp3"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e4-u08-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi và trả lời về môn học yêu thích",
+      "questionTemplate": "What's your favourite subject?",
+      "answerTemplate": "It's _______.",
+      "grammarTipVi": "Chú ý viết đúng chính tả Anh–Anh \"favourite\" có chữ \"u\". Dùng \"What's your favourite subject?\" để hỏi và trả lời ngắn gọn \"It's + tên môn học.\"",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "art",
+              "vi": "môn Mĩ thuật",
+              "questionEn": "What's your favourite subject?",
+              "answerEn": "It's art.",
+              "imageUrl": "/media/e4/vocab/unit-08/why.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-08/l1-p02.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-08/l1-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "music",
+              "vi": "môn Âm nhạc",
+              "questionEn": "What's your favourite subject?",
+              "answerEn": "It's music.",
+              "imageUrl": "/media/e4/vocab/unit-08/because.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-08/l1-p04.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-08/l1-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "PE",
+              "vi": "môn Thể dục",
+              "questionEn": "What's your favourite subject?",
+              "answerEn": "It's PE.",
+              "imageUrl": "/media/e4/vocab/unit-08/pe-physical-education.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-08/l1-p06.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-08/l1-p05.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "IT",
+              "vi": "môn Tin học",
+              "questionEn": "What's your favourite subject?",
+              "answerEn": "It's IT.",
+              "imageUrl": "/media/e4/vocab/unit-08/it-information-technology.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-08/l1-p08.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-08/l1-p07.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "Hi, Linh.",
+          "vi": "Chào Linh.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-08/l1-d01.mp3"
+        },
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "What subjects do you have today?",
+          "vi": "Hôm nay bạn có những môn học nào?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-08/l1-d02.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "gender": "girl",
+          "en": "I have English, science and maths.",
+          "vi": "Mình có môn Tiếng Anh, Khoa học và Toán.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-08/l1-d03.mp3"
+        },
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "I like art.",
+          "vi": "Mình thích môn Mĩ thuật.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-08/l1-d04.mp3"
+        },
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "What's your favourite subject?",
+          "vi": "Môn học yêu thích của bạn là gì?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-08/l1-d05.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "gender": "girl",
+          "en": "It's PE.",
+          "vi": "Đó là môn Thể dục.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-08/l1-d06.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e4-u08-l2-p1",
+      "lesson": 2,
+      "titleVi": "Hỏi và trả lời lí do yêu thích một môn học",
+      "questionTemplate": "Why do you like _______?",
+      "answerTemplate": "Because I want to be _______.",
+      "grammarTipVi": "Khi hỏi lí do bằng \"Why\", ta trả lời bắt đầu bằng \"Because\". Chú ý dùng \"an\" trước \"English teacher\" (an English teacher) và \"a\" trước \"singer / painter / maths teacher\" nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "English → an English teacher",
+              "vi": "Tiếng Anh → giáo viên Tiếng Anh",
+              "questionEn": "Why do you like English?",
+              "answerEn": "Because I want to be an English teacher.",
+              "imageUrl": "/media/e4/vocab/unit-08/english-teacher.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-08/l2-p02.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-08/l2-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "music → a singer",
+              "vi": "Âm nhạc → ca sĩ",
+              "questionEn": "Why do you like music?",
+              "answerEn": "Because I want to be a singer.",
+              "imageUrl": "/media/e4/vocab/unit-08/because.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-08/l2-p04.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-08/l2-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "art → a painter",
+              "vi": "Mĩ thuật → họa sĩ",
+              "questionEn": "Why do you like art?",
+              "answerEn": "Because I want to be a painter.",
+              "imageUrl": "/media/e4/vocab/unit-08/why.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-08/l2-p06.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-08/l2-p05.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "maths → a maths teacher",
+              "vi": "Toán → giáo viên Toán",
+              "questionEn": "Why do you like maths?",
+              "answerEn": "Because I want to be a maths teacher.",
+              "imageUrl": "/media/e4/vocab/unit-08/maths-teacher.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-08/l2-p08.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-08/l2-p07.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Mary",
+          "gender": "girl",
+          "en": "What's your favourite subject, Nam?",
+          "vi": "Môn học yêu thích của bạn là gì, Nam?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-08/l2-d01.mp3"
+        },
+        {
+          "speaker": "Nam",
+          "gender": "boy",
+          "en": "It's English.",
+          "vi": "Đó là môn Tiếng Anh.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-08/l2-d02.mp3"
+        },
+        {
+          "speaker": "Mary",
+          "gender": "girl",
+          "en": "Why do you like English?",
+          "vi": "Tại sao bạn thích môn Tiếng Anh?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-08/l2-d03.mp3"
+        },
+        {
+          "speaker": "Nam",
+          "gender": "boy",
+          "en": "Because I want to be an English teacher.",
+          "vi": "Bởi vì mình muốn trở thành một giáo viên Tiếng Anh.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-08/l2-d04.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e4-u08-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-08",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-08/maths.mp3",
+      "transcript": "maths",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e4/vocab/unit-08/maths-teacher.webp",
+          "label": "maths teacher"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e4/vocab/unit-08/it-information-technology.webp",
+          "label": "IT"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e4/vocab/unit-08/maths-teacher.webp",
+          "label": "maths"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"maths\" nghĩa là \"môn Toán\"."
+    },
+    {
+      "id": "e4-u08-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-08",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-08/it.mp3",
+      "transcript": "IT",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e4/vocab/unit-08/english-teacher.webp",
+          "label": "English"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e4/vocab/unit-08/it-information-technology.webp",
+          "label": "IT"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e4/vocab/unit-08/it-information-technology.webp",
+          "label": "art"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"IT\" nghĩa là \"môn Tin học, môn Công nghệ thông tin\"."
+    },
+    {
+      "id": "e4-u08-std-03",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-08",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-08/maths-teacher.mp3",
+      "transcript": "maths teacher",
+      "imageUrl": "/media/e4/vocab/unit-08/maths-teacher.webp",
+      "pictureLabel": "maths teacher",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"maths teacher\" (giáo viên (dạy Toán)) khớp với tranh."
+    },
+    {
+      "id": "e4-u08-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-08",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-08/english-teacher.mp3",
+      "transcript": "English teacher",
+      "imageUrl": "/media/e4/vocab/unit-08/pe-physical-education.webp",
+      "pictureLabel": "PE",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"English teacher\" (giáo viên (dạy Tiếng Anh)), còn tranh là \"PE\" (môn Thể dục, môn Giáo dục thể chất)."
+    },
+    {
+      "id": "e4-u08-std-05",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-08",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e4/vocab/unit-08/english-teacher.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-08/english-teacher.mp3",
+      "options": [
+        "maths",
+        "English teacher",
+        "music",
+        "IT"
+      ],
+      "answer": "English teacher",
+      "explanationVi": "Bức tranh minh họa cho \"English teacher\" (giáo viên (dạy Tiếng Anh))."
+    },
+    {
+      "id": "e4-u08-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-08",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e4/vocab/unit-08/maths-teacher.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-08/maths-teacher.mp3",
+      "options": [
+        "PE",
+        "maths",
+        "English",
+        "maths teacher"
+      ],
+      "answer": "maths teacher",
+      "explanationVi": "Bức tranh minh họa cho \"maths teacher\" (giáo viên (dạy Toán))."
+    },
+    {
+      "id": "e4-u08-std-07",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-08",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "PE",
+          "right": "môn Thể dục, môn Giáo dục thể chất",
+          "leftImageUrl": "/media/e4/vocab/unit-08/pe-physical-education.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-08/pe.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "IT",
+          "right": "môn Tin học, môn Công nghệ thông tin",
+          "leftImageUrl": "/media/e4/vocab/unit-08/it-information-technology.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-08/it.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "art",
+          "right": "môn Mĩ thuật",
+          "leftImageUrl": "/media/e4/vocab/unit-08/it-information-technology.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-08/art.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "music",
+          "right": "môn Âm nhạc",
+          "leftImageUrl": "/media/e4/vocab/unit-08/maths-teacher.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-08/music.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e4-u08-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-08",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "English",
+          "right": "môn Tiếng Anh",
+          "leftImageUrl": "/media/e4/vocab/unit-08/english-teacher.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-08/english.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "English teacher",
+          "right": "giáo viên (dạy Tiếng Anh)",
+          "leftImageUrl": "/media/e4/vocab/unit-08/english-teacher.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-08/english-teacher.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "maths",
+          "right": "môn Toán",
+          "leftImageUrl": "/media/e4/vocab/unit-08/maths-teacher.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-08/maths.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "maths teacher",
+          "right": "giáo viên (dạy Toán)",
+          "leftImageUrl": "/media/e4/vocab/unit-08/maths-teacher.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-08/maths-teacher.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e4-u08-std-09",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-08",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e4/vocab/unit-08/it-information-technology.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-08/art.mp3",
+      "meaningVi": "môn Mĩ thuật",
+      "answer": "art",
+      "scrambledLetters": [
+        "t",
+        "r",
+        "a"
+      ],
+      "explanationVi": "Đáp án đúng là \"art\" (môn Mĩ thuật)."
+    },
+    {
+      "id": "e4-u08-std-10",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-08",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e4/vocab/unit-08/maths-teacher.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-08/music.mp3",
+      "meaningVi": "môn Âm nhạc",
+      "answer": "music",
+      "scrambledLetters": [
+        "m",
+        "u",
+        "c",
+        "s",
+        "i"
+      ],
+      "explanationVi": "Đáp án đúng là \"music\" (môn Âm nhạc)."
+    },
+    {
+      "id": "e4-u08-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-08",
+      "promptEn": "Choose the best answer.",
+      "promptVi": "Chọn câu trả lời đúng với câu hỏi về lí do của Mary nhé!",
+      "questionText": "Mary: Why do you like English, Nam?\nNam: ________________________",
+      "options": [
+        {
+          "id": "a",
+          "text": "I have it on Mondays."
+        },
+        {
+          "id": "b",
+          "text": "Because I want to be an English teacher."
+        },
+        {
+          "id": "c",
+          "text": "It's PE."
+        },
+        {
+          "id": "d",
+          "text": "There are two computer rooms."
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Tuyệt vời! Câu hỏi bắt đầu bằng \"Why\" (Tại sao) thì ta trả lời bằng \"Because...\" (Bởi vì...)."
+    },
+    {
+      "id": "e4-u08-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-08",
+      "promptEn": "Choose the correct sentence.",
+      "promptVi": "Chọn câu viết đúng ngữ pháp và chính tả Anh–Anh chuẩn SGK nhé!",
+      "questionText": "Câu nào dưới đây viết đúng hoàn toàn?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Because I want to be a English teacher."
+        },
+        {
+          "id": "b",
+          "text": "What's your favorite subject?"
+        },
+        {
+          "id": "c",
+          "text": "Because I want to be an English teacher."
+        },
+        {
+          "id": "d",
+          "text": "Why do you likes music?"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Xuất sắc! Trước \"English teacher\" (bắt đầu bằng nguyên âm E) ta dùng \"an\": \"an English teacher\"."
+    },
+    {
+      "id": "e4-u08-adv-03",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-08",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Điền 1 từ còn thiếu (chú ý chính tả Anh–Anh) vào chỗ trống nhé!",
+      "sentenceWithBlank": "What's your _____ subject? — It's IT.",
+      "acceptedAnswers": [
+        "favourite",
+        "favorite"
+      ],
+      "explanationVi": "Giỏi lắm! Từ cần điền là \"favourite\" (yêu thích) — nhớ viết theo chuẩn Anh–Anh có chữ \"u\" nhé!"
+    },
+    {
+      "id": "e4-u08-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-08",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Điền từ nối chỉ lí do thích hợp vào chỗ trống nhé!",
+      "sentenceWithBlank": "_____ I want to be a painter.",
+      "acceptedAnswers": [
+        "Because",
+        "because"
+      ],
+      "explanationVi": "Đúng rồi! Ta dùng \"Because\" (Bởi vì) để giải thích lí do thích một môn học."
+    },
+    {
+      "id": "e4-u08-adv-05",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-08",
+      "promptEn": "Reorder the words to make a complete question.",
+      "promptVi": "Sắp xếp các từ thành câu hỏi về môn học yêu thích nhé!",
+      "hintVi": "Môn học yêu thích của bạn là gì?",
+      "chunks": [
+        "favourite",
+        "What's",
+        "subject?",
+        "your"
+      ],
+      "acceptedSentences": [
+        "What's your favourite subject?",
+        "What is your favourite subject?"
+      ],
+      "explanationVi": "Chuẩn rồi! Mẫu câu hỏi môn học yêu thích là: \"What's your favourite subject?\""
+    },
+    {
+      "id": "e4-u08-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-08",
+      "promptEn": "Reorder the words to make a complete sentence.",
+      "promptVi": "Sắp xếp các từ thành câu nói về ước mơ nghề nghiệp nhé!",
+      "hintVi": "Bởi vì mình muốn trở thành một giáo viên Toán.",
+      "chunks": [
+        "want",
+        "Because",
+        "to be",
+        "a maths teacher.",
+        "I"
+      ],
+      "acceptedSentences": [
+        "Because I want to be a maths teacher."
+      ],
+      "explanationVi": "Tuyệt vời! Câu hoàn chỉnh là: \"Because I want to be a maths teacher.\""
+    }
+  ],
+  "guided": {
+    "lessons": {
+      "e4-u08-l1-p1": {
+        "title": "Hỏi và trả lời về môn học yêu thích",
+        "question": "What's your favourite subject?",
+        "answer": "It's [tên môn học].",
+        "tip": "Nhớ viết đúng chính tả Anh–Anh \"favourite\" có chữ u. Dùng It's + tên môn học để trả lời ngắn gọn nhé!",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Môn học yêu thích của bạn là gì?",
+            "answerVi": "Đó là môn Mĩ thuật.",
+            "labelVi": "môn Mĩ thuật",
+            "questionHighlight": "favourite subject",
+            "answerHighlight": "art",
+            "speakingCueVi": "Nói môn học yêu thích của con là môn Mĩ thuật nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Môn học yêu thích của bạn là gì?",
+            "answerVi": "Đó là môn Âm nhạc.",
+            "labelVi": "môn Âm nhạc",
+            "questionHighlight": "favourite subject",
+            "answerHighlight": "music",
+            "speakingCueVi": "Nói môn học yêu thích của con là môn Âm nhạc nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Môn học yêu thích của bạn là gì?",
+            "answerVi": "Đó là môn Thể dục.",
+            "labelVi": "môn Thể dục",
+            "questionHighlight": "favourite subject",
+            "answerHighlight": "PE",
+            "speakingCueVi": "Nói môn học yêu thích của con là môn Thể dục nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Môn học yêu thích của bạn là gì?",
+            "answerVi": "Đó là môn Tin học.",
+            "labelVi": "môn Tin học",
+            "questionHighlight": "favourite subject",
+            "answerHighlight": "IT",
+            "speakingCueVi": "Nói môn học yêu thích của con là môn Tin học nhé!"
+          }
+        }
+      },
+      "e4-u08-l2-p1": {
+        "title": "Hỏi và trả lời lí do yêu thích môn học",
+        "question": "Why do you like [môn học]?",
+        "answer": "Because I want to be [nghề nghiệp].",
+        "tip": "Hỏi Why thì trả lời Because. Dùng \"an\" trước English teacher và \"a\" trước singer, painter, maths teacher nhé!",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Tại sao bạn thích môn Tiếng Anh?",
+            "answerVi": "Bởi vì mình muốn trở thành giáo viên Tiếng Anh.",
+            "labelVi": "giáo viên Tiếng Anh",
+            "questionHighlight": "English",
+            "answerHighlight": "an English teacher",
+            "speakingCueVi": "Trả lời lí do thích môn Tiếng Anh vì muốn làm giáo viên Tiếng Anh nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Tại sao bạn thích môn Âm nhạc?",
+            "answerVi": "Bởi vì mình muốn trở thành ca sĩ.",
+            "labelVi": "ca sĩ",
+            "questionHighlight": "music",
+            "answerHighlight": "a singer",
+            "speakingCueVi": "Trả lời lí do thích môn Âm nhạc vì muốn làm ca sĩ nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Tại sao bạn thích môn Mĩ thuật?",
+            "answerVi": "Bởi vì mình muốn trở thành họa sĩ.",
+            "labelVi": "họa sĩ",
+            "questionHighlight": "art",
+            "answerHighlight": "a painter",
+            "speakingCueVi": "Trả lời lí do thích môn Mĩ thuật vì muốn làm họa sĩ nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Tại sao bạn thích môn Toán?",
+            "answerVi": "Bởi vì mình muốn trở thành giáo viên Toán.",
+            "labelVi": "giáo viên Toán",
+            "questionHighlight": "maths",
+            "answerHighlight": "a maths teacher",
+            "speakingCueVi": "Trả lời lí do thích môn Toán vì muốn làm giáo viên Toán nhé!"
+          }
+        }
+      }
+    }
+  }
+}

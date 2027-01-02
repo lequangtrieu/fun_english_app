@@ -1,0 +1,776 @@
+{
+  "id": "unit-01",
+  "grade": "e3",
+  "semester": "hk1",
+  "number": 1,
+  "titleEn": "Hello",
+  "titleVi": "Xin chào",
+  "summaryVi": "Chào hỏi bạn mới, tự giới thiệu tên, hỏi thăm sức khỏe và chào tạm biệt.",
+  "icon": "👋",
+  "themeColor": "#1CB0F6",
+  "vocab": [
+    {
+      "id": "e3-u01-ben",
+      "word": "Ben",
+      "partOfSpeech": "n",
+      "ipa": "/ben/",
+      "meaningVi": "bạn Ben",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-01/bye.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-01/ben.mp3",
+      "exampleEn": "I'm Ben.",
+      "exampleVi": "Mình là Ben.",
+      "tags": [
+        "hk1",
+        "unit-01"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-01/l1-p02.mp3"
+    },
+    {
+      "id": "e3-u01-mai",
+      "word": "Mai",
+      "partOfSpeech": "n",
+      "ipa": "/maɪ/",
+      "meaningVi": "bạn Mai",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-01/fine.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-01/mai.mp3",
+      "exampleEn": "I'm Mai.",
+      "exampleVi": "Mình là Mai.",
+      "tags": [
+        "hk1",
+        "unit-01"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-01/l1-p04.mp3"
+    },
+    {
+      "id": "e3-u01-minh",
+      "word": "Minh",
+      "partOfSpeech": "n",
+      "ipa": "/mɪn/",
+      "meaningVi": "bạn Minh",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-01/goodbye.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-01/minh.mp3",
+      "exampleEn": "Hi. I'm Minh.",
+      "exampleVi": "Xin chào. Mình là Minh.",
+      "tags": [
+        "hk1",
+        "unit-01"
+      ]
+    },
+    {
+      "id": "e3-u01-lucy",
+      "word": "Lucy",
+      "partOfSpeech": "n",
+      "ipa": "/ˈluːsi/",
+      "meaningVi": "bạn Lucy",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-01/hello.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-01/lucy.mp3",
+      "exampleEn": "Hello. I'm Lucy.",
+      "exampleVi": "Xin chào. Mình là Lucy.",
+      "tags": [
+        "hk1",
+        "unit-01"
+      ]
+    },
+    {
+      "id": "e3-u01-fine-thank-you",
+      "word": "Fine, thank you",
+      "partOfSpeech": "excl",
+      "ipa": "/faɪn ˈθæŋk juː/",
+      "meaningVi": "khỏe, cảm ơn bạn",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-01/thank-you.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-01/fine-thank-you.mp3",
+      "exampleEn": "Fine, thank you.",
+      "exampleVi": "Mình khỏe, cảm ơn bạn.",
+      "tags": [
+        "hk1",
+        "unit-01"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-01/l2-p03.mp3"
+    },
+    {
+      "id": "e3-u01-goodbye",
+      "word": "goodbye",
+      "partOfSpeech": "excl",
+      "ipa": "/ˌɡʊdˈbaɪ/",
+      "meaningVi": "chào tạm biệt",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-01/goodbye.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-01/goodbye.mp3",
+      "exampleEn": "Goodbye.",
+      "exampleVi": "Chào tạm biệt nhé.",
+      "tags": [
+        "hk1",
+        "unit-01"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-01/l2-p04.mp3"
+    },
+    {
+      "id": "e3-u01-bye",
+      "word": "bye",
+      "partOfSpeech": "excl",
+      "ipa": "/baɪ/",
+      "meaningVi": "tạm biệt (thân mật)",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-01/bye.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-01/bye.mp3",
+      "exampleEn": "Bye, Ben.",
+      "exampleVi": "Tạm biệt Ben nhé.",
+      "tags": [
+        "hk1",
+        "unit-01"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-01/l2-p04.mp3"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e3-u01-l1-p1",
+      "lesson": 1,
+      "titleVi": "Chào hỏi và tự giới thiệu tên",
+      "questionTemplate": "Hello. / Hi. I'm _______.",
+      "answerTemplate": "Hello, / Hi, _______. I'm _______.",
+      "grammarTipVi": "Dùng \"Hello.\" hoặc \"Hi.\" để chào bạn, sau đó nói \"I'm + tên của con.\" (I'm = I am) để tự giới thiệu nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "Ben",
+              "vi": "bạn Ben",
+              "questionEn": "Hello.",
+              "answerEn": "I'm Ben.",
+              "imageUrl": "/media/e3/vocab/unit-01/bye.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-01/l1-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-01/l1-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "Mai",
+              "vi": "bạn Mai",
+              "questionEn": "Hi, Ben.",
+              "answerEn": "I'm Mai.",
+              "imageUrl": "/media/e3/vocab/unit-01/fine.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-01/l1-p04.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-01/l1-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "Minh",
+              "vi": "bạn Minh",
+              "questionEn": "Hi.",
+              "answerEn": "I'm Minh.",
+              "imageUrl": "/media/e3/vocab/unit-01/goodbye.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-01/l1-p04.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-01/l1-p01.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "Lucy",
+              "vi": "bạn Lucy",
+              "questionEn": "Hello, Minh.",
+              "answerEn": "I'm Lucy.",
+              "imageUrl": "/media/e3/vocab/unit-01/hello.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-01/l1-p04.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-01/l1-p01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "Hello.",
+          "vi": "Xin chào.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-01/l1-d01.mp3"
+        },
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "I'm Ben.",
+          "vi": "Mình là Ben.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-01/l1-d02.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "Hi, Ben.",
+          "vi": "Chào Ben.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-01/l1-d03.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "I'm Mai.",
+          "vi": "Mình là Mai.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-01/l1-d04.mp3"
+        },
+        {
+          "speaker": "Minh",
+          "gender": "boy",
+          "en": "Hi.",
+          "vi": "Xin chào.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-01/l1-d05.mp3"
+        },
+        {
+          "speaker": "Minh",
+          "gender": "boy",
+          "en": "I'm Minh.",
+          "vi": "Mình là Minh.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-01/l1-d06.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "Hello, Minh.",
+          "vi": "Chào Minh.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-01/l1-d07.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "I'm Lucy.",
+          "vi": "Mình là Lucy.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-01/l1-d08.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e3-u01-l2-p1",
+      "lesson": 2,
+      "titleVi": "Hỏi thăm sức khỏe và chào tạm biệt",
+      "questionTemplate": "Hi. How are you?",
+      "answerTemplate": "Fine, thank you.",
+      "grammarTipVi": "Hỏi thăm bạn dùng \"How are you?\" và đáp lịch sự \"Fine, thank you.\". Lúc ra về nói \"Goodbye.\" hoặc \"Bye.\" nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "Fine, thank you",
+              "vi": "khỏe, cảm ơn bạn",
+              "questionEn": "Hi. How are you?",
+              "answerEn": "Fine, thank you.",
+              "imageUrl": "/media/e3/vocab/unit-01/thank-you.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-01/l2-p03.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-01/l2-p02.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "goodbye",
+              "vi": "chào tạm biệt",
+              "questionEn": "Goodbye, Mai.",
+              "answerEn": "Goodbye, Ben.",
+              "imageUrl": "/media/e3/vocab/unit-01/goodbye.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-01/l2-p04.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-01/l2-p04.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "bye",
+              "vi": "tạm biệt (thân mật)",
+              "questionEn": "Goodbye, Ben.",
+              "answerEn": "Bye, Mai.",
+              "imageUrl": "/media/e3/vocab/unit-01/bye.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-01/l2-p04.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-01/l2-p04.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "Hi, Mai.",
+          "vi": "Chào Mai.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-01/l2-d01.mp3"
+        },
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "How are you?",
+          "vi": "Bạn có khỏe không?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-01/l2-d02.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "Fine, thank you.",
+          "vi": "Mình khỏe, cảm ơn bạn.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-01/l2-d03.mp3"
+        },
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "Goodbye, Mai.",
+          "vi": "Tạm biệt Mai nhé.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-01/l2-d04.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "Bye, Ben.",
+          "vi": "Tạm biệt Ben nhé.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-01/l2-d05.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e3-u01-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-01",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-01/mai.mp3",
+      "transcript": "Mai",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e3/vocab/unit-01/goodbye.webp",
+          "label": "Minh"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e3/vocab/unit-01/fine.webp",
+          "label": "Mai"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e3/vocab/unit-01/thank-you.webp",
+          "label": "Fine, thank you"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"Mai\" nghĩa là \"bạn Mai\"."
+    },
+    {
+      "id": "e3-u01-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-01",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-01/ben.mp3",
+      "transcript": "Ben",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e3/vocab/unit-01/fine.webp",
+          "label": "Mai"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e3/vocab/unit-01/bye.webp",
+          "label": "Ben"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e3/vocab/unit-01/bye.webp",
+          "label": "bye"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"Ben\" nghĩa là \"bạn Ben\"."
+    },
+    {
+      "id": "e3-u01-std-03",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-01",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-01/bye.mp3",
+      "transcript": "bye",
+      "imageUrl": "/media/e3/vocab/unit-01/bye.webp",
+      "pictureLabel": "bye",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"bye\" (tạm biệt) khớp với tranh."
+    },
+    {
+      "id": "e3-u01-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-01",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-01/mai.mp3",
+      "transcript": "Mai",
+      "imageUrl": "/media/e3/vocab/unit-01/goodbye.webp",
+      "pictureLabel": "goodbye",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"Mai\" (bạn Mai), còn tranh là \"goodbye\" (chào tạm biệt)."
+    },
+    {
+      "id": "e3-u01-std-05",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-01",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e3/vocab/unit-01/goodbye.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-01/goodbye.mp3",
+      "options": [
+        "goodbye",
+        "Mai",
+        "bye",
+        "Ben"
+      ],
+      "answer": "goodbye",
+      "explanationVi": "Bức tranh minh họa cho \"goodbye\" (chào tạm biệt)."
+    },
+    {
+      "id": "e3-u01-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-01",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e3/vocab/unit-01/hello.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-01/lucy.mp3",
+      "options": [
+        "Ben",
+        "Lucy",
+        "goodbye",
+        "bye"
+      ],
+      "answer": "Lucy",
+      "explanationVi": "Bức tranh minh họa cho \"Lucy\" (bạn Lucy)."
+    },
+    {
+      "id": "e3-u01-std-07",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-01",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Ben",
+          "right": "bạn Ben",
+          "leftImageUrl": "/media/e3/vocab/unit-01/bye.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-01/ben.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "Mai",
+          "right": "bạn Mai",
+          "leftImageUrl": "/media/e3/vocab/unit-01/fine.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-01/mai.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "Minh",
+          "right": "bạn Minh",
+          "leftImageUrl": "/media/e3/vocab/unit-01/goodbye.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-01/minh.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "Lucy",
+          "right": "bạn Lucy",
+          "leftImageUrl": "/media/e3/vocab/unit-01/hello.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-01/lucy.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e3-u01-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-01",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Fine, thank you",
+          "right": "khỏe, cảm ơn bạn",
+          "leftImageUrl": "/media/e3/vocab/unit-01/thank-you.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-01/fine-thank-you.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "goodbye",
+          "right": "chào tạm biệt",
+          "leftImageUrl": "/media/e3/vocab/unit-01/goodbye.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-01/goodbye.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "bye",
+          "right": "tạm biệt (thân mật)",
+          "leftImageUrl": "/media/e3/vocab/unit-01/bye.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-01/bye.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e3-u01-std-09",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-01",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e3/vocab/unit-01/bye.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-01/ben.mp3",
+      "meaningVi": "bạn Ben",
+      "answer": "Ben",
+      "scrambledLetters": [
+        "b",
+        "n",
+        "e"
+      ],
+      "explanationVi": "Đáp án đúng là \"Ben\" (bạn Ben)."
+    },
+    {
+      "id": "e3-u01-std-10",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-01",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e3/vocab/unit-01/fine.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-01/mai.mp3",
+      "meaningVi": "bạn Mai",
+      "answer": "Mai",
+      "scrambledLetters": [
+        "i",
+        "m",
+        "a"
+      ],
+      "explanationVi": "Đáp án đúng là \"Mai\" (bạn Mai)."
+    },
+    {
+      "id": "e3-u01-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-01",
+      "promptEn": "Choose the best answer to complete the dialogue.",
+      "promptVi": "Chọn câu trả lời phù hợp nhất để hoàn thành đoạn hội thoại nhé!",
+      "questionText": "Ben: Hi, Mai. How are you?\nMai: ________________________",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fine, thank you."
+        },
+        {
+          "id": "b",
+          "text": "Goodbye, Ben."
+        },
+        {
+          "id": "c",
+          "text": "I'm Mai."
+        },
+        {
+          "id": "d",
+          "text": "Bye, Ben."
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Giỏi lắm! Khi bạn hỏi thăm \"How are you?\", mình đáp lịch sự là \"Fine, thank you.\" nhé!"
+    },
+    {
+      "id": "e3-u01-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-01",
+      "promptEn": "Choose the best response.",
+      "promptVi": "Chọn lời đáp đúng khi bạn chào tạm biệt nhé!",
+      "questionText": "Minh: Goodbye, Lucy.\nLucy: ________________________",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fine, thank you."
+        },
+        {
+          "id": "b",
+          "text": "How are you?"
+        },
+        {
+          "id": "c",
+          "text": "Bye, Minh."
+        },
+        {
+          "id": "d",
+          "text": "I'm Lucy."
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Tuyệt vời! Khi bạn nói \"Goodbye, Lucy.\", mình chào lại \"Bye, Minh.\" thật thân thiện nhé!"
+    },
+    {
+      "id": "e3-u01-adv-03",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-01",
+      "promptEn": "Fill in the missing word.",
+      "promptVi": "Điền 1 từ còn thiếu vào câu hỏi thăm sức khỏe nhé!",
+      "sentenceWithBlank": "How ___ you? — Fine, thank you.",
+      "acceptedAnswers": [
+        "are"
+      ],
+      "explanationVi": "Chính xác! Câu hỏi thăm sức khỏe chuẩn là \"How are you?\"."
+    },
+    {
+      "id": "e3-u01-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-01",
+      "promptEn": "Complete the self-introduction.",
+      "promptVi": "Điền từ thích hợp để tự giới thiệu tên mình nhé!",
+      "sentenceWithBlank": "Hello. ___ Minh.",
+      "acceptedAnswers": [
+        "I'm",
+        "I am"
+      ],
+      "explanationVi": "Rất giỏi! Để giới thiệu tên mình, con dùng \"I'm Minh.\" hoặc \"I am Minh.\"."
+    },
+    {
+      "id": "e3-u01-adv-05",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-01",
+      "promptEn": "Reorder the words to make a correct question.",
+      "promptVi": "Sắp xếp các từ thành câu hỏi thăm sức khỏe đúng nhé!",
+      "hintVi": "Bạn có khỏe không?",
+      "chunks": [
+        "are",
+        "you?",
+        "How"
+      ],
+      "acceptedSentences": [
+        "How are you?"
+      ],
+      "explanationVi": "Xuất sắc! Câu hỏi đúng là \"How are you?\"."
+    },
+    {
+      "id": "e3-u01-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-01",
+      "promptEn": "Reorder the words to make a polite reply.",
+      "promptVi": "Sắp xếp các từ thành câu trả lời lịch sự nhé!",
+      "hintVi": "Mình khỏe, cảm ơn bạn.",
+      "chunks": [
+        "thank",
+        "Fine,",
+        "you."
+      ],
+      "acceptedSentences": [
+        "Fine, thank you."
+      ],
+      "explanationVi": "Con làm tốt lắm! Câu trả lời đầy đủ là \"Fine, thank you.\"."
+    }
+  ],
+  "guided": {
+    "lessons": {
+      "e3-u01-l1-p1": {
+        "title": "Chào hỏi và tự giới thiệu tên",
+        "question": "Hello. / Hi, [tên bạn].",
+        "answer": "I'm [tên của mình].",
+        "tip": "Dùng Hello hoặc Hi để chào, rồi nói I'm + tên của con nhé!",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Xin chào.",
+            "answerVi": "Mình là Ben.",
+            "labelVi": "bạn Ben",
+            "questionHighlight": "Hello",
+            "answerHighlight": "Ben",
+            "speakingCueVi": "Đóng vai bạn Ben tự giới thiệu tên. Con hãy nói to nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Chào Ben.",
+            "answerVi": "Mình là Mai.",
+            "labelVi": "bạn Mai",
+            "questionHighlight": "Hi, Ben",
+            "answerHighlight": "Mai",
+            "speakingCueVi": "Đóng vai bạn Mai chào lại và giới thiệu tên. Con thử nói nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Xin chào.",
+            "answerVi": "Mình là Minh.",
+            "labelVi": "bạn Minh",
+            "questionHighlight": "Hi",
+            "answerHighlight": "Minh",
+            "speakingCueVi": "Đóng vai bạn Minh tự giới thiệu tên. Con hãy đọc theo nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Chào Minh.",
+            "answerVi": "Mình là Lucy.",
+            "labelVi": "bạn Lucy",
+            "questionHighlight": "Hello, Minh",
+            "answerHighlight": "Lucy",
+            "speakingCueVi": "Đóng vai bạn Lucy chào Minh và giới thiệu tên mình nhé!"
+          }
+        }
+      },
+      "e3-u01-l2-p1": {
+        "title": "Hỏi thăm sức khỏe và chào tạm biệt",
+        "question": "Hi. How are you? / Goodbye.",
+        "answer": "Fine, thank you. / Bye.",
+        "tip": "Trả lời \"Fine, thank you.\" khi được hỏi thăm sức khỏe, và nói \"Goodbye.\" hoặc \"Bye.\" khi tạm biệt.",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Chào bạn. Bạn có khỏe không?",
+            "answerVi": "Mình khỏe, cảm ơn bạn.",
+            "labelVi": "khỏe, cảm ơn bạn",
+            "questionHighlight": "How are you?",
+            "answerHighlight": "Fine, thank you",
+            "speakingCueVi": "Trả lời lịch sự khi bạn hỏi thăm sức khỏe của con nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Tạm biệt Mai nhé.",
+            "answerVi": "Tạm biệt Ben nhé.",
+            "labelVi": "chào tạm biệt",
+            "questionHighlight": "Goodbye",
+            "answerHighlight": "Goodbye",
+            "speakingCueVi": "Vẫy tay và nói lời chào tạm biệt với bạn Ben nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Tạm biệt Ben nhé.",
+            "answerVi": "Tạm biệt Mai nhé.",
+            "labelVi": "tạm biệt (thân mật)",
+            "questionHighlight": "Goodbye",
+            "answerHighlight": "Bye",
+            "speakingCueVi": "Nói lời tạm biệt thân mật \"Bye, Mai.\" thật vui vẻ nhé!"
+          }
+        }
+      }
+    }
+  }
+}

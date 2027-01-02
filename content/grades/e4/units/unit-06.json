@@ -1,0 +1,800 @@
+{
+  "id": "unit-06",
+  "grade": "e4",
+  "semester": "hk1",
+  "number": 6,
+  "titleEn": "Our school facilities",
+  "titleVi": "Cơ sở vật chất trường em",
+  "summaryVi": "Hỏi và trả lời về vị trí của trường học (vùng núi, ngôi làng, thành phố, thị trấn) và số lượng các cơ sở vật chất trong trường.",
+  "icon": "🏫",
+  "themeColor": "#0EA5E9",
+  "vocab": [
+    {
+      "id": "e4-u06-mountains",
+      "word": "mountains",
+      "partOfSpeech": "n",
+      "ipa": "/ˈmaʊntənz/",
+      "meaningVi": "vùng núi",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-06/mountains.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-06/mountains.mp3",
+      "exampleEn": "It's in the mountains.",
+      "exampleVi": "Trường ở vùng núi.",
+      "tags": [
+        "hk1",
+        "unit-06"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-06/l1-p02.mp3"
+    },
+    {
+      "id": "e4-u06-village",
+      "word": "village",
+      "partOfSpeech": "n",
+      "ipa": "/ˈvɪlɪdʒ/",
+      "meaningVi": "ngôi làng",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-06/village.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-06/village.mp3",
+      "exampleEn": "It's in the village.",
+      "exampleVi": "Trường ở ngôi làng.",
+      "tags": [
+        "hk1",
+        "unit-06"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-06/l1-p04.mp3"
+    },
+    {
+      "id": "e4-u06-city",
+      "word": "city",
+      "partOfSpeech": "n",
+      "ipa": "/ˈsɪti/",
+      "meaningVi": "thành phố",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-06/city.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-06/city.mp3",
+      "exampleEn": "It's in the city.",
+      "exampleVi": "Trường ở thành phố.",
+      "tags": [
+        "hk1",
+        "unit-06"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-06/l1-p06.mp3"
+    },
+    {
+      "id": "e4-u06-town",
+      "word": "town",
+      "partOfSpeech": "n",
+      "ipa": "/taʊn/",
+      "meaningVi": "thị trấn",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-06/town.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-06/town.mp3",
+      "exampleEn": "It's in the town.",
+      "exampleVi": "Trường ở thị trấn.",
+      "tags": [
+        "hk1",
+        "unit-06"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-06/l1-p08.mp3"
+    },
+    {
+      "id": "e4-u06-playgrounds",
+      "word": "playgrounds",
+      "partOfSpeech": "n",
+      "ipa": "/ˈpleɪɡraʊnd/",
+      "meaningVi": "sân chơi",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-06/playground.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-06/playgrounds.mp3",
+      "exampleEn": "How many playgrounds are there at your school?",
+      "exampleVi": "Trường bạn có bao nhiêu sân chơi?",
+      "tags": [
+        "hk1",
+        "unit-06"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-06/l2-p01.mp3"
+    },
+    {
+      "id": "e4-u06-computer-rooms",
+      "word": "computer rooms",
+      "partOfSpeech": "n. phr.",
+      "ipa": "/kəmˈpjuːtə ruːm/",
+      "meaningVi": "phòng máy tính",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-06/computer-room.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-06/computer-rooms.mp3",
+      "exampleEn": "How many computer rooms are there at your school?",
+      "exampleVi": "Trường bạn có bao nhiêu phòng máy tính?",
+      "tags": [
+        "hk1",
+        "unit-06"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-06/l2-p03.mp3"
+    },
+    {
+      "id": "e4-u06-gardens",
+      "word": "gardens",
+      "partOfSpeech": "n",
+      "ipa": "/ˈɡɑːdn/",
+      "meaningVi": "vườn",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-06/garden.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-06/gardens.mp3",
+      "exampleEn": "How many gardens are there at your school?",
+      "exampleVi": "Trường bạn có bao nhiêu khu vườn?",
+      "tags": [
+        "hk1",
+        "unit-06"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-06/l2-p05.mp3"
+    },
+    {
+      "id": "e4-u06-one",
+      "word": "one",
+      "partOfSpeech": "n",
+      "ipa": "/wʌn/",
+      "meaningVi": "một",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-06/city.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-06/one.mp3",
+      "exampleEn": "There is one.",
+      "exampleVi": "Có một cái.",
+      "tags": [
+        "hk1",
+        "unit-06"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-06/l2-p02.mp3"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e4-u06-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi và trả lời về vị trí của trường học",
+      "questionTemplate": "Where's your school?",
+      "answerTemplate": "It's in the _______.",
+      "grammarTipVi": "Dùng \"Where's your school?\" để hỏi trường ở đâu và trả lời \"It's in the + địa điểm.\" (in the mountains / village / city / town) nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "mountains",
+              "vi": "vùng núi",
+              "questionEn": "Where's your school?",
+              "answerEn": "It's in the mountains.",
+              "imageUrl": "/media/e4/vocab/unit-06/mountains.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-06/l1-p02.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-06/l1-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "village",
+              "vi": "ngôi làng",
+              "questionEn": "Where's your school?",
+              "answerEn": "It's in the village.",
+              "imageUrl": "/media/e4/vocab/unit-06/village.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-06/l1-p04.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-06/l1-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "city",
+              "vi": "thành phố",
+              "questionEn": "Where's your school?",
+              "answerEn": "It's in the city.",
+              "imageUrl": "/media/e4/vocab/unit-06/city.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-06/l1-p06.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-06/l1-p05.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "town",
+              "vi": "thị trấn",
+              "questionEn": "Where's your school?",
+              "answerEn": "It's in the town.",
+              "imageUrl": "/media/e4/vocab/unit-06/town.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-06/l1-p08.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-06/l1-p07.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Hung",
+          "gender": "boy",
+          "en": "Where's your school, Lucy?",
+          "vi": "Trường của bạn ở đâu vậy, Lucy?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-06/l1-d01.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "It's in the city.",
+          "vi": "Trường mình ở thành phố.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-06/l1-d02.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "And where's your school, Hung?",
+          "vi": "Còn trường của bạn ở đâu, Hùng?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-06/l1-d03.mp3"
+        },
+        {
+          "speaker": "Hung",
+          "gender": "boy",
+          "en": "It's in the mountains.",
+          "vi": "Trường mình ở vùng núi.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-06/l1-d04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e4-u06-l2-p1",
+      "lesson": 2,
+      "titleVi": "Hỏi và trả lời về số lượng cơ sở vật chất ở trường",
+      "questionTemplate": "How many _______ are there at your school?",
+      "answerTemplate": "There is / are _______.",
+      "grammarTipVi": "Sau \"How many\" luôn dùng danh từ số nhiều (playgrounds, computer rooms, gardens, buildings). Có 1 dùng \"There is one.\", từ 2 trở lên dùng \"There are + số lượng.\"",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "playgrounds",
+              "vi": "sân chơi",
+              "questionEn": "How many playgrounds are there at your school?",
+              "answerEn": "There is one.",
+              "imageUrl": "/media/e4/vocab/unit-06/playground.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-06/l2-p02.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-06/l2-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "computer rooms",
+              "vi": "phòng máy tính",
+              "questionEn": "How many computer rooms are there at your school?",
+              "answerEn": "There are two.",
+              "imageUrl": "/media/e4/vocab/unit-06/computer-room.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-06/l2-p04.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-06/l2-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "gardens",
+              "vi": "vườn",
+              "questionEn": "How many gardens are there at your school?",
+              "answerEn": "There is one.",
+              "imageUrl": "/media/e4/vocab/unit-06/garden.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-06/l2-p06.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-06/l2-p05.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "buildings",
+              "vi": "tòa nhà",
+              "questionEn": "How many buildings are there at your school?",
+              "answerEn": "There are three.",
+              "imageUrl": "/media/e4/vocab/unit-06/city.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-06/l2-p08.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-06/l2-p07.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Linh",
+          "gender": "girl",
+          "en": "Where's your school, Bill?",
+          "vi": "Trường của bạn ở đâu vậy, Bill?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-06/l2-d01.mp3"
+        },
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "It's in the town.",
+          "vi": "Trường mình ở thị trấn.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-06/l2-d02.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "gender": "girl",
+          "en": "How many buildings are there at your school?",
+          "vi": "Trường bạn có bao nhiêu tòa nhà?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-06/l2-d03.mp3"
+        },
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "There are three.",
+          "vi": "Có ba tòa nhà.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-06/l2-d04.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e4-u06-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-06",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-06/mountains.mp3",
+      "transcript": "mountains",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e4/vocab/unit-06/town.webp",
+          "label": "town"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e4/vocab/unit-06/mountains.webp",
+          "label": "mountains"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e4/vocab/unit-06/computer-room.webp",
+          "label": "computer rooms"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"mountains\" nghĩa là \"vùng núi\"."
+    },
+    {
+      "id": "e4-u06-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-06",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-06/playgrounds.mp3",
+      "transcript": "playgrounds",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e4/vocab/unit-06/town.webp",
+          "label": "town"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e4/vocab/unit-06/village.webp",
+          "label": "village"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e4/vocab/unit-06/playground.webp",
+          "label": "playgrounds"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"playgrounds\" nghĩa là \"sân chơi\"."
+    },
+    {
+      "id": "e4-u06-std-03",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-06",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-06/playgrounds.mp3",
+      "transcript": "playgrounds",
+      "imageUrl": "/media/e4/vocab/unit-06/playground.webp",
+      "pictureLabel": "playgrounds",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"playgrounds\" (sân chơi) khớp với tranh."
+    },
+    {
+      "id": "e4-u06-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-06",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-06/village.mp3",
+      "transcript": "village",
+      "imageUrl": "/media/e4/vocab/unit-06/computer-room.webp",
+      "pictureLabel": "computer rooms",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"village\" (ngôi làng), còn tranh là \"computer rooms\" (phòng máy tính)."
+    },
+    {
+      "id": "e4-u06-std-05",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-06",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e4/vocab/unit-06/city.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-06/one.mp3",
+      "options": [
+        "one",
+        "village",
+        "city",
+        "mountains"
+      ],
+      "answer": "one",
+      "explanationVi": "Bức tranh minh họa cho \"one\" (một)."
+    },
+    {
+      "id": "e4-u06-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-06",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e4/vocab/unit-06/playground.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-06/playgrounds.mp3",
+      "options": [
+        "playgrounds",
+        "computer rooms",
+        "town",
+        "gardens"
+      ],
+      "answer": "playgrounds",
+      "explanationVi": "Bức tranh minh họa cho \"playgrounds\" (sân chơi)."
+    },
+    {
+      "id": "e4-u06-std-07",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-06",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "mountains",
+          "right": "vùng núi",
+          "leftImageUrl": "/media/e4/vocab/unit-06/mountains.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-06/mountains.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "village",
+          "right": "ngôi làng",
+          "leftImageUrl": "/media/e4/vocab/unit-06/village.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-06/village.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "city",
+          "right": "thành phố",
+          "leftImageUrl": "/media/e4/vocab/unit-06/city.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-06/city.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "town",
+          "right": "thị trấn",
+          "leftImageUrl": "/media/e4/vocab/unit-06/town.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-06/town.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e4-u06-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-06",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "playgrounds",
+          "right": "sân chơi",
+          "leftImageUrl": "/media/e4/vocab/unit-06/playground.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-06/playgrounds.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "computer rooms",
+          "right": "phòng máy tính",
+          "leftImageUrl": "/media/e4/vocab/unit-06/computer-room.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-06/computer-rooms.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "gardens",
+          "right": "vườn",
+          "leftImageUrl": "/media/e4/vocab/unit-06/garden.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-06/gardens.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "one",
+          "right": "một",
+          "leftImageUrl": "/media/e4/vocab/unit-06/city.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-06/one.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e4-u06-std-09",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-06",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e4/vocab/unit-06/mountains.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-06/mountains.mp3",
+      "meaningVi": "vùng núi",
+      "answer": "mountains",
+      "scrambledLetters": [
+        "n",
+        "t",
+        "a",
+        "o",
+        "u",
+        "m",
+        "s",
+        "i",
+        "n"
+      ],
+      "explanationVi": "Đáp án đúng là \"mountains\" (vùng núi)."
+    },
+    {
+      "id": "e4-u06-std-10",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-06",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e4/vocab/unit-06/village.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-06/village.mp3",
+      "meaningVi": "ngôi làng",
+      "answer": "village",
+      "scrambledLetters": [
+        "e",
+        "i",
+        "g",
+        "l",
+        "l",
+        "v",
+        "a"
+      ],
+      "explanationVi": "Đáp án đúng là \"village\" (ngôi làng)."
+    },
+    {
+      "id": "e4-u06-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-06",
+      "promptEn": "Choose the best answer.",
+      "promptVi": "Chọn câu trả lời phù hợp nhất với câu hỏi của Lucy nhé!",
+      "questionText": "Lucy: Where's your school, Hung?\nHung: ________________________",
+      "options": [
+        {
+          "id": "a",
+          "text": "There are two playgrounds."
+        },
+        {
+          "id": "b",
+          "text": "It's in the mountains."
+        },
+        {
+          "id": "c",
+          "text": "I'm in Class 4A."
+        },
+        {
+          "id": "d",
+          "text": "There is one garden."
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Giỏi lắm! Câu hỏi \"Where's your school?\" hỏi về vị trí, nên ta trả lời \"It's in the mountains.\" (Trường ở vùng núi)."
+    },
+    {
+      "id": "e4-u06-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-06",
+      "promptEn": "Read the dialogue and choose the correct answer.",
+      "promptVi": "Đọc đoạn hội thoại và chọn đáp án đúng nhất nhé!",
+      "questionText": "Linh: How many computer rooms are there at your school?\nBill: There are two. And there is one playground.\n→ How many playgrounds are there at Bill's school?",
+      "options": [
+        {
+          "id": "a",
+          "text": "There is one."
+        },
+        {
+          "id": "b",
+          "text": "There are two."
+        },
+        {
+          "id": "c",
+          "text": "There are three."
+        },
+        {
+          "id": "d",
+          "text": "It's in the town."
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Tuyệt vời! Bill nói \"there is one playground\", nên câu trả lời đúng là \"There is one.\""
+    },
+    {
+      "id": "e4-u06-adv-03",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-06",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Điền 1 từ còn thiếu vào chỗ trống để hoàn thành câu hỏi nhé!",
+      "sentenceWithBlank": "How _____ gardens are there at your school?",
+      "acceptedAnswers": [
+        "many"
+      ],
+      "explanationVi": "Chuẩn rồi! Ta dùng \"How many\" để hỏi số lượng (có bao nhiêu)."
+    },
+    {
+      "id": "e4-u06-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-06",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Điền động từ to be thích hợp (is hoặc are) vào chỗ trống nhé!",
+      "sentenceWithBlank": "There _____ three buildings at my school.",
+      "acceptedAnswers": [
+        "are"
+      ],
+      "explanationVi": "Xuất sắc! \"three buildings\" là số nhiều (3 tòa nhà), nên ta dùng \"There are\"."
+    },
+    {
+      "id": "e4-u06-adv-05",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-06",
+      "promptEn": "Reorder the words to make a complete sentence.",
+      "promptVi": "Sắp xếp các từ thành câu giới thiệu vị trí trường học nhé!",
+      "hintVi": "Trường của mình ở trong một ngôi làng.",
+      "chunks": [
+        "the",
+        "in",
+        "school",
+        "is",
+        "My",
+        "village."
+      ],
+      "acceptedSentences": [
+        "My school is in the village."
+      ],
+      "explanationVi": "Đúng rồi! Câu hoàn chỉnh là: \"My school is in the village.\""
+    },
+    {
+      "id": "e4-u06-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-06",
+      "promptEn": "Reorder the words to make a complete question.",
+      "promptVi": "Sắp xếp các từ thành câu hỏi về số lượng phòng máy tính nhé!",
+      "hintVi": "Trường bạn có bao nhiêu phòng máy tính?",
+      "chunks": [
+        "computer rooms",
+        "there",
+        "many",
+        "How",
+        "are",
+        "at your school?"
+      ],
+      "acceptedSentences": [
+        "How many computer rooms are there at your school?"
+      ],
+      "explanationVi": "Giỏi quá! Mẫu câu hỏi số lượng chuẩn là: \"How many computer rooms are there at your school?\""
+    }
+  ],
+  "guided": {
+    "lessons": {
+      "e4-u06-l1-p1": {
+        "title": "Hỏi và trả lời về vị trí trường học",
+        "question": "Where's your school?",
+        "answer": "It's in the [địa điểm].",
+        "tip": "Dùng Where's your school? để hỏi vị trí trường và trả lời It's in the + mountains / village / city / town.",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Trường của bạn ở đâu?",
+            "answerVi": "Trường ở vùng núi.",
+            "labelVi": "vùng núi",
+            "questionHighlight": "your school",
+            "answerHighlight": "mountains",
+            "speakingCueVi": "Nhìn tranh và nói trường ở vùng núi. Con thử đọc to câu trả lời nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Trường của bạn ở đâu?",
+            "answerVi": "Trường ở ngôi làng.",
+            "labelVi": "ngôi làng",
+            "questionHighlight": "your school",
+            "answerHighlight": "village",
+            "speakingCueVi": "Nhìn tranh và nói trường ở ngôi làng. Con thử đọc to câu trả lời nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Trường của bạn ở đâu?",
+            "answerVi": "Trường ở thành phố.",
+            "labelVi": "thành phố",
+            "questionHighlight": "your school",
+            "answerHighlight": "city",
+            "speakingCueVi": "Nhìn tranh và nói trường ở thành phố. Con thử đọc to câu trả lời nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Trường của bạn ở đâu?",
+            "answerVi": "Trường ở thị trấn.",
+            "labelVi": "thị trấn",
+            "questionHighlight": "your school",
+            "answerHighlight": "town",
+            "speakingCueVi": "Nhìn tranh và nói trường ở thị trấn. Con thử đọc to câu trả lời nhé!"
+          }
+        }
+      },
+      "e4-u06-l2-p1": {
+        "title": "Hỏi và trả lời về số lượng cơ sở vật chất",
+        "question": "How many [cơ sở vật chất] are there at your school?",
+        "answer": "There is one. / There are [số lượng].",
+        "tip": "Dùng There is one cho số ít (1) và There are + số lượng (two, three...) cho số nhiều nhé!",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Trường bạn có bao nhiêu sân chơi?",
+            "answerVi": "Có một sân chơi.",
+            "labelVi": "sân chơi",
+            "questionHighlight": "playgrounds",
+            "answerHighlight": "is one",
+            "speakingCueVi": "Trả lời trường có 1 sân chơi bằng mẫu câu There is one nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Trường bạn có bao nhiêu phòng máy tính?",
+            "answerVi": "Có hai phòng máy tính.",
+            "labelVi": "phòng máy tính",
+            "questionHighlight": "computer rooms",
+            "answerHighlight": "are two",
+            "speakingCueVi": "Trả lời trường có 2 phòng máy tính bằng mẫu câu There are two nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Trường bạn có bao nhiêu khu vườn?",
+            "answerVi": "Có một khu vườn.",
+            "labelVi": "vườn",
+            "questionHighlight": "gardens",
+            "answerHighlight": "is one",
+            "speakingCueVi": "Trả lời trường có 1 khu vườn bằng mẫu câu There is one nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Trường bạn có bao nhiêu tòa nhà?",
+            "answerVi": "Có ba tòa nhà.",
+            "labelVi": "tòa nhà",
+            "questionHighlight": "buildings",
+            "answerHighlight": "are three",
+            "speakingCueVi": "Trả lời trường có 3 tòa nhà bằng mẫu câu There are three nhé!"
+          }
+        }
+      }
+    }
+  }
+}

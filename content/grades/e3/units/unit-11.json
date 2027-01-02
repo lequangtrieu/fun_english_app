@@ -1,0 +1,803 @@
+{
+  "id": "unit-11",
+  "grade": "e3",
+  "semester": "hk2",
+  "number": 11,
+  "titleEn": "My family",
+  "titleVi": "Gia đình của mình",
+  "summaryVi": "Giới thiệu các thành viên trong gia đình và hỏi đáp về tuổi của từng người.",
+  "icon": "👨‍👩‍👧‍👦",
+  "themeColor": "#1CB0F6",
+  "vocab": [
+    {
+      "id": "e3-u11-mother",
+      "word": "mother",
+      "partOfSpeech": "n",
+      "ipa": "/ˈmʌðə/",
+      "meaningVi": "mẹ",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-11/mother.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-11/mother.mp3",
+      "exampleEn": "It's my mother.",
+      "exampleVi": "Đó là mẹ của mình.",
+      "tags": [
+        "hk2",
+        "unit-11"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-11/l1-p02.mp3"
+    },
+    {
+      "id": "e3-u11-father",
+      "word": "father",
+      "partOfSpeech": "n",
+      "ipa": "/ˈfɑːðə/",
+      "meaningVi": "bố",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-11/father.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-11/father.mp3",
+      "exampleEn": "It's my father.",
+      "exampleVi": "Đó là bố của mình.",
+      "tags": [
+        "hk2",
+        "unit-11"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-11/l1-p04.mp3"
+    },
+    {
+      "id": "e3-u11-brother",
+      "word": "brother",
+      "partOfSpeech": "n",
+      "ipa": "/ˈbrʌðə/",
+      "meaningVi": "anh trai, em trai",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-11/brother.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-11/brother.mp3",
+      "exampleEn": "It's my brother.",
+      "exampleVi": "Đó là anh trai của mình.",
+      "tags": [
+        "hk2",
+        "unit-11"
+      ]
+    },
+    {
+      "id": "e3-u11-sister",
+      "word": "sister",
+      "partOfSpeech": "n",
+      "ipa": "/ˈsɪstə/",
+      "meaningVi": "chị gái, em gái",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-11/sister.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-11/sister.mp3",
+      "exampleEn": "It's my sister.",
+      "exampleVi": "Đó là chị gái của mình.",
+      "tags": [
+        "hk2",
+        "unit-11"
+      ]
+    },
+    {
+      "id": "e3-u11-twelve",
+      "word": "twelve",
+      "partOfSpeech": "num",
+      "ipa": "/twelv/",
+      "meaningVi": "mười hai (12)",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-11/twelve.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-11/twelve.mp3",
+      "exampleEn": "She's twelve.",
+      "exampleVi": "Chị ấy mười hai tuổi.",
+      "tags": [
+        "hk2",
+        "unit-11"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-11/l2-p02.mp3"
+    },
+    {
+      "id": "e3-u11-fourteen",
+      "word": "fourteen",
+      "partOfSpeech": "num",
+      "ipa": "/ˌfɔːˈtiːn/",
+      "meaningVi": "mười bốn (14)",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-11/fourteen.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-11/fourteen.mp3",
+      "exampleEn": "He's fourteen.",
+      "exampleVi": "Anh ấy mười bốn tuổi.",
+      "tags": [
+        "hk2",
+        "unit-11"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-11/l2-p04.mp3"
+    },
+    {
+      "id": "e3-u11-eighteen",
+      "word": "eighteen",
+      "partOfSpeech": "num",
+      "ipa": "/ˌeɪˈtiːn/",
+      "meaningVi": "mười tám (18)",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-11/eighteen.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-11/eighteen.mp3",
+      "exampleEn": "She's eighteen.",
+      "exampleVi": "Chị ấy mười tám tuổi.",
+      "tags": [
+        "hk2",
+        "unit-11"
+      ]
+    },
+    {
+      "id": "e3-u11-nineteen",
+      "word": "nineteen",
+      "partOfSpeech": "num",
+      "ipa": "/ˌnaɪnˈtiːn/",
+      "meaningVi": "mười chín (19)",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-11/nineteen.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-11/nineteen.mp3",
+      "exampleEn": "He's nineteen.",
+      "exampleVi": "Anh ấy mười chín tuổi.",
+      "tags": [
+        "hk2",
+        "unit-11"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e3-u11-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi và giới thiệu thành viên trong gia đình",
+      "questionTemplate": "Who's this / that?",
+      "answerTemplate": "It's my _______.",
+      "grammarTipVi": "Dùng \"Who's this?\" khi chỉ người ở gần và \"Who's that?\" khi chỉ người ở xa. Trả lời: \"It's my + thành viên gia đình.\"",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "mother",
+              "vi": "mẹ",
+              "questionEn": "Who's that?",
+              "answerEn": "It's my mother.",
+              "imageUrl": "/media/e3/vocab/unit-11/mother.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-11/l1-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-11/l1-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "father",
+              "vi": "bố",
+              "questionEn": "Who's this?",
+              "answerEn": "It's my father.",
+              "imageUrl": "/media/e3/vocab/unit-11/father.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-11/l1-p04.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-11/l1-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "brother",
+              "vi": "anh trai, em trai",
+              "questionEn": "Who's that?",
+              "answerEn": "It's my brother.",
+              "imageUrl": "/media/e3/vocab/unit-11/brother.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-11/l1-p04.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-11/l1-p01.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "sister",
+              "vi": "chị gái, em gái",
+              "questionEn": "Who's this?",
+              "answerEn": "It's my sister.",
+              "imageUrl": "/media/e3/vocab/unit-11/sister.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-11/l1-p04.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-11/l1-p01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Mary",
+          "gender": "girl",
+          "en": "Who's this?",
+          "vi": "Đây là ai thế?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-11/l1-d01.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "It's my sister.",
+          "vi": "Đó là chị gái của mình.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-11/l1-d02.mp3"
+        },
+        {
+          "speaker": "Nam",
+          "gender": "boy",
+          "en": "Who's that?",
+          "vi": "Kia là ai thế?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-11/l1-d03.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "It's my brother.",
+          "vi": "Đó là anh trai của mình.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-11/l1-d04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e3-u11-l2-p1",
+      "lesson": 2,
+      "titleVi": "Hỏi và trả lời về tuổi của người khác",
+      "questionTemplate": "How old is he / she?",
+      "answerTemplate": "He's / She's _______.",
+      "grammarTipVi": "Dùng \"he\" cho con trai/nam giới (anh trai, bố...) và \"she\" cho con gái/nữ giới (chị gái, mẹ...). Trả lời: He's / She's + số tuổi.",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "twelve",
+              "vi": "mười hai (12)",
+              "questionEn": "How old is she?",
+              "answerEn": "She's twelve.",
+              "imageUrl": "/media/e3/vocab/unit-11/twelve.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-11/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-11/l2-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "fourteen",
+              "vi": "mười bốn (14)",
+              "questionEn": "How old is he?",
+              "answerEn": "He's fourteen.",
+              "imageUrl": "/media/e3/vocab/unit-11/fourteen.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-11/l2-p04.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-11/l2-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "eighteen",
+              "vi": "mười tám (18)",
+              "questionEn": "How old is she?",
+              "answerEn": "She's eighteen.",
+              "imageUrl": "/media/e3/vocab/unit-11/eighteen.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-11/l2-p04.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-11/l2-p01.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "nineteen",
+              "vi": "mười chín (19)",
+              "questionEn": "How old is he?",
+              "answerEn": "He's nineteen.",
+              "imageUrl": "/media/e3/vocab/unit-11/nineteen.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-11/l2-p04.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-11/l2-p01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "This is my sister.",
+          "vi": "Đây là chị gái của mình.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-11/l2-d01.mp3"
+        },
+        {
+          "speaker": "Minh",
+          "gender": "boy",
+          "en": "How old is she?",
+          "vi": "Chị ấy bao nhiêu tuổi?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-11/l2-d02.mp3"
+        },
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "She's thirteen years old.",
+          "vi": "Chị ấy mười ba tuổi.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-11/l2-d03.mp3"
+        },
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "How old is your brother?",
+          "vi": "Anh trai cậu bao nhiêu tuổi?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-11/l2-d04.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "gender": "girl",
+          "en": "He's twenty years old.",
+          "vi": "Anh ấy hai mươi tuổi.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-11/l2-d05.mp3"
+        },
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "Are you sure?",
+          "vi": "Cậu có chắc không?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-11/l2-d06.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e3-u11-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-11",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-11/fourteen.mp3",
+      "transcript": "fourteen",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e3/vocab/unit-11/brother.webp",
+          "label": "brother"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e3/vocab/unit-11/fourteen.webp",
+          "label": "fourteen"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e3/vocab/unit-11/father.webp",
+          "label": "father"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"fourteen\" nghĩa là \"mười bốn (14)\"."
+    },
+    {
+      "id": "e3-u11-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-11",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-11/eighteen.mp3",
+      "transcript": "eighteen",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e3/vocab/unit-11/eighteen.webp",
+          "label": "eighteen"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e3/vocab/unit-11/fourteen.webp",
+          "label": "fourteen"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e3/vocab/unit-11/sister.webp",
+          "label": "sister"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"eighteen\" nghĩa là \"mười tám (18)\"."
+    },
+    {
+      "id": "e3-u11-std-03",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-11",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-11/twelve.mp3",
+      "transcript": "twelve",
+      "imageUrl": "/media/e3/vocab/unit-11/twelve.webp",
+      "pictureLabel": "twelve",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"twelve\" (mười hai (12)) khớp với tranh."
+    },
+    {
+      "id": "e3-u11-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-11",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-11/father.mp3",
+      "transcript": "father",
+      "imageUrl": "/media/e3/vocab/unit-11/fourteen.webp",
+      "pictureLabel": "fourteen",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"father\" (bố), còn tranh là \"fourteen\" (mười bốn (14))."
+    },
+    {
+      "id": "e3-u11-std-05",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-11",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e3/vocab/unit-11/mother.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-11/mother.mp3",
+      "options": [
+        "mother",
+        "brother",
+        "father",
+        "eighteen"
+      ],
+      "answer": "mother",
+      "explanationVi": "Bức tranh minh họa cho \"mother\" (mẹ)."
+    },
+    {
+      "id": "e3-u11-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-11",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e3/vocab/unit-11/father.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-11/father.mp3",
+      "options": [
+        "twelve",
+        "mother",
+        "father",
+        "eighteen"
+      ],
+      "answer": "father",
+      "explanationVi": "Bức tranh minh họa cho \"father\" (bố)."
+    },
+    {
+      "id": "e3-u11-std-07",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-11",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "mother",
+          "right": "mẹ",
+          "leftImageUrl": "/media/e3/vocab/unit-11/mother.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-11/mother.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "father",
+          "right": "bố",
+          "leftImageUrl": "/media/e3/vocab/unit-11/father.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-11/father.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "brother",
+          "right": "anh trai, em trai",
+          "leftImageUrl": "/media/e3/vocab/unit-11/brother.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-11/brother.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "sister",
+          "right": "chị gái, em gái",
+          "leftImageUrl": "/media/e3/vocab/unit-11/sister.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-11/sister.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e3-u11-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-11",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "twelve",
+          "right": "mười hai (12)",
+          "leftImageUrl": "/media/e3/vocab/unit-11/twelve.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-11/twelve.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "fourteen",
+          "right": "mười bốn (14)",
+          "leftImageUrl": "/media/e3/vocab/unit-11/fourteen.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-11/fourteen.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "eighteen",
+          "right": "mười tám (18)",
+          "leftImageUrl": "/media/e3/vocab/unit-11/eighteen.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-11/eighteen.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "nineteen",
+          "right": "mười chín (19)",
+          "leftImageUrl": "/media/e3/vocab/unit-11/nineteen.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-11/nineteen.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e3-u11-std-09",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-11",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e3/vocab/unit-11/mother.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-11/mother.mp3",
+      "meaningVi": "mẹ",
+      "answer": "mother",
+      "scrambledLetters": [
+        "e",
+        "m",
+        "t",
+        "o",
+        "h",
+        "r"
+      ],
+      "explanationVi": "Đáp án đúng là \"mother\" (mẹ)."
+    },
+    {
+      "id": "e3-u11-std-10",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-11",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e3/vocab/unit-11/father.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-11/father.mp3",
+      "meaningVi": "bố",
+      "answer": "father",
+      "scrambledLetters": [
+        "r",
+        "t",
+        "a",
+        "e",
+        "f",
+        "h"
+      ],
+      "explanationVi": "Đáp án đúng là \"father\" (bố)."
+    },
+    {
+      "id": "e3-u11-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-11",
+      "promptEn": "Choose the best answer.",
+      "promptVi": "Chọn câu trả lời phù hợp nhất với câu hỏi nhé!",
+      "questionText": "Mary: Who's that?\nNam: ________________________",
+      "options": [
+        {
+          "id": "a",
+          "text": "It's my brother."
+        },
+        {
+          "id": "b",
+          "text": "He's fourteen."
+        },
+        {
+          "id": "c",
+          "text": "Yes, she is."
+        },
+        {
+          "id": "d",
+          "text": "She's eighteen."
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Giỏi lắm! Câu hỏi \"Who's that?\" dùng để hỏi ai kia, nên trả lời \"It's my brother.\" nhé!"
+    },
+    {
+      "id": "e3-u11-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-11",
+      "promptEn": "Read the dialogue and choose the correct answer.",
+      "promptVi": "Đọc đoạn hội thoại ngắn và chọn đáp án đúng nhé!",
+      "questionText": "Ben: This is my sister.\nMinh: How old is she?\nBen: She's twelve years old.\n→ How old is Ben's sister?",
+      "options": [
+        {
+          "id": "a",
+          "text": "She's fourteen."
+        },
+        {
+          "id": "b",
+          "text": "She's twelve."
+        },
+        {
+          "id": "c",
+          "text": "She's eighteen."
+        },
+        {
+          "id": "d",
+          "text": "She's nineteen."
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Tuyệt vời! Trong đoạn hội thoại, Ben nói chị gái mình 12 tuổi (She's twelve years old)."
+    },
+    {
+      "id": "e3-u11-adv-03",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-11",
+      "promptEn": "Complete the sentence.",
+      "promptVi": "Điền từ còn thiếu vào chỗ trống nhé!",
+      "sentenceWithBlank": "Who's this? — ___ my mother.",
+      "acceptedAnswers": [
+        "It's",
+        "It is"
+      ],
+      "explanationVi": "Rất tốt! Khi giới thiệu thành viên gia đình, con dùng \"It's my ...\" (hoặc \"It is my ...\")."
+    },
+    {
+      "id": "e3-u11-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-11",
+      "promptEn": "Complete the question.",
+      "promptVi": "Điền 1 từ tiếng Anh vào chỗ trống để hoàn thành câu hỏi tuổi nhé!",
+      "sentenceWithBlank": "How ___ is your brother? — He's fourteen.",
+      "acceptedAnswers": [
+        "old"
+      ],
+      "explanationVi": "Xuất sắc! Mẫu câu hỏi tuổi là \"How old is he / she / your brother?\"."
+    },
+    {
+      "id": "e3-u11-adv-05",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-11",
+      "promptEn": "Reorder the words to make a sentence.",
+      "promptVi": "Sắp xếp các từ thành câu giới thiệu hoàn chỉnh nhé!",
+      "hintVi": "Đây là chị gái của mình.",
+      "chunks": [
+        "my",
+        "is",
+        "This",
+        "sister."
+      ],
+      "acceptedSentences": [
+        "This is my sister."
+      ],
+      "explanationVi": "Tuyệt vời! Câu hoàn chỉnh là: \"This is my sister.\""
+    },
+    {
+      "id": "e3-u11-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-11",
+      "promptEn": "Reorder the words to make a question.",
+      "promptVi": "Sắp xếp các từ thành câu hỏi tuổi hoàn chỉnh nhé!",
+      "hintVi": "Chị ấy bao nhiêu tuổi?",
+      "chunks": [
+        "old",
+        "is",
+        "How",
+        "she?"
+      ],
+      "acceptedSentences": [
+        "How old is she?"
+      ],
+      "explanationVi": "Giỏi quá! Câu hỏi tuổi chuẩn là: \"How old is she?\""
+    }
+  ],
+  "guided": {
+    "lessons": {
+      "e3-u11-l1-p1": {
+        "title": "Hỏi và giới thiệu thành viên trong gia đình",
+        "question": "Who's this / that?",
+        "answer": "It's my [thành viên gia đình].",
+        "tip": "Dùng this cho người ở gần, that cho người ở xa. Trả lời bằng It's my + mother / father / brother / sister.",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Kia là ai thế?",
+            "answerVi": "Đó là mẹ của mình.",
+            "labelVi": "mẹ",
+            "questionHighlight": "that",
+            "answerHighlight": "mother",
+            "speakingCueVi": "Nhìn tranh và giới thiệu đó là mẹ của con nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Đây là ai thế?",
+            "answerVi": "Đó là bố của mình.",
+            "labelVi": "bố",
+            "questionHighlight": "this",
+            "answerHighlight": "father",
+            "speakingCueVi": "Nhìn tranh và giới thiệu đó là bố của con nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Kia là ai thế?",
+            "answerVi": "Đó là anh trai của mình.",
+            "labelVi": "anh/em trai",
+            "questionHighlight": "that",
+            "answerHighlight": "brother",
+            "speakingCueVi": "Nhìn tranh và giới thiệu đó là anh trai của con nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Đây là ai thế?",
+            "answerVi": "Đó là chị gái của mình.",
+            "labelVi": "chị/em gái",
+            "questionHighlight": "this",
+            "answerHighlight": "sister",
+            "speakingCueVi": "Nhìn tranh và giới thiệu đó là chị gái của con nhé!"
+          }
+        }
+      },
+      "e3-u11-l2-p1": {
+        "title": "Hỏi và trả lời về tuổi của người khác",
+        "question": "How old is he / she?",
+        "answer": "He's / She's [số tuổi].",
+        "tip": "Hỏi tuổi bạn nam dùng he (He's ...), hỏi tuổi bạn nữ dùng she (She's ...).",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Chị ấy bao nhiêu tuổi?",
+            "answerVi": "Chị ấy mười hai tuổi.",
+            "labelVi": "12 tuổi",
+            "questionHighlight": "she",
+            "answerHighlight": "twelve",
+            "speakingCueVi": "Nói tuổi của chị ấy là 12 (twelve) nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Anh ấy bao nhiêu tuổi?",
+            "answerVi": "Anh ấy mười bốn tuổi.",
+            "labelVi": "14 tuổi",
+            "questionHighlight": "he",
+            "answerHighlight": "fourteen",
+            "speakingCueVi": "Nói tuổi của anh ấy là 14 (fourteen) nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Chị ấy bao nhiêu tuổi?",
+            "answerVi": "Chị ấy mười tám tuổi.",
+            "labelVi": "18 tuổi",
+            "questionHighlight": "she",
+            "answerHighlight": "eighteen",
+            "speakingCueVi": "Nói tuổi của chị ấy là 18 (eighteen) nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Anh ấy bao nhiêu tuổi?",
+            "answerVi": "Anh ấy mười chín tuổi.",
+            "labelVi": "19 tuổi",
+            "questionHighlight": "he",
+            "answerHighlight": "nineteen",
+            "speakingCueVi": "Nói tuổi của anh ấy là 19 (nineteen) nhé!"
+          }
+        }
+      }
+    }
+  }
+}

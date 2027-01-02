@@ -1,0 +1,790 @@
+{
+  "id": "unit-03",
+  "grade": "e3",
+  "semester": "hk1",
+  "number": 3,
+  "titleEn": "Our friends",
+  "titleVi": "Những người bạn của chúng mình",
+  "summaryVi": "Giới thiệu thầy cô, bạn bè ở gần (This is) hoặc ở xa (That's) và hỏi xác nhận đó có phải ai không.",
+  "icon": "🤝",
+  "themeColor": "#58CC02",
+  "vocab": [
+    {
+      "id": "e3-u03-mr-long",
+      "word": "Mr Long",
+      "partOfSpeech": "n",
+      "ipa": "/ˈmɪstə lɒŋ/",
+      "meaningVi": "thầy Long",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-03/mr.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-03/mr-long.mp3",
+      "exampleEn": "That's Mr Long.",
+      "exampleVi": "Kia là thầy Long.",
+      "tags": [
+        "hk1",
+        "unit-03"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-03/l1-p02.mp3"
+    },
+    {
+      "id": "e3-u03-ms-hoa",
+      "word": "Ms Hoa",
+      "partOfSpeech": "n",
+      "ipa": "/mɪz hɔː/",
+      "meaningVi": "cô Hoa",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-03/ms.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-03/ms-hoa.mp3",
+      "exampleEn": "That's Ms Hoa.",
+      "exampleVi": "Kia là cô Hoa.",
+      "tags": [
+        "hk1",
+        "unit-03"
+      ]
+    },
+    {
+      "id": "e3-u03-ben",
+      "word": "Ben",
+      "partOfSpeech": "n",
+      "ipa": "/ben/",
+      "meaningVi": "bạn Ben",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-03/ms.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-03/ben.mp3",
+      "exampleEn": "This is Ben.",
+      "exampleVi": "Đây là bạn Ben.",
+      "tags": [
+        "hk1",
+        "unit-03"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-03/l1-p01.mp3"
+    },
+    {
+      "id": "e3-u03-mai",
+      "word": "Mai",
+      "partOfSpeech": "n",
+      "ipa": "/maɪ/",
+      "meaningVi": "bạn Mai",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-03/no.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-03/mai.mp3",
+      "exampleEn": "This is Mai.",
+      "exampleVi": "Đây là bạn Mai.",
+      "tags": [
+        "hk1",
+        "unit-03"
+      ]
+    },
+    {
+      "id": "e3-u03-l2-yes-2",
+      "word": "yes",
+      "partOfSpeech": "excl",
+      "ipa": "/jes/",
+      "meaningVi": "vâng, đúng",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-03/yes.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-03/l2-yes-2.mp3",
+      "exampleEn": "Yes, it is.",
+      "exampleVi": "Đúng rồi.",
+      "tags": [
+        "hk1",
+        "unit-03"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-03/l2-p02.mp3"
+    },
+    {
+      "id": "e3-u03-l2-yes-4",
+      "word": "yes",
+      "partOfSpeech": "excl",
+      "ipa": "/jes/",
+      "meaningVi": "vâng, đúng",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-03/yes.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-03/l2-yes-4.mp3",
+      "exampleEn": "Yes, it is.",
+      "exampleVi": "Đúng rồi.",
+      "tags": [
+        "hk1",
+        "unit-03"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-03/l2-p02.mp3"
+    },
+    {
+      "id": "e3-u03-l2-no-6",
+      "word": "no",
+      "partOfSpeech": "excl",
+      "ipa": "/nəʊ/",
+      "meaningVi": "không",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-03/no.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-03/l2-no-6.mp3",
+      "exampleEn": "No, it isn't.",
+      "exampleVi": "Không phải đâu.",
+      "tags": [
+        "hk1",
+        "unit-03"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-03/l2-p04.mp3"
+    },
+    {
+      "id": "e3-u03-l2-no-9",
+      "word": "no",
+      "partOfSpeech": "excl",
+      "ipa": "/nəʊ/",
+      "meaningVi": "không",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-03/no.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-03/l2-no-9.mp3",
+      "exampleEn": "No, it isn't.",
+      "exampleVi": "Không phải đâu.",
+      "tags": [
+        "hk1",
+        "unit-03"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-03/l2-p04.mp3"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e3-u03-l1-p1",
+      "lesson": 1,
+      "titleVi": "Giới thiệu thầy cô và bạn bè (ở gần / ở xa)",
+      "questionTemplate": "This is _______. / That's _______.",
+      "answerTemplate": "This is _______. / That's _______.",
+      "grammarTipVi": "Dùng \"This is + tên.\" để giới thiệu người ở gần, và \"That's + tên.\" (That's = That is) để giới thiệu người ở xa nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "Mr Long",
+              "vi": "thầy Long",
+              "questionEn": "This is Ben.",
+              "answerEn": "That's Mr Long.",
+              "imageUrl": "/media/e3/vocab/unit-03/mr.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-03/l1-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-03/l1-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "Ms Hoa",
+              "vi": "cô Hoa",
+              "questionEn": "This is Mai.",
+              "answerEn": "That's Ms Hoa.",
+              "imageUrl": "/media/e3/vocab/unit-03/ms.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-03/l1-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-03/l1-p01.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "Ben",
+              "vi": "bạn Ben",
+              "questionEn": "This is Ben.",
+              "answerEn": "Hi, Ben.",
+              "imageUrl": "/media/e3/vocab/unit-03/ms.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-03/l1-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-03/l1-p01.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "Mai",
+              "vi": "bạn Mai",
+              "questionEn": "This is Mai.",
+              "answerEn": "Hello, Mai.",
+              "imageUrl": "/media/e3/vocab/unit-03/no.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-03/l1-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-03/l1-p01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "This is Mary.",
+          "vi": "Đây là Mary.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-03/l1-d01.mp3"
+        },
+        {
+          "speaker": "Mr Long",
+          "gender": "man",
+          "en": "Hi, Mary.",
+          "vi": "Chào Mary.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-03/l1-d02.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "That's Mr Long.",
+          "vi": "Kia là thầy Long.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-03/l1-d03.mp3"
+        },
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "Hello, Mr Long.",
+          "vi": "Em chào thầy Long ạ.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-03/l1-d04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e3-u03-l2-p1",
+      "lesson": 2,
+      "titleVi": "Hỏi và xác nhận đây / kia có phải là ai không",
+      "questionTemplate": "Is this / that _______?",
+      "answerTemplate": "Yes, it is. / No, it isn't. It's _______.",
+      "grammarTipVi": "Hỏi \"Is this ...?\" (ở gần) hoặc \"Is that ...?\" (ở xa). Đúng thì đáp \"Yes, it is.\", sai thì đáp \"No, it isn't. It's + tên.\" nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "yes",
+              "vi": "vâng, đúng",
+              "questionEn": "Is this Linh?",
+              "answerEn": "Yes, it is.",
+              "imageUrl": "/media/e3/vocab/unit-03/yes.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-03/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-03/l2-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "yes",
+              "vi": "vâng, đúng",
+              "questionEn": "Is that Bill?",
+              "answerEn": "No, it isn't.",
+              "imageUrl": "/media/e3/vocab/unit-03/yes.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-03/l2-p04.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-03/l2-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "no",
+              "vi": "không",
+              "questionEn": "Is this Ben?",
+              "answerEn": "No, it isn't.",
+              "imageUrl": "/media/e3/vocab/unit-03/no.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-03/l2-p04.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-03/l2-p01.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "no",
+              "vi": "không",
+              "questionEn": "Is that Nam?",
+              "answerEn": "No, it isn't. It's Minh.",
+              "imageUrl": "/media/e3/vocab/unit-03/no.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-03/l2-p05.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-03/l2-p01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "Is this Bill?",
+          "vi": "Đây có phải là Bill không?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-03/l2-d01.mp3"
+        },
+        {
+          "speaker": "Nam",
+          "gender": "boy",
+          "en": "Yes, it is.",
+          "vi": "Đúng rồi.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-03/l2-d02.mp3"
+        },
+        {
+          "speaker": "Mary",
+          "gender": "girl",
+          "en": "Is that Nam?",
+          "vi": "Kia có phải là Nam không?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-03/l2-d03.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "No, it isn't.",
+          "vi": "Không phải đâu.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-03/l2-d04.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "It's Minh.",
+          "vi": "Đó là Minh.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-03/l2-d05.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e3-u03-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-03",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-03/l2-yes-4.mp3",
+      "transcript": "yes",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e3/vocab/unit-03/yes.webp",
+          "label": "yes"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e3/vocab/unit-03/mr.webp",
+          "label": "Mr Long"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e3/vocab/unit-03/no.webp",
+          "label": "Mai"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"yes\" nghĩa là \"vâng, đúng\"."
+    },
+    {
+      "id": "e3-u03-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-03",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-03/l2-no-9.mp3",
+      "transcript": "no",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e3/vocab/unit-03/no.webp",
+          "label": "no"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e3/vocab/unit-03/no.webp",
+          "label": "Mai"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e3/vocab/unit-03/yes.webp",
+          "label": "yes"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"no\" nghĩa là \"không\"."
+    },
+    {
+      "id": "e3-u03-std-03",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-03",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-03/l2-no-6.mp3",
+      "transcript": "no",
+      "imageUrl": "/media/e3/vocab/unit-03/no.webp",
+      "pictureLabel": "no",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"no\" (không) khớp với tranh."
+    },
+    {
+      "id": "e3-u03-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-03",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-03/mr-long.mp3",
+      "transcript": "Mr Long",
+      "imageUrl": "/media/e3/vocab/unit-03/ms.webp",
+      "pictureLabel": "Ms Hoa",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"Mr Long\" (thầy Long), còn tranh là \"Ms Hoa\" (cô Hoa)."
+    },
+    {
+      "id": "e3-u03-std-05",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-03",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e3/vocab/unit-03/ms.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-03/ms-hoa.mp3",
+      "options": [
+        "Mr Long",
+        "Ms Hoa",
+        "yes",
+        "no"
+      ],
+      "answer": "Ms Hoa",
+      "explanationVi": "Bức tranh minh họa cho \"Ms Hoa\" (cô Hoa)."
+    },
+    {
+      "id": "e3-u03-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-03",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e3/vocab/unit-03/ms.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-03/ben.mp3",
+      "options": [
+        "yes",
+        "Ben",
+        "Mr Long",
+        "Mai"
+      ],
+      "answer": "Ben",
+      "explanationVi": "Bức tranh minh họa cho \"Ben\" (bạn Ben)."
+    },
+    {
+      "id": "e3-u03-std-07",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-03",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Mr Long",
+          "right": "thầy Long",
+          "leftImageUrl": "/media/e3/vocab/unit-03/mr.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-03/mr-long.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "Ms Hoa",
+          "right": "cô Hoa",
+          "leftImageUrl": "/media/e3/vocab/unit-03/ms.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-03/ms-hoa.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "Ben",
+          "right": "bạn Ben",
+          "leftImageUrl": "/media/e3/vocab/unit-03/ms.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-03/ben.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "Mai",
+          "right": "bạn Mai",
+          "leftImageUrl": "/media/e3/vocab/unit-03/no.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-03/mai.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e3-u03-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-03",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "yes",
+          "right": "vâng, đúng",
+          "leftImageUrl": "/media/e3/vocab/unit-03/yes.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-03/l2-yes-2.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "yes",
+          "right": "vâng, đúng",
+          "leftImageUrl": "/media/e3/vocab/unit-03/yes.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-03/l2-yes-4.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "no",
+          "right": "không",
+          "leftImageUrl": "/media/e3/vocab/unit-03/no.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-03/l2-no-6.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "no",
+          "right": "không",
+          "leftImageUrl": "/media/e3/vocab/unit-03/no.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-03/l2-no-9.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e3-u03-std-09",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-03",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e3/vocab/unit-03/ms.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-03/ben.mp3",
+      "meaningVi": "bạn Ben",
+      "answer": "Ben",
+      "scrambledLetters": [
+        "n",
+        "b",
+        "e"
+      ],
+      "explanationVi": "Đáp án đúng là \"Ben\" (bạn Ben)."
+    },
+    {
+      "id": "e3-u03-std-10",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-03",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e3/vocab/unit-03/no.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-03/mai.mp3",
+      "meaningVi": "bạn Mai",
+      "answer": "Mai",
+      "scrambledLetters": [
+        "a",
+        "m",
+        "i"
+      ],
+      "explanationVi": "Đáp án đúng là \"Mai\" (bạn Mai)."
+    },
+    {
+      "id": "e3-u03-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-03",
+      "promptEn": "Choose the best answer.",
+      "promptVi": "Chọn từ đúng để hoàn thành câu trả lời nhé!",
+      "questionText": "Mary: Is that Nam?\nMai: ______, it isn't. It's Minh.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yes"
+        },
+        {
+          "id": "b",
+          "text": "No"
+        },
+        {
+          "id": "c",
+          "text": "Hi"
+        },
+        {
+          "id": "d",
+          "text": "Bye"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Giỏi lắm! Phía sau có \"it isn't\" nên mình chọn \"No\" (No, it isn't.) nhé!"
+    },
+    {
+      "id": "e3-u03-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-03",
+      "promptEn": "Choose the best response.",
+      "promptVi": "Chọn lời chào lịch sự khi bạn giới thiệu cô giáo nhé!",
+      "questionText": "Mai: That's Ms Hoa.\nBill: ________________________",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hello, Ms Hoa."
+        },
+        {
+          "id": "b",
+          "text": "I'm eight years old."
+        },
+        {
+          "id": "c",
+          "text": "No, it isn't."
+        },
+        {
+          "id": "d",
+          "text": "What's your name?"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Tuyệt vời! Khi được giới thiệu cô Hoa, Bill lễ phép chào \"Hello, Ms Hoa.\" nhé!"
+    },
+    {
+      "id": "e3-u03-adv-03",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-03",
+      "promptEn": "Fill in the missing word.",
+      "promptVi": "Điền 1 từ còn thiếu vào câu trả lời khẳng định nhé!",
+      "sentenceWithBlank": "Is this Bill? — Yes, it ___.",
+      "acceptedAnswers": [
+        "is"
+      ],
+      "explanationVi": "Chính xác! Câu trả lời đúng là \"Yes, it is.\"."
+    },
+    {
+      "id": "e3-u03-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-03",
+      "promptEn": "Fill in the missing word.",
+      "promptVi": "Điền từ còn thiếu vào câu trả lời phủ định nhé!",
+      "sentenceWithBlank": "No, it ___. It's Minh.",
+      "acceptedAnswers": [
+        "isn't",
+        "is not"
+      ],
+      "explanationVi": "Rất giỏi! Khi phủ định, con dùng \"No, it isn't.\" hoặc \"No, it is not.\"."
+    },
+    {
+      "id": "e3-u03-adv-05",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-03",
+      "promptEn": "Reorder the words to make a sentence.",
+      "promptVi": "Sắp xếp các từ thành câu giới thiệu thầy Long nhé!",
+      "hintVi": "Đây là thầy Long.",
+      "chunks": [
+        "Mr Long.",
+        "is",
+        "This"
+      ],
+      "acceptedSentences": [
+        "This is Mr Long."
+      ],
+      "explanationVi": "Xuất sắc! Câu giới thiệu đúng là \"This is Mr Long.\"."
+    },
+    {
+      "id": "e3-u03-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-03",
+      "promptEn": "Reorder the words to make a question.",
+      "promptVi": "Sắp xếp các từ thành câu hỏi xác nhận nhé!",
+      "hintVi": "Kia có phải là Bill không?",
+      "chunks": [
+        "Bill?",
+        "that",
+        "Is"
+      ],
+      "acceptedSentences": [
+        "Is that Bill?"
+      ],
+      "explanationVi": "Con làm giỏi lắm! Câu hỏi đúng là \"Is that Bill?\"."
+    }
+  ],
+  "guided": {
+    "lessons": {
+      "e3-u03-l1-p1": {
+        "title": "Giới thiệu thầy cô và bạn bè",
+        "question": "This is [tên người ở gần].",
+        "answer": "That's [tên người ở xa].",
+        "tip": "Dùng \"This is ...\" khi giới thiệu người ở gần, và \"That's ...\" khi giới thiệu người ở xa.",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Đây là Ben.",
+            "answerVi": "Kia là thầy Long.",
+            "labelVi": "thầy Long",
+            "questionHighlight": "Ben",
+            "answerHighlight": "Mr Long",
+            "speakingCueVi": "Giới thiệu thầy Long đứng ở đằng kia. Con hãy nói to nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Đây là Mai.",
+            "answerVi": "Kia là cô Hoa.",
+            "labelVi": "cô Hoa",
+            "questionHighlight": "Mai",
+            "answerHighlight": "Ms Hoa",
+            "speakingCueVi": "Giới thiệu cô Hoa đứng ở đằng kia. Con thử nói nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Đây là Ben.",
+            "answerVi": "Chào Ben.",
+            "labelVi": "bạn Ben",
+            "questionHighlight": "This is Ben",
+            "answerHighlight": "Hi, Ben",
+            "speakingCueVi": "Chào bạn Ben khi được giới thiệu nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Đây là Mai.",
+            "answerVi": "Chào Mai.",
+            "labelVi": "bạn Mai",
+            "questionHighlight": "This is Mai",
+            "answerHighlight": "Hello, Mai",
+            "speakingCueVi": "Chào bạn Mai thật thân thiện nhé!"
+          }
+        }
+      },
+      "e3-u03-l2-p1": {
+        "title": "Hỏi và xác nhận đây / kia có phải ai không",
+        "question": "Is this / that [tên]?",
+        "answer": "Yes, it is. / No, it isn't.",
+        "tip": "Đúng thì đáp \"Yes, it is.\", sai thì đáp \"No, it isn't.\" rồi nói tên đúng nhé!",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Đây có phải là Linh không?",
+            "answerVi": "Đúng rồi.",
+            "labelVi": "đúng (Linh)",
+            "questionHighlight": "Linh",
+            "answerHighlight": "Yes, it is",
+            "speakingCueVi": "Xác nhận đúng là bạn Linh. Con hãy nói \"Yes, it is.\" nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Kia có phải là Bill không?",
+            "answerVi": "Không phải đâu.",
+            "labelVi": "không phải (Bill)",
+            "questionHighlight": "Bill",
+            "answerHighlight": "No, it isn't",
+            "speakingCueVi": "Trả lời không phải là bạn Bill. Con thử nói nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Đây có phải là Ben không?",
+            "answerVi": "Không phải đâu.",
+            "labelVi": "không phải (Ben)",
+            "questionHighlight": "Ben",
+            "answerHighlight": "No, it isn't",
+            "speakingCueVi": "Lắc đầu và nói \"No, it isn't.\" nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Kia có phải là Nam không?",
+            "answerVi": "Không phải đâu. Đó là Minh.",
+            "labelVi": "không phải (Minh)",
+            "questionHighlight": "Nam",
+            "answerHighlight": "It's Minh",
+            "speakingCueVi": "Nói không phải Nam mà là Minh nhé!"
+          }
+        }
+      }
+    }
+  }
+}

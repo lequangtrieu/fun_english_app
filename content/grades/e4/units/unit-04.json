@@ -1,0 +1,816 @@
+{
+  "id": "unit-04",
+  "grade": "e4",
+  "semester": "hk1",
+  "number": 4,
+  "titleEn": "My birthday party",
+  "titleVi": "Bữa tiệc sinh nhật của mình",
+  "summaryVi": "Học các tháng trong năm, hỏi đáp sinh nhật vào tháng nào (When's your birthday?) và hỏi đáp món ăn, đồ uống muốn dùng trong tiệc sinh nhật.",
+  "icon": "🎂",
+  "themeColor": "#A855F7",
+  "vocab": [
+    {
+      "id": "e4-u04-january",
+      "word": "January",
+      "partOfSpeech": "n",
+      "ipa": "/ˈdʒænjuəri/",
+      "meaningVi": "tháng Một",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-04/january.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-04/january.mp3",
+      "exampleEn": "It's in January.",
+      "exampleVi": "Sinh nhật mình vào tháng Một.",
+      "tags": [
+        "hk1",
+        "unit-04"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-04/l1-p02.mp3"
+    },
+    {
+      "id": "e4-u04-february",
+      "word": "February",
+      "partOfSpeech": "n",
+      "ipa": "/ˈfebruəri/",
+      "meaningVi": "tháng Hai",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-04/february.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-04/february.mp3",
+      "exampleEn": "It's in February.",
+      "exampleVi": "Sinh nhật mình vào tháng Hai.",
+      "tags": [
+        "hk1",
+        "unit-04"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-04/l1-p04.mp3"
+    },
+    {
+      "id": "e4-u04-march",
+      "word": "March",
+      "partOfSpeech": "n",
+      "ipa": "/mɑːtʃ/",
+      "meaningVi": "tháng Ba",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-04/march.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-04/march.mp3",
+      "exampleEn": "It's in March.",
+      "exampleVi": "Sinh nhật mình vào tháng Ba.",
+      "tags": [
+        "hk1",
+        "unit-04"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-04/l1-p06.mp3"
+    },
+    {
+      "id": "e4-u04-april",
+      "word": "April",
+      "partOfSpeech": "n",
+      "ipa": "/ˈeɪprəl/",
+      "meaningVi": "tháng Tư",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-04/april.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-04/april.mp3",
+      "exampleEn": "It's in April.",
+      "exampleVi": "Sinh nhật mình vào tháng Tư.",
+      "tags": [
+        "hk1",
+        "unit-04"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-04/l1-p08.mp3"
+    },
+    {
+      "id": "e4-u04-some-chips",
+      "word": "some chips",
+      "partOfSpeech": "n",
+      "ipa": "/sʌm tʃɪps/",
+      "meaningVi": "khoai tây rán",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-04/chips.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-04/some-chips.mp3",
+      "exampleEn": "I want some chips.",
+      "exampleVi": "Mình muốn một ít khoai tây rán.",
+      "tags": [
+        "hk1",
+        "unit-04"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-04/l2-p02.mp3"
+    },
+    {
+      "id": "e4-u04-some-lemonade",
+      "word": "some lemonade",
+      "partOfSpeech": "n",
+      "ipa": "/sʌm ˌleməˈneɪd/",
+      "meaningVi": "nước chanh",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-04/lemonade.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-04/some-lemonade.mp3",
+      "exampleEn": "I want some lemonade.",
+      "exampleVi": "Mình muốn một ít nước chanh.",
+      "tags": [
+        "hk1",
+        "unit-04"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-04/l2-p06.mp3"
+    },
+    {
+      "id": "e4-u04-some-water",
+      "word": "some water",
+      "partOfSpeech": "n",
+      "ipa": "/sʌm ˈwɔːtə(r)/",
+      "meaningVi": "nước",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-04/water.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-04/some-water.mp3",
+      "exampleEn": "I want some water.",
+      "exampleVi": "Mình muốn một ít nước.",
+      "tags": [
+        "hk1",
+        "unit-04"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-04/l2-p08.mp3"
+    },
+    {
+      "id": "e4-u04-some-grapes",
+      "word": "some grapes",
+      "partOfSpeech": "phrase",
+      "ipa": "/sʌm ɡreɪps/",
+      "meaningVi": "một ít nho",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-04/grape.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-04/some-grapes.mp3",
+      "exampleEn": "I want some grapes.",
+      "exampleVi": "Mình muốn một ít nho.",
+      "tags": [
+        "hk1",
+        "unit-04"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-04/l2-p04.mp3"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e4-u04-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi và trả lời sinh nhật vào tháng nào",
+      "questionTemplate": "When's your birthday?",
+      "answerTemplate": "It's in _______.",
+      "grammarTipVi": "Trước các tháng trong năm luôn dùng giới từ \"in\" và viết hoa chữ cái đầu của tháng (It's in January / February / March / April).",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "January",
+              "vi": "tháng Một",
+              "questionEn": "When's your birthday?",
+              "answerEn": "It's in January.",
+              "imageUrl": "/media/e4/vocab/unit-04/january.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-04/l1-p02.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-04/l1-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "February",
+              "vi": "tháng Hai",
+              "questionEn": "When's your birthday?",
+              "answerEn": "It's in February.",
+              "imageUrl": "/media/e4/vocab/unit-04/february.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-04/l1-p04.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-04/l1-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "March",
+              "vi": "tháng Ba",
+              "questionEn": "When's your birthday?",
+              "answerEn": "It's in March.",
+              "imageUrl": "/media/e4/vocab/unit-04/march.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-04/l1-p06.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-04/l1-p05.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "April",
+              "vi": "tháng Tư",
+              "questionEn": "When's your birthday?",
+              "answerEn": "It's in April.",
+              "imageUrl": "/media/e4/vocab/unit-04/april.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-04/l1-p08.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-04/l1-p07.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Nam",
+          "gender": "boy",
+          "en": "Hi, Lucy.",
+          "vi": "Chào Lucy.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-04/l1-d01.mp3"
+        },
+        {
+          "speaker": "Nam",
+          "gender": "boy",
+          "en": "What are you doing?",
+          "vi": "Cậu đang làm gì thế?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-04/l1-d02.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "I'm making a hat for my birthday party.",
+          "vi": "Mình đang làm một chiếc mũ cho bữa tiệc sinh nhật của mình.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-04/l1-d03.mp3"
+        },
+        {
+          "speaker": "Nam",
+          "gender": "boy",
+          "en": "When's your birthday?",
+          "vi": "Sinh nhật của cậu vào khi nào?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-04/l1-d04.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "It's in May.",
+          "vi": "Vào tháng Năm.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-04/l1-d05.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e4-u04-l2-p1",
+      "lesson": 2,
+      "titleVi": "Hỏi và trả lời muốn ăn / uống gì",
+      "questionTemplate": "What do you want to eat / drink?",
+      "answerTemplate": "I want _______.",
+      "grammarTipVi": "Hỏi đồ ăn dùng \"eat\" (What do you want to eat?), hỏi đồ uống dùng \"drink\" (What do you want to drink?). Trả lời: \"I want some ...\".",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "eat → some chips",
+              "vi": "ăn → khoai tây rán",
+              "questionEn": "What do you want to eat?",
+              "answerEn": "I want some chips.",
+              "imageUrl": "/media/e4/vocab/unit-04/chips.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-04/l2-p02.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-04/l2-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "eat → some grapes",
+              "vi": "ăn → một ít nho",
+              "questionEn": "What do you want to eat?",
+              "answerEn": "I want some grapes.",
+              "imageUrl": "/media/e4/vocab/unit-04/grape.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-04/l2-p04.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-04/l2-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "drink → some lemonade",
+              "vi": "uống → nước chanh",
+              "questionEn": "What do you want to drink?",
+              "answerEn": "I want some lemonade.",
+              "imageUrl": "/media/e4/vocab/unit-04/lemonade.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-04/l2-p06.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-04/l2-p05.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "drink → some water",
+              "vi": "uống → nước",
+              "questionEn": "What do you want to drink?",
+              "answerEn": "I want some water.",
+              "imageUrl": "/media/e4/vocab/unit-04/water.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-04/l2-p08.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-04/l2-p07.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Nam",
+          "gender": "boy",
+          "en": "Happy birthday, Lucy!",
+          "vi": "Chúc mừng sinh nhật Lucy!",
+          "audioUrl": "/media/e4/audio/dialogues/unit-04/l2-d01.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "Thank you.",
+          "vi": "Cảm ơn cậu.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-04/l2-d02.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "What do you want to eat, Nam?",
+          "vi": "Cậu muốn ăn gì, Nam?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-04/l2-d03.mp3"
+        },
+        {
+          "speaker": "Nam",
+          "gender": "boy",
+          "en": "I want some jam.",
+          "vi": "Mình muốn một ít mứt.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-04/l2-d04.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "What do you want to drink?",
+          "vi": "Cậu muốn uống gì?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-04/l2-d05.mp3"
+        },
+        {
+          "speaker": "Nam",
+          "gender": "boy",
+          "en": "I want some juice.",
+          "vi": "Mình muốn một ít nước ép.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-04/l2-d06.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e4-u04-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-04",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-04/march.mp3",
+      "transcript": "March",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e4/vocab/unit-04/lemonade.webp",
+          "label": "some lemonade"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e4/vocab/unit-04/march.webp",
+          "label": "March"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e4/vocab/unit-04/grape.webp",
+          "label": "some grapes"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"March\" nghĩa là \"tháng Ba\"."
+    },
+    {
+      "id": "e4-u04-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-04",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-04/april.mp3",
+      "transcript": "April",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e4/vocab/unit-04/lemonade.webp",
+          "label": "some lemonade"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e4/vocab/unit-04/water.webp",
+          "label": "some water"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e4/vocab/unit-04/april.webp",
+          "label": "April"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"April\" nghĩa là \"tháng Tư\"."
+    },
+    {
+      "id": "e4-u04-std-03",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-04",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-04/january.mp3",
+      "transcript": "January",
+      "imageUrl": "/media/e4/vocab/unit-04/january.webp",
+      "pictureLabel": "January",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"January\" (tháng Một) khớp với tranh."
+    },
+    {
+      "id": "e4-u04-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-04",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-04/some-chips.mp3",
+      "transcript": "some chips",
+      "imageUrl": "/media/e4/vocab/unit-04/grape.webp",
+      "pictureLabel": "some grapes",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"some chips\" (khoai tây rán), còn tranh là \"some grapes\" (một ít nho)."
+    },
+    {
+      "id": "e4-u04-std-05",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-04",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e4/vocab/unit-04/chips.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-04/some-chips.mp3",
+      "options": [
+        "some chips",
+        "February",
+        "some lemonade",
+        "some water"
+      ],
+      "answer": "some chips",
+      "explanationVi": "Bức tranh minh họa cho \"some chips\" (khoai tây rán)."
+    },
+    {
+      "id": "e4-u04-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-04",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e4/vocab/unit-04/february.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-04/february.mp3",
+      "options": [
+        "March",
+        "some chips",
+        "April",
+        "February"
+      ],
+      "answer": "February",
+      "explanationVi": "Bức tranh minh họa cho \"February\" (tháng Hai)."
+    },
+    {
+      "id": "e4-u04-std-07",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-04",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "January",
+          "right": "tháng Một",
+          "leftImageUrl": "/media/e4/vocab/unit-04/january.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-04/january.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "February",
+          "right": "tháng Hai",
+          "leftImageUrl": "/media/e4/vocab/unit-04/february.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-04/february.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "March",
+          "right": "tháng Ba",
+          "leftImageUrl": "/media/e4/vocab/unit-04/march.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-04/march.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "April",
+          "right": "tháng Tư",
+          "leftImageUrl": "/media/e4/vocab/unit-04/april.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-04/april.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e4-u04-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-04",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "some chips",
+          "right": "khoai tây rán",
+          "leftImageUrl": "/media/e4/vocab/unit-04/chips.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-04/some-chips.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "some lemonade",
+          "right": "nước chanh",
+          "leftImageUrl": "/media/e4/vocab/unit-04/lemonade.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-04/some-lemonade.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "some water",
+          "right": "nước",
+          "leftImageUrl": "/media/e4/vocab/unit-04/water.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-04/some-water.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "some grapes",
+          "right": "một ít nho",
+          "leftImageUrl": "/media/e4/vocab/unit-04/grape.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-04/some-grapes.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e4-u04-std-09",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-04",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e4/vocab/unit-04/january.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-04/january.mp3",
+      "meaningVi": "tháng Một",
+      "answer": "January",
+      "scrambledLetters": [
+        "u",
+        "a",
+        "y",
+        "r",
+        "n",
+        "j",
+        "a"
+      ],
+      "explanationVi": "Đáp án đúng là \"January\" (tháng Một)."
+    },
+    {
+      "id": "e4-u04-std-10",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-04",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e4/vocab/unit-04/february.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-04/february.mp3",
+      "meaningVi": "tháng Hai",
+      "answer": "February",
+      "scrambledLetters": [
+        "y",
+        "r",
+        "a",
+        "e",
+        "r",
+        "u",
+        "b",
+        "f"
+      ],
+      "explanationVi": "Đáp án đúng là \"February\" (tháng Hai)."
+    },
+    {
+      "id": "e4-u04-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-04",
+      "promptEn": "Choose the best answer.",
+      "promptVi": "Chọn câu trả lời phù hợp nhất với câu hỏi của Lucy nhé!",
+      "questionText": "Lucy: What do you want to drink, Nam?\nNam: ________________________",
+      "options": [
+        {
+          "id": "a",
+          "text": "I want some chips."
+        },
+        {
+          "id": "b",
+          "text": "I want some grapes."
+        },
+        {
+          "id": "c",
+          "text": "I want some lemonade."
+        },
+        {
+          "id": "d",
+          "text": "It's in May."
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Giỏi lắm! Câu hỏi dùng \"drink\" (uống) nên ta chọn đồ uống là \"I want some lemonade.\" (nước chanh)."
+    },
+    {
+      "id": "e4-u04-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-04",
+      "promptEn": "Read the dialogue and choose the correct answer.",
+      "promptVi": "Đọc đoạn hội thoại và xem sinh nhật Lucy vào tháng mấy nhé!",
+      "questionText": "Nam: What are you doing, Lucy?\nLucy: I'm making a hat for my birthday party.\nNam: When's your birthday?\nLucy: It's in May.\n→ When's Lucy's birthday?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It's in March."
+        },
+        {
+          "id": "b",
+          "text": "It's in April."
+        },
+        {
+          "id": "c",
+          "text": "It's in May."
+        },
+        {
+          "id": "d",
+          "text": "It's in January."
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Xuất sắc! Lucy nói \"It's in May\", nghĩa là sinh nhật của bạn ấy vào tháng Năm."
+    },
+    {
+      "id": "e4-u04-adv-03",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-04",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Điền giới từ đúng trước tháng trong năm nhé!",
+      "sentenceWithBlank": "When's your birthday? — It's _____ April.",
+      "acceptedAnswers": [
+        "in"
+      ],
+      "explanationVi": "Chính xác! Trước các tháng trong năm, chúng ta dùng giới từ \"in\" (in April)."
+    },
+    {
+      "id": "e4-u04-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-04",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Điền từ còn thiếu để hoàn thành câu hỏi muốn ăn gì nhé!",
+      "sentenceWithBlank": "What do you want to _____? — I want some chips.",
+      "acceptedAnswers": [
+        "eat"
+      ],
+      "explanationVi": "Tuyệt vời! Khoai tây rán (chips) là đồ ăn nên ta dùng động từ \"eat\"."
+    },
+    {
+      "id": "e4-u04-adv-05",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-04",
+      "promptEn": "Reorder the words to make a correct sentence.",
+      "promptVi": "Sắp xếp các từ thành câu hỏi sinh nhật hoàn chỉnh nhé!",
+      "hintVi": "Sinh nhật của cậu vào khi nào?",
+      "chunks": [
+        "birthday?",
+        "When's",
+        "your"
+      ],
+      "acceptedSentences": [
+        "When's your birthday?",
+        "When is your birthday?"
+      ],
+      "explanationVi": "Rất giỏi! Câu hỏi đúng là \"When's your birthday?\""
+    },
+    {
+      "id": "e4-u04-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-04",
+      "promptEn": "Reorder the words to make a correct sentence.",
+      "promptVi": "Sắp xếp các từ thành câu trả lời hoàn chỉnh nhé!",
+      "hintVi": "Mình muốn một ít nước chanh.",
+      "chunks": [
+        "some",
+        "I",
+        "lemonade.",
+        "want"
+      ],
+      "acceptedSentences": [
+        "I want some lemonade."
+      ],
+      "explanationVi": "Tuyệt lắm! Câu hoàn chỉnh là \"I want some lemonade.\""
+    }
+  ],
+  "guided": {
+    "lessons": {
+      "e4-u04-l1-p1": {
+        "title": "Hỏi và trả lời sinh nhật vào tháng nào",
+        "question": "When's your birthday?",
+        "answer": "It's in [tháng].",
+        "tip": "Dùng giới từ in trước tháng và viết hoa chữ cái đầu (in January, in February, in March, in April).",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Sinh nhật của cậu vào khi nào?",
+            "answerVi": "Sinh nhật mình vào tháng Một.",
+            "labelVi": "tháng Một",
+            "questionHighlight": "birthday",
+            "answerHighlight": "January",
+            "speakingCueVi": "Nói sinh nhật em vào tháng Một nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Sinh nhật của cậu vào khi nào?",
+            "answerVi": "Sinh nhật mình vào tháng Hai.",
+            "labelVi": "tháng Hai",
+            "questionHighlight": "birthday",
+            "answerHighlight": "February",
+            "speakingCueVi": "Nói sinh nhật em vào tháng Hai nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Sinh nhật của cậu vào khi nào?",
+            "answerVi": "Sinh nhật mình vào tháng Ba.",
+            "labelVi": "tháng Ba",
+            "questionHighlight": "birthday",
+            "answerHighlight": "March",
+            "speakingCueVi": "Nói sinh nhật em vào tháng Ba nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Sinh nhật của cậu vào khi nào?",
+            "answerVi": "Sinh nhật mình vào tháng Tư.",
+            "labelVi": "tháng Tư",
+            "questionHighlight": "birthday",
+            "answerHighlight": "April",
+            "speakingCueVi": "Nói sinh nhật em vào tháng Tư nhé!"
+          }
+        }
+      },
+      "e4-u04-l2-p1": {
+        "title": "Hỏi và trả lời muốn ăn / uống gì",
+        "question": "What do you want to eat / drink?",
+        "answer": "I want some [món ăn / đồ uống].",
+        "tip": "Đồ ăn dùng eat (chips, grapes), đồ uống dùng drink (lemonade, water).",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Cậu muốn ăn gì?",
+            "answerVi": "Mình muốn một ít khoai tây rán.",
+            "labelVi": "khoai tây rán",
+            "questionHighlight": "eat",
+            "answerHighlight": "some chips",
+            "speakingCueVi": "Nói em muốn một ít khoai tây rán nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Cậu muốn ăn gì?",
+            "answerVi": "Mình muốn một ít nho.",
+            "labelVi": "một ít nho",
+            "questionHighlight": "eat",
+            "answerHighlight": "some grapes",
+            "speakingCueVi": "Nói em muốn một ít nho nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Cậu muốn uống gì?",
+            "answerVi": "Mình muốn một ít nước chanh.",
+            "labelVi": "nước chanh",
+            "questionHighlight": "drink",
+            "answerHighlight": "some lemonade",
+            "speakingCueVi": "Nói em muốn một ít nước chanh nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Cậu muốn uống gì?",
+            "answerVi": "Mình muốn một ít nước.",
+            "labelVi": "nước",
+            "questionHighlight": "drink",
+            "answerHighlight": "some water",
+            "speakingCueVi": "Nói em muốn một ít nước nhé!"
+          }
+        }
+      }
+    }
+  }
+}

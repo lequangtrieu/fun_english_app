@@ -1,0 +1,800 @@
+{
+  "id": "unit-17",
+  "grade": "e4",
+  "semester": "hk2",
+  "number": 17,
+  "titleEn": "In the city",
+  "titleVi": "Trong thành phố",
+  "summaryVi": "Học từ vựng biển báo và hướng đi trong thành phố; hỏi ý nghĩa biển báo giao thông và hỏi đường đến các địa điểm.",
+  "icon": "🚦",
+  "themeColor": "#EC4899",
+  "vocab": [
+    {
+      "id": "e4-u17-stop",
+      "word": "stop",
+      "partOfSpeech": "v",
+      "ipa": "/stɒp/",
+      "meaningVi": "dừng lại",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-17/stop.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-17/stop.mp3",
+      "exampleEn": "It says 'stop'.",
+      "exampleVi": "Biển báo ghi \"dừng lại\".",
+      "tags": [
+        "hk2",
+        "unit-17"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-17/l1-p02.mp3"
+    },
+    {
+      "id": "e4-u17-go-straight",
+      "word": "go straight",
+      "partOfSpeech": "v. phr.",
+      "ipa": "/ɡəʊ streɪt/",
+      "meaningVi": "đi thẳng",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-17/go-straight.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-17/go-straight.mp3",
+      "exampleEn": "It says 'go straight'.",
+      "exampleVi": "Biển báo ghi \"đi thẳng\".",
+      "tags": [
+        "hk2",
+        "unit-17"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-17/l1-p04.mp3"
+    },
+    {
+      "id": "e4-u17-turn-right",
+      "word": "turn right",
+      "partOfSpeech": "v. phr.",
+      "ipa": "/tɜːn ˈraɪt/",
+      "meaningVi": "rẽ phải",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-17/turn-right.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-17/turn-right.mp3",
+      "exampleEn": "It says 'turn right'.",
+      "exampleVi": "Biển báo ghi \"rẽ phải\".",
+      "tags": [
+        "hk2",
+        "unit-17"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-17/l1-p06.mp3"
+    },
+    {
+      "id": "e4-u17-turn-left",
+      "word": "turn left",
+      "partOfSpeech": "v. phr.",
+      "ipa": "/tɜːn ˈleft/",
+      "meaningVi": "rẽ trái",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-17/turn-left.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-17/turn-left.mp3",
+      "exampleEn": "It says 'turn left'.",
+      "exampleVi": "Biển báo ghi \"rẽ trái\".",
+      "tags": [
+        "hk2",
+        "unit-17"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-17/l1-p08.mp3"
+    },
+    {
+      "id": "e4-u17-go-straight-l2",
+      "word": "go straight",
+      "partOfSpeech": "v. phr.",
+      "ipa": "/ɡəʊ streɪt/",
+      "meaningVi": "đi thẳng",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-17/go-straight.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-17/go-straight.mp3",
+      "exampleEn": "Go straight.",
+      "exampleVi": "Hãy đi thẳng.",
+      "tags": [
+        "hk2",
+        "unit-17"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-17/l2-p02.mp3"
+    },
+    {
+      "id": "e4-u17-turn-right-l2",
+      "word": "turn right",
+      "partOfSpeech": "v. phr.",
+      "ipa": "/tɜːn ˈraɪt/",
+      "meaningVi": "rẽ phải",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-17/turn-right.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-17/turn-right.mp3",
+      "exampleEn": "Turn right.",
+      "exampleVi": "Hãy rẽ phải.",
+      "tags": [
+        "hk2",
+        "unit-17"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-17/l2-p04.mp3"
+    },
+    {
+      "id": "e4-u17-turn-left-l2",
+      "word": "turn left",
+      "partOfSpeech": "v. phr.",
+      "ipa": "/tɜːn ˈleft/",
+      "meaningVi": "rẽ trái",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-17/turn-left.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-17/turn-left.mp3",
+      "exampleEn": "Turn left.",
+      "exampleVi": "Hãy rẽ trái.",
+      "tags": [
+        "hk2",
+        "unit-17"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-17/l2-p06.mp3"
+    },
+    {
+      "id": "e4-u17-turn-round",
+      "word": "turn round",
+      "partOfSpeech": "v. phr.",
+      "ipa": "/tɜːn ˈraʊnd/",
+      "meaningVi": "quay lại, đổi hướng ngược lại",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-17/turn-round.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-17/turn-round.mp3",
+      "exampleEn": "Turn round.",
+      "exampleVi": "Hãy quay lại.",
+      "tags": [
+        "hk2",
+        "unit-17"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-17/l2-p08.mp3"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e4-u17-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi và trả lời ý nghĩa của biển báo giao thông",
+      "questionTemplate": "What does it say?",
+      "answerTemplate": "It says '_______'.",
+      "grammarTipVi": "Chủ ngữ \"It\" là số ít nên trong câu trả lời ta thêm \"s\" thành \"It says...\".",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "stop",
+              "vi": "dừng lại",
+              "questionEn": "What does it say?",
+              "answerEn": "It says 'stop'.",
+              "imageUrl": "/media/e4/vocab/unit-17/stop.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-17/l1-p02.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-17/l1-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "go straight",
+              "vi": "đi thẳng",
+              "questionEn": "What does it say?",
+              "answerEn": "It says 'go straight'.",
+              "imageUrl": "/media/e4/vocab/unit-17/go-straight.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-17/l1-p04.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-17/l1-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "turn right",
+              "vi": "rẽ phải",
+              "questionEn": "What does it say?",
+              "answerEn": "It says 'turn right'.",
+              "imageUrl": "/media/e4/vocab/unit-17/turn-right.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-17/l1-p06.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-17/l1-p05.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "turn left",
+              "vi": "rẽ trái",
+              "questionEn": "What does it say?",
+              "answerEn": "It says 'turn left'.",
+              "imageUrl": "/media/e4/vocab/unit-17/turn-left.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-17/l1-p08.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-17/l1-p07.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Teacher",
+          "gender": "man",
+          "en": "What does it say?",
+          "vi": "Biển báo này ghi gì?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-17/l1-d01.mp3"
+        },
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "It says 'go'.",
+          "vi": "Biển báo ghi \"đi\".",
+          "audioUrl": "/media/e4/audio/dialogues/unit-17/l1-d02.mp3"
+        },
+        {
+          "speaker": "Teacher",
+          "gender": "man",
+          "en": "What does it say?",
+          "vi": "Biển báo này ghi gì?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-17/l1-d03.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "It says 'stop'.",
+          "vi": "Biển báo ghi \"dừng lại\".",
+          "audioUrl": "/media/e4/audio/dialogues/unit-17/l1-d04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e4-u17-l2-p1",
+      "lesson": 2,
+      "titleVi": "Hỏi đường và chỉ đường trong thành phố",
+      "questionTemplate": "How can I get to the _______?",
+      "answerTemplate": "_______.",
+      "grammarTipVi": "Dùng \"How can I get to the + địa điểm?\" để hỏi đường. Trả lời bằng câu mệnh lệnh bắt đầu bằng động từ nguyên mẫu (Go straight / Turn right / Turn left / Turn round).",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "go straight",
+              "vi": "đi thẳng",
+              "questionEn": "How can I get to the bookshop?",
+              "answerEn": "Go straight.",
+              "imageUrl": "/media/e4/vocab/unit-17/go-straight.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-17/l2-p02.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-17/l2-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "turn right",
+              "vi": "rẽ phải",
+              "questionEn": "How can I get to the supermarket?",
+              "answerEn": "Turn right.",
+              "imageUrl": "/media/e4/vocab/unit-17/turn-right.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-17/l2-p04.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-17/l2-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "turn left",
+              "vi": "rẽ trái",
+              "questionEn": "How can I get to the cinema?",
+              "answerEn": "Turn left.",
+              "imageUrl": "/media/e4/vocab/unit-17/turn-left.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-17/l2-p06.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-17/l2-p05.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "turn round",
+              "vi": "quay lại, đổi hướng ngược lại",
+              "questionEn": "How can I get to the bakery?",
+              "answerEn": "Turn round.",
+              "imageUrl": "/media/e4/vocab/unit-17/turn-round.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-17/l2-p08.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-17/l2-p07.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Mary",
+          "gender": "girl",
+          "en": "We want to buy some books.",
+          "vi": "Chúng cháu muốn mua một vài quyển sách.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-17/l2-d01.mp3"
+        },
+        {
+          "speaker": "Man",
+          "gender": "man",
+          "en": "There's a bookshop in Hoa Binh Street.",
+          "vi": "Có một hiệu sách ở phố Hòa Bình.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-17/l2-d02.mp3"
+        },
+        {
+          "speaker": "Mary",
+          "gender": "girl",
+          "en": "How can we get there?",
+          "vi": "Chúng cháu đi đến đó bằng cách nào ạ?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-17/l2-d03.mp3"
+        },
+        {
+          "speaker": "Man",
+          "gender": "man",
+          "en": "Go straight and turn left.",
+          "vi": "Các cháu cứ đi thẳng rồi rẽ trái nhé.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-17/l2-d04.mp3"
+        },
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "Thank you.",
+          "vi": "Cháu cảm ơn chú ạ.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-17/l2-d05.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e4-u17-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-17",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-17/turn-right.mp3",
+      "transcript": "turn right",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e4/vocab/unit-17/go-straight.webp",
+          "label": "go straight"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e4/vocab/unit-17/turn-left.webp",
+          "label": "turn left"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e4/vocab/unit-17/turn-right.webp",
+          "label": "turn right"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"turn right\" nghĩa là \"rẽ phải\"."
+    },
+    {
+      "id": "e4-u17-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-17",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-17/turn-round.mp3",
+      "transcript": "turn round",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e4/vocab/unit-17/turn-round.webp",
+          "label": "turn round"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e4/vocab/unit-17/turn-left.webp",
+          "label": "turn left"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e4/vocab/unit-17/go-straight.webp",
+          "label": "go straight"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"turn round\" nghĩa là \"quay lại, đổi hướng ngược lại\"."
+    },
+    {
+      "id": "e4-u17-std-03",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-17",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-17/turn-left.mp3",
+      "transcript": "turn left",
+      "imageUrl": "/media/e4/vocab/unit-17/turn-left.webp",
+      "pictureLabel": "turn left",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"turn left\" (rẽ trái) khớp với tranh."
+    },
+    {
+      "id": "e4-u17-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-17",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-17/turn-right.mp3",
+      "transcript": "turn right",
+      "imageUrl": "/media/e4/vocab/unit-17/turn-left.webp",
+      "pictureLabel": "turn left",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"turn right\" (rẽ phải), còn tranh là \"turn left\" (rẽ trái)."
+    },
+    {
+      "id": "e4-u17-std-05",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-17",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e4/vocab/unit-17/turn-right.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-17/turn-right.mp3",
+      "options": [
+        "go straight",
+        "turn right",
+        "turn round",
+        "turn left"
+      ],
+      "answer": "turn right",
+      "explanationVi": "Bức tranh minh họa cho \"turn right\" (rẽ phải)."
+    },
+    {
+      "id": "e4-u17-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-17",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e4/vocab/unit-17/turn-left.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-17/turn-left.mp3",
+      "options": [
+        "go straight",
+        "turn left",
+        "stop",
+        "turn right"
+      ],
+      "answer": "turn left",
+      "explanationVi": "Bức tranh minh họa cho \"turn left\" (rẽ trái)."
+    },
+    {
+      "id": "e4-u17-std-07",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-17",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "stop",
+          "right": "dừng lại",
+          "leftImageUrl": "/media/e4/vocab/unit-17/stop.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-17/stop.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "go straight",
+          "right": "đi thẳng",
+          "leftImageUrl": "/media/e4/vocab/unit-17/go-straight.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-17/go-straight.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "turn right",
+          "right": "rẽ phải",
+          "leftImageUrl": "/media/e4/vocab/unit-17/turn-right.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-17/turn-right.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "turn left",
+          "right": "rẽ trái",
+          "leftImageUrl": "/media/e4/vocab/unit-17/turn-left.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-17/turn-left.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e4-u17-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-17",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "go straight",
+          "right": "đi thẳng",
+          "leftImageUrl": "/media/e4/vocab/unit-17/go-straight.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-17/go-straight.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "turn right",
+          "right": "rẽ phải",
+          "leftImageUrl": "/media/e4/vocab/unit-17/turn-right.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-17/turn-right.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "turn left",
+          "right": "rẽ trái",
+          "leftImageUrl": "/media/e4/vocab/unit-17/turn-left.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-17/turn-left.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "turn round",
+          "right": "quay lại, đổi hướng ngược lại",
+          "leftImageUrl": "/media/e4/vocab/unit-17/turn-round.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-17/turn-round.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e4-u17-std-09",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-17",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e4/vocab/unit-17/stop.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-17/stop.mp3",
+      "meaningVi": "dừng lại",
+      "answer": "stop",
+      "scrambledLetters": [
+        "o",
+        "s",
+        "t",
+        "p"
+      ],
+      "explanationVi": "Đáp án đúng là \"stop\" (dừng lại)."
+    },
+    {
+      "id": "e4-u17-std-10",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-17",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e4/vocab/unit-17/go-straight.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-17/go-straight.mp3",
+      "meaningVi": "đi thẳng",
+      "answer": "go straight",
+      "scrambledLetters": [
+        "s",
+        "r",
+        "g",
+        "t",
+        "g",
+        "a",
+        "t",
+        "h",
+        "i",
+        "o"
+      ],
+      "explanationVi": "Đáp án đúng là \"go straight\" (đi thẳng)."
+    },
+    {
+      "id": "e4-u17-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-17",
+      "promptEn": "Choose the correct answer.",
+      "promptVi": "Chọn câu trả lời phù hợp nhất với câu hỏi đường nhé!",
+      "questionText": "Mary: How can I get to the cinema?\nMan: ________________________",
+      "options": [
+        {
+          "id": "a",
+          "text": "Go straight and turn left."
+        },
+        {
+          "id": "b",
+          "text": "It was sunny."
+        },
+        {
+          "id": "c",
+          "text": "It says 'stop'."
+        },
+        {
+          "id": "d",
+          "text": "Yes, I can."
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Giỏi lắm! Khi ai đó hỏi đường \"How can I get to...?\", ta chỉ hướng bằng câu mệnh lệnh như \"Go straight and turn left.\"."
+    },
+    {
+      "id": "e4-u17-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-17",
+      "promptEn": "Read the dialogue and choose the correct answer.",
+      "promptVi": "Đọc đoạn hội thoại và chọn đúng hướng đi đến hiệu sách nhé!",
+      "questionText": "Bill: How can we get to the bookshop in Hoa Binh Street?\nMan: Go straight and turn right.\n→ How can they get to the bookshop?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Turn round."
+        },
+        {
+          "id": "b",
+          "text": "Stop and turn left."
+        },
+        {
+          "id": "c",
+          "text": "Go straight and turn right."
+        },
+        {
+          "id": "d",
+          "text": "Turn left and stop."
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Xuất sắc! Chú ấy chỉ đường rất rõ: \"Go straight and turn right.\" (Đi thẳng rồi rẽ phải)."
+    },
+    {
+      "id": "e4-u17-adv-03",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-17",
+      "promptEn": "Type the missing word to complete the sentence.",
+      "promptVi": "Điền 1 từ còn thiếu để hoàn thành câu nói ý nghĩa biển báo nhé!",
+      "sentenceWithBlank": "What does it say? — It _____ 'stop'.",
+      "acceptedAnswers": [
+        "says"
+      ],
+      "explanationVi": "Chuẩn rồi! Chủ ngữ \"It\" đi với động từ thêm -s: \"It says 'stop'.\"."
+    },
+    {
+      "id": "e4-u17-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-17",
+      "promptEn": "Type the missing word to complete the question.",
+      "promptVi": "Điền 1 từ còn thiếu để hoàn thành câu hỏi đường nhé!",
+      "sentenceWithBlank": "How can I _____ to the supermarket?",
+      "acceptedAnswers": [
+        "get"
+      ],
+      "explanationVi": "Rất tốt! Cụm từ hỏi đường là \"How can I get to the...?\"."
+    },
+    {
+      "id": "e4-u17-adv-05",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-17",
+      "promptEn": "Reorder the words to make a complete question.",
+      "promptVi": "Sắp xếp các từ thành câu hỏi đường đến hiệu bánh mì nhé!",
+      "hintVi": "Mình đi đến hiệu bánh mì bằng cách nào?",
+      "chunks": [
+        "get",
+        "How",
+        "I",
+        "can",
+        "to",
+        "the bakery?"
+      ],
+      "acceptedSentences": [
+        "How can I get to the bakery?"
+      ],
+      "explanationVi": "Tuyệt vời! Câu hỏi đúng là: How can I get to the bakery?"
+    },
+    {
+      "id": "e4-u17-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-17",
+      "promptEn": "Reorder the words to make a complete sentence.",
+      "promptVi": "Sắp xếp các từ thành câu chỉ đường hoàn chỉnh nhé!",
+      "hintVi": "Hãy đi thẳng và rẽ trái.",
+      "chunks": [
+        "and",
+        "straight",
+        "turn",
+        "Go",
+        "left."
+      ],
+      "acceptedSentences": [
+        "Go straight and turn left."
+      ],
+      "explanationVi": "Giỏi quá! Câu chỉ đường đúng là: Go straight and turn left."
+    }
+  ],
+  "guided": {
+    "lessons": {
+      "e4-u17-l1-p1": {
+        "title": "Hỏi đáp ý nghĩa biển báo giao thông",
+        "question": "What does it say?",
+        "answer": "It says 'biển báo'.",
+        "tip": "Nhớ phát âm rõ chữ s ở cuối từ says: It says 'stop'.",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Biển báo này ghi gì?",
+            "answerVi": "Biển báo ghi \"dừng lại\".",
+            "labelVi": "dừng lại",
+            "answerHighlight": "stop",
+            "speakingCueVi": "Nhìn biển báo dừng lại và nói It says 'stop'. nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Biển báo này ghi gì?",
+            "answerVi": "Biển báo ghi \"đi thẳng\".",
+            "labelVi": "đi thẳng",
+            "answerHighlight": "go straight",
+            "speakingCueVi": "Nhìn biển báo đi thẳng và nói It says 'go straight'. nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Biển báo này ghi gì?",
+            "answerVi": "Biển báo ghi \"rẽ phải\".",
+            "labelVi": "rẽ phải",
+            "answerHighlight": "turn right",
+            "speakingCueVi": "Nhìn biển báo rẽ phải và nói It says 'turn right'. nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Biển báo này ghi gì?",
+            "answerVi": "Biển báo ghi \"rẽ trái\".",
+            "labelVi": "rẽ trái",
+            "answerHighlight": "turn left",
+            "speakingCueVi": "Nhìn biển báo rẽ trái và nói It says 'turn left'. nhé!"
+          }
+        }
+      },
+      "e4-u17-l2-p1": {
+        "title": "Hỏi và chỉ đường trong thành phố",
+        "question": "How can I get to the + địa điểm?",
+        "answer": "Go straight. / Turn right. / Turn left. / Turn round.",
+        "tip": "Hỏi đường dùng How can I get to the...?, trả lời ngắn gọn bằng cụm chỉ hướng.",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Mình đi đến hiệu sách bằng cách nào?",
+            "answerVi": "Hãy đi thẳng.",
+            "labelVi": "đi thẳng",
+            "questionHighlight": "bookshop",
+            "answerHighlight": "Go straight",
+            "speakingCueVi": "Nhìn mũi tên chỉ hướng đi thẳng và nói Go straight. nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Mình đi đến siêu thị bằng cách nào?",
+            "answerVi": "Hãy rẽ phải.",
+            "labelVi": "rẽ phải",
+            "questionHighlight": "supermarket",
+            "answerHighlight": "Turn right",
+            "speakingCueVi": "Nhìn mũi tên rẽ phải và nói Turn right. nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Mình đi đến rạp chiếu phim bằng cách nào?",
+            "answerVi": "Hãy rẽ trái.",
+            "labelVi": "rẽ trái",
+            "questionHighlight": "cinema",
+            "answerHighlight": "Turn left",
+            "speakingCueVi": "Nhìn mũi tên rẽ trái và nói Turn left. nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Mình đi đến hiệu bánh mì bằng cách nào?",
+            "answerVi": "Hãy quay lại.",
+            "labelVi": "quay lại",
+            "questionHighlight": "bakery",
+            "answerHighlight": "Turn round",
+            "speakingCueVi": "Nhìn mũi tên quay ngược lại và nói Turn round. nhé!"
+          }
+        }
+      }
+    }
+  }
+}

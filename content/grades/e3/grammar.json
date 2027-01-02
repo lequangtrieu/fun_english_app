@@ -1,0 +1,69 @@
+{
+  "grade": "e3",
+  "titleVi": "Ngữ pháp Trọng tâm Ôn Cuối kỳ (Lớp 3)",
+  "pointsTitleVi": "4 Điểm Ngữ pháp Trọng tâm Lớp 3",
+  "pointsTabLabelVi": "📘 4 Điểm ngữ pháp",
+  "points": [
+    {
+      "id": "greetings-intro",
+      "color": "sky",
+      "badgeVi": "1. Giới thiệu & Hỏi tên, tuổi, bạn bè",
+      "formulaEn": "Hello, I'm... • What's your name? • How old are you? • This is / That is...",
+      "signalsEn": "Unit 1–3: Hello, name, old, years old, this, that",
+      "exampleHtml": {
+        "prefix": "Hello, ",
+        "bold1": "I'm",
+        "mid": " Mai. ",
+        "bold2": "This is",
+        "suffix": " my friend, Ben."
+      },
+      "tipVi": "Dùng \"This is...\" giới thiệu người ở gần, \"That is...\" cho người ở xa; hỏi tuổi đáp \"I'm + số tuổi + years old.\"."
+    },
+    {
+      "id": "school-colours-plural",
+      "color": "amber",
+      "badgeVi": "2. Đồ dùng học tập, Màu sắc & Số ít / Số nhiều",
+      "formulaEn": "Is this / that your...? • What colour is it / are they? • These / Those are...",
+      "signalsEn": "Unit 8–9: colour, it / they, this / that, these / those",
+      "exampleHtml": {
+        "prefix": "What ",
+        "bold1": "colour",
+        "mid": " are they? – ",
+        "bold2": "They're",
+        "suffix": " green."
+      },
+      "tipVi": "Chú ý chính tả Anh–Anh \"colour\". Số ít dùng is it / It's / This / That; số nhiều dùng are they / They're / These / Those."
+    },
+    {
+      "id": "hobbies-pets-toys",
+      "color": "meadow",
+      "badgeVi": "3. Sở thích, Thú cưng & Đồ chơi",
+      "formulaEn": "What's your hobby? – I like + V-ing • Do you have any...? • How many... do you have?",
+      "signalsEn": "Unit 5, 16–17: hobby, like + V-ing, any, how many, have / has",
+      "exampleHtml": {
+        "prefix": "Do you ",
+        "bold1": "have any",
+        "mid": " parrots? – Yes, I do. I ",
+        "bold2": "have",
+        "suffix": " some."
+      },
+      "tipVi": "Sau \"like\" dùng V-ing; sau \"any\" và \"How many\" dùng danh từ số nhiều. He / She đi với \"has\", còn I / You / They đi với \"have\"."
+    },
+    {
+      "id": "present-continuous",
+      "color": "violet",
+      "badgeVi": "4. Hiện tại tiếp diễn (Đang làm gì)",
+      "formulaEn": "What are you doing? – I'm + V-ing • What's he / she doing? – He's / She's + V-ing",
+      "signalsEn": "Unit 18–20: doing, I'm / He's / She's / It's + V-ing",
+      "exampleHtml": {
+        "prefix": "What's he ",
+        "bold1": "doing",
+        "mid": "? – ",
+        "bold2": "He's skating",
+        "suffix": " in the park."
+      },
+      "tipVi": "Luôn đủ to be (am / is / are) trước V-ing. Hỏi một con vật dùng \"What's the ... doing?\" và trả lời \"It's + V-ing.\"."
+    }
+  ],
+  "irregularVerbs": []
+}

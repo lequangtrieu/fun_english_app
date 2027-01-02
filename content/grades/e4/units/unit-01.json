@@ -1,0 +1,895 @@
+{
+  "id": "unit-01",
+  "grade": "e4",
+  "semester": "hk1",
+  "number": 1,
+  "titleEn": "My friends",
+  "titleVi": "Bạn bè của mình",
+  "summaryVi": "Học tên các quốc gia và hỏi đáp bạn bè đến từ đâu với mẫu câu Where are you from? và Where's he / she from?",
+  "icon": "🌍",
+  "themeColor": "#1CB0F6",
+  "vocab": [
+    {
+      "id": "e4-u01-britain",
+      "word": "Britain",
+      "partOfSpeech": "n",
+      "ipa": "/ˈbrɪtn/",
+      "meaningVi": "nước Anh",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-01/britain.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-01/britain.mp3",
+      "exampleEn": "I'm from Britain.",
+      "exampleVi": "Mình đến từ nước Anh.",
+      "tags": [
+        "hk1",
+        "unit-01"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-01/l1-p02.mp3"
+    },
+    {
+      "id": "e4-u01-viet-nam",
+      "word": "Viet Nam",
+      "partOfSpeech": "n",
+      "ipa": "/ˌviːetˈnɑːm/",
+      "meaningVi": "nước Việt Nam",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-01/viet-nam.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-01/viet-nam.mp3",
+      "exampleEn": "I'm from Viet Nam.",
+      "exampleVi": "Mình đến từ nước Việt Nam.",
+      "tags": [
+        "hk1",
+        "unit-01"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-01/l1-p04.mp3"
+    },
+    {
+      "id": "e4-u01-america",
+      "word": "America",
+      "partOfSpeech": "n",
+      "ipa": "/əˈmerɪkə/",
+      "meaningVi": "nước Hoa Kì",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-01/america.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-01/america.mp3",
+      "exampleEn": "I'm from America.",
+      "exampleVi": "Mình đến từ nước Hoa Kì.",
+      "tags": [
+        "hk1",
+        "unit-01"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-01/l1-p06.mp3"
+    },
+    {
+      "id": "e4-u01-australia",
+      "word": "Australia",
+      "partOfSpeech": "n",
+      "ipa": "/ɒˈstreɪliə/",
+      "meaningVi": "nước Ô-xtơ-rây-li-a",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-01/australia.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-01/australia.mp3",
+      "exampleEn": "I'm from Australia.",
+      "exampleVi": "Mình đến từ nước Ô-xtơ-rây-li-a.",
+      "tags": [
+        "hk1",
+        "unit-01"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-01/l1-p08.mp3"
+    },
+    {
+      "id": "e4-u01-singapore",
+      "word": "Singapore",
+      "partOfSpeech": "n",
+      "ipa": "/ˌsɪŋəˈpɔː(r)/",
+      "meaningVi": "nước Xin-ga-po",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-01/singapore.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-01/singapore.mp3",
+      "exampleEn": "He's from Singapore.",
+      "exampleVi": "Cậu ấy đến từ nước Xin-ga-po.",
+      "tags": [
+        "hk1",
+        "unit-01"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-01/l2-p02.mp3"
+    },
+    {
+      "id": "e4-u01-malaysia",
+      "word": "Malaysia",
+      "partOfSpeech": "n",
+      "ipa": "/məˈleɪziə/, /məˈleɪʒə/",
+      "meaningVi": "nước Ma-lay-xi-a",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-01/malaysia.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-01/malaysia.mp3",
+      "exampleEn": "He's from Malaysia.",
+      "exampleVi": "Cậu ấy đến từ nước Ma-lay-xi-a.",
+      "tags": [
+        "hk1",
+        "unit-01"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-01/l2-p04.mp3"
+    },
+    {
+      "id": "e4-u01-thailand",
+      "word": "Thailand",
+      "partOfSpeech": "n",
+      "ipa": "/ˈtaɪlænd/",
+      "meaningVi": "nước Thái Lan",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-01/thailand.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-01/thailand.mp3",
+      "exampleEn": "She's from Thailand.",
+      "exampleVi": "Cô ấy đến từ nước Thái Lan.",
+      "tags": [
+        "hk1",
+        "unit-01"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-01/l2-p06.mp3"
+    },
+    {
+      "id": "e4-u01-japan",
+      "word": "Japan",
+      "partOfSpeech": "n",
+      "ipa": "/dʒəˈpæn/",
+      "meaningVi": "nước Nhật",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-01/japan.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-01/japan.mp3",
+      "exampleEn": "She's from Japan.",
+      "exampleVi": "Cô ấy đến từ nước Nhật.",
+      "tags": [
+        "hk1",
+        "unit-01"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-01/l2-p08.mp3"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e4-u01-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi và trả lời bạn đến từ đâu",
+      "questionTemplate": "Where are you from?",
+      "answerTemplate": "I'm from _______.",
+      "grammarTipVi": "Dùng \"Where are you from?\" để hỏi bạn đến từ nước nào, và trả lời \"I'm from + tên nước\" (nhớ viết hoa tên nước nhé!).",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "Britain",
+              "vi": "nước Anh",
+              "questionEn": "Where are you from?",
+              "answerEn": "I'm from Britain.",
+              "imageUrl": "/media/e4/vocab/unit-01/britain.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-01/l1-p02.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-01/l1-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "Viet Nam",
+              "vi": "nước Việt Nam",
+              "questionEn": "Where are you from?",
+              "answerEn": "I'm from Viet Nam.",
+              "imageUrl": "/media/e4/vocab/unit-01/viet-nam.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-01/l1-p04.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-01/l1-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "America",
+              "vi": "nước Hoa Kì",
+              "questionEn": "Where are you from?",
+              "answerEn": "I'm from America.",
+              "imageUrl": "/media/e4/vocab/unit-01/america.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-01/l1-p06.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-01/l1-p05.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "Australia",
+              "vi": "nước Ô-xtơ-rây-li-a",
+              "questionEn": "Where are you from?",
+              "answerEn": "I'm from Australia.",
+              "imageUrl": "/media/e4/vocab/unit-01/australia.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-01/l1-p08.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-01/l1-p07.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Minh",
+          "gender": "boy",
+          "en": "Hello.",
+          "vi": "Xin chào.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-01/l1-d01.mp3"
+        },
+        {
+          "speaker": "Minh",
+          "gender": "boy",
+          "en": "I'm Minh.",
+          "vi": "Mình là Minh.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-01/l1-d02.mp3"
+        },
+        {
+          "speaker": "Minh",
+          "gender": "boy",
+          "en": "I'm from Viet Nam.",
+          "vi": "Mình đến từ Việt Nam.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-01/l1-d03.mp3"
+        },
+        {
+          "speaker": "Minh",
+          "gender": "boy",
+          "en": "Where are you from?",
+          "vi": "Cậu đến từ đâu?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-01/l1-d04.mp3"
+        },
+        {
+          "speaker": "Mary",
+          "gender": "girl",
+          "en": "Hello, Minh.",
+          "vi": "Chào Minh.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-01/l1-d05.mp3"
+        },
+        {
+          "speaker": "Mary",
+          "gender": "girl",
+          "en": "I'm Mary.",
+          "vi": "Mình là Mary.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-01/l1-d06.mp3"
+        },
+        {
+          "speaker": "Mary",
+          "gender": "girl",
+          "en": "I'm from America.",
+          "vi": "Mình đến từ nước Hoa Kì.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-01/l1-d07.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "Hi.",
+          "vi": "Chào cậu.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-01/l1-d08.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "I'm Lucy.",
+          "vi": "Mình là Lucy.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-01/l1-d09.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "I'm from Britain.",
+          "vi": "Mình đến từ nước Anh.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-01/l1-d10.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "Where are you from?",
+          "vi": "Cậu đến từ đâu?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-01/l1-d11.mp3"
+        },
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "Hi, Lucy.",
+          "vi": "Chào Lucy.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-01/l1-d12.mp3"
+        },
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "I'm Ben.",
+          "vi": "Mình là Ben.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-01/l1-d13.mp3"
+        },
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "I'm from Australia.",
+          "vi": "Mình đến từ nước Ô-xtơ-rây-li-a.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-01/l1-d14.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e4-u01-l2-p1",
+      "lesson": 2,
+      "titleVi": "Hỏi và trả lời cậu ấy / cô ấy đến từ đâu",
+      "questionTemplate": "Where's he / she from?",
+      "answerTemplate": "He's / She's from _______.",
+      "grammarTipVi": "Hỏi bạn nam dùng \"he\" (Where's he from? → He's from ...), hỏi bạn nữ dùng \"she\" (Where's she from? → She's from ...).",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "Singapore",
+              "vi": "nước Xin-ga-po",
+              "questionEn": "Where's he from?",
+              "answerEn": "He's from Singapore.",
+              "imageUrl": "/media/e4/vocab/unit-01/singapore.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-01/l2-p02.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-01/l2-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "Malaysia",
+              "vi": "nước Ma-lay-xi-a",
+              "questionEn": "Where's he from?",
+              "answerEn": "He's from Malaysia.",
+              "imageUrl": "/media/e4/vocab/unit-01/malaysia.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-01/l2-p04.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-01/l2-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "Thailand",
+              "vi": "nước Thái Lan",
+              "questionEn": "Where's she from?",
+              "answerEn": "She's from Thailand.",
+              "imageUrl": "/media/e4/vocab/unit-01/thailand.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-01/l2-p06.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-01/l2-p05.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "Japan",
+              "vi": "nước Nhật",
+              "questionEn": "Where's she from?",
+              "answerEn": "She's from Japan.",
+              "imageUrl": "/media/e4/vocab/unit-01/japan.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-01/l2-p08.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-01/l2-p07.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "Who's that?",
+          "vi": "Kia là ai thế?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-01/l2-d01.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "It's my new friend.",
+          "vi": "Đó là người bạn mới của mình.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-01/l2-d02.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "Where's she from?",
+          "vi": "Bạn ấy đến từ đâu?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-01/l2-d03.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "She's from Japan.",
+          "vi": "Bạn ấy đến từ nước Nhật.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-01/l2-d04.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "Who's that?",
+          "vi": "Kia là ai thế?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-01/l2-d05.mp3"
+        },
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "It's my new friend.",
+          "vi": "Đó là người bạn mới của mình.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-01/l2-d06.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "Where's he from?",
+          "vi": "Bạn ấy đến từ đâu?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-01/l2-d07.mp3"
+        },
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "He's from Singapore.",
+          "vi": "Bạn ấy đến từ nước Xin-ga-po.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-01/l2-d08.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e4-u01-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-01",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-01/singapore.mp3",
+      "transcript": "Singapore",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e4/vocab/unit-01/viet-nam.webp",
+          "label": "Viet Nam"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e4/vocab/unit-01/malaysia.webp",
+          "label": "Malaysia"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e4/vocab/unit-01/singapore.webp",
+          "label": "Singapore"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"Singapore\" nghĩa là \"nước Xin-ga-po\"."
+    },
+    {
+      "id": "e4-u01-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-01",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-01/britain.mp3",
+      "transcript": "Britain",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e4/vocab/unit-01/malaysia.webp",
+          "label": "Malaysia"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e4/vocab/unit-01/singapore.webp",
+          "label": "Singapore"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e4/vocab/unit-01/britain.webp",
+          "label": "Britain"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"Britain\" nghĩa là \"nước Anh\"."
+    },
+    {
+      "id": "e4-u01-std-03",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-01",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-01/malaysia.mp3",
+      "transcript": "Malaysia",
+      "imageUrl": "/media/e4/vocab/unit-01/malaysia.webp",
+      "pictureLabel": "Malaysia",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"Malaysia\" (nước Ma-lay-xi-a) khớp với tranh."
+    },
+    {
+      "id": "e4-u01-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-01",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-01/britain.mp3",
+      "transcript": "Britain",
+      "imageUrl": "/media/e4/vocab/unit-01/thailand.webp",
+      "pictureLabel": "Thailand",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"Britain\" (nước Anh), còn tranh là \"Thailand\" (nước Thái Lan)."
+    },
+    {
+      "id": "e4-u01-std-05",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-01",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e4/vocab/unit-01/japan.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-01/japan.mp3",
+      "options": [
+        "America",
+        "Malaysia",
+        "Japan",
+        "Singapore"
+      ],
+      "answer": "Japan",
+      "explanationVi": "Bức tranh minh họa cho \"Japan\" (nước Nhật)."
+    },
+    {
+      "id": "e4-u01-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-01",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e4/vocab/unit-01/viet-nam.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-01/viet-nam.mp3",
+      "options": [
+        "America",
+        "Thailand",
+        "Australia",
+        "Viet Nam"
+      ],
+      "answer": "Viet Nam",
+      "explanationVi": "Bức tranh minh họa cho \"Viet Nam\" (nước Việt Nam)."
+    },
+    {
+      "id": "e4-u01-std-07",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-01",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Britain",
+          "right": "nước Anh",
+          "leftImageUrl": "/media/e4/vocab/unit-01/britain.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-01/britain.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "Viet Nam",
+          "right": "nước Việt Nam",
+          "leftImageUrl": "/media/e4/vocab/unit-01/viet-nam.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-01/viet-nam.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "America",
+          "right": "nước Hoa Kì",
+          "leftImageUrl": "/media/e4/vocab/unit-01/america.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-01/america.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "Australia",
+          "right": "nước Ô-xtơ-rây-li-a",
+          "leftImageUrl": "/media/e4/vocab/unit-01/australia.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-01/australia.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e4-u01-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-01",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Singapore",
+          "right": "nước Xin-ga-po",
+          "leftImageUrl": "/media/e4/vocab/unit-01/singapore.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-01/singapore.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "Malaysia",
+          "right": "nước Ma-lay-xi-a",
+          "leftImageUrl": "/media/e4/vocab/unit-01/malaysia.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-01/malaysia.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "Thailand",
+          "right": "nước Thái Lan",
+          "leftImageUrl": "/media/e4/vocab/unit-01/thailand.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-01/thailand.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "Japan",
+          "right": "nước Nhật",
+          "leftImageUrl": "/media/e4/vocab/unit-01/japan.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-01/japan.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e4-u01-std-09",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-01",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e4/vocab/unit-01/britain.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-01/britain.mp3",
+      "meaningVi": "nước Anh",
+      "answer": "Britain",
+      "scrambledLetters": [
+        "r",
+        "i",
+        "t",
+        "n",
+        "i",
+        "b",
+        "a"
+      ],
+      "explanationVi": "Đáp án đúng là \"Britain\" (nước Anh)."
+    },
+    {
+      "id": "e4-u01-std-10",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-01",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e4/vocab/unit-01/america.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-01/america.mp3",
+      "meaningVi": "nước Hoa Kì",
+      "answer": "America",
+      "scrambledLetters": [
+        "e",
+        "r",
+        "a",
+        "c",
+        "m",
+        "i",
+        "a"
+      ],
+      "explanationVi": "Đáp án đúng là \"America\" (nước Hoa Kì)."
+    },
+    {
+      "id": "e4-u01-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-01",
+      "promptEn": "Choose the best answer.",
+      "promptVi": "Chọn câu trả lời phù hợp nhất với câu hỏi của Minh nhé!",
+      "questionText": "Minh: Where's your new friend from?\nLucy: ________________________",
+      "options": [
+        {
+          "id": "a",
+          "text": "She's from Japan."
+        },
+        {
+          "id": "b",
+          "text": "I'm from Japan."
+        },
+        {
+          "id": "c",
+          "text": "Yes, she is."
+        },
+        {
+          "id": "d",
+          "text": "It's Japan."
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Giỏi lắm! Câu hỏi về người bạn mới (she/he) nên ta trả lời \"She's from Japan.\""
+    },
+    {
+      "id": "e4-u01-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-01",
+      "promptEn": "Read the dialogue and choose the correct answer.",
+      "promptVi": "Đọc đoạn hội thoại và chọn đúng nước mà Ben đến từ đó nhé!",
+      "questionText": "Lucy: Hi, I'm Lucy. I'm from Britain. Where are you from?\nBen: Hi, Lucy. I'm Ben. I'm from Australia.\n→ Where's Ben from?",
+      "options": [
+        {
+          "id": "a",
+          "text": "He's from Britain."
+        },
+        {
+          "id": "b",
+          "text": "He's from Australia."
+        },
+        {
+          "id": "c",
+          "text": "She's from Australia."
+        },
+        {
+          "id": "d",
+          "text": "He's from America."
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Xuất sắc! Ben là bạn nam và nói \"I'm from Australia\", nên câu trả lời đúng là \"He's from Australia.\""
+    },
+    {
+      "id": "e4-u01-adv-03",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-01",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Điền 1 từ tiếng Anh còn thiếu vào chỗ trống nhé!",
+      "sentenceWithBlank": "Where _____ you from? — I'm from Viet Nam.",
+      "acceptedAnswers": [
+        "are"
+      ],
+      "explanationVi": "Tuyệt vời! Với chủ ngữ \"you\", ta dùng động từ to be \"are\": Where are you from?"
+    },
+    {
+      "id": "e4-u01-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-01",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Điền từ thích hợp để hoàn thành câu giới thiệu bạn nam nhé!",
+      "sentenceWithBlank": "This is my new friend, Hakim. _____ from Malaysia.",
+      "acceptedAnswers": [
+        "He's",
+        "He is",
+        "he's",
+        "he is"
+      ],
+      "explanationVi": "Chuẩn rồi! Hakim là bạn nam nên ta dùng \"He's\" (hoặc \"He is\") from Malaysia."
+    },
+    {
+      "id": "e4-u01-adv-05",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-01",
+      "promptEn": "Reorder the words to make a correct sentence.",
+      "promptVi": "Sắp xếp các từ thành câu hỏi hoàn chỉnh nhé!",
+      "hintVi": "Cô ấy đến từ đâu?",
+      "chunks": [
+        "from?",
+        "she",
+        "Where's"
+      ],
+      "acceptedSentences": [
+        "Where's she from?",
+        "Where is she from?"
+      ],
+      "explanationVi": "Rất giỏi! Mẫu câu hỏi quê quán của bạn nữ là \"Where's she from?\""
+    },
+    {
+      "id": "e4-u01-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-01",
+      "promptEn": "Reorder the words to make a correct sentence.",
+      "promptVi": "Sắp xếp các từ thành câu trả lời hoàn chỉnh nhé!",
+      "hintVi": "Cậu ấy đến từ nước Xin-ga-po.",
+      "chunks": [
+        "Singapore.",
+        "from",
+        "He's"
+      ],
+      "acceptedSentences": [
+        "He's from Singapore.",
+        "He is from Singapore."
+      ],
+      "explanationVi": "Tuyệt lắm! Câu hoàn chỉnh là \"He's from Singapore.\""
+    }
+  ],
+  "guided": {
+    "lessons": {
+      "e4-u01-l1-p1": {
+        "title": "Hỏi và trả lời bạn đến từ đâu",
+        "question": "Where are you from?",
+        "answer": "I'm from [tên nước].",
+        "tip": "Dùng Where are you from? để hỏi bạn đến từ nước nào và trả lời I'm from + tên nước.",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Cậu đến từ đâu?",
+            "answerVi": "Mình đến từ nước Anh.",
+            "labelVi": "nước Anh",
+            "questionHighlight": "you",
+            "answerHighlight": "Britain",
+            "speakingCueVi": "Nói em đến từ nước Anh. Em thử đọc to câu trả lời nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Cậu đến từ đâu?",
+            "answerVi": "Mình đến từ nước Việt Nam.",
+            "labelVi": "nước Việt Nam",
+            "questionHighlight": "you",
+            "answerHighlight": "Viet Nam",
+            "speakingCueVi": "Nói em đến từ Việt Nam. Em thử đọc to câu trả lời nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Cậu đến từ đâu?",
+            "answerVi": "Mình đến từ nước Hoa Kì.",
+            "labelVi": "nước Hoa Kì",
+            "questionHighlight": "you",
+            "answerHighlight": "America",
+            "speakingCueVi": "Nói em đến từ nước Hoa Kì. Em thử đọc to câu trả lời nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Cậu đến từ đâu?",
+            "answerVi": "Mình đến từ nước Ô-xtơ-rây-li-a.",
+            "labelVi": "nước Ô-xtơ-rây-li-a",
+            "questionHighlight": "you",
+            "answerHighlight": "Australia",
+            "speakingCueVi": "Nói em đến từ nước Ô-xtơ-rây-li-a. Em thử đọc to câu trả lời nhé!"
+          }
+        }
+      },
+      "e4-u01-l2-p1": {
+        "title": "Hỏi và trả lời cậu ấy / cô ấy đến từ đâu",
+        "question": "Where's he / she from?",
+        "answer": "He's / She's from [tên nước].",
+        "tip": "Bạn nam dùng he (He's from ...), bạn nữ dùng she (She's from ...).",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Cậu ấy đến từ đâu?",
+            "answerVi": "Cậu ấy đến từ nước Xin-ga-po.",
+            "labelVi": "nước Xin-ga-po",
+            "questionHighlight": "he",
+            "answerHighlight": "Singapore",
+            "speakingCueVi": "Nhìn tranh và nói cậu ấy đến từ Xin-ga-po nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Cậu ấy đến từ đâu?",
+            "answerVi": "Cậu ấy đến từ nước Ma-lay-xi-a.",
+            "labelVi": "nước Ma-lay-xi-a",
+            "questionHighlight": "he",
+            "answerHighlight": "Malaysia",
+            "speakingCueVi": "Nhìn tranh và nói cậu ấy đến từ Ma-lay-xi-a nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Cô ấy đến từ đâu?",
+            "answerVi": "Cô ấy đến từ nước Thái Lan.",
+            "labelVi": "nước Thái Lan",
+            "questionHighlight": "she",
+            "answerHighlight": "Thailand",
+            "speakingCueVi": "Nhìn tranh và nói cô ấy đến từ Thái Lan nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Cô ấy đến từ đâu?",
+            "answerVi": "Cô ấy đến từ nước Nhật.",
+            "labelVi": "nước Nhật",
+            "questionHighlight": "she",
+            "answerHighlight": "Japan",
+            "speakingCueVi": "Nhìn tranh và nói cô ấy đến từ nước Nhật nhé!"
+          }
+        }
+      }
+    }
+  }
+}

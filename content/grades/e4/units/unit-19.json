@@ -1,0 +1,799 @@
+{
+  "id": "unit-19",
+  "grade": "e4",
+  "semester": "hk2",
+  "number": 19,
+  "titleEn": "The animal world",
+  "titleVi": "Thế giới động vật",
+  "summaryVi": "Học từ vựng các loài động vật hoang dã và trạng từ chỉ cách thức; hỏi tên các con vật và giải thích lý do yêu thích chúng.",
+  "icon": "🦁",
+  "themeColor": "#F97316",
+  "vocab": [
+    {
+      "id": "e4-u19-giraffes",
+      "word": "giraffes",
+      "partOfSpeech": "n",
+      "ipa": "/dʒəˈrɑːfs/",
+      "meaningVi": "hươu cao cổ",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-19/giraffe.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-19/giraffes.mp3",
+      "exampleEn": "They're giraffes.",
+      "exampleVi": "Chúng là những chú hươu cao cổ.",
+      "tags": [
+        "hk2",
+        "unit-19"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-19/l1-p02.mp3"
+    },
+    {
+      "id": "e4-u19-hippos",
+      "word": "hippos",
+      "partOfSpeech": "n",
+      "ipa": "/ˈhɪpəʊz/",
+      "meaningVi": "hà mã",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-19/hippo.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-19/hippos.mp3",
+      "exampleEn": "They're hippos.",
+      "exampleVi": "Chúng là những chú hà mã.",
+      "tags": [
+        "hk2",
+        "unit-19"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-19/l1-p04.mp3"
+    },
+    {
+      "id": "e4-u19-lions",
+      "word": "lions",
+      "partOfSpeech": "n",
+      "ipa": "/ˈlaɪənz/",
+      "meaningVi": "sư tử",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-19/lion.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-19/lions.mp3",
+      "exampleEn": "They're lions.",
+      "exampleVi": "Chúng là những chú sư tử.",
+      "tags": [
+        "hk2",
+        "unit-19"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-19/l1-p06.mp3"
+    },
+    {
+      "id": "e4-u19-crocodiles",
+      "word": "crocodiles",
+      "partOfSpeech": "n",
+      "ipa": "/ˈkrɒkədaɪlz/",
+      "meaningVi": "cá sấu",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-19/crocodile.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-19/crocodiles.mp3",
+      "exampleEn": "They're crocodiles.",
+      "exampleVi": "Chúng là những con cá sấu.",
+      "tags": [
+        "hk2",
+        "unit-19"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-19/l1-p08.mp3"
+    },
+    {
+      "id": "e4-u19-dance-beautifully",
+      "word": "dance beautifully",
+      "partOfSpeech": "v. phr.",
+      "ipa": "/dɑːns ˈbjuːtɪfli/",
+      "meaningVi": "múa đẹp",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-19/beautifully.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-19/dance-beautifully.mp3",
+      "exampleEn": "Because they dance beautifully.",
+      "exampleVi": "Bởi vì chúng múa rất đẹp.",
+      "tags": [
+        "hk2",
+        "unit-19"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-19/l2-p02.mp3"
+    },
+    {
+      "id": "e4-u19-run-quickly",
+      "word": "run quickly",
+      "partOfSpeech": "v. phr.",
+      "ipa": "/rʌn ˈkwɪkli/",
+      "meaningVi": "chạy nhanh",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-19/quickly.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-19/run-quickly.mp3",
+      "exampleEn": "Because they run quickly.",
+      "exampleVi": "Bởi vì chúng chạy nhanh.",
+      "tags": [
+        "hk2",
+        "unit-19"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-19/l2-p04.mp3"
+    },
+    {
+      "id": "e4-u19-roar-loudly",
+      "word": "roar loudly",
+      "partOfSpeech": "v. phr.",
+      "ipa": "/rɔː ˈlaʊdli/",
+      "meaningVi": "gầm to",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-19/loudly.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-19/roar-loudly.mp3",
+      "exampleEn": "Because they roar loudly.",
+      "exampleVi": "Bởi vì chúng gầm rất to.",
+      "tags": [
+        "hk2",
+        "unit-19"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-19/l2-p06.mp3"
+    },
+    {
+      "id": "e4-u19-sing-merrily",
+      "word": "sing merrily",
+      "partOfSpeech": "v. phr.",
+      "ipa": "/sɪŋ ˈmerəli/",
+      "meaningVi": "hót vui vẻ",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-19/merrily.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-19/sing-merrily.mp3",
+      "exampleEn": "Because they sing merrily.",
+      "exampleVi": "Bởi vì chúng hót rất vui vẻ.",
+      "tags": [
+        "hk2",
+        "unit-19"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-19/l2-p08.mp3"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e4-u19-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi và trả lời tên các loài động vật (số nhiều)",
+      "questionTemplate": "What are these animals?",
+      "answerTemplate": "They're _______.",
+      "grammarTipVi": "Khi hỏi nhiều con vật ở gần, ta dùng \"What are these animals?\" và trả lời \"They're + danh từ số nhiều (có -s)\".",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "giraffes",
+              "vi": "hươu cao cổ",
+              "questionEn": "What are these animals?",
+              "answerEn": "They're giraffes.",
+              "imageUrl": "/media/e4/vocab/unit-19/giraffe.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-19/l1-p02.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-19/l1-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "hippos",
+              "vi": "hà mã",
+              "questionEn": "What are these animals?",
+              "answerEn": "They're hippos.",
+              "imageUrl": "/media/e4/vocab/unit-19/hippo.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-19/l1-p04.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-19/l1-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "lions",
+              "vi": "sư tử",
+              "questionEn": "What are these animals?",
+              "answerEn": "They're lions.",
+              "imageUrl": "/media/e4/vocab/unit-19/lion.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-19/l1-p06.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-19/l1-p05.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "crocodiles",
+              "vi": "cá sấu",
+              "questionEn": "What are these animals?",
+              "answerEn": "They're crocodiles.",
+              "imageUrl": "/media/e4/vocab/unit-19/crocodile.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-19/l1-p08.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-19/l1-p07.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "Mum, what are these animals?",
+          "vi": "Mẹ ơi, những con vật này là con gì thế ạ?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-19/l1-d01.mp3"
+        },
+        {
+          "speaker": "Mum",
+          "gender": "woman",
+          "en": "They're giraffes, dear.",
+          "vi": "Chúng là những chú hươu cao cổ, con yêu ạ.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-19/l1-d02.mp3"
+        },
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "And what are these animals?",
+          "vi": "Còn những con vật này là con gì ạ?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-19/l1-d03.mp3"
+        },
+        {
+          "speaker": "Mum",
+          "gender": "woman",
+          "en": "They're hippos.",
+          "vi": "Chúng là những chú hà mã.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-19/l1-d04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e4-u19-l2-p1",
+      "lesson": 2,
+      "titleVi": "Hỏi và nêu lý do yêu thích một loài động vật",
+      "questionTemplate": "Why do you like _______?",
+      "answerTemplate": "Because they _______.",
+      "grammarTipVi": "Câu hỏi bắt đầu bằng \"Why\" (Tại sao) luôn trả lời bằng \"Because\" (Bởi vì) + they + động từ + trạng từ (-ly).",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "dance beautifully",
+              "vi": "múa đẹp",
+              "questionEn": "Why do you like peacocks?",
+              "answerEn": "Because they dance beautifully.",
+              "imageUrl": "/media/e4/vocab/unit-19/beautifully.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-19/l2-p02.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-19/l2-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "run quickly",
+              "vi": "chạy nhanh",
+              "questionEn": "Why do you like giraffes?",
+              "answerEn": "Because they run quickly.",
+              "imageUrl": "/media/e4/vocab/unit-19/quickly.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-19/l2-p04.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-19/l2-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "roar loudly",
+              "vi": "gầm to",
+              "questionEn": "Why do you like lions?",
+              "answerEn": "Because they roar loudly.",
+              "imageUrl": "/media/e4/vocab/unit-19/loudly.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-19/l2-p06.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-19/l2-p05.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "sing merrily",
+              "vi": "hót vui vẻ",
+              "questionEn": "Why do you like birds?",
+              "answerEn": "Because they sing merrily.",
+              "imageUrl": "/media/e4/vocab/unit-19/merrily.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-19/l2-p08.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-19/l2-p07.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "What are these animals?",
+          "vi": "Những con vật này là con gì thế?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-19/l2-d01.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "gender": "girl",
+          "en": "They're peacocks.",
+          "vi": "Chúng là những chú chim công.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-19/l2-d02.mp3"
+        },
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "I like them.",
+          "vi": "Mình thích chúng lắm.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-19/l2-d03.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "gender": "girl",
+          "en": "Why do you like peacocks?",
+          "vi": "Tại sao cậu lại thích chim công?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-19/l2-d04.mp3"
+        },
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "Because they dance beautifully.",
+          "vi": "Bởi vì chúng múa rất đẹp.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-19/l2-d05.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e4-u19-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-19",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-19/run-quickly.mp3",
+      "transcript": "run quickly",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e4/vocab/unit-19/merrily.webp",
+          "label": "sing merrily"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e4/vocab/unit-19/beautifully.webp",
+          "label": "dance beautifully"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e4/vocab/unit-19/quickly.webp",
+          "label": "run quickly"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"run quickly\" nghĩa là \"chạy nhanh\"."
+    },
+    {
+      "id": "e4-u19-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-19",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-19/giraffes.mp3",
+      "transcript": "giraffes",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e4/vocab/unit-19/beautifully.webp",
+          "label": "dance beautifully"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e4/vocab/unit-19/giraffe.webp",
+          "label": "giraffes"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e4/vocab/unit-19/lion.webp",
+          "label": "lions"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"giraffes\" nghĩa là \"hươu cao cổ\"."
+    },
+    {
+      "id": "e4-u19-std-03",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-19",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-19/dance-beautifully.mp3",
+      "transcript": "dance beautifully",
+      "imageUrl": "/media/e4/vocab/unit-19/beautifully.webp",
+      "pictureLabel": "dance beautifully",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"dance beautifully\" (múa đẹp) khớp với tranh."
+    },
+    {
+      "id": "e4-u19-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-19",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-19/lions.mp3",
+      "transcript": "lions",
+      "imageUrl": "/media/e4/vocab/unit-19/giraffe.webp",
+      "pictureLabel": "giraffes",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"lions\" (sư tử), còn tranh là \"giraffes\" (hươu cao cổ)."
+    },
+    {
+      "id": "e4-u19-std-05",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-19",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e4/vocab/unit-19/lion.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-19/lions.mp3",
+      "options": [
+        "lions",
+        "hippos",
+        "crocodiles",
+        "roar loudly"
+      ],
+      "answer": "lions",
+      "explanationVi": "Bức tranh minh họa cho \"lions\" (sư tử)."
+    },
+    {
+      "id": "e4-u19-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-19",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e4/vocab/unit-19/loudly.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-19/roar-loudly.mp3",
+      "options": [
+        "lions",
+        "run quickly",
+        "dance beautifully",
+        "roar loudly"
+      ],
+      "answer": "roar loudly",
+      "explanationVi": "Bức tranh minh họa cho \"roar loudly\" (gầm to)."
+    },
+    {
+      "id": "e4-u19-std-07",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-19",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "giraffes",
+          "right": "hươu cao cổ",
+          "leftImageUrl": "/media/e4/vocab/unit-19/giraffe.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-19/giraffes.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "hippos",
+          "right": "hà mã",
+          "leftImageUrl": "/media/e4/vocab/unit-19/hippo.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-19/hippos.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "lions",
+          "right": "sư tử",
+          "leftImageUrl": "/media/e4/vocab/unit-19/lion.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-19/lions.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "crocodiles",
+          "right": "cá sấu",
+          "leftImageUrl": "/media/e4/vocab/unit-19/crocodile.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-19/crocodiles.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e4-u19-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-19",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "dance beautifully",
+          "right": "múa đẹp",
+          "leftImageUrl": "/media/e4/vocab/unit-19/beautifully.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-19/dance-beautifully.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "run quickly",
+          "right": "chạy nhanh",
+          "leftImageUrl": "/media/e4/vocab/unit-19/quickly.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-19/run-quickly.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "roar loudly",
+          "right": "gầm to",
+          "leftImageUrl": "/media/e4/vocab/unit-19/loudly.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-19/roar-loudly.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "sing merrily",
+          "right": "hót vui vẻ",
+          "leftImageUrl": "/media/e4/vocab/unit-19/merrily.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-19/sing-merrily.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e4-u19-std-09",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-19",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e4/vocab/unit-19/giraffe.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-19/giraffes.mp3",
+      "meaningVi": "hươu cao cổ",
+      "answer": "giraffes",
+      "scrambledLetters": [
+        "r",
+        "s",
+        "f",
+        "f",
+        "a",
+        "e",
+        "g",
+        "i"
+      ],
+      "explanationVi": "Đáp án đúng là \"giraffes\" (hươu cao cổ)."
+    },
+    {
+      "id": "e4-u19-std-10",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-19",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e4/vocab/unit-19/hippo.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-19/hippos.mp3",
+      "meaningVi": "hà mã",
+      "answer": "hippos",
+      "scrambledLetters": [
+        "o",
+        "s",
+        "p",
+        "p",
+        "h",
+        "i"
+      ],
+      "explanationVi": "Đáp án đúng là \"hippos\" (hà mã)."
+    },
+    {
+      "id": "e4-u19-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-19",
+      "promptEn": "Choose the best answer.",
+      "promptVi": "Chọn câu trả lời phù hợp nhất với câu hỏi nhé!",
+      "questionText": "Linh: Why do you like lions?\nBen: ________________________",
+      "options": [
+        {
+          "id": "a",
+          "text": "Because they roar loudly."
+        },
+        {
+          "id": "b",
+          "text": "They're crocodiles."
+        },
+        {
+          "id": "c",
+          "text": "Yes, I do."
+        },
+        {
+          "id": "d",
+          "text": "It's near the zoo."
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Giỏi lắm! Câu hỏi \"Why\" luôn trả lời bằng \"Because...\" — sư tử gầm rất to (Because they roar loudly.)."
+    },
+    {
+      "id": "e4-u19-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-19",
+      "promptEn": "Read the dialogue and choose the correct answer.",
+      "promptVi": "Đọc đoạn hội thoại ngắn và chọn lý do Ben thích chim công nhé!",
+      "questionText": "Linh: Look at those peacocks! Do you like them?\nBen: Yes, I do. I like peacocks because they dance beautifully.\n→ Why does Ben like peacocks?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Because they run quickly."
+        },
+        {
+          "id": "b",
+          "text": "Because they roar loudly."
+        },
+        {
+          "id": "c",
+          "text": "Because they sing merrily."
+        },
+        {
+          "id": "d",
+          "text": "Because they dance beautifully."
+        }
+      ],
+      "answerId": "d",
+      "explanationVi": "Xuất sắc! Ben thích chim công vì chúng múa rất đẹp (Because they dance beautifully.)."
+    },
+    {
+      "id": "e4-u19-adv-03",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-19",
+      "promptEn": "Type the missing word to complete the answer.",
+      "promptVi": "Điền 1 từ còn thiếu để trả lời câu hỏi \"Why\" nhé!",
+      "sentenceWithBlank": "Why do you like birds? — _____ they sing merrily.",
+      "acceptedAnswers": [
+        "Because",
+        "because"
+      ],
+      "explanationVi": "Chuẩn rồi! Ta luôn bắt đầu câu trả lời cho \"Why...?\" bằng \"Because\" (Bởi vì)."
+    },
+    {
+      "id": "e4-u19-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-19",
+      "promptEn": "Type the missing word to complete the question.",
+      "promptVi": "Điền 1 từ còn thiếu để hoàn thành câu hỏi số nhiều về các loài vật nhé!",
+      "sentenceWithBlank": "What _____ these animals? — They're giraffes.",
+      "acceptedAnswers": [
+        "are"
+      ],
+      "explanationVi": "Rất tốt! \"these animals\" là số nhiều nên ta dùng động từ to be \"are\"."
+    },
+    {
+      "id": "e4-u19-adv-05",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-19",
+      "promptEn": "Reorder the words to make a complete question.",
+      "promptVi": "Sắp xếp các từ thành câu hỏi lý do yêu thích hươu cao cổ nhé!",
+      "hintVi": "Tại sao cậu thích hươu cao cổ?",
+      "chunks": [
+        "you",
+        "Why",
+        "like",
+        "do",
+        "giraffes?"
+      ],
+      "acceptedSentences": [
+        "Why do you like giraffes?"
+      ],
+      "explanationVi": "Tuyệt vời! Câu hỏi đúng là: Why do you like giraffes?"
+    },
+    {
+      "id": "e4-u19-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-19",
+      "promptEn": "Reorder the words to make a complete sentence.",
+      "promptVi": "Sắp xếp các từ thành câu giải thích lý do nhé!",
+      "hintVi": "Bởi vì chúng chạy rất nhanh.",
+      "chunks": [
+        "run",
+        "they",
+        "Because",
+        "quickly."
+      ],
+      "acceptedSentences": [
+        "Because they run quickly."
+      ],
+      "explanationVi": "Giỏi quá! Câu trả lời đúng là: Because they run quickly."
+    }
+  ],
+  "guided": {
+    "lessons": {
+      "e4-u19-l1-p1": {
+        "title": "Hỏi đáp tên các loài động vật",
+        "question": "What are these animals?",
+        "answer": "They're + tên loài vật (số nhiều).",
+        "tip": "Nhớ thêm s ở cuối tên con vật khi dùng They're (giraffes, hippos, lions, crocodiles).",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Những con vật này là con gì?",
+            "answerVi": "Chúng là những chú hươu cao cổ.",
+            "labelVi": "hươu cao cổ",
+            "answerHighlight": "giraffes",
+            "speakingCueVi": "Nhìn tranh hươu cao cổ và nói They're giraffes. nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Những con vật này là con gì?",
+            "answerVi": "Chúng là những chú hà mã.",
+            "labelVi": "hà mã",
+            "answerHighlight": "hippos",
+            "speakingCueVi": "Nhìn tranh hà mã và nói They're hippos. nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Những con vật này là con gì?",
+            "answerVi": "Chúng là những chú sư tử.",
+            "labelVi": "sư tử",
+            "answerHighlight": "lions",
+            "speakingCueVi": "Nhìn tranh sư tử và nói They're lions. nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Những con vật này là con gì?",
+            "answerVi": "Chúng là những con cá sấu.",
+            "labelVi": "cá sấu",
+            "answerHighlight": "crocodiles",
+            "speakingCueVi": "Nhìn tranh cá sấu và nói They're crocodiles. nhé!"
+          }
+        }
+      },
+      "e4-u19-l2-p1": {
+        "title": "Hỏi và nêu lý do yêu thích loài vật",
+        "question": "Why do you like + loài vật?",
+        "answer": "Because they + hành động + trạng từ.",
+        "tip": "Hỏi Why thì trả lời Because they + động từ nguyên mẫu + trạng từ đuôi -ly.",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Tại sao cậu thích chim công?",
+            "answerVi": "Bởi vì chúng múa đẹp.",
+            "labelVi": "múa đẹp",
+            "questionHighlight": "peacocks",
+            "answerHighlight": "dance beautifully",
+            "speakingCueVi": "Hãy nói lý do thích chim công: Because they dance beautifully."
+          },
+          "opt-2": {
+            "questionVi": "Tại sao cậu thích hươu cao cổ?",
+            "answerVi": "Bởi vì chúng chạy nhanh.",
+            "labelVi": "chạy nhanh",
+            "questionHighlight": "giraffes",
+            "answerHighlight": "run quickly",
+            "speakingCueVi": "Hãy nói lý do thích hươu cao cổ: Because they run quickly."
+          },
+          "opt-3": {
+            "questionVi": "Tại sao cậu thích sư tử?",
+            "answerVi": "Bởi vì chúng gầm to.",
+            "labelVi": "gầm to",
+            "questionHighlight": "lions",
+            "answerHighlight": "roar loudly",
+            "speakingCueVi": "Hãy nói lý do thích sư tử: Because they roar loudly."
+          },
+          "opt-4": {
+            "questionVi": "Tại sao cậu thích các chú chim?",
+            "answerVi": "Bởi vì chúng hót vui vẻ.",
+            "labelVi": "hót vui vẻ",
+            "questionHighlight": "birds",
+            "answerHighlight": "sing merrily",
+            "speakingCueVi": "Hãy nói lý do thích các chú chim: Because they sing merrily."
+          }
+        }
+      }
+    }
+  }
+}

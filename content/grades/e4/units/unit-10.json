@@ -1,0 +1,800 @@
+{
+  "id": "unit-10",
+  "grade": "e4",
+  "semester": "hk1",
+  "number": 10,
+  "titleEn": "Our summer holidays",
+  "titleVi": "Kỳ nghỉ hè của chúng em",
+  "summaryVi": "Hỏi và trả lời về nơi bạn đã ở vào cuối tuần trước (bãi biển, khu cắm trại, nông thôn, sở thú) và kỳ nghỉ hè năm ngoái (London, Sydney, Tokyo, Bangkok).",
+  "icon": "🏖️",
+  "themeColor": "#6366F1",
+  "vocab": [
+    {
+      "id": "e4-u10-on-the-beach",
+      "word": "on the beach",
+      "partOfSpeech": "n",
+      "ipa": "/biːtʃ/",
+      "meaningVi": "bãi biển",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-10/beach.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-10/on-the-beach.mp3",
+      "exampleEn": "Were you on the beach last weekend?",
+      "exampleVi": "Cuối tuần trước bạn có ở bãi biển không?",
+      "tags": [
+        "hk1",
+        "unit-10"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-10/l1-p03.mp3"
+    },
+    {
+      "id": "e4-u10-at-the-campsite",
+      "word": "at the campsite",
+      "partOfSpeech": "n",
+      "ipa": "/ˈkæmpsaɪt/",
+      "meaningVi": "địa điểm cắm trại",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-10/campsite.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-10/at-the-campsite.mp3",
+      "exampleEn": "Were you at the campsite last weekend?",
+      "exampleVi": "Cuối tuần trước bạn có ở khu cắm trại không?",
+      "tags": [
+        "hk1",
+        "unit-10"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-10/l1-p05.mp3"
+    },
+    {
+      "id": "e4-u10-in-the-countryside",
+      "word": "in the countryside",
+      "partOfSpeech": "n",
+      "ipa": "/ˈkʌntrisaɪd/",
+      "meaningVi": "nông thôn, vùng quê",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-10/countryside.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-10/in-the-countryside.mp3",
+      "exampleEn": "Were you in the countryside last weekend?",
+      "exampleVi": "Cuối tuần trước bạn có ở vùng quê không?",
+      "tags": [
+        "hk1",
+        "unit-10"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-10/l1-p07.mp3"
+    },
+    {
+      "id": "e4-u10-at-the-zoo",
+      "word": "at the zoo",
+      "partOfSpeech": "phrase",
+      "ipa": "/æt ðə zuː/",
+      "meaningVi": "ở sở thú",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-10/campsite.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-10/at-the-zoo.mp3",
+      "exampleEn": "Were you at the zoo last weekend?",
+      "exampleVi": "Cuối tuần trước bạn có ở sở thú không?",
+      "tags": [
+        "hk1",
+        "unit-10"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-10/l1-p01.mp3"
+    },
+    {
+      "id": "e4-u10-sydney",
+      "word": "Sydney",
+      "partOfSpeech": "n",
+      "ipa": "/ˈsɪdni/",
+      "meaningVi": "Xít-ni (thành phố của nước Ô-xtơ-rây-li-a)",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-10/sydney.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-10/sydney.mp3",
+      "exampleEn": "I was in Sydney.",
+      "exampleVi": "Mình đã ở Sydney.",
+      "tags": [
+        "hk1",
+        "unit-10"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-10/l2-p04.mp3"
+    },
+    {
+      "id": "e4-u10-tokyo",
+      "word": "Tokyo",
+      "partOfSpeech": "n",
+      "ipa": "/ˈtəʊkiəʊ/",
+      "meaningVi": "Tô-ki-ô (thủ đô của nước Nhật)",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-10/tokyo.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-10/tokyo.mp3",
+      "exampleEn": "I was in Tokyo.",
+      "exampleVi": "Mình đã ở Tokyo.",
+      "tags": [
+        "hk1",
+        "unit-10"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-10/l2-p06.mp3"
+    },
+    {
+      "id": "e4-u10-bangkok",
+      "word": "Bangkok",
+      "partOfSpeech": "n",
+      "ipa": "/bæŋˈkɒk/",
+      "meaningVi": "Băng Cốc (thủ đô của nước Thái Lan)",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-10/bangkok.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-10/bangkok.mp3",
+      "exampleEn": "I was in Bangkok.",
+      "exampleVi": "Mình đã ở Bangkok.",
+      "tags": [
+        "hk1",
+        "unit-10"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-10/l2-p08.mp3"
+    },
+    {
+      "id": "e4-u10-london",
+      "word": "London",
+      "partOfSpeech": "n",
+      "ipa": "/ˈlʌndən/",
+      "meaningVi": "Luân Đôn (thủ đô của nước Anh)",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-10/tokyo.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-10/london.mp3",
+      "exampleEn": "I was in London.",
+      "exampleVi": "Mình đã ở Luân Đôn.",
+      "tags": [
+        "hk1",
+        "unit-10"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-10/l2-p02.mp3"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e4-u10-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi xác nhận nơi đã ở vào cuối tuần trước",
+      "questionTemplate": "Were you _______ last weekend?",
+      "answerTemplate": "Yes, I was. / No, I wasn't.",
+      "grammarTipVi": "Với quá khứ (last weekend), ta hỏi \"Were you + địa điểm?\" và trả lời \"Yes, I was.\" hoặc \"No, I wasn't.\". Chú ý giới từ: on the beach, at the campsite, at the zoo, in the countryside.",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "at the zoo",
+              "vi": "ở sở thú",
+              "questionEn": "Were you at the zoo last weekend?",
+              "answerEn": "Yes, I was.",
+              "imageUrl": "/media/e4/vocab/unit-10/beach.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-10/l1-p02.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-10/l1-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "on the beach",
+              "vi": "ở bãi biển",
+              "questionEn": "Were you on the beach last weekend?",
+              "answerEn": "No, I wasn't.",
+              "imageUrl": "/media/e4/vocab/unit-10/campsite.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-10/l1-p04.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-10/l1-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "at the campsite",
+              "vi": "ở khu cắm trại",
+              "questionEn": "Were you at the campsite last weekend?",
+              "answerEn": "Yes, I was.",
+              "imageUrl": "/media/e4/vocab/unit-10/countryside.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-10/l1-p06.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-10/l1-p05.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "in the countryside",
+              "vi": "ở nông thôn",
+              "questionEn": "Were you in the countryside last weekend?",
+              "answerEn": "No, I wasn't.",
+              "imageUrl": "/media/e4/vocab/unit-10/campsite.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-10/l1-p08.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-10/l1-p07.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "I was in the countryside last weekend.",
+          "vi": "Cuối tuần trước mình ở vùng quê.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-10/l1-d01.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "That's great!",
+          "vi": "Tuyệt quá!",
+          "audioUrl": "/media/e4/audio/dialogues/unit-10/l1-d02.mp3"
+        },
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "Were you in the countryside last weekend?",
+          "vi": "Cuối tuần trước bạn có ở vùng quê không?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-10/l1-d03.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "No, I wasn't.",
+          "vi": "Không, mình không ở đó.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-10/l1-d04.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "I was in the mountains.",
+          "vi": "Mình đã ở vùng núi.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-10/l1-d05.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e4-u10-l2-p1",
+      "lesson": 2,
+      "titleVi": "Hỏi và trả lời nơi đã đến vào mùa hè năm ngoái",
+      "questionTemplate": "Where were you last summer?",
+      "answerTemplate": "I was in _______.",
+      "grammarTipVi": "Dùng \"Where were you last summer?\" để hỏi mùa hè năm ngoái bạn ở đâu và trả lời \"I was in + tên thành phố.\" (in London, in Sydney, in Tokyo, in Bangkok).",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "London",
+              "vi": "Luân Đôn",
+              "questionEn": "Where were you last summer?",
+              "answerEn": "I was in London.",
+              "imageUrl": "/media/e4/vocab/unit-10/sydney.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-10/l2-p02.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-10/l2-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "Sydney",
+              "vi": "Xít-ni",
+              "questionEn": "Where were you last summer?",
+              "answerEn": "I was in Sydney.",
+              "imageUrl": "/media/e4/vocab/unit-10/tokyo.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-10/l2-p04.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-10/l2-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "Tokyo",
+              "vi": "Tô-ki-ô",
+              "questionEn": "Where were you last summer?",
+              "answerEn": "I was in Tokyo.",
+              "imageUrl": "/media/e4/vocab/unit-10/bangkok.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-10/l2-p06.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-10/l2-p05.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "Bangkok",
+              "vi": "Băng Cốc",
+              "questionEn": "Where were you last summer?",
+              "answerEn": "I was in Bangkok.",
+              "imageUrl": "/media/e4/vocab/unit-10/tokyo.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-10/l2-p08.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-10/l2-p07.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Nam",
+          "gender": "boy",
+          "en": "Were you in London last summer, Mary?",
+          "vi": "Mùa hè năm ngoái bạn có ở Luân Đôn không, Mary?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-10/l2-d01.mp3"
+        },
+        {
+          "speaker": "Mary",
+          "gender": "girl",
+          "en": "No, I wasn't.",
+          "vi": "Không, mình không ở đó.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-10/l2-d02.mp3"
+        },
+        {
+          "speaker": "Nam",
+          "gender": "boy",
+          "en": "Where were you last summer?",
+          "vi": "Mùa hè năm ngoái bạn đã ở đâu?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-10/l2-d03.mp3"
+        },
+        {
+          "speaker": "Mary",
+          "gender": "girl",
+          "en": "I was in Tokyo.",
+          "vi": "Mình đã ở Tokyo.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-10/l2-d04.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e4-u10-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-10",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-10/on-the-beach.mp3",
+      "transcript": "on the beach",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e4/vocab/unit-10/beach.webp",
+          "label": "on the beach"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e4/vocab/unit-10/tokyo.webp",
+          "label": "Tokyo"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e4/vocab/unit-10/campsite.webp",
+          "label": "at the campsite"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"on the beach\" nghĩa là \"bãi biển\"."
+    },
+    {
+      "id": "e4-u10-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-10",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-10/tokyo.mp3",
+      "transcript": "Tokyo",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e4/vocab/unit-10/beach.webp",
+          "label": "on the beach"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e4/vocab/unit-10/tokyo.webp",
+          "label": "Tokyo"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e4/vocab/unit-10/countryside.webp",
+          "label": "in the countryside"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"Tokyo\" nghĩa là \"Tô-ki-ô (thủ đô của nước Nhật)\"."
+    },
+    {
+      "id": "e4-u10-std-03",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-10",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-10/in-the-countryside.mp3",
+      "transcript": "in the countryside",
+      "imageUrl": "/media/e4/vocab/unit-10/countryside.webp",
+      "pictureLabel": "in the countryside",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"in the countryside\" (nông thôn, vùng quê) khớp với tranh."
+    },
+    {
+      "id": "e4-u10-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-10",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-10/bangkok.mp3",
+      "transcript": "Bangkok",
+      "imageUrl": "/media/e4/vocab/unit-10/sydney.webp",
+      "pictureLabel": "Sydney",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"Bangkok\" (Băng Cốc (thủ đô của nước Thái Lan)), còn tranh là \"Sydney\" (Xít-ni (thành phố của nước Ô-xtơ-rây-li-a))."
+    },
+    {
+      "id": "e4-u10-std-05",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-10",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e4/vocab/unit-10/tokyo.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-10/tokyo.mp3",
+      "options": [
+        "in the countryside",
+        "at the zoo",
+        "London",
+        "Tokyo"
+      ],
+      "answer": "Tokyo",
+      "explanationVi": "Bức tranh minh họa cho \"Tokyo\" (Tô-ki-ô (thủ đô của nước Nhật))."
+    },
+    {
+      "id": "e4-u10-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-10",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e4/vocab/unit-10/tokyo.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-10/london.mp3",
+      "options": [
+        "on the beach",
+        "at the campsite",
+        "Tokyo",
+        "London"
+      ],
+      "answer": "London",
+      "explanationVi": "Bức tranh minh họa cho \"London\" (Luân Đôn - thủ đô của nước Anh)."
+    },
+    {
+      "id": "e4-u10-std-07",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-10",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "on the beach",
+          "right": "bãi biển",
+          "leftImageUrl": "/media/e4/vocab/unit-10/beach.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-10/on-the-beach.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "at the campsite",
+          "right": "địa điểm cắm trại",
+          "leftImageUrl": "/media/e4/vocab/unit-10/campsite.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-10/at-the-campsite.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "in the countryside",
+          "right": "nông thôn, vùng quê",
+          "leftImageUrl": "/media/e4/vocab/unit-10/countryside.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-10/in-the-countryside.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "at the zoo",
+          "right": "ở sở thú",
+          "leftImageUrl": "/media/e4/vocab/unit-10/campsite.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-10/at-the-zoo.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e4-u10-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-10",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Sydney",
+          "right": "Xít-ni (thành phố của nước Ô-xtơ-rây-li-a)",
+          "leftImageUrl": "/media/e4/vocab/unit-10/sydney.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-10/sydney.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "Tokyo",
+          "right": "Tô-ki-ô (thủ đô của nước Nhật)",
+          "leftImageUrl": "/media/e4/vocab/unit-10/tokyo.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-10/tokyo.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "Bangkok",
+          "right": "Băng Cốc (thủ đô của nước Thái Lan)",
+          "leftImageUrl": "/media/e4/vocab/unit-10/bangkok.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-10/bangkok.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "London",
+          "right": "Luân Đôn (thủ đô của nước Anh)",
+          "leftImageUrl": "/media/e4/vocab/unit-10/tokyo.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-10/london.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e4-u10-std-09",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-10",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e4/vocab/unit-10/sydney.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-10/sydney.mp3",
+      "meaningVi": "Xít-ni (thành phố của nước Ô-xtơ-rây-li-a)",
+      "answer": "Sydney",
+      "scrambledLetters": [
+        "d",
+        "s",
+        "y",
+        "y",
+        "n",
+        "e"
+      ],
+      "explanationVi": "Đáp án đúng là \"Sydney\" (Xít-ni (thành phố của nước Ô-xtơ-rây-li-a))."
+    },
+    {
+      "id": "e4-u10-std-10",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-10",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e4/vocab/unit-10/tokyo.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-10/tokyo.mp3",
+      "meaningVi": "Tô-ki-ô (thủ đô của nước Nhật)",
+      "answer": "Tokyo",
+      "scrambledLetters": [
+        "o",
+        "y",
+        "k",
+        "o",
+        "t"
+      ],
+      "explanationVi": "Đáp án đúng là \"Tokyo\" (Tô-ki-ô (thủ đô của nước Nhật))."
+    },
+    {
+      "id": "e4-u10-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-10",
+      "promptEn": "Choose the best answer.",
+      "promptVi": "Chọn câu trả lời phù hợp nhất với câu hỏi của Nam nhé!",
+      "questionText": "Nam: Where were you last summer, Mary?\nMary: ________________________",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yes, I was."
+        },
+        {
+          "id": "b",
+          "text": "I was in Tokyo."
+        },
+        {
+          "id": "c",
+          "text": "It's in October."
+        },
+        {
+          "id": "d",
+          "text": "I'm in Class 4A."
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Tuyệt vời! Câu hỏi \"Where were you last summer?\" hỏi địa điểm trong quá khứ, nên ta trả lời \"I was in Tokyo.\""
+    },
+    {
+      "id": "e4-u10-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-10",
+      "promptEn": "Read the dialogue and choose the correct answer.",
+      "promptVi": "Đọc đoạn hội thoại và chọn đúng nơi Mai đã ở vào cuối tuần trước nhé!",
+      "questionText": "Bill: I was in the countryside last weekend. Were you in the countryside too, Mai?\nMai: No, I wasn't. I was in the mountains.\n→ Where was Mai last weekend?",
+      "options": [
+        {
+          "id": "a",
+          "text": "In the countryside."
+        },
+        {
+          "id": "b",
+          "text": "On the beach."
+        },
+        {
+          "id": "c",
+          "text": "At the campsite."
+        },
+        {
+          "id": "d",
+          "text": "In the mountains."
+        }
+      ],
+      "answerId": "d",
+      "explanationVi": "Xuất sắc! Bill ở nông thôn (in the countryside), còn Mai ở vùng núi (in the mountains)."
+    },
+    {
+      "id": "e4-u10-adv-03",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-10",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Điền giới từ đúng (in, on hoặc at) vào chỗ trống nhé!",
+      "sentenceWithBlank": "Were you _____ the beach last weekend?",
+      "acceptedAnswers": [
+        "on"
+      ],
+      "explanationVi": "Chuẩn rồi! Cụm từ đúng là \"on the beach\" (ở trên bãi biển)."
+    },
+    {
+      "id": "e4-u10-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-10",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Điền dạng quá khứ phủ định thích hợp vào chỗ trống nhé!",
+      "sentenceWithBlank": "Were you at the campsite last weekend? — No, I _____.",
+      "acceptedAnswers": [
+        "wasn't",
+        "was not"
+      ],
+      "explanationVi": "Giỏi lắm! Với câu hỏi \"Were you...?\", khi trả lời phủ định cho \"I\" ta dùng \"No, I wasn't.\""
+    },
+    {
+      "id": "e4-u10-adv-05",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-10",
+      "promptEn": "Reorder the words to make a complete question.",
+      "promptVi": "Sắp xếp các từ thành câu hỏi về địa điểm mùa hè năm ngoái nhé!",
+      "hintVi": "Mùa hè năm ngoái bạn đã ở đâu?",
+      "chunks": [
+        "were",
+        "last summer?",
+        "Where",
+        "you"
+      ],
+      "acceptedSentences": [
+        "Where were you last summer?"
+      ],
+      "explanationVi": "Đúng rồi! Câu hỏi chuẩn SGK là: \"Where were you last summer?\""
+    },
+    {
+      "id": "e4-u10-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-10",
+      "promptEn": "Reorder the words to make a complete sentence.",
+      "promptVi": "Sắp xếp các từ thành câu kể về kỳ nghỉ hè ở Sydney nhé!",
+      "hintVi": "Mùa hè năm ngoái mình đã ở Sydney.",
+      "chunks": [
+        "in",
+        "last summer.",
+        "was",
+        "Sydney",
+        "I"
+      ],
+      "acceptedSentences": [
+        "I was in Sydney last summer."
+      ],
+      "explanationVi": "Tuyệt vời! Câu hoàn chỉnh là: \"I was in Sydney last summer.\""
+    }
+  ],
+  "guided": {
+    "lessons": {
+      "e4-u10-l1-p1": {
+        "title": "Hỏi xác nhận nơi đã ở cuối tuần trước",
+        "question": "Were you [địa điểm] last weekend?",
+        "answer": "Yes, I was. / No, I wasn't.",
+        "tip": "Dùng Were you...? để hỏi về quá khứ và trả lời Yes, I was hoặc No, I wasn't. Nhớ đúng giới từ at / on / in nhé!",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Cuối tuần trước bạn có ở sở thú không?",
+            "answerVi": "Có, mình có ở đó.",
+            "labelVi": "ở sở thú",
+            "questionHighlight": "at the zoo",
+            "answerHighlight": "Yes, I was",
+            "speakingCueVi": "Trả lời xác nhận có ở sở thú bằng Yes, I was nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Cuối tuần trước bạn có ở bãi biển không?",
+            "answerVi": "Không, mình không ở đó.",
+            "labelVi": "ở bãi biển",
+            "questionHighlight": "on the beach",
+            "answerHighlight": "No, I wasn't",
+            "speakingCueVi": "Trả lời phủ định bằng No, I wasn't nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Cuối tuần trước bạn có ở khu cắm trại không?",
+            "answerVi": "Có, mình có ở đó.",
+            "labelVi": "ở khu cắm trại",
+            "questionHighlight": "at the campsite",
+            "answerHighlight": "Yes, I was",
+            "speakingCueVi": "Trả lời xác nhận có ở khu cắm trại bằng Yes, I was nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Cuối tuần trước bạn có ở nông thôn không?",
+            "answerVi": "Không, mình không ở đó.",
+            "labelVi": "ở nông thôn",
+            "questionHighlight": "in the countryside",
+            "answerHighlight": "No, I wasn't",
+            "speakingCueVi": "Trả lời phủ định bằng No, I wasn't nhé!"
+          }
+        }
+      },
+      "e4-u10-l2-p1": {
+        "title": "Hỏi và trả lời nơi đã đến mùa hè năm ngoái",
+        "question": "Where were you last summer?",
+        "answer": "I was in [thành phố].",
+        "tip": "Dùng I was in + tên thành phố (London, Sydney, Tokyo, Bangkok) để kể nơi con đã đi nghỉ hè nhé!",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Mùa hè năm ngoái bạn đã ở đâu?",
+            "answerVi": "Mình đã ở Luân Đôn.",
+            "labelVi": "Luân Đôn",
+            "questionHighlight": "last summer",
+            "answerHighlight": "London",
+            "speakingCueVi": "Trả lời mùa hè năm ngoái con đã ở Luân Đôn nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Mùa hè năm ngoái bạn đã ở đâu?",
+            "answerVi": "Mình đã ở Sydney.",
+            "labelVi": "Xít-ni",
+            "questionHighlight": "last summer",
+            "answerHighlight": "Sydney",
+            "speakingCueVi": "Trả lời mùa hè năm ngoái con đã ở Sydney nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Mùa hè năm ngoái bạn đã ở đâu?",
+            "answerVi": "Mình đã ở Tokyo.",
+            "labelVi": "Tô-ki-ô",
+            "questionHighlight": "last summer",
+            "answerHighlight": "Tokyo",
+            "speakingCueVi": "Trả lời mùa hè năm ngoái con đã ở Tokyo nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Mùa hè năm ngoái bạn đã ở đâu?",
+            "answerVi": "Mình đã ở Bangkok.",
+            "labelVi": "Băng Cốc",
+            "questionHighlight": "last summer",
+            "answerHighlight": "Bangkok",
+            "speakingCueVi": "Trả lời mùa hè năm ngoái con đã ở Bangkok nhé!"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,817 @@
+{
+  "id": "unit-03",
+  "grade": "e4",
+  "semester": "hk1",
+  "number": 3,
+  "titleEn": "My week",
+  "titleVi": "Tuần của mình",
+  "summaryVi": "Học các thứ trong tuần, hỏi đáp hôm nay là thứ mấy (What day is it today?) và các hoạt động thường làm vào từng thứ trong tuần.",
+  "icon": "📅",
+  "themeColor": "#58CC02",
+  "vocab": [
+    {
+      "id": "e4-u03-monday",
+      "word": "Monday",
+      "partOfSpeech": "n",
+      "ipa": "/ˈmʌndeɪ/",
+      "meaningVi": "thứ Hai",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-03/monday.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-03/monday.mp3",
+      "exampleEn": "It's Monday.",
+      "exampleVi": "Hôm nay là thứ Hai.",
+      "tags": [
+        "hk1",
+        "unit-03"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-03/l1-p02.mp3"
+    },
+    {
+      "id": "e4-u03-tuesday",
+      "word": "Tuesday",
+      "partOfSpeech": "n",
+      "ipa": "/ˈtjuːzdeɪ/",
+      "meaningVi": "thứ Ba",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-03/tuesday.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-03/tuesday.mp3",
+      "exampleEn": "It's Tuesday.",
+      "exampleVi": "Hôm nay là thứ Ba.",
+      "tags": [
+        "hk1",
+        "unit-03"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-03/l1-p04.mp3"
+    },
+    {
+      "id": "e4-u03-wednesday",
+      "word": "Wednesday",
+      "partOfSpeech": "n",
+      "ipa": "/ˈwenzdeɪ/",
+      "meaningVi": "thứ Tư",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-03/wednesday.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-03/wednesday.mp3",
+      "exampleEn": "It's Wednesday.",
+      "exampleVi": "Hôm nay là thứ Tư.",
+      "tags": [
+        "hk1",
+        "unit-03"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-03/l1-p06.mp3"
+    },
+    {
+      "id": "e4-u03-thursday",
+      "word": "Thursday",
+      "partOfSpeech": "n",
+      "ipa": "/ˈθɜːzdeɪ/",
+      "meaningVi": "thứ Năm",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-03/thursday.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-03/thursday.mp3",
+      "exampleEn": "It's Thursday.",
+      "exampleVi": "Hôm nay là thứ Năm.",
+      "tags": [
+        "hk1",
+        "unit-03"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-03/l1-p08.mp3"
+    },
+    {
+      "id": "e4-u03-mondays",
+      "word": "Mondays",
+      "partOfSpeech": "n",
+      "ipa": "/ˈmʌndeɪz/",
+      "meaningVi": "các ngày thứ Hai",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-03/monday.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-03/mondays.mp3",
+      "exampleEn": "What do you do on Mondays?",
+      "exampleVi": "Cậu làm gì vào các ngày thứ Hai?",
+      "tags": [
+        "hk1",
+        "unit-03"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-03/l2-p01.mp3"
+    },
+    {
+      "id": "e4-u03-study-at-school",
+      "word": "study at school",
+      "partOfSpeech": "v. phr",
+      "ipa": "/ˈstʌdi ət skuːl/",
+      "meaningVi": "học ở trường",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-03/study-at-school.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-03/study-at-school.mp3",
+      "exampleEn": "I study at school.",
+      "exampleVi": "Mình học ở trường.",
+      "tags": [
+        "hk1",
+        "unit-03"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-03/l2-p02.mp3"
+    },
+    {
+      "id": "e4-u03-wednesdays",
+      "word": "Wednesdays",
+      "partOfSpeech": "n",
+      "ipa": "/ˈwenzdeɪz/",
+      "meaningVi": "các ngày thứ Tư",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-03/wednesday.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-03/wednesdays.mp3",
+      "exampleEn": "What do you do on Wednesdays?",
+      "exampleVi": "Cậu làm gì vào các ngày thứ Tư?",
+      "tags": [
+        "hk1",
+        "unit-03"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-03/l2-p03.mp3"
+    },
+    {
+      "id": "e4-u03-saturdays",
+      "word": "Saturdays",
+      "partOfSpeech": "n",
+      "ipa": "/ˈsætədeɪz/",
+      "meaningVi": "các ngày thứ Bảy",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-03/saturday.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-03/saturdays.mp3",
+      "exampleEn": "What do you do on Saturdays?",
+      "exampleVi": "Cậu làm gì vào các ngày thứ Bảy?",
+      "tags": [
+        "hk1",
+        "unit-03"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-03/l2-p05.mp3"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e4-u03-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi và trả lời hôm nay là thứ mấy",
+      "questionTemplate": "What day is it today?",
+      "answerTemplate": "It's _______.",
+      "grammarTipVi": "Các thứ trong tuần luôn viết hoa chữ cái đầu (Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday).",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "Monday",
+              "vi": "thứ Hai",
+              "questionEn": "What day is it today?",
+              "answerEn": "It's Monday.",
+              "imageUrl": "/media/e4/vocab/unit-03/monday.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-03/l1-p02.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-03/l1-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "Tuesday",
+              "vi": "thứ Ba",
+              "questionEn": "What day is it today?",
+              "answerEn": "It's Tuesday.",
+              "imageUrl": "/media/e4/vocab/unit-03/tuesday.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-03/l1-p04.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-03/l1-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "Wednesday",
+              "vi": "thứ Tư",
+              "questionEn": "What day is it today?",
+              "answerEn": "It's Wednesday.",
+              "imageUrl": "/media/e4/vocab/unit-03/wednesday.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-03/l1-p06.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-03/l1-p05.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "Thursday",
+              "vi": "thứ Năm",
+              "questionEn": "What day is it today?",
+              "answerEn": "It's Thursday.",
+              "imageUrl": "/media/e4/vocab/unit-03/thursday.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-03/l1-p08.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-03/l1-p07.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Ms Hoa",
+          "gender": "woman",
+          "en": "Hi, class.",
+          "vi": "Chào cả lớp.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-03/l1-d01.mp3"
+        },
+        {
+          "speaker": "Ms Hoa",
+          "gender": "woman",
+          "en": "What day is it today?",
+          "vi": "Hôm nay là thứ mấy?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-03/l1-d02.mp3"
+        },
+        {
+          "speaker": "Children",
+          "gender": "boy",
+          "en": "It's Monday.",
+          "vi": "Hôm nay là thứ Hai ạ.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-03/l1-d03.mp3"
+        },
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "What day is it today?",
+          "vi": "Hôm nay là thứ mấy thế?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-03/l1-d04.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "It's Friday.",
+          "vi": "Hôm nay là thứ Sáu.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-03/l1-d05.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e4-u03-l2-p1",
+      "lesson": 2,
+      "titleVi": "Hỏi và trả lời hoạt động vào các thứ trong tuần",
+      "questionTemplate": "What do you do on _______?",
+      "answerTemplate": "I _______.",
+      "grammarTipVi": "Trước các thứ trong tuần dùng giới từ \"on\" và thêm \"s\" để chỉ thói quen hằng tuần (on Mondays, on Saturdays).",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "Mondays → study at school",
+              "vi": "các ngày thứ Hai → học ở trường",
+              "questionEn": "What do you do on Mondays?",
+              "answerEn": "I study at school.",
+              "imageUrl": "/media/e4/vocab/unit-03/study-at-school.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-03/l2-p02.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-03/l2-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "Wednesdays → go to school",
+              "vi": "các ngày thứ Tư → đi học",
+              "questionEn": "What do you do on Wednesdays?",
+              "answerEn": "I go to school.",
+              "imageUrl": "/media/e4/vocab/unit-03/wednesday.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-03/l2-p04.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-03/l2-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "Saturdays → do housework",
+              "vi": "các ngày thứ Bảy → làm việc nhà",
+              "questionEn": "What do you do on Saturdays?",
+              "answerEn": "I do housework.",
+              "imageUrl": "/media/e4/vocab/unit-03/saturday.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-03/l2-p06.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-03/l2-p05.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "Sundays → listen to music",
+              "vi": "các ngày Chủ nhật → nghe nhạc",
+              "questionEn": "What do you do on Sundays?",
+              "answerEn": "I listen to music.",
+              "imageUrl": "/media/e4/vocab/unit-03/listen-to-music.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-03/l2-p08.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-03/l2-p07.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Ms Hoa",
+          "gender": "woman",
+          "en": "What day is it today?",
+          "vi": "Hôm nay là thứ mấy?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-03/l2-d01.mp3"
+        },
+        {
+          "speaker": "Minh",
+          "gender": "boy",
+          "en": "It's Thursday.",
+          "vi": "Hôm nay là thứ Năm ạ.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-03/l2-d02.mp3"
+        },
+        {
+          "speaker": "Ms Hoa",
+          "gender": "woman",
+          "en": "What do you do on Thursdays?",
+          "vi": "Con làm gì vào các ngày thứ Năm?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-03/l2-d03.mp3"
+        },
+        {
+          "speaker": "Minh",
+          "gender": "boy",
+          "en": "I study at school.",
+          "vi": "Con học ở trường ạ.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-03/l2-d04.mp3"
+        },
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "What do you do on Saturdays?",
+          "vi": "Cậu làm gì vào các ngày thứ Bảy?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-03/l2-d05.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "I do housework.",
+          "vi": "Mình làm việc nhà.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-03/l2-d06.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e4-u03-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-03",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-03/thursday.mp3",
+      "transcript": "Thursday",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e4/vocab/unit-03/thursday.webp",
+          "label": "Thursday"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e4/vocab/unit-03/saturday.webp",
+          "label": "Saturdays"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e4/vocab/unit-03/wednesday.webp",
+          "label": "Wednesday"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"Thursday\" nghĩa là \"thứ Năm\"."
+    },
+    {
+      "id": "e4-u03-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-03",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-03/mondays.mp3",
+      "transcript": "Mondays",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e4/vocab/unit-03/saturday.webp",
+          "label": "Saturdays"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e4/vocab/unit-03/monday.webp",
+          "label": "Mondays"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e4/vocab/unit-03/wednesday.webp",
+          "label": "Wednesdays"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"Mondays\" nghĩa là \"các ngày thứ Hai\"."
+    },
+    {
+      "id": "e4-u03-std-03",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-03",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-03/mondays.mp3",
+      "transcript": "Mondays",
+      "imageUrl": "/media/e4/vocab/unit-03/monday.webp",
+      "pictureLabel": "Mondays",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"Mondays\" (các ngày thứ Hai) khớp với tranh."
+    },
+    {
+      "id": "e4-u03-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-03",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-03/saturdays.mp3",
+      "transcript": "Saturdays",
+      "imageUrl": "/media/e4/vocab/unit-03/tuesday.webp",
+      "pictureLabel": "Tuesday",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"Saturdays\" (các ngày thứ Bảy), còn tranh là \"Tuesday\" (thứ Ba)."
+    },
+    {
+      "id": "e4-u03-std-05",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-03",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e4/vocab/unit-03/tuesday.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-03/tuesday.mp3",
+      "options": [
+        "Tuesday",
+        "Thursday",
+        "Monday",
+        "study at school"
+      ],
+      "answer": "Tuesday",
+      "explanationVi": "Bức tranh minh họa cho \"Tuesday\" (thứ Ba)."
+    },
+    {
+      "id": "e4-u03-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-03",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e4/vocab/unit-03/wednesday.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-03/wednesday.mp3",
+      "options": [
+        "Tuesday",
+        "Monday",
+        "Wednesday",
+        "Saturdays"
+      ],
+      "answer": "Wednesday",
+      "explanationVi": "Bức tranh minh họa cho \"Wednesday\" (thứ Tư)."
+    },
+    {
+      "id": "e4-u03-std-07",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-03",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Monday",
+          "right": "thứ Hai",
+          "leftImageUrl": "/media/e4/vocab/unit-03/monday.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-03/monday.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "Tuesday",
+          "right": "thứ Ba",
+          "leftImageUrl": "/media/e4/vocab/unit-03/tuesday.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-03/tuesday.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "Wednesday",
+          "right": "thứ Tư",
+          "leftImageUrl": "/media/e4/vocab/unit-03/wednesday.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-03/wednesday.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "Thursday",
+          "right": "thứ Năm",
+          "leftImageUrl": "/media/e4/vocab/unit-03/thursday.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-03/thursday.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e4-u03-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-03",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Mondays",
+          "right": "các ngày thứ Hai",
+          "leftImageUrl": "/media/e4/vocab/unit-03/monday.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-03/mondays.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "study at school",
+          "right": "học ở trường",
+          "leftImageUrl": "/media/e4/vocab/unit-03/study-at-school.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-03/study-at-school.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "Wednesdays",
+          "right": "các ngày thứ Tư",
+          "leftImageUrl": "/media/e4/vocab/unit-03/wednesday.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-03/wednesdays.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "Saturdays",
+          "right": "các ngày thứ Bảy",
+          "leftImageUrl": "/media/e4/vocab/unit-03/saturday.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-03/saturdays.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e4-u03-std-09",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-03",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e4/vocab/unit-03/monday.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-03/monday.mp3",
+      "meaningVi": "thứ Hai",
+      "answer": "Monday",
+      "scrambledLetters": [
+        "d",
+        "m",
+        "o",
+        "n",
+        "y",
+        "a"
+      ],
+      "explanationVi": "Đáp án đúng là \"Monday\" (thứ Hai)."
+    },
+    {
+      "id": "e4-u03-std-10",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-03",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e4/vocab/unit-03/tuesday.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-03/tuesday.mp3",
+      "meaningVi": "thứ Ba",
+      "answer": "Tuesday",
+      "scrambledLetters": [
+        "t",
+        "d",
+        "e",
+        "s",
+        "a",
+        "u",
+        "y"
+      ],
+      "explanationVi": "Đáp án đúng là \"Tuesday\" (thứ Ba)."
+    },
+    {
+      "id": "e4-u03-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-03",
+      "promptEn": "Choose the best answer.",
+      "promptVi": "Chọn câu trả lời phù hợp nhất với câu hỏi của Bill nhé!",
+      "questionText": "Bill: What do you do on Saturdays?\nMai: ________________________",
+      "options": [
+        {
+          "id": "a",
+          "text": "It's Saturday."
+        },
+        {
+          "id": "b",
+          "text": "I do housework."
+        },
+        {
+          "id": "c",
+          "text": "At six o'clock."
+        },
+        {
+          "id": "d",
+          "text": "I'm from Viet Nam."
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Giỏi lắm! Câu hỏi \"What do you do on Saturdays?\" hỏi về hoạt động, nên trả lời \"I do housework.\""
+    },
+    {
+      "id": "e4-u03-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-03",
+      "promptEn": "Read the dialogue and choose the correct answer.",
+      "promptVi": "Đọc đoạn hội thoại và chọn đúng hoạt động Minh làm vào thứ Năm nhé!",
+      "questionText": "Ms Hoa: What day is it today, Minh?\nMinh: It's Thursday.\nMs Hoa: What do you do on Thursdays?\nMinh: I study at school.\n→ What does Minh do on Thursdays?",
+      "options": [
+        {
+          "id": "a",
+          "text": "He listens to music."
+        },
+        {
+          "id": "b",
+          "text": "He does housework."
+        },
+        {
+          "id": "c",
+          "text": "He studies at school."
+        },
+        {
+          "id": "d",
+          "text": "He plays football."
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Xuất sắc! Minh trả lời \"I study at school\", nên vào các ngày thứ Năm bạn ấy học ở trường (He studies at school)."
+    },
+    {
+      "id": "e4-u03-adv-03",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-03",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Điền giới từ đúng trước thứ trong tuần nhé!",
+      "sentenceWithBlank": "What do you do _____ Sundays?",
+      "acceptedAnswers": [
+        "on"
+      ],
+      "explanationVi": "Chuẩn rồi! Trước các thứ trong tuần, chúng ta luôn dùng giới từ \"on\" (on Sundays)."
+    },
+    {
+      "id": "e4-u03-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-03",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Điền từ còn thiếu để hoàn thành câu hỏi hôm nay là thứ mấy nhé!",
+      "sentenceWithBlank": "What _____ is it today? — It's Wednesday.",
+      "acceptedAnswers": [
+        "day"
+      ],
+      "explanationVi": "Tuyệt vời! Câu hỏi thứ trong tuần là \"What day is it today?\""
+    },
+    {
+      "id": "e4-u03-adv-05",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-03",
+      "promptEn": "Reorder the words to make a correct sentence.",
+      "promptVi": "Sắp xếp các từ thành câu hỏi hoàn chỉnh nhé!",
+      "hintVi": "Hôm nay là thứ mấy?",
+      "chunks": [
+        "is",
+        "today?",
+        "What",
+        "it",
+        "day"
+      ],
+      "acceptedSentences": [
+        "What day is it today?"
+      ],
+      "explanationVi": "Rất giỏi! Câu hỏi đúng là \"What day is it today?\""
+    },
+    {
+      "id": "e4-u03-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-03",
+      "promptEn": "Reorder the words to make a correct sentence.",
+      "promptVi": "Sắp xếp các từ thành câu trả lời hoàn chỉnh nhé!",
+      "hintVi": "Mình nghe nhạc vào các ngày Chủ nhật.",
+      "chunks": [
+        "to",
+        "listen",
+        "I",
+        "music",
+        "Sundays.",
+        "on"
+      ],
+      "acceptedSentences": [
+        "I listen to music on Sundays."
+      ],
+      "explanationVi": "Tuyệt lắm! Câu hoàn chỉnh là \"I listen to music on Sundays.\""
+    }
+  ],
+  "guided": {
+    "lessons": {
+      "e4-u03-l1-p1": {
+        "title": "Hỏi và trả lời hôm nay là thứ mấy",
+        "question": "What day is it today?",
+        "answer": "It's [thứ trong tuần].",
+        "tip": "Nhớ viết hoa chữ cái đầu của tất cả các thứ trong tuần (Monday, Tuesday, Wednesday, Thursday...).",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Hôm nay là thứ mấy?",
+            "answerVi": "Hôm nay là thứ Hai.",
+            "labelVi": "thứ Hai",
+            "questionHighlight": "day",
+            "answerHighlight": "Monday",
+            "speakingCueVi": "Nói hôm nay là thứ Hai nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Hôm nay là thứ mấy?",
+            "answerVi": "Hôm nay là thứ Ba.",
+            "labelVi": "thứ Ba",
+            "questionHighlight": "day",
+            "answerHighlight": "Tuesday",
+            "speakingCueVi": "Nói hôm nay là thứ Ba nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Hôm nay là thứ mấy?",
+            "answerVi": "Hôm nay là thứ Tư.",
+            "labelVi": "thứ Tư",
+            "questionHighlight": "day",
+            "answerHighlight": "Wednesday",
+            "speakingCueVi": "Nói hôm nay là thứ Tư nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Hôm nay là thứ mấy?",
+            "answerVi": "Hôm nay là thứ Năm.",
+            "labelVi": "thứ Năm",
+            "questionHighlight": "day",
+            "answerHighlight": "Thursday",
+            "speakingCueVi": "Nói hôm nay là thứ Năm nhé!"
+          }
+        }
+      },
+      "e4-u03-l2-p1": {
+        "title": "Hỏi và trả lời hoạt động vào các thứ trong tuần",
+        "question": "What do you do on [các thứ]?",
+        "answer": "I [hoạt động].",
+        "tip": "Dùng giới từ on + thứ thêm s (on Mondays, on Sundays) để hỏi thói quen hằng tuần.",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Cậu làm gì vào các ngày thứ Hai?",
+            "answerVi": "Mình học ở trường.",
+            "labelVi": "thứ Hai – học ở trường",
+            "questionHighlight": "Mondays",
+            "answerHighlight": "study at school",
+            "speakingCueVi": "Nói em học ở trường vào các ngày thứ Hai nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Cậu làm gì vào các ngày thứ Tư?",
+            "answerVi": "Mình đi học.",
+            "labelVi": "thứ Tư – đi học",
+            "questionHighlight": "Wednesdays",
+            "answerHighlight": "go to school",
+            "speakingCueVi": "Nói em đi học vào các ngày thứ Tư nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Cậu làm gì vào các ngày thứ Bảy?",
+            "answerVi": "Mình làm việc nhà.",
+            "labelVi": "thứ Bảy – làm việc nhà",
+            "questionHighlight": "Saturdays",
+            "answerHighlight": "do housework",
+            "speakingCueVi": "Nói em làm việc nhà vào các ngày thứ Bảy nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Cậu làm gì vào các ngày Chủ nhật?",
+            "answerVi": "Mình nghe nhạc.",
+            "labelVi": "Chủ nhật – nghe nhạc",
+            "questionHighlight": "Sundays",
+            "answerHighlight": "listen to music",
+            "speakingCueVi": "Nói em nghe nhạc vào các ngày Chủ nhật nhé!"
+          }
+        }
+      }
+    }
+  }
+}

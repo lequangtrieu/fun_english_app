@@ -1,0 +1,802 @@
+{
+  "id": "unit-07",
+  "grade": "e3",
+  "semester": "hk1",
+  "number": 7,
+  "titleEn": "Classroom instructions",
+  "titleVi": "Hiệu lệnh trong lớp học",
+  "summaryVi": "Học các hiệu lệnh quen thuộc trong lớp học như mở/gấp sách, đứng lên, ngồi xuống và cách xin phép cô thầy bằng mẫu câu \"May I ...?\".",
+  "icon": "📖",
+  "themeColor": "#EC4899",
+  "vocab": [
+    {
+      "id": "e3-u07-open-your-book",
+      "word": "open your book",
+      "partOfSpeech": "v",
+      "ipa": "/ˈəʊpən/",
+      "meaningVi": "mở sách ra",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-07/open.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-07/open-your-book.mp3",
+      "exampleEn": "Open your book, please!",
+      "exampleVi": "Hãy mở sách ra nhé!",
+      "tags": [
+        "hk1",
+        "unit-07"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-07/l1-p01.mp3"
+    },
+    {
+      "id": "e3-u07-close-your-book",
+      "word": "close your book",
+      "partOfSpeech": "v",
+      "ipa": "/kləʊz/",
+      "meaningVi": "đóng, gấp sách lại",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-07/close.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-07/close-your-book.mp3",
+      "exampleEn": "Close your book, please!",
+      "exampleVi": "Hãy gấp sách lại nhé!",
+      "tags": [
+        "hk1",
+        "unit-07"
+      ]
+    },
+    {
+      "id": "e3-u07-stand-up",
+      "word": "stand up",
+      "partOfSpeech": "v",
+      "ipa": "/ˈstænd ʌp/",
+      "meaningVi": "đứng lên",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-07/stand-up.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-07/stand-up.mp3",
+      "exampleEn": "Stand up, please!",
+      "exampleVi": "Hãy đứng lên nhé!",
+      "tags": [
+        "hk1",
+        "unit-07"
+      ]
+    },
+    {
+      "id": "e3-u07-sit-down",
+      "word": "sit down",
+      "partOfSpeech": "v",
+      "ipa": "/ˈsɪt daʊn/",
+      "meaningVi": "ngồi xuống",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-07/sit-down.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-07/sit-down.mp3",
+      "exampleEn": "Sit down, please!",
+      "exampleVi": "Hãy ngồi xuống nhé!",
+      "tags": [
+        "hk1",
+        "unit-07"
+      ]
+    },
+    {
+      "id": "e3-u07-go-out",
+      "word": "go out",
+      "partOfSpeech": "v",
+      "ipa": "/ɡəʊ aʊt/",
+      "meaningVi": "đi ra ngoài",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-07/go-out.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-07/go-out.mp3",
+      "exampleEn": "May I go out?",
+      "exampleVi": "Em có thể ra ngoài được không ạ?",
+      "tags": [
+        "hk1",
+        "unit-07"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-07/l2-p01.mp3"
+    },
+    {
+      "id": "e3-u07-speak-vietnamese",
+      "word": "speak Vietnamese",
+      "partOfSpeech": "v",
+      "ipa": "/spiːk/",
+      "meaningVi": "nói tiếng Việt",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-07/speak.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-07/speak-vietnamese.mp3",
+      "exampleEn": "May I speak Vietnamese?",
+      "exampleVi": "Em có thể nói tiếng Việt được không ạ?",
+      "tags": [
+        "hk1",
+        "unit-07"
+      ]
+    },
+    {
+      "id": "e3-u07-open-the-book",
+      "word": "open the book",
+      "partOfSpeech": "v",
+      "ipa": "/ˈəʊpən/",
+      "meaningVi": "mở sách",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-07/open.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-07/open-the-book.mp3",
+      "exampleEn": "May I open the book?",
+      "exampleVi": "Em có thể mở sách được không ạ?",
+      "tags": [
+        "hk1",
+        "unit-07"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-07/l2-p03.mp3"
+    },
+    {
+      "id": "e3-u07-sit-down-l2",
+      "word": "sit down",
+      "partOfSpeech": "v",
+      "ipa": "/ˈsɪt daʊn/",
+      "meaningVi": "ngồi xuống",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-07/sit-down.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-07/sit-down.mp3",
+      "exampleEn": "May I sit down?",
+      "exampleVi": "Em có thể ngồi xuống được không ạ?",
+      "tags": [
+        "hk1",
+        "unit-07"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e3-u07-l1-p1",
+      "lesson": 1,
+      "titleVi": "Nói hiệu lệnh lịch sự trong lớp học",
+      "questionTemplate": "_______, please!",
+      "answerTemplate": "_______, please!",
+      "grammarTipVi": "Khi đưa ra yêu cầu hay hiệu lệnh trong lớp, thêm \", please!\" ở cuối câu để thật lịch sự nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "open your book",
+              "vi": "mở sách ra",
+              "questionEn": "Open your book, please!",
+              "answerEn": "Open your book, please!",
+              "imageUrl": "/media/e3/vocab/unit-07/open.webp",
+              "audioUrl": "/media/e3/audio/vocab/unit-07/open-your-book.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-07/l1-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "close your book",
+              "vi": "đóng, gấp sách lại",
+              "questionEn": "Close your book, please!",
+              "answerEn": "Close your book, please!",
+              "imageUrl": "/media/e3/vocab/unit-07/close.webp",
+              "audioUrl": "/media/e3/audio/vocab/unit-07/close-your-book.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-07/l1-p01.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "stand up",
+              "vi": "đứng lên",
+              "questionEn": "Stand up, please!",
+              "answerEn": "Stand up, please!",
+              "imageUrl": "/media/e3/vocab/unit-07/stand-up.webp",
+              "audioUrl": "/media/e3/audio/vocab/unit-07/stand-up.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-07/l1-p01.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "sit down",
+              "vi": "ngồi xuống",
+              "questionEn": "Sit down, please!",
+              "answerEn": "Sit down, please!",
+              "imageUrl": "/media/e3/vocab/unit-07/sit-down.webp",
+              "audioUrl": "/media/e3/audio/vocab/unit-07/sit-down.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-07/l1-p01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Children",
+          "gender": "boy",
+          "en": "Good morning, Ms Hoa.",
+          "vi": "Chúng em chào cô Hoa ạ.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-07/l1-d01.mp3"
+        },
+        {
+          "speaker": "Ms Hoa",
+          "gender": "woman",
+          "en": "Hello, class.",
+          "vi": "Chào cả lớp.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-07/l1-d02.mp3"
+        },
+        {
+          "speaker": "Ms Hoa",
+          "gender": "woman",
+          "en": "Sit down, please!",
+          "vi": "Mời các em ngồi xuống!",
+          "audioUrl": "/media/e3/audio/dialogues/unit-07/l1-d03.mp3"
+        },
+        {
+          "speaker": "Ms Hoa",
+          "gender": "woman",
+          "en": "Open your books, please!",
+          "vi": "Các em hãy mở sách ra nhé!",
+          "audioUrl": "/media/e3/audio/dialogues/unit-07/l1-d04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e3-u07-l2-p1",
+      "lesson": 2,
+      "titleVi": "Xin phép và trả lời trong lớp học",
+      "questionTemplate": "May I _______?",
+      "answerTemplate": "Yes, you can. / No, you can't.",
+      "grammarTipVi": "Dùng \"May I + động từ?\" để xin phép thầy cô. Nếu đồng ý đáp \"Yes, you can.\", không đồng ý đáp \"No, you can't.\".",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "go out",
+              "vi": "đi ra ngoài",
+              "questionEn": "May I go out?",
+              "answerEn": "Yes, you can.",
+              "imageUrl": "/media/e3/vocab/unit-07/go-out.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-07/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-07/l2-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "speak Vietnamese",
+              "vi": "nói tiếng Việt",
+              "questionEn": "May I speak Vietnamese?",
+              "answerEn": "No, you can't.",
+              "imageUrl": "/media/e3/vocab/unit-07/speak.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-07/l2-p04.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-07/l2-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "open the book",
+              "vi": "mở sách",
+              "questionEn": "May I open the book?",
+              "answerEn": "Yes, you can.",
+              "imageUrl": "/media/e3/vocab/unit-07/open.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-07/l2-p04.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-07/l2-p01.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "sit down",
+              "vi": "ngồi xuống",
+              "questionEn": "May I sit down?",
+              "answerEn": "Yes, you can.",
+              "imageUrl": "/media/e3/vocab/unit-07/sit-down.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-07/l2-p04.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-07/l2-p01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "May I open the book?",
+          "vi": "Em có thể mở sách được không ạ?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-07/l2-d01.mp3"
+        },
+        {
+          "speaker": "Mr Long",
+          "gender": "man",
+          "en": "No, you can't.",
+          "vi": "Không, em không được mở đâu.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-07/l2-d02.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "gender": "girl",
+          "en": "May I go out?",
+          "vi": "Em có thể ra ngoài được không ạ?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-07/l2-d03.mp3"
+        },
+        {
+          "speaker": "Mr Long",
+          "gender": "man",
+          "en": "Yes, you can.",
+          "vi": "Được, em có thể đi.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-07/l2-d04.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e3-u07-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-07",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-07/close-your-book.mp3",
+      "transcript": "close your book",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e3/vocab/unit-07/close.webp",
+          "label": "close your book"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e3/vocab/unit-07/open.webp",
+          "label": "open your book"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e3/vocab/unit-07/go-out.webp",
+          "label": "go out"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"close your book\" nghĩa là \"đóng, gấp (sách)\"."
+    },
+    {
+      "id": "e3-u07-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-07",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-07/go-out.mp3",
+      "transcript": "go out",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e3/vocab/unit-07/go-out.webp",
+          "label": "go out"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e3/vocab/unit-07/stand-up.webp",
+          "label": "stand up"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e3/vocab/unit-07/speak.webp",
+          "label": "speak Vietnamese"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"go out\" nghĩa là \"đi ra\"."
+    },
+    {
+      "id": "e3-u07-std-03",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-07",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-07/stand-up.mp3",
+      "transcript": "stand up",
+      "imageUrl": "/media/e3/vocab/unit-07/stand-up.webp",
+      "pictureLabel": "stand up",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"stand up\" (đứng lên) khớp với tranh."
+    },
+    {
+      "id": "e3-u07-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-07",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-07/close-your-book.mp3",
+      "transcript": "close your book",
+      "imageUrl": "/media/e3/vocab/unit-07/speak.webp",
+      "pictureLabel": "speak Vietnamese",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"close your book\" (đóng, gấp sách), còn tranh là \"speak Vietnamese\" (nói tiếng Việt)."
+    },
+    {
+      "id": "e3-u07-std-05",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-07",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e3/vocab/unit-07/close.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-07/close-your-book.mp3",
+      "options": [
+        "open your book",
+        "speak Vietnamese",
+        "stand up",
+        "close your book"
+      ],
+      "answer": "close your book",
+      "explanationVi": "Bức tranh minh họa cho \"close your book\" (đóng, gấp (sách))."
+    },
+    {
+      "id": "e3-u07-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-07",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e3/vocab/unit-07/open.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-07/open-your-book.mp3",
+      "options": [
+        "open the book",
+        "close your book",
+        "sit down",
+        "open your book"
+      ],
+      "answer": "open your book",
+      "explanationVi": "Bức tranh minh họa cho \"open your book\" (mở (sách))."
+    },
+    {
+      "id": "e3-u07-std-07",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-07",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "open your book",
+          "right": "mở (sách)",
+          "leftImageUrl": "/media/e3/vocab/unit-07/open.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-07/open-your-book.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "close your book",
+          "right": "đóng, gấp (sách)",
+          "leftImageUrl": "/media/e3/vocab/unit-07/close.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-07/close-your-book.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "stand up",
+          "right": "đứng lên",
+          "leftImageUrl": "/media/e3/vocab/unit-07/stand-up.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-07/stand-up.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "sit down",
+          "right": "ngồi xuống",
+          "leftImageUrl": "/media/e3/vocab/unit-07/sit-down.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-07/sit-down.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e3-u07-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-07",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "go out",
+          "right": "đi ra",
+          "leftImageUrl": "/media/e3/vocab/unit-07/go-out.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-07/go-out.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "speak Vietnamese",
+          "right": "nói tiếng Việt",
+          "leftImageUrl": "/media/e3/vocab/unit-07/speak.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-07/speak-vietnamese.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "open the book",
+          "right": "mở (sách)",
+          "leftImageUrl": "/media/e3/vocab/unit-07/open.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-07/open-the-book.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "sit down",
+          "right": "ngồi xuống",
+          "leftImageUrl": "/media/e3/vocab/unit-07/sit-down.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-07/sit-down.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e3-u07-std-09",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-07",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e3/vocab/unit-07/open.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-07/open-your-book.mp3",
+      "meaningVi": "mở (sách)",
+      "answer": "open your book",
+      "scrambledLetters": [
+        "o",
+        "n",
+        "u",
+        "e",
+        "o",
+        "y",
+        "o",
+        "o",
+        "k",
+        "r",
+        "p",
+        "b"
+      ],
+      "explanationVi": "Đáp án đúng là \"open your book\" (mở (sách))."
+    },
+    {
+      "id": "e3-u07-std-10",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-07",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e3/vocab/unit-07/close.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-07/close-your-book.mp3",
+      "meaningVi": "đóng, gấp (sách)",
+      "answer": "close your book",
+      "scrambledLetters": [
+        "c",
+        "o",
+        "o",
+        "y",
+        "e",
+        "r",
+        "o",
+        "u",
+        "s",
+        "l",
+        "k",
+        "o",
+        "b"
+      ],
+      "explanationVi": "Đáp án đúng là \"close your book\" (đóng, gấp (sách))."
+    },
+    {
+      "id": "e3-u07-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-07",
+      "promptEn": "Choose the best answer.",
+      "promptVi": "Chọn câu trả lời phù hợp nhất với lời xin phép của Linh nhé!",
+      "questionText": "Linh: May I go out, Mr Long?\nMr Long: _______________",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yes, you can."
+        },
+        {
+          "id": "b",
+          "text": "Yes, it is."
+        },
+        {
+          "id": "c",
+          "text": "OK, let's go."
+        },
+        {
+          "id": "d",
+          "text": "Goodbye, Linh."
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Giỏi lắm! Khi bạn xin phép \"May I ...?\", thầy cô trả lời \"Yes, you can.\" hoặc \"No, you can't.\"."
+    },
+    {
+      "id": "e3-u07-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-07",
+      "promptEn": "Choose the right instruction.",
+      "promptVi": "Đọc tình huống và chọn hiệu lệnh đúng nhất nhé!",
+      "questionText": "It's time to read the lesson. What does the teacher say?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Close your books, please!"
+        },
+        {
+          "id": "b",
+          "text": "Open your books, please!"
+        },
+        {
+          "id": "c",
+          "text": "Go out, please!"
+        },
+        {
+          "id": "d",
+          "text": "Stand up, please!"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Tuyệt vời! Khi đến giờ đọc bài, cô giáo sẽ nói \"Open your books, please!\" (Các em hãy mở sách ra nhé!)."
+    },
+    {
+      "id": "e3-u07-adv-03",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-07",
+      "promptEn": "Complete the dialogue.",
+      "promptVi": "Điền từ còn thiếu để hoàn thành câu trả lời từ chối nhé!",
+      "sentenceWithBlank": "May I open the book? — No, you ___.",
+      "acceptedAnswers": [
+        "can't",
+        "cannot",
+        "can not"
+      ],
+      "explanationVi": "Xuất sắc! Câu trả lời không đồng ý với \"May I ...?\" là \"No, you can't.\"."
+    },
+    {
+      "id": "e3-u07-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-07",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Gõ từ còn thiếu để xin phép ngồi xuống thật lịch sự nhé!",
+      "sentenceWithBlank": "___ I sit down?",
+      "acceptedAnswers": [
+        "May"
+      ],
+      "explanationVi": "Đúng rồi! Con dùng \"May I ...?\" để xin phép thầy cô trong lớp học nhé!"
+    },
+    {
+      "id": "e3-u07-adv-05",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-07",
+      "promptEn": "Reorder the words to make a polite instruction.",
+      "promptVi": "Sắp xếp các từ thành câu hiệu lệnh lịch sự nhé!",
+      "hintVi": "Hãy gấp sách của em lại nhé!",
+      "chunks": [
+        "your",
+        "Close",
+        "please!",
+        "book,"
+      ],
+      "acceptedSentences": [
+        "Close your book, please!"
+      ],
+      "explanationVi": "Chính xác! Câu hiệu lệnh hoàn chỉnh là: \"Close your book, please!\"."
+    },
+    {
+      "id": "e3-u07-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-07",
+      "promptEn": "Reorder the words to make a question.",
+      "promptVi": "Sắp xếp các từ thành câu xin phép hoàn chỉnh nhé!",
+      "hintVi": "Em có thể nói tiếng Việt được không ạ?",
+      "chunks": [
+        "speak",
+        "Vietnamese?",
+        "I",
+        "May"
+      ],
+      "acceptedSentences": [
+        "May I speak Vietnamese?"
+      ],
+      "explanationVi": "Giỏi quá! Câu xin phép đúng là: \"May I speak Vietnamese?\"."
+    }
+  ],
+  "guided": {
+    "lessons": {
+      "e3-u07-l1-p1": {
+        "title": "Nói hiệu lệnh lịch sự trong lớp học",
+        "question": "[Động từ mệnh lệnh], please!",
+        "answer": "[Động từ mệnh lệnh], please!",
+        "tip": "Dùng động từ nguyên thể đứng đầu câu và thêm \", please!\" ở cuối câu để ra hiệu lệnh thật lịch sự.",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Hãy mở sách ra nhé!",
+            "answerVi": "Hãy mở sách ra nhé!",
+            "labelVi": "mở sách ra",
+            "questionHighlight": "Open your book",
+            "answerHighlight": "Open your book",
+            "speakingCueVi": "Nhìn tranh mở sách và tập đọc to hiệu lệnh \"Open your book, please!\" nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Hãy gấp sách lại nhé!",
+            "answerVi": "Hãy gấp sách lại nhé!",
+            "labelVi": "gấp sách lại",
+            "questionHighlight": "Close your book",
+            "answerHighlight": "Close your book",
+            "speakingCueVi": "Nhìn tranh gấp sách và tập đọc to hiệu lệnh \"Close your book, please!\" nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Hãy đứng lên nhé!",
+            "answerVi": "Hãy đứng lên nhé!",
+            "labelVi": "đứng lên",
+            "questionHighlight": "Stand up",
+            "answerHighlight": "Stand up",
+            "speakingCueVi": "Nhìn tranh đứng lên và tập đọc to hiệu lệnh \"Stand up, please!\" nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Hãy ngồi xuống nhé!",
+            "answerVi": "Hãy ngồi xuống nhé!",
+            "labelVi": "ngồi xuống",
+            "questionHighlight": "Sit down",
+            "answerHighlight": "Sit down",
+            "speakingCueVi": "Nhìn tranh ngồi xuống và tập đọc to hiệu lệnh \"Sit down, please!\" nhé!"
+          }
+        }
+      },
+      "e3-u07-l2-p1": {
+        "title": "Xin phép thầy cô trong lớp học",
+        "question": "May I + [hoạt động]?",
+        "answer": "Yes, you can. / No, you can't.",
+        "tip": "Muốn xin phép làm gì trong lớp, con hỏi \"May I ...?\". Đáp đồng ý là \"Yes, you can.\", từ chối là \"No, you can't.\".",
+        "speakRole": "question",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Em có thể ra ngoài được không ạ?",
+            "answerVi": "Được, em có thể đi.",
+            "labelVi": "đi ra ngoài",
+            "questionHighlight": "go out",
+            "answerHighlight": "Yes, you can.",
+            "speakingCueVi": "Tập xin phép thầy cô ra ngoài bằng câu \"May I go out?\" nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Em có thể nói tiếng Việt được không ạ?",
+            "answerVi": "Không, em không được nói đâu.",
+            "labelVi": "nói tiếng Việt",
+            "questionHighlight": "speak Vietnamese",
+            "answerHighlight": "No, you can't.",
+            "speakingCueVi": "Tập xin phép thầy cô bằng câu \"May I speak Vietnamese?\" nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Em có thể mở sách được không ạ?",
+            "answerVi": "Được, em có thể mở.",
+            "labelVi": "mở sách",
+            "questionHighlight": "open the book",
+            "answerHighlight": "Yes, you can.",
+            "speakingCueVi": "Tập xin phép mở sách bằng câu \"May I open the book?\" nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Em có thể ngồi xuống được không ạ?",
+            "answerVi": "Được, em có thể ngồi.",
+            "labelVi": "ngồi xuống",
+            "questionHighlight": "sit down",
+            "answerHighlight": "Yes, you can.",
+            "speakingCueVi": "Tập xin phép ngồi xuống bằng câu \"May I sit down?\" nhé!"
+          }
+        }
+      }
+    }
+  }
+}

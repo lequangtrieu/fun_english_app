@@ -1,0 +1,789 @@
+{
+  "id": "unit-15",
+  "grade": "e3",
+  "semester": "hk2",
+  "number": 15,
+  "titleEn": "At the dining table",
+  "titleVi": "Tại bàn ăn",
+  "summaryVi": "Mời đồ ăn, đồ uống một cách lịch sự và nói món ăn, thức uống mình muốn dùng.",
+  "icon": "🍽️",
+  "themeColor": "#F59E0B",
+  "vocab": [
+    {
+      "id": "e3-u15-beans",
+      "word": "beans",
+      "partOfSpeech": "n",
+      "ipa": "/biːnz/",
+      "meaningVi": "đậu quả",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-15/bean.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-15/beans.mp3",
+      "exampleEn": "Would you like some beans?",
+      "exampleVi": "Cậu có muốn ăn một ít đậu quả không?",
+      "tags": [
+        "hk2",
+        "unit-15"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-15/l1-p01.mp3"
+    },
+    {
+      "id": "e3-u15-fish",
+      "word": "fish",
+      "partOfSpeech": "n",
+      "ipa": "/fɪʃ/",
+      "meaningVi": "cá",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-15/fish.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-15/fish.mp3",
+      "exampleEn": "Would you like some fish?",
+      "exampleVi": "Cậu có muốn ăn một ít cá không?",
+      "tags": [
+        "hk2",
+        "unit-15"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-15/l1-p03.mp3"
+    },
+    {
+      "id": "e3-u15-meat",
+      "word": "meat",
+      "partOfSpeech": "n",
+      "ipa": "/miːt/",
+      "meaningVi": "thịt",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-15/meat.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-15/meat.mp3",
+      "exampleEn": "Would you like some meat?",
+      "exampleVi": "Cậu có muốn ăn một ít thịt không?",
+      "tags": [
+        "hk2",
+        "unit-15"
+      ]
+    },
+    {
+      "id": "e3-u15-juice",
+      "word": "juice",
+      "partOfSpeech": "n",
+      "ipa": "/dʒuːs/",
+      "meaningVi": "nước hoa quả",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-15/juice.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-15/juice.mp3",
+      "exampleEn": "Would you like some juice?",
+      "exampleVi": "Cậu có muốn uống một ít nước hoa quả không?",
+      "tags": [
+        "hk2",
+        "unit-15"
+      ]
+    },
+    {
+      "id": "e3-u15-eggs",
+      "word": "eggs",
+      "partOfSpeech": "n",
+      "ipa": "/eɡz/",
+      "meaningVi": "trứng",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-15/egg.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-15/eggs.mp3",
+      "exampleEn": "I'd like some eggs, please.",
+      "exampleVi": "Cho mình một ít trứng nhé.",
+      "tags": [
+        "hk2",
+        "unit-15"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-15/l2-p02.mp3"
+    },
+    {
+      "id": "e3-u15-chicken",
+      "word": "chicken",
+      "partOfSpeech": "n",
+      "ipa": "/ˈtʃɪkɪn/",
+      "meaningVi": "thịt gà",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-15/chicken.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-15/chicken.mp3",
+      "exampleEn": "I'd like some chicken, please.",
+      "exampleVi": "Cho mình một ít thịt gà nhé.",
+      "tags": [
+        "hk2",
+        "unit-15"
+      ]
+    },
+    {
+      "id": "e3-u15-water",
+      "word": "water",
+      "partOfSpeech": "n",
+      "ipa": "/ˈwɔːtə/",
+      "meaningVi": "nước",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-15/water.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-15/water.mp3",
+      "exampleEn": "I'd like some water, please.",
+      "exampleVi": "Cho mình một ít nước nhé.",
+      "tags": [
+        "hk2",
+        "unit-15"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-15/l2-p04.mp3"
+    },
+    {
+      "id": "e3-u15-milk",
+      "word": "milk",
+      "partOfSpeech": "n",
+      "ipa": "/mɪlk/",
+      "meaningVi": "sữa",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-15/milk.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-15/milk.mp3",
+      "exampleEn": "I'd like some milk, please.",
+      "exampleVi": "Cho mình một ít sữa nhé.",
+      "tags": [
+        "hk2",
+        "unit-15"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e3-u15-l1-p1",
+      "lesson": 1,
+      "titleVi": "Mời đồ ăn, đồ uống lịch sự",
+      "questionTemplate": "Would you like some _______?",
+      "answerTemplate": "Yes, please. / No, thanks.",
+      "grammarTipVi": "Dùng \"Would you like some + đồ ăn / đồ uống?\" để mời lịch sự. Đồng ý nói \"Yes, please.\", từ chối lịch sự nói \"No, thanks.\"",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "beans",
+              "vi": "đậu quả",
+              "questionEn": "Would you like some beans?",
+              "answerEn": "Yes, please.",
+              "imageUrl": "/media/e3/vocab/unit-15/bean.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-15/l1-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-15/l1-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "fish",
+              "vi": "cá",
+              "questionEn": "Would you like some fish?",
+              "answerEn": "No, thanks.",
+              "imageUrl": "/media/e3/vocab/unit-15/fish.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-15/l1-p04.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-15/l1-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "meat",
+              "vi": "thịt",
+              "questionEn": "Would you like some meat?",
+              "answerEn": "Yes, please.",
+              "imageUrl": "/media/e3/vocab/unit-15/meat.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-15/l1-p04.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-15/l1-p01.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "juice",
+              "vi": "nước hoa quả",
+              "questionEn": "Would you like some juice?",
+              "answerEn": "No, thanks.",
+              "imageUrl": "/media/e3/vocab/unit-15/juice.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-15/l1-p04.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-15/l1-p01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Woman",
+          "gender": "woman",
+          "en": "Would you like some rice?",
+          "vi": "Con có muốn ăn một ít cơm không?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-15/l1-d01.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "Yes, please.",
+          "vi": "Dạ, có ạ.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-15/l1-d02.mp3"
+        },
+        {
+          "speaker": "Man",
+          "gender": "man",
+          "en": "Would you like some juice?",
+          "vi": "Con có muốn uống một ít nước hoa quả không?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-15/l1-d03.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "No, thanks.",
+          "vi": "Dạ không, con cảm ơn ạ.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-15/l1-d04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e3-u15-l2-p1",
+      "lesson": 2,
+      "titleVi": "Hỏi và trả lời về món muốn ăn hoặc uống",
+      "questionTemplate": "What would you like to eat / drink?",
+      "answerTemplate": "I'd like some _______, please.",
+      "grammarTipVi": "Dùng \"eat\" khi hỏi về đồ ăn (eggs, chicken...) và \"drink\" khi hỏi về đồ uống (water, milk...). Trả lời lịch sự: \"I'd like some ..., please.\"",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "eggs",
+              "vi": "trứng",
+              "questionEn": "What would you like to eat?",
+              "answerEn": "I'd like some eggs, please.",
+              "imageUrl": "/media/e3/vocab/unit-15/egg.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-15/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-15/l2-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "chicken",
+              "vi": "thịt gà",
+              "questionEn": "What would you like to eat?",
+              "answerEn": "I'd like some chicken, please.",
+              "imageUrl": "/media/e3/vocab/unit-15/chicken.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-15/l2-p04.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-15/l2-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "water",
+              "vi": "nước",
+              "questionEn": "What would you like to drink?",
+              "answerEn": "I'd like some water, please.",
+              "imageUrl": "/media/e3/vocab/unit-15/water.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-15/l2-p04.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-15/l2-p01.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "milk",
+              "vi": "sữa",
+              "questionEn": "What would you like to drink?",
+              "answerEn": "I'd like some milk, please.",
+              "imageUrl": "/media/e3/vocab/unit-15/milk.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-15/l2-p04.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-15/l2-p01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Woman",
+          "gender": "woman",
+          "en": "What would you like to eat?",
+          "vi": "Con muốn ăn gì nào?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-15/l2-d01.mp3"
+        },
+        {
+          "speaker": "Nam",
+          "gender": "boy",
+          "en": "I'd like some bread, please.",
+          "vi": "Con muốn ăn một ít bánh mì ạ.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-15/l2-d02.mp3"
+        },
+        {
+          "speaker": "Woman",
+          "gender": "woman",
+          "en": "What would you like to drink?",
+          "vi": "Con muốn uống gì nào?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-15/l2-d03.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "I'd like some milk, please.",
+          "vi": "Con muốn uống một ít sữa ạ.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-15/l2-d04.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e3-u15-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-15",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-15/juice.mp3",
+      "transcript": "juice",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e3/vocab/unit-15/water.webp",
+          "label": "water"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e3/vocab/unit-15/juice.webp",
+          "label": "juice"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e3/vocab/unit-15/meat.webp",
+          "label": "meat"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"juice\" nghĩa là \"nước hoa quả\"."
+    },
+    {
+      "id": "e3-u15-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-15",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-15/chicken.mp3",
+      "transcript": "chicken",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e3/vocab/unit-15/milk.webp",
+          "label": "milk"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e3/vocab/unit-15/chicken.webp",
+          "label": "chicken"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e3/vocab/unit-15/juice.webp",
+          "label": "juice"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"chicken\" nghĩa là \"thịt gà\"."
+    },
+    {
+      "id": "e3-u15-std-03",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-15",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-15/beans.mp3",
+      "transcript": "beans",
+      "imageUrl": "/media/e3/vocab/unit-15/bean.webp",
+      "pictureLabel": "beans",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"beans\" (đậu quả) khớp với tranh."
+    },
+    {
+      "id": "e3-u15-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-15",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-15/eggs.mp3",
+      "transcript": "eggs",
+      "imageUrl": "/media/e3/vocab/unit-15/milk.webp",
+      "pictureLabel": "milk",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"eggs\" (trứng), còn tranh là \"milk\" (sữa)."
+    },
+    {
+      "id": "e3-u15-std-05",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-15",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e3/vocab/unit-15/bean.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-15/beans.mp3",
+      "options": [
+        "beans",
+        "milk",
+        "fish",
+        "juice"
+      ],
+      "answer": "beans",
+      "explanationVi": "Bức tranh minh họa cho \"beans\" (đậu quả)."
+    },
+    {
+      "id": "e3-u15-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-15",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e3/vocab/unit-15/juice.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-15/juice.mp3",
+      "options": [
+        "water",
+        "meat",
+        "milk",
+        "juice"
+      ],
+      "answer": "juice",
+      "explanationVi": "Bức tranh minh họa cho \"juice\" (nước hoa quả)."
+    },
+    {
+      "id": "e3-u15-std-07",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-15",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "beans",
+          "right": "đậu quả",
+          "leftImageUrl": "/media/e3/vocab/unit-15/bean.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-15/beans.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "fish",
+          "right": "cá",
+          "leftImageUrl": "/media/e3/vocab/unit-15/fish.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-15/fish.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "meat",
+          "right": "thịt",
+          "leftImageUrl": "/media/e3/vocab/unit-15/meat.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-15/meat.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "juice",
+          "right": "nước hoa quả",
+          "leftImageUrl": "/media/e3/vocab/unit-15/juice.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-15/juice.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e3-u15-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-15",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "eggs",
+          "right": "trứng",
+          "leftImageUrl": "/media/e3/vocab/unit-15/egg.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-15/eggs.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "chicken",
+          "right": "thịt gà",
+          "leftImageUrl": "/media/e3/vocab/unit-15/chicken.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-15/chicken.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "water",
+          "right": "nước",
+          "leftImageUrl": "/media/e3/vocab/unit-15/water.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-15/water.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "milk",
+          "right": "sữa",
+          "leftImageUrl": "/media/e3/vocab/unit-15/milk.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-15/milk.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e3-u15-std-09",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-15",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e3/vocab/unit-15/bean.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-15/beans.mp3",
+      "meaningVi": "đậu quả",
+      "answer": "beans",
+      "scrambledLetters": [
+        "s",
+        "e",
+        "b",
+        "n",
+        "a"
+      ],
+      "explanationVi": "Đáp án đúng là \"beans\" (đậu quả)."
+    },
+    {
+      "id": "e3-u15-std-10",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-15",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e3/vocab/unit-15/fish.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-15/fish.mp3",
+      "meaningVi": "cá",
+      "answer": "fish",
+      "scrambledLetters": [
+        "s",
+        "h",
+        "i",
+        "f"
+      ],
+      "explanationVi": "Đáp án đúng là \"fish\" (cá)."
+    },
+    {
+      "id": "e3-u15-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-15",
+      "promptEn": "Choose the best answer.",
+      "promptVi": "Chọn câu đáp lại lịch sự nhất nhé!",
+      "questionText": "Woman: Would you like some fish?\nBoy: ________________________",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yes, please."
+        },
+        {
+          "id": "b",
+          "text": "It's here."
+        },
+        {
+          "id": "c",
+          "text": "She's a cook."
+        },
+        {
+          "id": "d",
+          "text": "There's a desk."
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Giỏi lắm! Khi được mời \"Would you like some ...?\", con đáp lịch sự \"Yes, please.\" (hoặc \"No, thanks.\")."
+    },
+    {
+      "id": "e3-u15-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-15",
+      "promptEn": "Read the dialogue and choose the correct answer.",
+      "promptVi": "Đọc đoạn hội thoại ngắn và chọn đáp án đúng nhé!",
+      "questionText": "Mum: What would you like to drink, Mai?\nMai: I'd like some milk, please.\nMum: What would you like to eat?\nMai: I'd like some chicken, please.\n→ What would Mai like to drink?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Some chicken."
+        },
+        {
+          "id": "b",
+          "text": "Some juice."
+        },
+        {
+          "id": "c",
+          "text": "Some milk."
+        },
+        {
+          "id": "d",
+          "text": "Some water."
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Tuyệt vời! Khi mẹ hỏi muốn uống gì (to drink), Mai trả lời \"I'd like some milk, please.\""
+    },
+    {
+      "id": "e3-u15-adv-03",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-15",
+      "promptEn": "Complete the question.",
+      "promptVi": "Điền 1 từ còn thiếu để hoàn thành lời mời lịch sự nhé!",
+      "sentenceWithBlank": "Would you ___ some beans? — Yes, please.",
+      "acceptedAnswers": [
+        "like"
+      ],
+      "explanationVi": "Chính xác! Mẫu câu mời đồ ăn/uống là \"Would you like some ...?\"."
+    },
+    {
+      "id": "e3-u15-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-15",
+      "promptEn": "Complete the answer.",
+      "promptVi": "Điền từ còn thiếu vào chỗ trống nhé!",
+      "sentenceWithBlank": "What would you like to drink? — ___ like some water, please.",
+      "acceptedAnswers": [
+        "I'd",
+        "I would"
+      ],
+      "explanationVi": "Xuất sắc! Con dùng \"I'd like some ...\" (viết đầy đủ là \"I would like some ...\")."
+    },
+    {
+      "id": "e3-u15-adv-05",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-15",
+      "promptEn": "Reorder the words to make a question.",
+      "promptVi": "Sắp xếp các từ thành câu mời đồ uống hoàn chỉnh nhé!",
+      "hintVi": "Cậu có muốn uống một ít nước hoa quả không?",
+      "chunks": [
+        "like",
+        "you",
+        "Would",
+        "juice?",
+        "some"
+      ],
+      "acceptedSentences": [
+        "Would you like some juice?"
+      ],
+      "explanationVi": "Giỏi quá! Câu mời chuẩn là: \"Would you like some juice?\""
+    },
+    {
+      "id": "e3-u15-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-15",
+      "promptEn": "Reorder the words to make a sentence.",
+      "promptVi": "Sắp xếp các từ thành câu gọi món lịch sự nhé!",
+      "hintVi": "Cho mình một ít trứng nhé.",
+      "chunks": [
+        "some",
+        "like",
+        "I'd",
+        "please.",
+        "eggs,"
+      ],
+      "acceptedSentences": [
+        "I'd like some eggs, please.",
+        "I would like some eggs, please."
+      ],
+      "explanationVi": "Tuyệt vời! Câu hoàn chỉnh là: \"I'd like some eggs, please.\""
+    }
+  ],
+  "guided": {
+    "lessons": {
+      "e3-u15-l1-p1": {
+        "title": "Mời đồ ăn, đồ uống lịch sự",
+        "question": "Would you like some [đồ ăn / đồ uống]?",
+        "answer": "Yes, please. / No, thanks.",
+        "tip": "Đồng ý nhận món thì nói Yes, please. Từ chối lịch sự thì nói No, thanks.",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Cậu có muốn ăn một ít đậu quả không?",
+            "answerVi": "Có, cho mình xin nhé.",
+            "labelVi": "đậu quả",
+            "questionHighlight": "beans",
+            "answerHighlight": "Yes, please.",
+            "speakingCueVi": "Trả lời đồng ý lịch sự bằng Yes, please. nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Cậu có muốn ăn một ít cá không?",
+            "answerVi": "Không, cảm ơn cậu.",
+            "labelVi": "cá",
+            "questionHighlight": "fish",
+            "answerHighlight": "No, thanks.",
+            "speakingCueVi": "Trả lời từ chối lịch sự bằng No, thanks. nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Cậu có muốn ăn một ít thịt không?",
+            "answerVi": "Có, cho mình xin nhé.",
+            "labelVi": "thịt",
+            "questionHighlight": "meat",
+            "answerHighlight": "Yes, please.",
+            "speakingCueVi": "Trả lời đồng ý lịch sự bằng Yes, please. nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Cậu có muốn uống một ít nước hoa quả không?",
+            "answerVi": "Không, cảm ơn cậu.",
+            "labelVi": "nước hoa quả",
+            "questionHighlight": "juice",
+            "answerHighlight": "No, thanks.",
+            "speakingCueVi": "Trả lời từ chối lịch sự bằng No, thanks. nhé!"
+          }
+        }
+      },
+      "e3-u15-l2-p1": {
+        "title": "Hỏi và nói món muốn ăn hoặc uống",
+        "question": "What would you like to eat / drink?",
+        "answer": "I'd like some [món ăn / đồ uống], please.",
+        "tip": "Hỏi đồ ăn dùng eat, hỏi đồ uống dùng drink. Trả lời bằng I'd like some ..., please.",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Cậu muốn ăn gì?",
+            "answerVi": "Cho mình một ít trứng nhé.",
+            "labelVi": "trứng",
+            "questionHighlight": "eat",
+            "answerHighlight": "eggs",
+            "speakingCueVi": "Nói con muốn ăn một ít trứng (eggs) nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Cậu muốn ăn gì?",
+            "answerVi": "Cho mình một ít thịt gà nhé.",
+            "labelVi": "thịt gà",
+            "questionHighlight": "eat",
+            "answerHighlight": "chicken",
+            "speakingCueVi": "Nói con muốn ăn một ít thịt gà (chicken) nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Cậu muốn uống gì?",
+            "answerVi": "Cho mình một ít nước nhé.",
+            "labelVi": "nước",
+            "questionHighlight": "drink",
+            "answerHighlight": "water",
+            "speakingCueVi": "Nói con muốn uống một ít nước (water) nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Cậu muốn uống gì?",
+            "answerVi": "Cho mình một ít sữa nhé.",
+            "labelVi": "sữa",
+            "questionHighlight": "drink",
+            "answerHighlight": "milk",
+            "speakingCueVi": "Nói con muốn uống một ít sữa (milk) nhé!"
+          }
+        }
+      }
+    }
+  }
+}

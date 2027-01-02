@@ -1,0 +1,820 @@
+{
+  "id": "unit-20",
+  "grade": "e4",
+  "semester": "hk2",
+  "number": 20,
+  "titleEn": "At summer camp",
+  "titleVi": "Ở trại hè",
+  "summaryVi": "Học từ vựng các hoạt động cắm trại mùa hè; hỏi và trả lời xem bạn bè đang làm gì ở trại hè bằng thì hiện tại tiếp diễn.",
+  "icon": "⛺",
+  "themeColor": "#6366F1",
+  "vocab": [
+    {
+      "id": "e4-u20-putting-up-a-tent",
+      "word": "putting up a tent",
+      "partOfSpeech": "phrase",
+      "ipa": "/ˈpʊtɪŋ ʌp ə tent/",
+      "meaningVi": "dựng lều",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-20/put-up-a-tent.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-20/putting-up-a-tent.mp3",
+      "exampleEn": "He's putting up a tent.",
+      "exampleVi": "Cậu ấy đang dựng lều.",
+      "tags": [
+        "hk2",
+        "unit-20"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-20/l1-p02.mp3"
+    },
+    {
+      "id": "e4-u20-building-a-campfire",
+      "word": "building a campfire",
+      "partOfSpeech": "phrase",
+      "ipa": "/ˈbɪldɪŋ ə ˈkæmpfaɪə/",
+      "meaningVi": "nhóm lửa trại",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-20/build-a-campfire.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-20/building-a-campfire.mp3",
+      "exampleEn": "She's building a campfire.",
+      "exampleVi": "Cô ấy đang nhóm lửa trại.",
+      "tags": [
+        "hk2",
+        "unit-20"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-20/l1-p04.mp3"
+    },
+    {
+      "id": "e4-u20-telling-a-story",
+      "word": "telling a story",
+      "partOfSpeech": "phrase",
+      "ipa": "/ˈtelɪŋ ə ˈstɔːri/",
+      "meaningVi": "kể chuyện",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-20/tell-a-story.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-20/telling-a-story.mp3",
+      "exampleEn": "He's telling a story.",
+      "exampleVi": "Cậu ấy đang kể chuyện.",
+      "tags": [
+        "hk2",
+        "unit-20"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-20/l1-p06.mp3"
+    },
+    {
+      "id": "e4-u20-taking-a-photo",
+      "word": "taking a photo",
+      "partOfSpeech": "phrase",
+      "ipa": "/ˈteɪkɪŋ ə ˈfəʊtəʊ/",
+      "meaningVi": "chụp ảnh",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-20/take-a-photo.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-20/taking-a-photo.mp3",
+      "exampleEn": "She's taking a photo.",
+      "exampleVi": "Cô ấy đang chụp ảnh.",
+      "tags": [
+        "hk2",
+        "unit-20"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-20/l1-p08.mp3"
+    },
+    {
+      "id": "e4-u20-playing-tug-of-war",
+      "word": "playing tug of war",
+      "partOfSpeech": "phrase",
+      "ipa": "/ˈpleɪɪŋ tʌɡ əv wɔː/",
+      "meaningVi": "chơi kéo co",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-20/play-card-games.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-20/playing-tug-of-war.mp3",
+      "exampleEn": "They're playing tug of war.",
+      "exampleVi": "Họ đang chơi kéo co.",
+      "tags": [
+        "hk2",
+        "unit-20"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-20/l2-p02.mp3"
+    },
+    {
+      "id": "e4-u20-playing-card-games",
+      "word": "playing card games",
+      "partOfSpeech": "phrase",
+      "ipa": "/ˈpleɪɪŋ kɑːd ɡeɪmz/",
+      "meaningVi": "chơi bài",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-20/play-card-games.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-20/playing-card-games.mp3",
+      "exampleEn": "They're playing card games.",
+      "exampleVi": "Họ đang chơi bài.",
+      "tags": [
+        "hk2",
+        "unit-20"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-20/l2-p04.mp3"
+    },
+    {
+      "id": "e4-u20-dancing-around-the-campfire",
+      "word": "dancing around the campfire",
+      "partOfSpeech": "phrase",
+      "ipa": "/ˈdɑːnsɪŋ əˈraʊnd ðə ˈkæmpfaɪə/",
+      "meaningVi": "nhảy múa quanh lửa trại",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-20/build-a-campfire.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-20/dancing-around-the-campfire.mp3",
+      "exampleEn": "They're dancing around the campfire.",
+      "exampleVi": "Họ đang nhảy múa quanh lửa trại.",
+      "tags": [
+        "hk2",
+        "unit-20"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-20/l2-p06.mp3"
+    },
+    {
+      "id": "e4-u20-singing-songs",
+      "word": "singing songs",
+      "partOfSpeech": "phrase",
+      "ipa": "/ˈsɪŋɪŋ sɒŋz/",
+      "meaningVi": "hát các bài hát",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-20/sing-songs.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-20/singing-songs.mp3",
+      "exampleEn": "They're singing songs.",
+      "exampleVi": "Họ đang hát các bài hát.",
+      "tags": [
+        "hk2",
+        "unit-20"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-20/l2-p08.mp3"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e4-u20-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi và trả lời xem một bạn đang làm gì",
+      "questionTemplate": "What's he / she doing?",
+      "answerTemplate": "He's / She's _______.",
+      "grammarTipVi": "Hỏi bạn nam dùng \"What's he doing? → He's + V-ing\", hỏi bạn nữ dùng \"What's she doing? → She's + V-ing\".",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "putting up a tent",
+              "vi": "dựng lều",
+              "questionEn": "What's he doing?",
+              "answerEn": "He's putting up a tent.",
+              "imageUrl": "/media/e4/vocab/unit-20/put-up-a-tent.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-20/l1-p02.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-20/l1-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "building a campfire",
+              "vi": "nhóm lửa trại",
+              "questionEn": "What's she doing?",
+              "answerEn": "She's building a campfire.",
+              "imageUrl": "/media/e4/vocab/unit-20/build-a-campfire.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-20/l1-p04.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-20/l1-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "telling a story",
+              "vi": "kể chuyện",
+              "questionEn": "What's he doing?",
+              "answerEn": "He's telling a story.",
+              "imageUrl": "/media/e4/vocab/unit-20/tell-a-story.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-20/l1-p06.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-20/l1-p05.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "taking a photo",
+              "vi": "chụp ảnh",
+              "questionEn": "What's she doing?",
+              "answerEn": "She's taking a photo.",
+              "imageUrl": "/media/e4/vocab/unit-20/take-a-photo.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-20/l1-p08.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-20/l1-p07.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "Hi, Mai.",
+          "vi": "Chào Mai.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-20/l1-d01.mp3"
+        },
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "Is Nam there?",
+          "vi": "Nam có ở đó không?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-20/l1-d02.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "Yes, he is.",
+          "vi": "Có, cậu ấy có ở đây.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-20/l1-d03.mp3"
+        },
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "What's he doing?",
+          "vi": "Cậu ấy đang làm gì thế?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-20/l1-d04.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "He's building a campfire.",
+          "vi": "Cậu ấy đang nhóm lửa trại.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-20/l1-d05.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e4-u20-l2-p1",
+      "lesson": 2,
+      "titleVi": "Hỏi và trả lời xem nhóm bạn đang làm gì",
+      "questionTemplate": "What are they doing?",
+      "answerTemplate": "They're _______.",
+      "grammarTipVi": "Khi hỏi từ 2 người trở lên đang làm gì, ta dùng \"What are they doing?\" và trả lời \"They're + V-ing\".",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "playing tug of war",
+              "vi": "chơi kéo co",
+              "questionEn": "What are they doing?",
+              "answerEn": "They're playing tug of war.",
+              "imageUrl": "/media/e4/vocab/unit-20/play-card-games.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-20/l2-p02.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-20/l2-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "playing card games",
+              "vi": "chơi bài",
+              "questionEn": "What are they doing?",
+              "answerEn": "They're playing card games.",
+              "imageUrl": "/media/e4/vocab/unit-20/play-card-games.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-20/l2-p04.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-20/l2-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "dancing around the campfire",
+              "vi": "nhảy múa quanh lửa trại",
+              "questionEn": "What are they doing?",
+              "answerEn": "They're dancing around the campfire.",
+              "imageUrl": "/media/e4/vocab/unit-20/build-a-campfire.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-20/l2-p06.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-20/l2-p05.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "singing songs",
+              "vi": "hát các bài hát",
+              "questionEn": "What are they doing?",
+              "answerEn": "They're singing songs.",
+              "imageUrl": "/media/e4/vocab/unit-20/sing-songs.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-20/l2-p08.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-20/l2-p07.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "Hello, Bill.",
+          "vi": "Xin chào Bill.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-20/l2-d01.mp3"
+        },
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "Are Mary and Lucy at the campsite?",
+          "vi": "Mary và Lucy có đang ở khu cắm trại không?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-20/l2-d02.mp3"
+        },
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "Yes, they are.",
+          "vi": "Có, họ đang ở đó.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-20/l2-d03.mp3"
+        },
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "What are they doing?",
+          "vi": "Họ đang làm gì thế?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-20/l2-d04.mp3"
+        },
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "They're playing card games.",
+          "vi": "Họ đang chơi bài.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-20/l2-d05.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e4-u20-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-20",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-20/taking-a-photo.mp3",
+      "transcript": "taking a photo",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e4/vocab/unit-20/build-a-campfire.webp",
+          "label": "building a campfire"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e4/vocab/unit-20/tell-a-story.webp",
+          "label": "telling a story"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e4/vocab/unit-20/take-a-photo.webp",
+          "label": "taking a photo"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"taking a photo\" nghĩa là \"chụp ảnh\"."
+    },
+    {
+      "id": "e4-u20-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-20",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-20/putting-up-a-tent.mp3",
+      "transcript": "putting up a tent",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e4/vocab/unit-20/put-up-a-tent.webp",
+          "label": "putting up a tent"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e4/vocab/unit-20/play-card-games.webp",
+          "label": "playing card games"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e4/vocab/unit-20/sing-songs.webp",
+          "label": "singing songs"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"putting up a tent\" nghĩa là \"dựng lều\"."
+    },
+    {
+      "id": "e4-u20-std-03",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-20",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-20/building-a-campfire.mp3",
+      "transcript": "building a campfire",
+      "imageUrl": "/media/e4/vocab/unit-20/build-a-campfire.webp",
+      "pictureLabel": "building a campfire",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"building a campfire\" (nhóm lửa trại) khớp với tranh."
+    },
+    {
+      "id": "e4-u20-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-20",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-20/dancing-around-the-campfire.mp3",
+      "transcript": "dancing around the campfire",
+      "imageUrl": "/media/e4/vocab/unit-20/sing-songs.webp",
+      "pictureLabel": "singing songs",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"dancing around the campfire\" (nhảy múa quanh lửa trại), còn tranh là \"singing songs\" (hát các bài hát)."
+    },
+    {
+      "id": "e4-u20-std-05",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-20",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn cụm từ tiếng Anh đúng!",
+      "imageUrl": "/media/e4/vocab/unit-20/take-a-photo.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-20/taking-a-photo.mp3",
+      "options": [
+        "singing songs",
+        "playing card games",
+        "telling a story",
+        "taking a photo"
+      ],
+      "answer": "taking a photo",
+      "explanationVi": "Bức tranh minh họa cho \"taking a photo\" (chụp ảnh)."
+    },
+    {
+      "id": "e4-u20-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-20",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn cụm từ tiếng Anh đúng!",
+      "imageUrl": "/media/e4/vocab/unit-20/put-up-a-tent.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-20/putting-up-a-tent.mp3",
+      "options": [
+        "building a campfire",
+        "singing songs",
+        "playing tug of war",
+        "putting up a tent"
+      ],
+      "answer": "putting up a tent",
+      "explanationVi": "Bức tranh minh họa cho \"putting up a tent\" (dựng lều)."
+    },
+    {
+      "id": "e4-u20-std-07",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-20",
+      "promptEn": "Match each English phrase with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi cụm từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "putting up a tent",
+          "right": "dựng lều",
+          "leftImageUrl": "/media/e4/vocab/unit-20/put-up-a-tent.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-20/putting-up-a-tent.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "building a campfire",
+          "right": "nhóm lửa trại",
+          "leftImageUrl": "/media/e4/vocab/unit-20/build-a-campfire.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-20/building-a-campfire.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "telling a story",
+          "right": "kể chuyện",
+          "leftImageUrl": "/media/e4/vocab/unit-20/tell-a-story.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-20/telling-a-story.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "taking a photo",
+          "right": "chụp ảnh",
+          "leftImageUrl": "/media/e4/vocab/unit-20/take-a-photo.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-20/taking-a-photo.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e4-u20-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-20",
+      "promptEn": "Match each English phrase with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi cụm từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "playing tug of war",
+          "right": "chơi kéo co",
+          "leftImageUrl": "/media/e4/vocab/unit-20/play-card-games.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-20/playing-tug-of-war.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "playing card games",
+          "right": "chơi bài",
+          "leftImageUrl": "/media/e4/vocab/unit-20/play-card-games.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-20/playing-card-games.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "dancing around the campfire",
+          "right": "nhảy múa quanh lửa trại",
+          "leftImageUrl": "/media/e4/vocab/unit-20/build-a-campfire.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-20/dancing-around-the-campfire.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "singing songs",
+          "right": "hát các bài hát",
+          "leftImageUrl": "/media/e4/vocab/unit-20/sing-songs.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-20/singing-songs.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e4-u20-std-09",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-20",
+      "promptEn": "Arrange the letters to make the correct phrase.",
+      "promptVi": "Ghép các chữ cái thành cụm từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e4/vocab/unit-20/put-up-a-tent.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-20/putting-up-a-tent.mp3",
+      "meaningVi": "dựng lều",
+      "answer": "putting up a tent",
+      "scrambledLetters": [
+        "u",
+        "g",
+        "n",
+        "t",
+        "a",
+        "t",
+        "u",
+        "t",
+        "p",
+        "p",
+        "t",
+        "e",
+        "i",
+        "n"
+      ],
+      "explanationVi": "Đáp án đúng là \"putting up a tent\" (dựng lều)."
+    },
+    {
+      "id": "e4-u20-std-10",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-20",
+      "promptEn": "Arrange the letters to make the correct phrase.",
+      "promptVi": "Ghép các chữ cái thành cụm từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e4/vocab/unit-20/tell-a-story.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-20/telling-a-story.mp3",
+      "meaningVi": "kể chuyện",
+      "answer": "telling a story",
+      "scrambledLetters": [
+        "y",
+        "l",
+        "i",
+        "a",
+        "s",
+        "t",
+        "l",
+        "e",
+        "r",
+        "t",
+        "o",
+        "g",
+        "n"
+      ],
+      "explanationVi": "Đáp án đúng là \"telling a story\" (kể chuyện)."
+    },
+    {
+      "id": "e4-u20-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-20",
+      "promptEn": "Choose the correct answer.",
+      "promptVi": "Chọn câu trả lời phù hợp nhất với câu hỏi nhé!",
+      "questionText": "Bill: What's Mai doing at the campsite?\nNam: ________________________",
+      "options": [
+        {
+          "id": "a",
+          "text": "She's taking a photo."
+        },
+        {
+          "id": "b",
+          "text": "He's putting up a tent."
+        },
+        {
+          "id": "c",
+          "text": "They're singing songs."
+        },
+        {
+          "id": "d",
+          "text": "Yes, she is."
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Giỏi lắm! Mai là bạn nữ nên ta trả lời bằng \"She's + V-ing\" (She's taking a photo.)."
+    },
+    {
+      "id": "e4-u20-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-20",
+      "promptEn": "Read the dialogue and choose the correct answer.",
+      "promptVi": "Đọc đoạn hội thoại ngắn và chọn đúng hoạt động của Mary và Lucy nhé!",
+      "questionText": "Ben: Are Mary and Lucy at the campsite?\nBill: Yes, they are. They're dancing around the campfire.\n→ What are Mary and Lucy doing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They're playing card games."
+        },
+        {
+          "id": "b",
+          "text": "They're putting up a tent."
+        },
+        {
+          "id": "c",
+          "text": "They're dancing around the campfire."
+        },
+        {
+          "id": "d",
+          "text": "They're playing tug of war."
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Xuất sắc! Bill nói Mary và Lucy đang nhảy múa quanh lửa trại (They're dancing around the campfire.)."
+    },
+    {
+      "id": "e4-u20-adv-03",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-20",
+      "promptEn": "Type the missing word to complete the question.",
+      "promptVi": "Điền 1 từ còn thiếu để hỏi xem nhóm bạn đang làm gì nhé!",
+      "sentenceWithBlank": "What _____ they doing? — They're playing tug of war.",
+      "acceptedAnswers": [
+        "are"
+      ],
+      "explanationVi": "Chuẩn rồi! Chủ ngữ số nhiều \"they\" luôn đi với \"are\" (What are they doing?)."
+    },
+    {
+      "id": "e4-u20-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-20",
+      "promptEn": "Type the missing word to complete the sentence.",
+      "promptVi": "Điền dạng V-ing của động từ \"build\" để hoàn thành câu nhé!",
+      "sentenceWithBlank": "Nam is _____ a campfire at the summer camp.",
+      "acceptedAnswers": [
+        "building"
+      ],
+      "explanationVi": "Rất tốt! Sau \"is\" trong thì hiện tại tiếp diễn ta dùng V-ing: \"building\" (building a campfire)."
+    },
+    {
+      "id": "e4-u20-adv-05",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-20",
+      "promptEn": "Reorder the words to make a complete sentence.",
+      "promptVi": "Sắp xếp các từ thành câu kể hoạt động của cậu ấy nhé!",
+      "hintVi": "Cậu ấy đang dựng lều.",
+      "chunks": [
+        "up",
+        "He's",
+        "a",
+        "putting",
+        "tent."
+      ],
+      "acceptedSentences": [
+        "He's putting up a tent.",
+        "He is putting up a tent."
+      ],
+      "explanationVi": "Tuyệt vời! Câu đúng là: He's putting up a tent."
+    },
+    {
+      "id": "e4-u20-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-20",
+      "promptEn": "Reorder the words to make a complete sentence.",
+      "promptVi": "Sắp xếp các từ thành câu kể hoạt động của các bạn ấy nhé!",
+      "hintVi": "Họ đang chơi bài.",
+      "chunks": [
+        "card",
+        "They're",
+        "games.",
+        "playing"
+      ],
+      "acceptedSentences": [
+        "They're playing card games.",
+        "They are playing card games."
+      ],
+      "explanationVi": "Giỏi quá! Câu đúng là: They're playing card games."
+    }
+  ],
+  "guided": {
+    "lessons": {
+      "e4-u20-l1-p1": {
+        "title": "Hỏi đáp một bạn đang làm gì ở trại hè",
+        "question": "What's he / she doing?",
+        "answer": "He's / She's + V-ing.",
+        "tip": "Dùng He's cho bạn nam và She's cho bạn nữ, theo sau luôn là động từ thêm -ing.",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Cậu ấy đang làm gì?",
+            "answerVi": "Cậu ấy đang dựng lều.",
+            "labelVi": "dựng lều",
+            "questionHighlight": "he",
+            "answerHighlight": "putting up a tent",
+            "speakingCueVi": "Nhìn tranh và nói cậu ấy đang dựng lều: He's putting up a tent."
+          },
+          "opt-2": {
+            "questionVi": "Cô ấy đang làm gì?",
+            "answerVi": "Cô ấy đang nhóm lửa trại.",
+            "labelVi": "nhóm lửa trại",
+            "questionHighlight": "she",
+            "answerHighlight": "building a campfire",
+            "speakingCueVi": "Nhìn tranh và nói cô ấy đang nhóm lửa trại: She's building a campfire."
+          },
+          "opt-3": {
+            "questionVi": "Cậu ấy đang làm gì?",
+            "answerVi": "Cậu ấy đang kể chuyện.",
+            "labelVi": "kể chuyện",
+            "questionHighlight": "he",
+            "answerHighlight": "telling a story",
+            "speakingCueVi": "Nhìn tranh và nói cậu ấy đang kể chuyện: He's telling a story."
+          },
+          "opt-4": {
+            "questionVi": "Cô ấy đang làm gì?",
+            "answerVi": "Cô ấy đang chụp ảnh.",
+            "labelVi": "chụp ảnh",
+            "questionHighlight": "she",
+            "answerHighlight": "taking a photo",
+            "speakingCueVi": "Nhìn tranh và nói cô ấy đang chụp ảnh: She's taking a photo."
+          }
+        }
+      },
+      "e4-u20-l2-p1": {
+        "title": "Hỏi đáp nhóm bạn đang làm gì ở trại hè",
+        "question": "What are they doing?",
+        "answer": "They're + V-ing.",
+        "tip": "Với nhiều người (they), dùng What are they doing? và trả lời They're + V-ing.",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Họ đang làm gì?",
+            "answerVi": "Họ đang chơi kéo co.",
+            "labelVi": "chơi kéo co",
+            "answerHighlight": "playing tug of war",
+            "speakingCueVi": "Hãy nói họ đang chơi kéo co: They're playing tug of war."
+          },
+          "opt-2": {
+            "questionVi": "Họ đang làm gì?",
+            "answerVi": "Họ đang chơi bài.",
+            "labelVi": "chơi bài",
+            "answerHighlight": "playing card games",
+            "speakingCueVi": "Hãy nói họ đang chơi bài: They're playing card games."
+          },
+          "opt-3": {
+            "questionVi": "Họ đang làm gì?",
+            "answerVi": "Họ đang nhảy múa quanh lửa trại.",
+            "labelVi": "nhảy múa quanh lửa trại",
+            "answerHighlight": "dancing around the campfire",
+            "speakingCueVi": "Hãy nói họ đang nhảy múa quanh lửa trại: They're dancing around the campfire."
+          },
+          "opt-4": {
+            "questionVi": "Họ đang làm gì?",
+            "answerVi": "Họ đang hát các bài hát.",
+            "labelVi": "hát các bài hát",
+            "answerHighlight": "singing songs",
+            "speakingCueVi": "Hãy nói họ đang hát các bài hát: They're singing songs."
+          }
+        }
+      }
+    }
+  }
+}

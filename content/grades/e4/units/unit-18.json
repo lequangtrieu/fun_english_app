@@ -1,0 +1,790 @@
+{
+  "id": "unit-18",
+  "grade": "e4",
+  "semester": "hk2",
+  "number": 18,
+  "titleEn": "At the shopping centre",
+  "titleVi": "Ở trung tâm mua sắm",
+  "summaryVi": "Học giới từ chỉ vị trí cửa hàng và cách nói giá tiền Việt Nam; hỏi đáp vị trí cửa hàng và hỏi giá các món đồ.",
+  "icon": "🛍️",
+  "themeColor": "#10B981",
+  "vocab": [
+    {
+      "id": "e4-u18-near",
+      "word": "near",
+      "partOfSpeech": "pre",
+      "ipa": "/nɪə/",
+      "meaningVi": "ở gần",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-18/near.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-18/near.mp3",
+      "exampleEn": "It's near the bakery.",
+      "exampleVi": "Nó ở gần hiệu bánh mì.",
+      "tags": [
+        "hk2",
+        "unit-18"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-18/l1-p02.mp3"
+    },
+    {
+      "id": "e4-u18-opposite",
+      "word": "opposite",
+      "partOfSpeech": "pre",
+      "ipa": "/ˈɒpəzɪt/",
+      "meaningVi": "đối diện",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-18/opposite.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-18/opposite.mp3",
+      "exampleEn": "It's opposite the sports shop.",
+      "exampleVi": "Nó ở đối diện cửa hàng thể thao.",
+      "tags": [
+        "hk2",
+        "unit-18"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-18/l1-p04.mp3"
+    },
+    {
+      "id": "e4-u18-behind",
+      "word": "behind",
+      "partOfSpeech": "pre",
+      "ipa": "/bɪˈhaɪnd/",
+      "meaningVi": "đằng sau",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-18/behind.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-18/behind.mp3",
+      "exampleEn": "It's behind the bakery.",
+      "exampleVi": "Nó ở đằng sau hiệu bánh mì.",
+      "tags": [
+        "hk2",
+        "unit-18"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-18/l1-p06.mp3"
+    },
+    {
+      "id": "e4-u18-between",
+      "word": "between",
+      "partOfSpeech": "pre",
+      "ipa": "/bɪˈtwiːn/",
+      "meaningVi": "ở giữa",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-18/between.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-18/between.mp3",
+      "exampleEn": "It's between the gift shop and the bakery.",
+      "exampleVi": "Nó ở giữa cửa hàng quà tặng và hiệu bánh mì.",
+      "tags": [
+        "hk2",
+        "unit-18"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-18/l1-p08.mp3"
+    },
+    {
+      "id": "e4-u18-twenty-thousand-dong",
+      "word": "twenty thousand dong",
+      "partOfSpeech": "n",
+      "ipa": "/ˈtwenti ˈθaʊznd dɒŋ/",
+      "meaningVi": "hai mươi nghìn đồng (20.000đ)",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-18/dong.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-18/twenty-thousand-dong.mp3",
+      "exampleEn": "It's twenty thousand dong.",
+      "exampleVi": "Nó có giá hai mươi nghìn đồng.",
+      "tags": [
+        "hk2",
+        "unit-18"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-18/l2-p02.mp3"
+    },
+    {
+      "id": "e4-u18-skirt",
+      "word": "skirt",
+      "partOfSpeech": "n",
+      "ipa": "/skɜːt/",
+      "meaningVi": "chân váy",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-18/skirt.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-18/skirt.mp3",
+      "exampleEn": "How much is the skirt?",
+      "exampleVi": "Chiếc chân váy này giá bao nhiêu?",
+      "tags": [
+        "hk2",
+        "unit-18"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-18/l2-p03.mp3"
+    },
+    {
+      "id": "e4-u18-eighty-thousand-dong",
+      "word": "eighty thousand dong",
+      "partOfSpeech": "n",
+      "ipa": "/ˈeɪti ˈθaʊznd dɒŋ/",
+      "meaningVi": "tám mươi nghìn đồng (80.000đ)",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-18/dong.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-18/eighty-thousand-dong.mp3",
+      "exampleEn": "It's eighty thousand dong.",
+      "exampleVi": "Nó có giá tám mươi nghìn đồng.",
+      "tags": [
+        "hk2",
+        "unit-18"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-18/l2-p04.mp3"
+    },
+    {
+      "id": "e4-u18-t-shirt",
+      "word": "T-shirt",
+      "partOfSpeech": "n",
+      "ipa": "/ˈtiː ʃɜːt/",
+      "meaningVi": "áo thun",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-18/t-shirt.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-18/t-shirt.mp3",
+      "exampleEn": "How much is the T-shirt?",
+      "exampleVi": "Chiếc áo thun này giá bao nhiêu?",
+      "tags": [
+        "hk2",
+        "unit-18"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-18/l2-p05.mp3"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e4-u18-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi và trả lời vị trí của một cửa hàng",
+      "questionTemplate": "Where's the _______?",
+      "answerTemplate": "It's _______.",
+      "grammarTipVi": "Dùng giới từ near (gần), opposite (đối diện), behind (đằng sau), between ... and ... (ở giữa hai nơi) để chỉ vị trí cửa hàng.",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "near",
+              "vi": "ở gần",
+              "questionEn": "Where's the bookshop?",
+              "answerEn": "It's near the bakery.",
+              "imageUrl": "/media/e4/vocab/unit-18/near.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-18/l1-p02.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-18/l1-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "opposite",
+              "vi": "đối diện",
+              "questionEn": "Where's the bookshop?",
+              "answerEn": "It's opposite the sports shop.",
+              "imageUrl": "/media/e4/vocab/unit-18/opposite.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-18/l1-p04.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-18/l1-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "behind",
+              "vi": "đằng sau",
+              "questionEn": "Where's the bookshop?",
+              "answerEn": "It's behind the bakery.",
+              "imageUrl": "/media/e4/vocab/unit-18/behind.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-18/l1-p06.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-18/l1-p05.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "between",
+              "vi": "ở giữa",
+              "questionEn": "Where's the bookshop?",
+              "answerEn": "It's between the gift shop and the bakery.",
+              "imageUrl": "/media/e4/vocab/unit-18/between.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-18/l1-p08.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-18/l1-p07.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "Excuse me!",
+          "vi": "Xin lỗi cô ạ!",
+          "audioUrl": "/media/e4/audio/dialogues/unit-18/l1-d01.mp3"
+        },
+        {
+          "speaker": "Woman",
+          "gender": "woman",
+          "en": "Yes?",
+          "vi": "Có chuyện gì thế cháu?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-18/l1-d02.mp3"
+        },
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "Where's the bakery, please?",
+          "vi": "Cho cháu hỏi hiệu bánh mì ở đâu ạ?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-18/l1-d03.mp3"
+        },
+        {
+          "speaker": "Woman",
+          "gender": "woman",
+          "en": "It's near the gift shop.",
+          "vi": "Nó ở gần cửa hàng quà tặng cháu nhé.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-18/l1-d04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e4-u18-l2-p1",
+      "lesson": 2,
+      "titleVi": "Hỏi và trả lời giá tiền một món đồ",
+      "questionTemplate": "How much is the _______?",
+      "answerTemplate": "It's _______.",
+      "grammarTipVi": "Dùng \"How much is the + đồ vật số ít?\" để hỏi giá, trả lời \"It's + số tiền + thousand dong.\". Lưu ý \"dong\" không thêm s.",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "pen → 20,000 dong",
+              "vi": "cây bút → 20.000 đồng",
+              "questionEn": "How much is the pen?",
+              "answerEn": "It's twenty thousand dong.",
+              "imageUrl": "/media/e4/vocab/unit-18/dong.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-18/l2-p02.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-18/l2-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "skirt → 80,000 dong",
+              "vi": "chân váy → 80.000 đồng",
+              "questionEn": "How much is the skirt?",
+              "answerEn": "It's eighty thousand dong.",
+              "imageUrl": "/media/e4/vocab/unit-18/skirt.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-18/l2-p04.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-18/l2-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "T-shirt → 50,000 dong",
+              "vi": "áo thun → 50.000 đồng",
+              "questionEn": "How much is the T-shirt?",
+              "answerEn": "It's fifty thousand dong.",
+              "imageUrl": "/media/e4/vocab/unit-18/t-shirt.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-18/l2-p06.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-18/l2-p05.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "school bag → 90,000 dong",
+              "vi": "cặp sách → 90.000 đồng",
+              "questionEn": "How much is the school bag?",
+              "answerEn": "It's ninety thousand dong.",
+              "imageUrl": "/media/e4/vocab/unit-18/dong.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-18/l2-p08.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-18/l2-p07.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Mum",
+          "gender": "woman",
+          "en": "How much is the T-shirt, Linh?",
+          "vi": "Chiếc áo thun giá bao nhiêu thế Linh?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-18/l2-d01.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "gender": "girl",
+          "en": "It's sixty thousand dong.",
+          "vi": "Nó có giá sáu mươi nghìn đồng mẹ ạ.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-18/l2-d02.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "gender": "girl",
+          "en": "How much is the skirt, Mum?",
+          "vi": "Chiếc chân váy giá bao nhiêu ạ, mẹ ơi?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-18/l2-d03.mp3"
+        },
+        {
+          "speaker": "Mum",
+          "gender": "woman",
+          "en": "It's seventy thousand dong.",
+          "vi": "Nó có giá bảy mươi nghìn đồng con ạ.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-18/l2-d04.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e4-u18-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-18",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-18/skirt.mp3",
+      "transcript": "skirt",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e4/vocab/unit-18/between.webp",
+          "label": "between"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e4/vocab/unit-18/skirt.webp",
+          "label": "skirt"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e4/vocab/unit-18/near.webp",
+          "label": "near"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"skirt\" nghĩa là \"chân váy\"."
+    },
+    {
+      "id": "e4-u18-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-18",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-18/opposite.mp3",
+      "transcript": "opposite",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e4/vocab/unit-18/opposite.webp",
+          "label": "opposite"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e4/vocab/unit-18/t-shirt.webp",
+          "label": "T-shirt"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e4/vocab/unit-18/dong.webp",
+          "label": "eighty thousand dong"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"opposite\" nghĩa là \"đối diện\"."
+    },
+    {
+      "id": "e4-u18-std-03",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-18",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-18/twenty-thousand-dong.mp3",
+      "transcript": "twenty thousand dong",
+      "imageUrl": "/media/e4/vocab/unit-18/dong.webp",
+      "pictureLabel": "twenty thousand dong",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"twenty thousand dong\" (hai mươi nghìn đồng) khớp với tranh."
+    },
+    {
+      "id": "e4-u18-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-18",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-18/near.mp3",
+      "transcript": "near",
+      "imageUrl": "/media/e4/vocab/unit-18/dong.webp",
+      "pictureLabel": "twenty thousand dong",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"near\" (ở gần), còn tranh là \"twenty thousand dong\" (hai mươi nghìn đồng)."
+    },
+    {
+      "id": "e4-u18-std-05",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-18",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e4/vocab/unit-18/t-shirt.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-18/t-shirt.mp3",
+      "options": [
+        "twenty thousand dong",
+        "near",
+        "opposite",
+        "T-shirt"
+      ],
+      "answer": "T-shirt",
+      "explanationVi": "Bức tranh minh họa cho \"T-shirt\" (áo thun)."
+    },
+    {
+      "id": "e4-u18-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-18",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e4/vocab/unit-18/dong.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-18/eighty-thousand-dong.mp3",
+      "options": [
+        "behind",
+        "skirt",
+        "T-shirt",
+        "eighty thousand dong"
+      ],
+      "answer": "eighty thousand dong",
+      "explanationVi": "Bức tranh minh họa cho \"eighty thousand dong\" (tám mươi nghìn đồng)."
+    },
+    {
+      "id": "e4-u18-std-07",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-18",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "near",
+          "right": "ở gần",
+          "leftImageUrl": "/media/e4/vocab/unit-18/near.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-18/near.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "opposite",
+          "right": "đối diện",
+          "leftImageUrl": "/media/e4/vocab/unit-18/opposite.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-18/opposite.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "behind",
+          "right": "đằng sau",
+          "leftImageUrl": "/media/e4/vocab/unit-18/behind.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-18/behind.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "between",
+          "right": "ở giữa",
+          "leftImageUrl": "/media/e4/vocab/unit-18/between.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-18/between.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e4-u18-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-18",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "twenty thousand dong",
+          "right": "hai mươi nghìn đồng (20.000đ)",
+          "leftImageUrl": "/media/e4/vocab/unit-18/dong.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-18/twenty-thousand-dong.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "skirt",
+          "right": "chân váy",
+          "leftImageUrl": "/media/e4/vocab/unit-18/skirt.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-18/skirt.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "eighty thousand dong",
+          "right": "tám mươi nghìn đồng (80.000đ)",
+          "leftImageUrl": "/media/e4/vocab/unit-18/dong.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-18/eighty-thousand-dong.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "T-shirt",
+          "right": "áo thun",
+          "leftImageUrl": "/media/e4/vocab/unit-18/t-shirt.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-18/t-shirt.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e4-u18-std-09",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-18",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e4/vocab/unit-18/near.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-18/near.mp3",
+      "meaningVi": "ở gần",
+      "answer": "near",
+      "scrambledLetters": [
+        "e",
+        "n",
+        "a",
+        "r"
+      ],
+      "explanationVi": "Đáp án đúng là \"near\" (ở gần)."
+    },
+    {
+      "id": "e4-u18-std-10",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-18",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e4/vocab/unit-18/opposite.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-18/opposite.mp3",
+      "meaningVi": "đối diện",
+      "answer": "opposite",
+      "scrambledLetters": [
+        "o",
+        "p",
+        "p",
+        "t",
+        "e",
+        "o",
+        "s",
+        "i"
+      ],
+      "explanationVi": "Đáp án đúng là \"opposite\" (đối diện)."
+    },
+    {
+      "id": "e4-u18-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-18",
+      "promptEn": "Choose the correct answer.",
+      "promptVi": "Chọn giới từ đúng để điền vào câu chỉ vị trí nhé!",
+      "questionText": "The bookshop is _____ the gift shop and the bakery.",
+      "options": [
+        {
+          "id": "a",
+          "text": "between"
+        },
+        {
+          "id": "b",
+          "text": "near"
+        },
+        {
+          "id": "c",
+          "text": "behind"
+        },
+        {
+          "id": "d",
+          "text": "opposite"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Giỏi lắm! Khi có hai địa điểm nối bằng \"and\" (the gift shop and the bakery), ta dùng \"between\" (ở giữa)."
+    },
+    {
+      "id": "e4-u18-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-18",
+      "promptEn": "Read the dialogue and choose the correct answer.",
+      "promptVi": "Đọc đoạn hội thoại và chọn đúng giá tiền của chiếc chân váy nhé!",
+      "questionText": "Mum: How much is the T-shirt?\nLinh: It's sixty thousand dong. And the skirt is eighty thousand dong.\n→ How much is the skirt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It's twenty thousand dong."
+        },
+        {
+          "id": "b",
+          "text": "It's sixty thousand dong."
+        },
+        {
+          "id": "c",
+          "text": "It's eighty thousand dong."
+        },
+        {
+          "id": "d",
+          "text": "It's ninety thousand dong."
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Xuất sắc! Linh nói rất rõ: chiếc chân váy (skirt) có giá 80.000 đồng (eighty thousand dong)."
+    },
+    {
+      "id": "e4-u18-adv-03",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-18",
+      "promptEn": "Type the missing word to complete the question.",
+      "promptVi": "Điền 1 từ còn thiếu để hoàn thành câu hỏi giá tiền nhé!",
+      "sentenceWithBlank": "How _____ is the T-shirt? — It's fifty thousand dong.",
+      "acceptedAnswers": [
+        "much"
+      ],
+      "explanationVi": "Chuẩn rồi! Muốn hỏi giá tiền, ta luôn dùng \"How much is...?\"."
+    },
+    {
+      "id": "e4-u18-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-18",
+      "promptEn": "Type the missing word to complete the sentence.",
+      "promptVi": "Điền 1 từ còn thiếu để hoàn thành câu nói vị trí ở đối diện nhé!",
+      "sentenceWithBlank": "Where's the bookshop? — It's _____ the sports shop. (đối diện)",
+      "acceptedAnswers": [
+        "opposite"
+      ],
+      "explanationVi": "Rất tốt! \"opposite\" nghĩa là đối diện."
+    },
+    {
+      "id": "e4-u18-adv-05",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-18",
+      "promptEn": "Reorder the words to make a complete question.",
+      "promptVi": "Sắp xếp các từ thành câu hỏi giá tiền chiếc chân váy nhé!",
+      "hintVi": "Chiếc chân váy giá bao nhiêu?",
+      "chunks": [
+        "the",
+        "How",
+        "is",
+        "much",
+        "skirt?"
+      ],
+      "acceptedSentences": [
+        "How much is the skirt?"
+      ],
+      "explanationVi": "Tuyệt vời! Câu hỏi giá tiền đúng là: How much is the skirt?"
+    },
+    {
+      "id": "e4-u18-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-18",
+      "promptEn": "Reorder the words to make a complete sentence.",
+      "promptVi": "Sắp xếp các từ thành câu chỉ vị trí hoàn chỉnh nhé!",
+      "hintVi": "Nó ở gần hiệu bánh mì.",
+      "chunks": [
+        "bakery.",
+        "near",
+        "It's",
+        "the"
+      ],
+      "acceptedSentences": [
+        "It's near the bakery.",
+        "It is near the bakery."
+      ],
+      "explanationVi": "Giỏi quá! Câu đúng là: It's near the bakery."
+    }
+  ],
+  "guided": {
+    "lessons": {
+      "e4-u18-l1-p1": {
+        "title": "Hỏi đáp vị trí của cửa hàng",
+        "question": "Where's the + cửa hàng?",
+        "answer": "It's + giới từ chỉ vị trí + cửa hàng.",
+        "tip": "Nhớ dùng between A and B khi cửa hàng nằm ở giữa hai nơi nhé!",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Hiệu sách ở đâu?",
+            "answerVi": "Nó ở gần hiệu bánh mì.",
+            "labelVi": "ở gần",
+            "answerHighlight": "near",
+            "speakingCueVi": "Nhìn tranh và nói hiệu sách ở gần hiệu bánh mì: It's near the bakery."
+          },
+          "opt-2": {
+            "questionVi": "Hiệu sách ở đâu?",
+            "answerVi": "Nó ở đối diện cửa hàng thể thao.",
+            "labelVi": "đối diện",
+            "answerHighlight": "opposite",
+            "speakingCueVi": "Nhìn tranh và nói hiệu sách đối diện cửa hàng thể thao: It's opposite the sports shop."
+          },
+          "opt-3": {
+            "questionVi": "Hiệu sách ở đâu?",
+            "answerVi": "Nó ở đằng sau hiệu bánh mì.",
+            "labelVi": "đằng sau",
+            "answerHighlight": "behind",
+            "speakingCueVi": "Nhìn tranh và nói hiệu sách ở đằng sau hiệu bánh mì: It's behind the bakery."
+          },
+          "opt-4": {
+            "questionVi": "Hiệu sách ở đâu?",
+            "answerVi": "Nó ở giữa cửa hàng quà tặng và hiệu bánh mì.",
+            "labelVi": "ở giữa",
+            "answerHighlight": "between",
+            "speakingCueVi": "Nhìn tranh và nói hiệu sách ở giữa hai cửa hàng: It's between the gift shop and the bakery."
+          }
+        }
+      },
+      "e4-u18-l2-p1": {
+        "title": "Hỏi đáp giá tiền đồ vật",
+        "question": "How much is the + đồ vật?",
+        "answer": "It's + số tiền + thousand dong.",
+        "tip": "Dùng How much is cho một món đồ; đơn vị tiền tệ dong không thêm s.",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Cây bút giá bao nhiêu?",
+            "answerVi": "Nó có giá hai mươi nghìn đồng.",
+            "labelVi": "20.000 đồng",
+            "questionHighlight": "pen",
+            "answerHighlight": "twenty thousand dong",
+            "speakingCueVi": "Hãy nói giá cây bút là 20.000 đồng: It's twenty thousand dong."
+          },
+          "opt-2": {
+            "questionVi": "Chiếc chân váy giá bao nhiêu?",
+            "answerVi": "Nó có giá tám mươi nghìn đồng.",
+            "labelVi": "80.000 đồng",
+            "questionHighlight": "skirt",
+            "answerHighlight": "eighty thousand dong",
+            "speakingCueVi": "Hãy nói giá chiếc chân váy là 80.000 đồng: It's eighty thousand dong."
+          },
+          "opt-3": {
+            "questionVi": "Chiếc áo thun giá bao nhiêu?",
+            "answerVi": "Nó có giá năm mươi nghìn đồng.",
+            "labelVi": "50.000 đồng",
+            "questionHighlight": "T-shirt",
+            "answerHighlight": "fifty thousand dong",
+            "speakingCueVi": "Hãy nói giá chiếc áo thun là 50.000 đồng: It's fifty thousand dong."
+          },
+          "opt-4": {
+            "questionVi": "Chiếc cặp sách giá bao nhiêu?",
+            "answerVi": "Nó có giá chín mươi nghìn đồng.",
+            "labelVi": "90.000 đồng",
+            "questionHighlight": "school bag",
+            "answerHighlight": "ninety thousand dong",
+            "speakingCueVi": "Hãy nói giá chiếc cặp sách là 90.000 đồng: It's ninety thousand dong."
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,803 @@
+{
+  "id": "unit-12",
+  "grade": "e4",
+  "semester": "hk2",
+  "number": 12,
+  "titleEn": "Jobs",
+  "titleVi": "Nghề nghiệp",
+  "summaryVi": "Hỏi và trả lời về nghề nghiệp của các thành viên trong gia đình và nơi làm việc của họ.",
+  "icon": "👩‍⚕️",
+  "themeColor": "#FF8A3D",
+  "vocab": [
+    {
+      "id": "e4-u12-farmer",
+      "word": "farmer",
+      "partOfSpeech": "n",
+      "ipa": "/ˈfɑːmə/",
+      "meaningVi": "nông dân",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-12/farmer.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-12/farmer.mp3",
+      "exampleEn": "She's a farmer.",
+      "exampleVi": "Cô ấy là nông dân.",
+      "tags": [
+        "hk2",
+        "unit-12"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-12/l1-p02.mp3"
+    },
+    {
+      "id": "e4-u12-policeman",
+      "word": "policeman",
+      "partOfSpeech": "n",
+      "ipa": "/pəˈliːsmən/",
+      "meaningVi": "cảnh sát (nam)",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-12/policeman.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-12/policeman.mp3",
+      "exampleEn": "He's a policeman.",
+      "exampleVi": "Chú ấy là cảnh sát.",
+      "tags": [
+        "hk2",
+        "unit-12"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-12/l1-p04.mp3"
+    },
+    {
+      "id": "e4-u12-office-worker",
+      "word": "office worker",
+      "partOfSpeech": "n",
+      "ipa": "/ˈɒfɪs wɜːkə/",
+      "meaningVi": "nhân viên văn phòng",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-12/office-worker.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-12/office-worker.mp3",
+      "exampleEn": "She's an office worker.",
+      "exampleVi": "Cô ấy là nhân viên văn phòng.",
+      "tags": [
+        "hk2",
+        "unit-12"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-12/l1-p06.mp3"
+    },
+    {
+      "id": "e4-u12-actor",
+      "word": "actor",
+      "partOfSpeech": "n",
+      "ipa": "/ˈæktə/",
+      "meaningVi": "diễn viên (nam)",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-12/actor.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-12/actor.mp3",
+      "exampleEn": "He's an actor.",
+      "exampleVi": "Anh ấy là diễn viên.",
+      "tags": [
+        "hk2",
+        "unit-12"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-12/l1-p08.mp3"
+    },
+    {
+      "id": "e4-u12-at-a-nursing-home",
+      "word": "at a nursing home",
+      "partOfSpeech": "phrase",
+      "ipa": "/æt ə ˈnɜːsɪŋ həʊm/",
+      "meaningVi": "ở viện điều dưỡng",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-12/nursing-home.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-12/at-a-nursing-home.mp3",
+      "exampleEn": "She works at a nursing home.",
+      "exampleVi": "Cô ấy làm việc ở viện điều dưỡng.",
+      "tags": [
+        "hk2",
+        "unit-12"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-12/l2-p02.mp3"
+    },
+    {
+      "id": "e4-u12-at-a-factory",
+      "word": "at a factory",
+      "partOfSpeech": "phrase",
+      "ipa": "/æt ə ˈfæktri/",
+      "meaningVi": "ở nhà máy",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-12/factory.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-12/at-a-factory.mp3",
+      "exampleEn": "He works at a factory.",
+      "exampleVi": "Chú ấy làm việc ở nhà máy.",
+      "tags": [
+        "hk2",
+        "unit-12"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-12/l2-p04.mp3"
+    },
+    {
+      "id": "e4-u12-on-a-farm",
+      "word": "on a farm",
+      "partOfSpeech": "phrase",
+      "ipa": "/ɒn ə fɑːm/",
+      "meaningVi": "ở trang trại",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-12/farm.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-12/on-a-farm.mp3",
+      "exampleEn": "He works on a farm.",
+      "exampleVi": "Chú ấy làm việc ở trang trại.",
+      "tags": [
+        "hk2",
+        "unit-12"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-12/l2-p08.mp3"
+    },
+    {
+      "id": "e4-u12-at-a-school",
+      "word": "at a school",
+      "partOfSpeech": "phrase",
+      "ipa": "/æt ə skuːl/",
+      "meaningVi": "ở trường học",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-12/office-worker.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-12/at-a-school.mp3",
+      "exampleEn": "She works at a school.",
+      "exampleVi": "Cô ấy làm việc ở trường học.",
+      "tags": [
+        "hk2",
+        "unit-12"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-12/l2-p06.mp3"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e4-u12-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi và trả lời về nghề nghiệp",
+      "questionTemplate": "What does he / she do?",
+      "answerTemplate": "He's / She's _______.",
+      "grammarTipVi": "Dùng \"a\" trước phụ âm (a farmer, a policeman) và dùng \"an\" trước nguyên âm (an office worker, an actor) nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "farmer",
+              "vi": "nông dân",
+              "questionEn": "What does she do?",
+              "answerEn": "She's a farmer.",
+              "imageUrl": "/media/e4/vocab/unit-12/farmer.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-12/l1-p02.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-12/l1-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "policeman",
+              "vi": "cảnh sát (nam)",
+              "questionEn": "What does he do?",
+              "answerEn": "He's a policeman.",
+              "imageUrl": "/media/e4/vocab/unit-12/policeman.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-12/l1-p04.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-12/l1-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "office worker",
+              "vi": "nhân viên văn phòng",
+              "questionEn": "What does she do?",
+              "answerEn": "She's an office worker.",
+              "imageUrl": "/media/e4/vocab/unit-12/office-worker.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-12/l1-p06.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-12/l1-p05.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "actor",
+              "vi": "diễn viên (nam)",
+              "questionEn": "What does he do?",
+              "answerEn": "He's an actor.",
+              "imageUrl": "/media/e4/vocab/unit-12/actor.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-12/l1-p08.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-12/l1-p07.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "How many people are there in your family?",
+          "vi": "Gia đình cậu có bao nhiêu người?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-12/l1-d01.mp3"
+        },
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "There are four.",
+          "vi": "Có bốn người.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-12/l1-d02.mp3"
+        },
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "This is my father.",
+          "vi": "Đây là bố của mình.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-12/l1-d03.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "What does he do?",
+          "vi": "Bố cậu làm nghề gì?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-12/l1-d04.mp3"
+        },
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "He's a policeman.",
+          "vi": "Bố mình là cảnh sát.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-12/l1-d05.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e4-u12-l2-p1",
+      "lesson": 2,
+      "titleVi": "Hỏi và trả lời về nơi làm việc",
+      "questionTemplate": "Where does he / she work?",
+      "answerTemplate": "He / She works _______.",
+      "grammarTipVi": "Với chủ ngữ \"He / She\", động từ \"work\" phải thêm \"-s\" thành \"works\". Chú ý dùng \"on a farm\" còn các nơi khác dùng \"at a ...\" nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "at a nursing home",
+              "vi": "ở viện điều dưỡng",
+              "questionEn": "Where does she work?",
+              "answerEn": "She works at a nursing home.",
+              "imageUrl": "/media/e4/vocab/unit-12/nursing-home.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-12/l2-p02.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-12/l2-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "at a factory",
+              "vi": "ở nhà máy",
+              "questionEn": "Where does he work?",
+              "answerEn": "He works at a factory.",
+              "imageUrl": "/media/e4/vocab/unit-12/factory.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-12/l2-p04.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-12/l2-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "at a school",
+              "vi": "ở trường học",
+              "questionEn": "Where does she work?",
+              "answerEn": "She works at a school.",
+              "imageUrl": "/media/e4/vocab/unit-12/office-worker.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-12/l2-p06.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-12/l2-p05.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "on a farm",
+              "vi": "ở trang trại",
+              "questionEn": "Where does he work?",
+              "answerEn": "He works on a farm.",
+              "imageUrl": "/media/e4/vocab/unit-12/farm.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-12/l2-p08.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-12/l2-p07.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "What does your mother do?",
+          "vi": "Mẹ cậu làm nghề gì?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-12/l2-d01.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "gender": "girl",
+          "en": "She's a nurse.",
+          "vi": "Mẹ mình là y tá.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-12/l2-d02.mp3"
+        },
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "Where does she work?",
+          "vi": "Mẹ cậu làm việc ở đâu?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-12/l2-d03.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "gender": "girl",
+          "en": "She works at a nursing home.",
+          "vi": "Mẹ mình làm việc ở viện điều dưỡng.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-12/l2-d04.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e4-u12-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-12",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-12/policeman.mp3",
+      "transcript": "policeman",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e4/vocab/unit-12/factory.webp",
+          "label": "at a factory"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e4/vocab/unit-12/office-worker.webp",
+          "label": "at a school"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e4/vocab/unit-12/policeman.webp",
+          "label": "policeman"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"policeman\" nghĩa là \"cảnh sát (nam)\"."
+    },
+    {
+      "id": "e4-u12-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-12",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-12/at-a-factory.mp3",
+      "transcript": "at a factory",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e4/vocab/unit-12/farmer.webp",
+          "label": "farmer"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e4/vocab/unit-12/office-worker.webp",
+          "label": "at a school"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e4/vocab/unit-12/factory.webp",
+          "label": "at a factory"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"at a factory\" nghĩa là \"ở nhà máy\"."
+    },
+    {
+      "id": "e4-u12-std-03",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-12",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-12/at-a-nursing-home.mp3",
+      "transcript": "at a nursing home",
+      "imageUrl": "/media/e4/vocab/unit-12/nursing-home.webp",
+      "pictureLabel": "at a nursing home",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"at a nursing home\" (ở viện điều dưỡng) khớp với tranh."
+    },
+    {
+      "id": "e4-u12-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-12",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-12/farmer.mp3",
+      "transcript": "farmer",
+      "imageUrl": "/media/e4/vocab/unit-12/factory.webp",
+      "pictureLabel": "at a factory",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"farmer\" (nông dân), còn tranh là \"at a factory\" (ở nhà máy)."
+    },
+    {
+      "id": "e4-u12-std-05",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-12",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e4/vocab/unit-12/farmer.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-12/farmer.mp3",
+      "options": [
+        "farmer",
+        "on a farm",
+        "at a nursing home",
+        "at a factory"
+      ],
+      "answer": "farmer",
+      "explanationVi": "Bức tranh minh họa cho \"farmer\" (nông dân)."
+    },
+    {
+      "id": "e4-u12-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-12",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e4/vocab/unit-12/nursing-home.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-12/at-a-nursing-home.mp3",
+      "options": [
+        "at a nursing home",
+        "actor",
+        "at a school",
+        "farmer"
+      ],
+      "answer": "at a nursing home",
+      "explanationVi": "Bức tranh minh họa cho \"at a nursing home\" (ở viện điều dưỡng)."
+    },
+    {
+      "id": "e4-u12-std-07",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-12",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "farmer",
+          "right": "nông dân",
+          "leftImageUrl": "/media/e4/vocab/unit-12/farmer.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-12/farmer.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "policeman",
+          "right": "cảnh sát (nam)",
+          "leftImageUrl": "/media/e4/vocab/unit-12/policeman.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-12/policeman.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "office worker",
+          "right": "nhân viên văn phòng",
+          "leftImageUrl": "/media/e4/vocab/unit-12/office-worker.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-12/office-worker.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "actor",
+          "right": "diễn viên (nam)",
+          "leftImageUrl": "/media/e4/vocab/unit-12/actor.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-12/actor.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e4-u12-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-12",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "at a nursing home",
+          "right": "ở viện điều dưỡng",
+          "leftImageUrl": "/media/e4/vocab/unit-12/nursing-home.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-12/at-a-nursing-home.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "at a factory",
+          "right": "ở nhà máy",
+          "leftImageUrl": "/media/e4/vocab/unit-12/factory.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-12/at-a-factory.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "on a farm",
+          "right": "ở trang trại",
+          "leftImageUrl": "/media/e4/vocab/unit-12/farm.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-12/on-a-farm.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "at a school",
+          "right": "ở trường học",
+          "leftImageUrl": "/media/e4/vocab/unit-12/office-worker.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-12/at-a-school.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e4-u12-std-09",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-12",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e4/vocab/unit-12/farmer.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-12/farmer.mp3",
+      "meaningVi": "nông dân",
+      "answer": "farmer",
+      "scrambledLetters": [
+        "m",
+        "f",
+        "e",
+        "r",
+        "a",
+        "r"
+      ],
+      "explanationVi": "Đáp án đúng là \"farmer\" (nông dân)."
+    },
+    {
+      "id": "e4-u12-std-10",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-12",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e4/vocab/unit-12/policeman.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-12/policeman.mp3",
+      "meaningVi": "cảnh sát (nam)",
+      "answer": "policeman",
+      "scrambledLetters": [
+        "a",
+        "o",
+        "i",
+        "p",
+        "l",
+        "n",
+        "m",
+        "e",
+        "c"
+      ],
+      "explanationVi": "Đáp án đúng là \"policeman\" (cảnh sát (nam))."
+    },
+    {
+      "id": "e4-u12-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-12",
+      "promptEn": "Choose the correct answer.",
+      "promptVi": "Chọn đáp án đúng về mạo từ \"a / an\" trước tên nghề nghiệp nhé!",
+      "questionText": "What does your sister do? — She's _____ office worker.",
+      "options": [
+        {
+          "id": "a",
+          "text": "a"
+        },
+        {
+          "id": "b",
+          "text": "an"
+        },
+        {
+          "id": "c",
+          "text": "at"
+        },
+        {
+          "id": "d",
+          "text": "on"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Rất giỏi! \"office worker\" bắt đầu bằng nguyên âm \"o\", nên ta dùng \"an office worker\" nhé!"
+    },
+    {
+      "id": "e4-u12-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-12",
+      "promptEn": "Read and choose the correct workplace.",
+      "promptVi": "Đọc câu gợi ý và chọn nơi làm việc phù hợp nhất nhé!",
+      "questionText": "My grandfather is a farmer. Where does he work?",
+      "options": [
+        {
+          "id": "a",
+          "text": "He works on a farm."
+        },
+        {
+          "id": "b",
+          "text": "He works at a school."
+        },
+        {
+          "id": "c",
+          "text": "He works at a nursing home."
+        },
+        {
+          "id": "d",
+          "text": "He works at a factory."
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Tuyệt vời! Bác nông dân (farmer) làm việc ở trang trại (on a farm) nhé!"
+    },
+    {
+      "id": "e4-u12-adv-03",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-12",
+      "promptEn": "Type the missing verb to complete the sentence.",
+      "promptVi": "Gõ đúng dạng động từ \"work\" cho chủ ngữ \"She\" nhé!",
+      "sentenceWithBlank": "She _____ at a nursing home.",
+      "acceptedAnswers": [
+        "works"
+      ],
+      "explanationVi": "Chuẩn rồi! Với chủ ngữ ngôi thứ ba số ít \"She\", động từ \"work\" thêm \"-s\" thành \"works\"."
+    },
+    {
+      "id": "e4-u12-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-12",
+      "promptEn": "Type the missing word to complete the question.",
+      "promptVi": "Gõ 1 từ tiếng Anh còn thiếu vào câu hỏi về nghề nghiệp nhé!",
+      "sentenceWithBlank": "What _____ your father do? — He's an actor.",
+      "acceptedAnswers": [
+        "does"
+      ],
+      "explanationVi": "Giỏi quá! Hỏi nghề nghiệp của \"your father\" (ngôi thứ ba số ít), ta dùng trợ động từ \"does\": \"What does your father do?\"."
+    },
+    {
+      "id": "e4-u12-adv-05",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-12",
+      "promptEn": "Reorder the words to make a correct sentence.",
+      "promptVi": "Sắp xếp các từ thành câu hỏi về nơi làm việc nhé!",
+      "hintVi": "Cô ấy làm việc ở đâu?",
+      "chunks": [
+        "she",
+        "work?",
+        "Where",
+        "does"
+      ],
+      "acceptedSentences": [
+        "Where does she work?"
+      ],
+      "explanationVi": "Xuất sắc! Câu hỏi hoàn chỉnh là: \"Where does she work?\"."
+    },
+    {
+      "id": "e4-u12-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-12",
+      "promptEn": "Reorder the words to make a correct sentence.",
+      "promptVi": "Sắp xếp các từ thành câu nói về nơi làm việc nhé!",
+      "hintVi": "Chú ấy làm việc ở một nhà máy.",
+      "chunks": [
+        "a",
+        "He",
+        "factory.",
+        "at",
+        "works"
+      ],
+      "acceptedSentences": [
+        "He works at a factory."
+      ],
+      "explanationVi": "Tuyệt lắm! Câu đúng là: \"He works at a factory.\"."
+    }
+  ],
+  "guided": {
+    "lessons": {
+      "e4-u12-l1-p1": {
+        "title": "Hỏi và trả lời về nghề nghiệp",
+        "question": "What does he / she do?",
+        "answer": "He's / She's a(n) [nghề nghiệp].",
+        "tip": "Dùng \"He's\" cho nam, \"She's\" cho nữ; dùng \"an\" trước \"office worker\" và \"actor\".",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Cô ấy làm nghề gì?",
+            "answerVi": "Cô ấy là nông dân.",
+            "labelVi": "nông dân",
+            "questionHighlight": "she",
+            "answerHighlight": "a farmer",
+            "speakingCueVi": "Nói nghề nghiệp nông dân bằng câu \"She's a farmer.\". Con đọc to nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Chú ấy làm nghề gì?",
+            "answerVi": "Chú ấy là cảnh sát.",
+            "labelVi": "cảnh sát (nam)",
+            "questionHighlight": "he",
+            "answerHighlight": "a policeman",
+            "speakingCueVi": "Nói nghề nghiệp cảnh sát bằng câu \"He's a policeman.\". Con đọc to nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Cô ấy làm nghề gì?",
+            "answerVi": "Cô ấy là nhân viên văn phòng.",
+            "labelVi": "nhân viên văn phòng",
+            "questionHighlight": "she",
+            "answerHighlight": "an office worker",
+            "speakingCueVi": "Nói nghề nhân viên văn phòng (nhớ dùng \"an\"). Con đọc to câu trả lời nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Anh ấy làm nghề gì?",
+            "answerVi": "Anh ấy là diễn viên.",
+            "labelVi": "diễn viên (nam)",
+            "questionHighlight": "he",
+            "answerHighlight": "an actor",
+            "speakingCueVi": "Nói nghề diễn viên (nhớ dùng \"an actor\"). Con đọc to câu trả lời nhé!"
+          }
+        }
+      },
+      "e4-u12-l2-p1": {
+        "title": "Hỏi và trả lời về nơi làm việc",
+        "question": "Where does he / she work?",
+        "answer": "He / She works [nơi làm việc].",
+        "tip": "Nhớ thêm \"-s\" vào \"works\" và chú ý \"on a farm\" còn các nơi khác dùng \"at a ...\" nhé!",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Cô ấy làm việc ở đâu?",
+            "answerVi": "Cô ấy làm việc ở viện điều dưỡng.",
+            "labelVi": "ở viện điều dưỡng",
+            "questionHighlight": "she",
+            "answerHighlight": "at a nursing home",
+            "speakingCueVi": "Nói cô ấy làm việc ở viện điều dưỡng. Con đọc to câu trả lời nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Chú ấy làm việc ở đâu?",
+            "answerVi": "Chú ấy làm việc ở nhà máy.",
+            "labelVi": "ở nhà máy",
+            "questionHighlight": "he",
+            "answerHighlight": "at a factory",
+            "speakingCueVi": "Nói chú ấy làm việc ở nhà máy. Con đọc to câu trả lời nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Cô ấy làm việc ở đâu?",
+            "answerVi": "Cô ấy làm việc ở trường học.",
+            "labelVi": "ở trường học",
+            "questionHighlight": "she",
+            "answerHighlight": "at a school",
+            "speakingCueVi": "Nói cô ấy làm việc ở trường học. Con đọc to câu trả lời nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Chú ấy làm việc ở đâu?",
+            "answerVi": "Chú ấy làm việc ở trang trại.",
+            "labelVi": "ở trang trại",
+            "questionHighlight": "he",
+            "answerHighlight": "on a farm",
+            "speakingCueVi": "Nói chú ấy làm việc ở trang trại (nhớ dùng \"on a farm\"). Con đọc to nhé!"
+          }
+        }
+      }
+    }
+  }
+}

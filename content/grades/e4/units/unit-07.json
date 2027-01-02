@@ -1,0 +1,800 @@
+{
+  "id": "unit-07",
+  "grade": "e4",
+  "semester": "hk1",
+  "number": 7,
+  "titleEn": "Our timetables",
+  "titleVi": "Thời khóa biểu của chúng em",
+  "summaryVi": "Hỏi và trả lời về các môn học trong ngày hôm nay và lịch học từng môn theo các thứ trong tuần.",
+  "icon": "📅",
+  "themeColor": "#EC4899",
+  "vocab": [
+    {
+      "id": "e4-u07-vietnamese",
+      "word": "Vietnamese",
+      "partOfSpeech": "n",
+      "ipa": "/ˌviːetnəˈmiːz/",
+      "meaningVi": "môn Tiếng Việt",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-07/vietnamese.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-07/vietnamese.mp3",
+      "exampleEn": "I have Vietnamese.",
+      "exampleVi": "Mình có môn Tiếng Việt.",
+      "tags": [
+        "hk1",
+        "unit-07"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-07/l1-p02.mp3"
+    },
+    {
+      "id": "e4-u07-english",
+      "word": "English",
+      "partOfSpeech": "n",
+      "ipa": "/ˈɪŋɡlɪʃ/",
+      "meaningVi": "môn Tiếng Anh",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-07/english.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-07/english.mp3",
+      "exampleEn": "I have English.",
+      "exampleVi": "Mình có môn Tiếng Anh.",
+      "tags": [
+        "hk1",
+        "unit-07"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-07/l1-p04.mp3"
+    },
+    {
+      "id": "e4-u07-maths",
+      "word": "maths",
+      "partOfSpeech": "n",
+      "ipa": "/mæθs/",
+      "meaningVi": "môn Toán, toán học",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-07/maths.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-07/maths.mp3",
+      "exampleEn": "I have maths.",
+      "exampleVi": "Mình có môn Toán.",
+      "tags": [
+        "hk1",
+        "unit-07"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-07/l1-p06.mp3"
+    },
+    {
+      "id": "e4-u07-science",
+      "word": "science",
+      "partOfSpeech": "n",
+      "ipa": "/ˈsaɪəns/",
+      "meaningVi": "môn Khoa học",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-07/science.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-07/science.mp3",
+      "exampleEn": "I have science.",
+      "exampleVi": "Mình có môn Khoa học.",
+      "tags": [
+        "hk1",
+        "unit-07"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-07/l1-p08.mp3"
+    },
+    {
+      "id": "e4-u07-art",
+      "word": "art",
+      "partOfSpeech": "n",
+      "ipa": "/ɑːt/",
+      "meaningVi": "môn Mĩ thuật",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-07/art.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-07/art.mp3",
+      "exampleEn": "When do you have art?",
+      "exampleVi": "Bạn có môn Mĩ thuật vào khi nào?",
+      "tags": [
+        "hk1",
+        "unit-07"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-07/l2-p01.mp3"
+    },
+    {
+      "id": "e4-u07-music",
+      "word": "music",
+      "partOfSpeech": "n",
+      "ipa": "/ˈmjuːzɪk/",
+      "meaningVi": "môn Âm nhạc",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-07/music.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-07/music.mp3",
+      "exampleEn": "When do you have music?",
+      "exampleVi": "Bạn có môn Âm nhạc vào khi nào?",
+      "tags": [
+        "hk1",
+        "unit-07"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-07/l2-p03.mp3"
+    },
+    {
+      "id": "e4-u07-history-and-geography",
+      "word": "history and geography",
+      "partOfSpeech": "n. phr.",
+      "ipa": "/ˈhɪstri ænd dʒiˈɒɡrəfi /",
+      "meaningVi": "môn Lịch sử và Địa lí",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-07/history-and-geography.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-07/history-and-geography.mp3",
+      "exampleEn": "When do you have history and geography?",
+      "exampleVi": "Bạn có môn Lịch sử và Địa lí vào khi nào?",
+      "tags": [
+        "hk1",
+        "unit-07"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-07/l2-p05.mp3"
+    },
+    {
+      "id": "e4-u07-english-monday",
+      "word": "English, Monday",
+      "partOfSpeech": "n",
+      "ipa": "/ˈɪŋɡlɪʃ/",
+      "meaningVi": "môn Tiếng Anh",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-07/english.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-07/english-monday.mp3",
+      "exampleEn": "I have English on Mondays.",
+      "exampleVi": "Mình có môn Tiếng Anh vào các ngày thứ Hai.",
+      "tags": [
+        "hk1",
+        "unit-07"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e4-u07-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi và trả lời về các môn học hôm nay",
+      "questionTemplate": "What subjects do you have today?",
+      "answerTemplate": "I have _______.",
+      "grammarTipVi": "Dùng \"What subjects do you have today?\" để hỏi hôm nay có những môn nào và trả lời \"I have + tên môn học.\". Nhớ viết hoa Vietnamese và English, và dùng chính tả Anh–Anh \"maths\" nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "Vietnamese",
+              "vi": "môn Tiếng Việt",
+              "questionEn": "What subjects do you have today?",
+              "answerEn": "I have Vietnamese.",
+              "imageUrl": "/media/e4/vocab/unit-07/vietnamese.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-07/l1-p02.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-07/l1-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "English",
+              "vi": "môn Tiếng Anh",
+              "questionEn": "What subjects do you have today?",
+              "answerEn": "I have English.",
+              "imageUrl": "/media/e4/vocab/unit-07/english.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-07/l1-p04.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-07/l1-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "maths",
+              "vi": "môn Toán, toán học",
+              "questionEn": "What subjects do you have today?",
+              "answerEn": "I have maths.",
+              "imageUrl": "/media/e4/vocab/unit-07/maths.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-07/l1-p06.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-07/l1-p05.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "science",
+              "vi": "môn Khoa học",
+              "questionEn": "What subjects do you have today?",
+              "answerEn": "I have science.",
+              "imageUrl": "/media/e4/vocab/unit-07/science.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-07/l1-p08.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-07/l1-p07.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Minh's Mum",
+          "gender": "woman",
+          "en": "What time do you have class today, Minh?",
+          "vi": "Hôm nay con vào lớp lúc mấy giờ thế, Minh?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-07/l1-d01.mp3"
+        },
+        {
+          "speaker": "Minh",
+          "gender": "boy",
+          "en": "At eight, Mum.",
+          "vi": "Lúc 8 giờ ạ, mẹ ơi.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-07/l1-d02.mp3"
+        },
+        {
+          "speaker": "Minh's Mum",
+          "gender": "woman",
+          "en": "What subjects do you have today?",
+          "vi": "Hôm nay con có những môn học nào?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-07/l1-d03.mp3"
+        },
+        {
+          "speaker": "Minh",
+          "gender": "boy",
+          "en": "I have English and maths.",
+          "vi": "Con có môn Tiếng Anh và môn Toán ạ.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-07/l1-d04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e4-u07-l2-p1",
+      "lesson": 2,
+      "titleVi": "Hỏi và trả lời khi nào có một môn học",
+      "questionTemplate": "When do you have _______?",
+      "answerTemplate": "I have it on _______.",
+      "grammarTipVi": "Dùng \"When do you have + môn học?\" để hỏi lịch học. Trả lời \"I have it on + thứ thêm s\" (on Mondays, on Wednesdays...) để chỉ lịch lặp lại hằng tuần nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "art",
+              "vi": "môn Mĩ thuật",
+              "questionEn": "When do you have art?",
+              "answerEn": "I have it on Mondays.",
+              "imageUrl": "/media/e4/vocab/unit-07/art.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-07/l2-p02.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-07/l2-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "music",
+              "vi": "môn Âm nhạc",
+              "questionEn": "When do you have music?",
+              "answerEn": "I have it on Wednesdays.",
+              "imageUrl": "/media/e4/vocab/unit-07/music.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-07/l2-p04.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-07/l2-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "history and geography",
+              "vi": "môn Lịch sử và Địa lí",
+              "questionEn": "When do you have history and geography?",
+              "answerEn": "I have it on Tuesdays and Fridays.",
+              "imageUrl": "/media/e4/vocab/unit-07/history-and-geography.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-07/l2-p06.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-07/l2-p05.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "English, Monday",
+              "vi": "môn Tiếng Anh",
+              "questionEn": "When do you have English?",
+              "answerEn": "I have it on Mondays, Tuesdays, Thursdays and Fridays.",
+              "imageUrl": "/media/e4/vocab/unit-07/english.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-07/l2-p08.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-07/l2-p07.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Nam",
+          "gender": "boy",
+          "en": "What subjects do you have today?",
+          "vi": "Hôm nay bạn có những môn học nào?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-07/l2-d01.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "I have Vietnamese and science.",
+          "vi": "Mình có môn Tiếng Việt và môn Khoa học.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-07/l2-d02.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "When do you have maths?",
+          "vi": "Bạn có môn Toán vào khi nào?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-07/l2-d03.mp3"
+        },
+        {
+          "speaker": "Nam",
+          "gender": "boy",
+          "en": "I have it on Mondays and Fridays.",
+          "vi": "Mình có môn đó vào các ngày thứ Hai và thứ Sáu.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-07/l2-d04.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e4-u07-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-07",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-07/maths.mp3",
+      "transcript": "maths",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e4/vocab/unit-07/english.webp",
+          "label": "English, Monday"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e4/vocab/unit-07/art.webp",
+          "label": "art"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e4/vocab/unit-07/maths.webp",
+          "label": "maths"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"maths\" nghĩa là \"môn Toán, toán học\"."
+    },
+    {
+      "id": "e4-u07-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-07",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-07/vietnamese.mp3",
+      "transcript": "Vietnamese",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e4/vocab/unit-07/music.webp",
+          "label": "music"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e4/vocab/unit-07/history-and-geography.webp",
+          "label": "history and geography"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e4/vocab/unit-07/vietnamese.webp",
+          "label": "Vietnamese"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"Vietnamese\" nghĩa là \"môn Tiếng Việt\"."
+    },
+    {
+      "id": "e4-u07-std-03",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-07",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-07/history-and-geography.mp3",
+      "transcript": "history and geography",
+      "imageUrl": "/media/e4/vocab/unit-07/history-and-geography.webp",
+      "pictureLabel": "history and geography",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"history and geography\" (môn Lịch sử và Địa lí) khớp với tranh."
+    },
+    {
+      "id": "e4-u07-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-07",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-07/maths.mp3",
+      "transcript": "maths",
+      "imageUrl": "/media/e4/vocab/unit-07/art.webp",
+      "pictureLabel": "art",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"maths\" (môn Toán, toán học), còn tranh là \"art\" (môn Mĩ thuật)."
+    },
+    {
+      "id": "e4-u07-std-05",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-07",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e4/vocab/unit-07/english.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-07/english.mp3",
+      "options": [
+        "Vietnamese",
+        "history and geography",
+        "English",
+        "art"
+      ],
+      "answer": "English",
+      "explanationVi": "Bức tranh minh họa cho \"English\" (môn Tiếng Anh)."
+    },
+    {
+      "id": "e4-u07-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-07",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e4/vocab/unit-07/art.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-07/art.mp3",
+      "options": [
+        "Vietnamese",
+        "history and geography",
+        "English, Monday",
+        "art"
+      ],
+      "answer": "art",
+      "explanationVi": "Bức tranh minh họa cho \"art\" (môn Mĩ thuật)."
+    },
+    {
+      "id": "e4-u07-std-07",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-07",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Vietnamese",
+          "right": "môn Tiếng Việt",
+          "leftImageUrl": "/media/e4/vocab/unit-07/vietnamese.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-07/vietnamese.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "English",
+          "right": "môn Tiếng Anh",
+          "leftImageUrl": "/media/e4/vocab/unit-07/english.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-07/english.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "maths",
+          "right": "môn Toán, toán học",
+          "leftImageUrl": "/media/e4/vocab/unit-07/maths.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-07/maths.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "science",
+          "right": "môn Khoa học",
+          "leftImageUrl": "/media/e4/vocab/unit-07/science.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-07/science.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e4-u07-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-07",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "art",
+          "right": "môn Mĩ thuật",
+          "leftImageUrl": "/media/e4/vocab/unit-07/art.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-07/art.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "music",
+          "right": "môn Âm nhạc",
+          "leftImageUrl": "/media/e4/vocab/unit-07/music.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-07/music.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "history and geography",
+          "right": "môn Lịch sử và Địa lí",
+          "leftImageUrl": "/media/e4/vocab/unit-07/history-and-geography.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-07/history-and-geography.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "English, Monday",
+          "right": "môn Tiếng Anh",
+          "leftImageUrl": "/media/e4/vocab/unit-07/english.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-07/english-monday.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e4-u07-std-09",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-07",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e4/vocab/unit-07/vietnamese.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-07/vietnamese.mp3",
+      "meaningVi": "môn Tiếng Việt",
+      "answer": "Vietnamese",
+      "scrambledLetters": [
+        "i",
+        "v",
+        "m",
+        "n",
+        "e",
+        "a",
+        "s",
+        "e",
+        "e",
+        "t"
+      ],
+      "explanationVi": "Đáp án đúng là \"Vietnamese\" (môn Tiếng Việt)."
+    },
+    {
+      "id": "e4-u07-std-10",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-07",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e4/vocab/unit-07/english.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-07/english.mp3",
+      "meaningVi": "môn Tiếng Anh",
+      "answer": "English",
+      "scrambledLetters": [
+        "n",
+        "l",
+        "s",
+        "h",
+        "g",
+        "e",
+        "i"
+      ],
+      "explanationVi": "Đáp án đúng là \"English\" (môn Tiếng Anh)."
+    },
+    {
+      "id": "e4-u07-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-07",
+      "promptEn": "Choose the best answer.",
+      "promptVi": "Chọn câu trả lời phù hợp nhất với câu hỏi của mẹ Minh nhé!",
+      "questionText": "Mum: What subjects do you have today, Minh?\nMinh: ________________________",
+      "options": [
+        {
+          "id": "a",
+          "text": "I have English and maths."
+        },
+        {
+          "id": "b",
+          "text": "I have it on Mondays."
+        },
+        {
+          "id": "c",
+          "text": "It's in the city."
+        },
+        {
+          "id": "d",
+          "text": "At eight, Mum."
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Đúng rồi! Câu hỏi \"What subjects do you have today?\" hỏi hôm nay có môn gì, nên Minh trả lời \"I have English and maths.\""
+    },
+    {
+      "id": "e4-u07-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-07",
+      "promptEn": "Read the dialogue and choose the correct answer.",
+      "promptVi": "Đọc đoạn hội thoại và chọn đúng ngày học môn Toán của Nam nhé!",
+      "questionText": "Lucy: When do you have maths, Nam?\nNam: I have it on Mondays and Fridays. I have music on Wednesdays.\n→ When does Nam have maths?",
+      "options": [
+        {
+          "id": "a",
+          "text": "On Wednesdays."
+        },
+        {
+          "id": "b",
+          "text": "On Tuesdays and Thursdays."
+        },
+        {
+          "id": "c",
+          "text": "On Mondays and Fridays."
+        },
+        {
+          "id": "d",
+          "text": "On Fridays only."
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Tuyệt vời! Nam nói \"I have it on Mondays and Fridays\", nên môn Toán học vào thứ Hai và thứ Sáu."
+    },
+    {
+      "id": "e4-u07-adv-03",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-07",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Điền giới từ đúng trước các thứ trong tuần nhé!",
+      "sentenceWithBlank": "I have art _____ Mondays.",
+      "acceptedAnswers": [
+        "on"
+      ],
+      "explanationVi": "Chính xác! Trước các thứ trong tuần (Mondays, Tuesdays...) ta luôn dùng giới từ \"on\"."
+    },
+    {
+      "id": "e4-u07-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-07",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Điền từ để hỏi thích hợp (What hoặc When) vào chỗ trống nhé!",
+      "sentenceWithBlank": "_____ do you have history and geography? — I have it on Tuesdays and Fridays.",
+      "acceptedAnswers": [
+        "When",
+        "when"
+      ],
+      "explanationVi": "Giỏi lắm! Câu trả lời nói về thời gian (on Tuesdays and Fridays), nên ta dùng từ để hỏi \"When\" (Khi nào)."
+    },
+    {
+      "id": "e4-u07-adv-05",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-07",
+      "promptEn": "Reorder the words to make a complete question.",
+      "promptVi": "Sắp xếp các từ thành câu hỏi về các môn học hôm nay nhé!",
+      "hintVi": "Hôm nay bạn có những môn học nào?",
+      "chunks": [
+        "have",
+        "subjects",
+        "do",
+        "What",
+        "today?",
+        "you"
+      ],
+      "acceptedSentences": [
+        "What subjects do you have today?"
+      ],
+      "explanationVi": "Xuất sắc! Câu hỏi chuẩn SGK là: \"What subjects do you have today?\""
+    },
+    {
+      "id": "e4-u07-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-07",
+      "promptEn": "Reorder the words to make a complete sentence.",
+      "promptVi": "Sắp xếp các từ thành câu trả lời lịch học môn Âm nhạc nhé!",
+      "hintVi": "Mình có môn đó vào các ngày thứ Tư.",
+      "chunks": [
+        "on",
+        "have",
+        "it",
+        "Wednesdays.",
+        "I"
+      ],
+      "acceptedSentences": [
+        "I have it on Wednesdays."
+      ],
+      "explanationVi": "Tuyệt lắm! Câu hoàn chỉnh là: \"I have it on Wednesdays.\""
+    }
+  ],
+  "guided": {
+    "lessons": {
+      "e4-u07-l1-p1": {
+        "title": "Hỏi và trả lời về các môn học hôm nay",
+        "question": "What subjects do you have today?",
+        "answer": "I have [tên môn học].",
+        "tip": "Dùng I have + tên môn học để kể các môn học hôm nay. Chú ý viết hoa Vietnamese, English và viết maths có chữ s.",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Hôm nay bạn có những môn học nào?",
+            "answerVi": "Mình có môn Tiếng Việt.",
+            "labelVi": "môn Tiếng Việt",
+            "questionHighlight": "subjects",
+            "answerHighlight": "Vietnamese",
+            "speakingCueVi": "Nhìn tranh và nói hôm nay con có môn Tiếng Việt nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Hôm nay bạn có những môn học nào?",
+            "answerVi": "Mình có môn Tiếng Anh.",
+            "labelVi": "môn Tiếng Anh",
+            "questionHighlight": "subjects",
+            "answerHighlight": "English",
+            "speakingCueVi": "Nhìn tranh và nói hôm nay con có môn Tiếng Anh nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Hôm nay bạn có những môn học nào?",
+            "answerVi": "Mình có môn Toán.",
+            "labelVi": "môn Toán",
+            "questionHighlight": "subjects",
+            "answerHighlight": "maths",
+            "speakingCueVi": "Nhìn tranh và nói hôm nay con có môn Toán nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Hôm nay bạn có những môn học nào?",
+            "answerVi": "Mình có môn Khoa học.",
+            "labelVi": "môn Khoa học",
+            "questionHighlight": "subjects",
+            "answerHighlight": "science",
+            "speakingCueVi": "Nhìn tranh và nói hôm nay con có môn Khoa học nhé!"
+          }
+        }
+      },
+      "e4-u07-l2-p1": {
+        "title": "Hỏi và trả lời lịch học các môn",
+        "question": "When do you have [môn học]?",
+        "answer": "I have it on [các thứ trong tuần].",
+        "tip": "Dùng on + thứ thêm s (Mondays, Wednesdays...) để nói lịch học diễn ra đều đặn hằng tuần nhé!",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Bạn có môn Mĩ thuật vào khi nào?",
+            "answerVi": "Mình có môn đó vào các ngày thứ Hai.",
+            "labelVi": "môn Mĩ thuật",
+            "questionHighlight": "art",
+            "answerHighlight": "on Mondays",
+            "speakingCueVi": "Trả lời con có môn Mĩ thuật vào các ngày thứ Hai nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Bạn có môn Âm nhạc vào khi nào?",
+            "answerVi": "Mình có môn đó vào các ngày thứ Tư.",
+            "labelVi": "môn Âm nhạc",
+            "questionHighlight": "music",
+            "answerHighlight": "on Wednesdays",
+            "speakingCueVi": "Trả lời con có môn Âm nhạc vào các ngày thứ Tư nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Bạn có môn Lịch sử và Địa lí vào khi nào?",
+            "answerVi": "Mình có môn đó vào các ngày thứ Ba và thứ Sáu.",
+            "labelVi": "môn Lịch sử và Địa lí",
+            "questionHighlight": "history and geography",
+            "answerHighlight": "on Tuesdays and Fridays",
+            "speakingCueVi": "Trả lời con có môn Lịch sử và Địa lí vào thứ Ba và thứ Sáu nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Bạn có môn Tiếng Anh vào khi nào?",
+            "answerVi": "Mình có môn đó vào các ngày thứ Hai, thứ Ba, thứ Năm và thứ Sáu.",
+            "labelVi": "môn Tiếng Anh",
+            "questionHighlight": "English",
+            "answerHighlight": "on Mondays, Tuesdays, Thursdays and Fridays",
+            "speakingCueVi": "Trả lời lịch học môn Tiếng Anh vào thứ Hai, Ba, Năm và Sáu nhé!"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,781 @@
+{
+  "id": "unit-17",
+  "grade": "e3",
+  "semester": "hk2",
+  "number": 17,
+  "titleEn": "Our toys",
+  "titleVi": "Đồ chơi của chúng mình",
+  "summaryVi": "Học từ vựng về các món đồ chơi quen thuộc (ô tô, diều, tàu hoả, máy bay, xe tải, xe buýt, tàu thuỷ, gấu bông) và cách nói ai đó có món đồ chơi gì.",
+  "icon": "🧸",
+  "themeColor": "#EC4899",
+  "vocab": [
+    {
+      "id": "e3-u17-car",
+      "word": "car",
+      "partOfSpeech": "n",
+      "ipa": "/kɑː/",
+      "meaningVi": "xe ô tô",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-17/car.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-17/car.mp3",
+      "exampleEn": "He has a car.",
+      "exampleVi": "Bạn ấy có một chiếc xe ô tô.",
+      "tags": [
+        "hk2",
+        "unit-17"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-17/l1-p01.mp3"
+    },
+    {
+      "id": "e3-u17-kite",
+      "word": "kite",
+      "partOfSpeech": "n",
+      "ipa": "/kaɪt/",
+      "meaningVi": "cái diều",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-17/kite.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-17/kite.mp3",
+      "exampleEn": "She has a kite.",
+      "exampleVi": "Bạn ấy có một cái diều.",
+      "tags": [
+        "hk2",
+        "unit-17"
+      ]
+    },
+    {
+      "id": "e3-u17-trains",
+      "word": "trains",
+      "partOfSpeech": "n",
+      "ipa": "/treɪnz/",
+      "meaningVi": "những đoàn tàu hoả",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-17/train.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-17/trains.mp3",
+      "exampleEn": "He has two trains.",
+      "exampleVi": "Bạn ấy có hai đoàn tàu hoả.",
+      "tags": [
+        "hk2",
+        "unit-17"
+      ]
+    },
+    {
+      "id": "e3-u17-planes",
+      "word": "planes",
+      "partOfSpeech": "n",
+      "ipa": "/pleɪnz/",
+      "meaningVi": "những chiếc máy bay",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-17/plane.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-17/planes.mp3",
+      "exampleEn": "She has three planes.",
+      "exampleVi": "Bạn ấy có ba chiếc máy bay.",
+      "tags": [
+        "hk2",
+        "unit-17"
+      ]
+    },
+    {
+      "id": "e3-u17-trucks",
+      "word": "trucks",
+      "partOfSpeech": "n",
+      "ipa": "/trʌks/",
+      "meaningVi": "những chiếc xe tải",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-17/truck.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-17/trucks.mp3",
+      "exampleEn": "They have two trucks.",
+      "exampleVi": "Các bạn ấy có hai chiếc xe tải.",
+      "tags": [
+        "hk2",
+        "unit-17"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-17/l2-p01.mp3"
+    },
+    {
+      "id": "e3-u17-buses",
+      "word": "buses",
+      "partOfSpeech": "n",
+      "ipa": "/ˈbʌsɪz/",
+      "meaningVi": "những chiếc xe buýt",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-17/bus.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-17/buses.mp3",
+      "exampleEn": "They have three buses.",
+      "exampleVi": "Các bạn ấy có ba chiếc xe buýt.",
+      "tags": [
+        "hk2",
+        "unit-17"
+      ]
+    },
+    {
+      "id": "e3-u17-ships",
+      "word": "ships",
+      "partOfSpeech": "n",
+      "ipa": "/ʃɪps/",
+      "meaningVi": "những chiếc tàu thuỷ",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-17/ship.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-17/ships.mp3",
+      "exampleEn": "They have two ships.",
+      "exampleVi": "Các bạn ấy có hai chiếc tàu thuỷ.",
+      "tags": [
+        "hk2",
+        "unit-17"
+      ]
+    },
+    {
+      "id": "e3-u17-teddy-bears",
+      "word": "teddy bears",
+      "partOfSpeech": "n",
+      "ipa": "/ˈtedi beəz/",
+      "meaningVi": "những con gấu bông",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-17/teddy-bear.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-17/teddy-bears.mp3",
+      "exampleEn": "They have three teddy bears.",
+      "exampleVi": "Các bạn ấy có ba con gấu bông.",
+      "tags": [
+        "hk2",
+        "unit-17"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e3-u17-l1-p1",
+      "lesson": 1,
+      "titleVi": "Nói bạn ấy (nam/nữ) có món đồ chơi nào",
+      "questionTemplate": "He / She has _______.",
+      "answerTemplate": "He / She has _______.",
+      "grammarTipVi": "Với chủ ngữ số ít He (bạn nam) hoặc She (bạn nữ), ta dùng \"has\" (có). Một món đồ chơi dùng \"a\" (a car, a kite), từ hai món trở lên thêm -s (two trains, three planes).",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "car",
+              "vi": "xe ô tô",
+              "questionEn": "He has a car.",
+              "answerEn": "He has a car.",
+              "imageUrl": "/media/e3/vocab/unit-17/car.webp",
+              "audioUrl": "/media/e3/audio/vocab/unit-17/car.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-17/l1-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "kite",
+              "vi": "cái diều",
+              "questionEn": "She has a kite.",
+              "answerEn": "She has a kite.",
+              "imageUrl": "/media/e3/vocab/unit-17/kite.webp",
+              "audioUrl": "/media/e3/audio/vocab/unit-17/kite.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-17/l1-p01.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "trains",
+              "vi": "tàu hoả",
+              "questionEn": "He has two trains.",
+              "answerEn": "He has two trains.",
+              "imageUrl": "/media/e3/vocab/unit-17/train.webp",
+              "audioUrl": "/media/e3/audio/vocab/unit-17/trains.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-17/l1-p01.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "planes",
+              "vi": "máy bay",
+              "questionEn": "She has three planes.",
+              "answerEn": "She has three planes.",
+              "imageUrl": "/media/e3/vocab/unit-17/plane.webp",
+              "audioUrl": "/media/e3/audio/vocab/unit-17/planes.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-17/l1-p01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "My brother has a car.",
+          "vi": "Anh trai mình có một chiếc xe ô tô.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-17/l1-d01.mp3"
+        },
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "Wow, I like cars!",
+          "vi": "Chà, mình thích xe ô tô lắm!",
+          "audioUrl": "/media/e3/audio/dialogues/unit-17/l1-d02.mp3"
+        },
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "My sister has two dolls.",
+          "vi": "Em gái mình có hai con búp bê.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-17/l1-d03.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "Wow, I like dolls!",
+          "vi": "Chà, mình thích búp bê lắm!",
+          "audioUrl": "/media/e3/audio/dialogues/unit-17/l1-d04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e3-u17-l2-p1",
+      "lesson": 2,
+      "titleVi": "Nói các bạn ấy có những món đồ chơi nào",
+      "questionTemplate": "They have _______.",
+      "answerTemplate": "They have _______.",
+      "grammarTipVi": "Với chủ ngữ số nhiều They (họ / các bạn ấy), ta dùng \"have\" (không dùng has). Chú ý \"bus\" đổi sang số nhiều là \"buses\" (thêm -es) nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "trucks",
+              "vi": "xe tải",
+              "questionEn": "They have two trucks.",
+              "answerEn": "They have two trucks.",
+              "imageUrl": "/media/e3/vocab/unit-17/truck.webp",
+              "audioUrl": "/media/e3/audio/vocab/unit-17/trucks.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-17/l2-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "buses",
+              "vi": "xe buýt",
+              "questionEn": "They have three buses.",
+              "answerEn": "They have three buses.",
+              "imageUrl": "/media/e3/vocab/unit-17/bus.webp",
+              "audioUrl": "/media/e3/audio/vocab/unit-17/buses.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-17/l2-p01.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "ships",
+              "vi": "tàu thuỷ",
+              "questionEn": "They have two ships.",
+              "answerEn": "They have two ships.",
+              "imageUrl": "/media/e3/vocab/unit-17/ship.webp",
+              "audioUrl": "/media/e3/audio/vocab/unit-17/ships.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-17/l2-p01.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "teddy bears",
+              "vi": "con gấu bông",
+              "questionEn": "They have three teddy bears.",
+              "answerEn": "They have three teddy bears.",
+              "imageUrl": "/media/e3/vocab/unit-17/teddy-bear.webp",
+              "audioUrl": "/media/e3/audio/vocab/unit-17/teddy-bears.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-17/l2-p01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Linh",
+          "gender": "girl",
+          "en": "Lucy and Mary have two dolls.",
+          "vi": "Lucy và Mary có hai con búp bê.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-17/l2-d01.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "Yes, they do.",
+          "vi": "Đúng vậy.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-17/l2-d02.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "They have three cars.",
+          "vi": "Các bạn ấy có ba chiếc xe ô tô.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-17/l2-d03.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "gender": "girl",
+          "en": "Yes, they do.",
+          "vi": "Đúng vậy.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-17/l2-d04.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e3-u17-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-17",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-17/trucks.mp3",
+      "transcript": "trucks",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e3/vocab/unit-17/car.webp",
+          "label": "car"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e3/vocab/unit-17/truck.webp",
+          "label": "trucks"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e3/vocab/unit-17/bus.webp",
+          "label": "buses"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"trucks\" nghĩa là \"xe tải\"."
+    },
+    {
+      "id": "e3-u17-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-17",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-17/buses.mp3",
+      "transcript": "buses",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e3/vocab/unit-17/plane.webp",
+          "label": "planes"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e3/vocab/unit-17/train.webp",
+          "label": "trains"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e3/vocab/unit-17/bus.webp",
+          "label": "buses"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"buses\" nghĩa là \"xe buýt\"."
+    },
+    {
+      "id": "e3-u17-std-03",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-17",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-17/trains.mp3",
+      "transcript": "trains",
+      "imageUrl": "/media/e3/vocab/unit-17/train.webp",
+      "pictureLabel": "trains",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"trains\" (tàu hoả) khớp với tranh."
+    },
+    {
+      "id": "e3-u17-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-17",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-17/trucks.mp3",
+      "transcript": "trucks",
+      "imageUrl": "/media/e3/vocab/unit-17/train.webp",
+      "pictureLabel": "trains",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"trucks\" (xe tải), còn tranh là \"trains\" (tàu hoả)."
+    },
+    {
+      "id": "e3-u17-std-05",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-17",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e3/vocab/unit-17/truck.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-17/trucks.mp3",
+      "options": [
+        "trucks",
+        "teddy bears",
+        "trains",
+        "kite"
+      ],
+      "answer": "trucks",
+      "explanationVi": "Bức tranh minh họa cho \"trucks\" (xe tải)."
+    },
+    {
+      "id": "e3-u17-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-17",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e3/vocab/unit-17/teddy-bear.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-17/teddy-bears.mp3",
+      "options": [
+        "teddy bears",
+        "trains",
+        "kite",
+        "planes"
+      ],
+      "answer": "teddy bears",
+      "explanationVi": "Bức tranh minh họa cho \"teddy bears\" (con gấu bông)."
+    },
+    {
+      "id": "e3-u17-std-07",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-17",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "car",
+          "right": "xe ô tô",
+          "leftImageUrl": "/media/e3/vocab/unit-17/car.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-17/car.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "kite",
+          "right": "cái diều",
+          "leftImageUrl": "/media/e3/vocab/unit-17/kite.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-17/kite.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "trains",
+          "right": "tàu hoả",
+          "leftImageUrl": "/media/e3/vocab/unit-17/train.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-17/trains.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "planes",
+          "right": "máy bay",
+          "leftImageUrl": "/media/e3/vocab/unit-17/plane.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-17/planes.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e3-u17-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-17",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "trucks",
+          "right": "xe tải",
+          "leftImageUrl": "/media/e3/vocab/unit-17/truck.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-17/trucks.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "buses",
+          "right": "xe buýt",
+          "leftImageUrl": "/media/e3/vocab/unit-17/bus.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-17/buses.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "ships",
+          "right": "tàu thuỷ",
+          "leftImageUrl": "/media/e3/vocab/unit-17/ship.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-17/ships.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "teddy bears",
+          "right": "con gấu bông",
+          "leftImageUrl": "/media/e3/vocab/unit-17/teddy-bear.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-17/teddy-bears.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e3-u17-std-09",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-17",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e3/vocab/unit-17/car.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-17/car.mp3",
+      "meaningVi": "xe ô tô",
+      "answer": "car",
+      "scrambledLetters": [
+        "r",
+        "c",
+        "a"
+      ],
+      "explanationVi": "Đáp án đúng là \"car\" (xe ô tô)."
+    },
+    {
+      "id": "e3-u17-std-10",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-17",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e3/vocab/unit-17/kite.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-17/kite.mp3",
+      "meaningVi": "cái diều",
+      "answer": "kite",
+      "scrambledLetters": [
+        "k",
+        "i",
+        "e",
+        "t"
+      ],
+      "explanationVi": "Đáp án đúng là \"kite\" (cái diều)."
+    },
+    {
+      "id": "e3-u17-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-17",
+      "promptEn": "Choose the correct word to complete the sentence.",
+      "promptVi": "Chọn từ đúng điền vào câu giới thiệu đồ chơi nhé!",
+      "questionText": "My sister _____ a kite and two teddy bears.",
+      "options": [
+        {
+          "id": "a",
+          "text": "have"
+        },
+        {
+          "id": "b",
+          "text": "has"
+        },
+        {
+          "id": "c",
+          "text": "is"
+        },
+        {
+          "id": "d",
+          "text": "are"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Đúng rồi! \"My sister\" là một người (tương đương She), nên ta dùng \"has\" nhé!"
+    },
+    {
+      "id": "e3-u17-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-17",
+      "promptEn": "Read and choose the correct sentence.",
+      "promptVi": "Chọn câu viết ĐÚNG ngữ pháp nhất nhé!",
+      "questionText": "Câu nào sau đây viết đúng chuẩn tiếng Anh?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They has two trucks."
+        },
+        {
+          "id": "b",
+          "text": "They have two truck."
+        },
+        {
+          "id": "c",
+          "text": "They have two trucks."
+        },
+        {
+          "id": "d",
+          "text": "He have a car."
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Giỏi quá! \"They\" đi với \"have\" và \"two\" đi với danh từ số nhiều \"trucks\"."
+    },
+    {
+      "id": "e3-u17-adv-03",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-17",
+      "promptEn": "Fill in the blank with \"has\" or \"have\".",
+      "promptVi": "Điền \"has\" hoặc \"have\" vào chỗ trống cho đúng nhé!",
+      "sentenceWithBlank": "My brother ___ a red car.",
+      "acceptedAnswers": [
+        "has"
+      ],
+      "explanationVi": "Chính xác! \"My brother\" (anh trai mình) là số ít nên dùng \"has\"."
+    },
+    {
+      "id": "e3-u17-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-17",
+      "promptEn": "Complete the sentence.",
+      "promptVi": "Điền \"has\" hoặc \"have\" vào chỗ trống nhé!",
+      "sentenceWithBlank": "Lucy and Mary ___ three buses.",
+      "acceptedAnswers": [
+        "have"
+      ],
+      "explanationVi": "Tuyệt vời! \"Lucy and Mary\" là hai bạn (tương đương They) nên dùng \"have\" nhé!"
+    },
+    {
+      "id": "e3-u17-adv-05",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-17",
+      "promptEn": "Reorder the words to make a correct sentence.",
+      "promptVi": "Sắp xếp các từ thành câu hoàn chỉnh nhé!",
+      "hintVi": "Bạn ấy có hai đoàn tàu hoả.",
+      "chunks": [
+        "trains.",
+        "has",
+        "two",
+        "He"
+      ],
+      "acceptedSentences": [
+        "He has two trains."
+      ],
+      "explanationVi": "Chuẩn luôn! Câu hoàn chỉnh là: \"He has two trains.\""
+    },
+    {
+      "id": "e3-u17-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-17",
+      "promptEn": "Reorder the words to make a correct sentence.",
+      "promptVi": "Sắp xếp các từ thành câu hoàn chỉnh nhé!",
+      "hintVi": "Các bạn ấy có ba con gấu bông.",
+      "chunks": [
+        "teddy bears.",
+        "have",
+        "They",
+        "three"
+      ],
+      "acceptedSentences": [
+        "They have three teddy bears."
+      ],
+      "explanationVi": "Xuất sắc! Câu đúng là: \"They have three teddy bears.\""
+    }
+  ],
+  "guided": {
+    "lessons": {
+      "e3-u17-l1-p1": {
+        "title": "Nói bạn ấy có món đồ chơi gì",
+        "question": "He / She has [đồ chơi].",
+        "answer": "He / She has [đồ chơi].",
+        "tip": "Nhớ dùng \"has\" sau He / She. Nếu có 1 món dùng \"a\", nếu có từ 2 món trở lên nhớ thêm -s vào tên đồ chơi nhé!",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Bạn nam ấy có một chiếc xe ô tô.",
+            "answerVi": "Bạn nam ấy có một chiếc xe ô tô.",
+            "labelVi": "xe ô tô",
+            "questionHighlight": "a car",
+            "answerHighlight": "a car",
+            "speakingCueVi": "Con nhìn tranh xe ô tô và tập nói: \"He has a car.\""
+          },
+          "opt-2": {
+            "questionVi": "Bạn nữ ấy có một cái diều.",
+            "answerVi": "Bạn nữ ấy có một cái diều.",
+            "labelVi": "cái diều",
+            "questionHighlight": "a kite",
+            "answerHighlight": "a kite",
+            "speakingCueVi": "Con nhìn tranh cái diều và tập nói: \"She has a kite.\""
+          },
+          "opt-3": {
+            "questionVi": "Bạn nam ấy có hai đoàn tàu hoả.",
+            "answerVi": "Bạn nam ấy có hai đoàn tàu hoả.",
+            "labelVi": "tàu hoả",
+            "questionHighlight": "two trains",
+            "answerHighlight": "two trains",
+            "speakingCueVi": "Con nhìn tranh tàu hoả và tập nói: \"He has two trains.\""
+          },
+          "opt-4": {
+            "questionVi": "Bạn nữ ấy có ba chiếc máy bay.",
+            "answerVi": "Bạn nữ ấy có ba chiếc máy bay.",
+            "labelVi": "máy bay",
+            "questionHighlight": "three planes",
+            "answerHighlight": "three planes",
+            "speakingCueVi": "Con nhìn tranh máy bay và tập nói: \"She has three planes.\""
+          }
+        }
+      },
+      "e3-u17-l2-p1": {
+        "title": "Nói các bạn ấy có những đồ chơi gì",
+        "question": "They have [số lượng + đồ chơi].",
+        "answer": "They have [số lượng + đồ chơi].",
+        "tip": "Với They (các bạn ấy), ta luôn dùng \"have\" (không dùng has) và thêm -s/-es cho đồ chơi số nhiều nhé!",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Các bạn ấy có hai chiếc xe tải.",
+            "answerVi": "Các bạn ấy có hai chiếc xe tải.",
+            "labelVi": "xe tải",
+            "questionHighlight": "two trucks",
+            "answerHighlight": "two trucks",
+            "speakingCueVi": "Con tập nói câu: \"They have two trucks.\""
+          },
+          "opt-2": {
+            "questionVi": "Các bạn ấy có ba chiếc xe buýt.",
+            "answerVi": "Các bạn ấy có ba chiếc xe buýt.",
+            "labelVi": "xe buýt",
+            "questionHighlight": "three buses",
+            "answerHighlight": "three buses",
+            "speakingCueVi": "Con tập nói câu: \"They have three buses.\""
+          },
+          "opt-3": {
+            "questionVi": "Các bạn ấy có hai chiếc tàu thuỷ.",
+            "answerVi": "Các bạn ấy có hai chiếc tàu thuỷ.",
+            "labelVi": "tàu thuỷ",
+            "questionHighlight": "two ships",
+            "answerHighlight": "two ships",
+            "speakingCueVi": "Con tập nói câu: \"They have two ships.\""
+          },
+          "opt-4": {
+            "questionVi": "Các bạn ấy có ba con gấu bông.",
+            "answerVi": "Các bạn ấy có ba con gấu bông.",
+            "labelVi": "con gấu bông",
+            "questionHighlight": "three teddy bears",
+            "answerHighlight": "three teddy bears",
+            "speakingCueVi": "Con tập nói câu: \"They have three teddy bears.\""
+          }
+        }
+      }
+    }
+  }
+}

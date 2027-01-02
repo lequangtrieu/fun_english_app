@@ -139,7 +139,12 @@ export function GrammarProjectorModal({
 
       <main className="flex-1 min-h-0 overflow-y-auto px-4 sm:px-8 py-5 sm:py-6">
         {tab === 'tenses' || !hasVerbs ? (
-          <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-3 gap-4 sm:gap-5">
+          <div
+            className={cn(
+              'max-w-6xl mx-auto grid grid-cols-1 gap-4 sm:gap-5',
+              grammar.points.length === 4 ? 'lg:grid-cols-2' : 'lg:grid-cols-3'
+            )}
+          >
             {grammar.points.map((t) => {
               const cardTheme = CARD_THEMES[t.color] ?? CARD_THEMES.sky;
               return (

@@ -1,0 +1,781 @@
+{
+  "id": "unit-14",
+  "grade": "e3",
+  "semester": "hk2",
+  "number": 14,
+  "titleEn": "My bedroom",
+  "titleVi": "Phòng ngủ của mình",
+  "summaryVi": "Miêu tả các đồ vật trong phòng ngủ và đặc điểm to, nhỏ, mới của chúng.",
+  "icon": "🛏️",
+  "themeColor": "#A855F7",
+  "vocab": [
+    {
+      "id": "e3-u14-desk",
+      "word": "desk",
+      "partOfSpeech": "n",
+      "ipa": "/desk/",
+      "meaningVi": "cái bàn (học sinh)",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-14/desk.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-14/desk.mp3",
+      "exampleEn": "There's a desk in the room.",
+      "exampleVi": "Có một cái bàn học trong phòng.",
+      "tags": [
+        "hk2",
+        "unit-14"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-14/l1-p01.mp3"
+    },
+    {
+      "id": "e3-u14-bed",
+      "word": "bed",
+      "partOfSpeech": "n",
+      "ipa": "/bed/",
+      "meaningVi": "cái giường",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-14/bed.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-14/bed.mp3",
+      "exampleEn": "There's a bed in the room.",
+      "exampleVi": "Có một cái giường trong phòng.",
+      "tags": [
+        "hk2",
+        "unit-14"
+      ]
+    },
+    {
+      "id": "e3-u14-two-doors",
+      "word": "two doors",
+      "partOfSpeech": "phrase",
+      "ipa": "/tuː dɔːz/",
+      "meaningVi": "hai cái cửa ra vào",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-14/desk.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-14/two-doors.mp3",
+      "exampleEn": "There are two doors in the room.",
+      "exampleVi": "Có hai cái cửa ra vào trong phòng.",
+      "tags": [
+        "hk2",
+        "unit-14"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-14/l1-p02.mp3"
+    },
+    {
+      "id": "e3-u14-two-windows",
+      "word": "two windows",
+      "partOfSpeech": "phrase",
+      "ipa": "/tuː ˈwɪndəʊz/",
+      "meaningVi": "hai cái cửa sổ",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-14/door.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-14/two-windows.mp3",
+      "exampleEn": "There are two windows in the room.",
+      "exampleVi": "Có hai cái cửa sổ trong phòng.",
+      "tags": [
+        "hk2",
+        "unit-14"
+      ]
+    },
+    {
+      "id": "e3-u14-door",
+      "word": "door",
+      "partOfSpeech": "n",
+      "ipa": "/dɔː/",
+      "meaningVi": "cửa ra vào",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-14/door.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-14/door.mp3",
+      "exampleEn": "The door is big.",
+      "exampleVi": "Cái cửa ra vào thì to.",
+      "tags": [
+        "hk2",
+        "unit-14"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-14/l2-p01.mp3"
+    },
+    {
+      "id": "e3-u14-big",
+      "word": "big",
+      "partOfSpeech": "adj",
+      "ipa": "/bɪɡ/",
+      "meaningVi": "to, lớn",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-14/big.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-14/big.mp3",
+      "exampleEn": "The door is big.",
+      "exampleVi": "Cái cửa ra vào thì to.",
+      "tags": [
+        "hk2",
+        "unit-14"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-14/l2-p01.mp3"
+    },
+    {
+      "id": "e3-u14-small",
+      "word": "small",
+      "partOfSpeech": "adj",
+      "ipa": "/smɔːl/",
+      "meaningVi": "nhỏ",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-14/small.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-14/small.mp3",
+      "exampleEn": "The windows are small.",
+      "exampleVi": "Những cái cửa sổ thì nhỏ.",
+      "tags": [
+        "hk2",
+        "unit-14"
+      ]
+    },
+    {
+      "id": "e3-u14-new",
+      "word": "new",
+      "partOfSpeech": "adj",
+      "ipa": "/njuː/",
+      "meaningVi": "mới",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-14/new.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-14/new.mp3",
+      "exampleEn": "The chairs are new.",
+      "exampleVi": "Những cái ghế thì mới.",
+      "tags": [
+        "hk2",
+        "unit-14"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-14/l2-p02.mp3"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e3-u14-l1-p1",
+      "lesson": 1,
+      "titleVi": "Miêu tả có đồ vật gì trong phòng",
+      "questionTemplate": "What's in your bedroom?",
+      "answerTemplate": "There's / There are _______ in the room.",
+      "grammarTipVi": "Dùng \"There's a + đồ vật (số ít)\" khi có 1 đồ vật, và \"There are + số lượng + đồ vật (số nhiều -s)\" khi có từ 2 đồ vật trở lên.",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "desk",
+              "vi": "cái bàn (học sinh)",
+              "questionEn": "What's in your bedroom?",
+              "answerEn": "There's a desk in the room.",
+              "imageUrl": "/media/e3/vocab/unit-14/desk.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-14/l1-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-14/l1-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "bed",
+              "vi": "cái giường",
+              "questionEn": "What's in your bedroom?",
+              "answerEn": "There's a bed in the room.",
+              "imageUrl": "/media/e3/vocab/unit-14/bed.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-14/l1-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-14/l1-p01.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "two doors",
+              "vi": "hai cái cửa ra vào",
+              "questionEn": "What's in your bedroom?",
+              "answerEn": "There are two doors in the room.",
+              "imageUrl": "/media/e3/vocab/unit-14/desk.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-14/l1-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-14/l1-p01.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "two windows",
+              "vi": "hai cái cửa sổ",
+              "questionEn": "What's in your bedroom?",
+              "answerEn": "There are two windows in the room.",
+              "imageUrl": "/media/e3/vocab/unit-14/door.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-14/l1-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-14/l1-p01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "This is my bedroom.",
+          "vi": "Đây là phòng ngủ của mình.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-14/l1-d01.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "There's a desk in the room.",
+          "vi": "Có một cái bàn học trong phòng.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-14/l1-d02.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "There are two chairs in the room.",
+          "vi": "Có hai cái ghế trong phòng.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-14/l1-d03.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e3-u14-l2-p1",
+      "lesson": 2,
+      "titleVi": "Miêu tả đặc điểm đồ vật trong phòng",
+      "questionTemplate": "Look at the _______.",
+      "answerTemplate": "The _______ is / are _______.",
+      "grammarTipVi": "Với 1 đồ vật (số ít) dùng \"The ... is + tính từ\". Với từ 2 đồ vật trở lên (số nhiều) dùng \"The ... are + tính từ\" nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "door",
+              "vi": "cửa ra vào",
+              "questionEn": "Look at the door.",
+              "answerEn": "The door is big.",
+              "imageUrl": "/media/e3/vocab/unit-14/door.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-14/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-14/l2-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "big",
+              "vi": "to, lớn",
+              "questionEn": "Look at the bed.",
+              "answerEn": "The bed is big.",
+              "imageUrl": "/media/e3/vocab/unit-14/big.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-14/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-14/l2-p01.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "small",
+              "vi": "nhỏ",
+              "questionEn": "Look at the windows.",
+              "answerEn": "The windows are small.",
+              "imageUrl": "/media/e3/vocab/unit-14/small.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-14/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-14/l2-p01.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "new",
+              "vi": "mới",
+              "questionEn": "Look at the chairs.",
+              "answerEn": "The chairs are new.",
+              "imageUrl": "/media/e3/vocab/unit-14/new.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-14/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-14/l2-p01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "This is my bedroom.",
+          "vi": "Đây là phòng ngủ của mình.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-14/l2-d01.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "The door is big.",
+          "vi": "Cái cửa ra vào thì to.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-14/l2-d02.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "And look!",
+          "vi": "Và nhìn kìa!",
+          "audioUrl": "/media/e3/audio/dialogues/unit-14/l2-d03.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "The windows are small.",
+          "vi": "Những cái cửa sổ thì nhỏ.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-14/l2-d04.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e3-u14-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-14",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-14/bed.mp3",
+      "transcript": "bed",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e3/vocab/unit-14/door.webp",
+          "label": "two windows"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e3/vocab/unit-14/bed.webp",
+          "label": "bed"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e3/vocab/unit-14/big.webp",
+          "label": "big"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"bed\" nghĩa là \"cái giường\"."
+    },
+    {
+      "id": "e3-u14-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-14",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-14/two-doors.mp3",
+      "transcript": "two doors",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e3/vocab/unit-14/bed.webp",
+          "label": "bed"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e3/vocab/unit-14/door.webp",
+          "label": "door"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e3/vocab/unit-14/desk.webp",
+          "label": "two doors"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"two doors\" nghĩa là \"hai cái cửa ra vào\"."
+    },
+    {
+      "id": "e3-u14-std-03",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-14",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-14/two-windows.mp3",
+      "transcript": "two windows",
+      "imageUrl": "/media/e3/vocab/unit-14/door.webp",
+      "pictureLabel": "two windows",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"two windows\" (hai cái cửa sổ) khớp với tranh."
+    },
+    {
+      "id": "e3-u14-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-14",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-14/bed.mp3",
+      "transcript": "bed",
+      "imageUrl": "/media/e3/vocab/unit-14/new.webp",
+      "pictureLabel": "new",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"bed\" (cái giường), còn tranh là \"new\" (mới)."
+    },
+    {
+      "id": "e3-u14-std-05",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-14",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e3/vocab/unit-14/small.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-14/small.mp3",
+      "options": [
+        "desk",
+        "new",
+        "door",
+        "small"
+      ],
+      "answer": "small",
+      "explanationVi": "Bức tranh minh họa cho \"small\" (nhỏ)."
+    },
+    {
+      "id": "e3-u14-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-14",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e3/vocab/unit-14/desk.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-14/desk.mp3",
+      "options": [
+        "big",
+        "door",
+        "new",
+        "desk"
+      ],
+      "answer": "desk",
+      "explanationVi": "Bức tranh minh họa cho \"desk\" (cái bàn (học sinh))."
+    },
+    {
+      "id": "e3-u14-std-07",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-14",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "desk",
+          "right": "cái bàn (học sinh)",
+          "leftImageUrl": "/media/e3/vocab/unit-14/desk.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-14/desk.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "bed",
+          "right": "cái giường",
+          "leftImageUrl": "/media/e3/vocab/unit-14/bed.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-14/bed.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "two doors",
+          "right": "hai cái cửa ra vào",
+          "leftImageUrl": "/media/e3/vocab/unit-14/desk.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-14/two-doors.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "two windows",
+          "right": "hai cái cửa sổ",
+          "leftImageUrl": "/media/e3/vocab/unit-14/door.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-14/two-windows.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e3-u14-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-14",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "door",
+          "right": "cửa ra vào",
+          "leftImageUrl": "/media/e3/vocab/unit-14/door.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-14/door.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "big",
+          "right": "to, lớn",
+          "leftImageUrl": "/media/e3/vocab/unit-14/big.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-14/big.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "small",
+          "right": "nhỏ",
+          "leftImageUrl": "/media/e3/vocab/unit-14/small.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-14/small.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "new",
+          "right": "mới",
+          "leftImageUrl": "/media/e3/vocab/unit-14/new.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-14/new.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e3-u14-std-09",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-14",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e3/vocab/unit-14/desk.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-14/desk.mp3",
+      "meaningVi": "cái bàn (học sinh)",
+      "answer": "desk",
+      "scrambledLetters": [
+        "s",
+        "d",
+        "k",
+        "e"
+      ],
+      "explanationVi": "Đáp án đúng là \"desk\" (cái bàn (học sinh))."
+    },
+    {
+      "id": "e3-u14-std-10",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-14",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e3/vocab/unit-14/bed.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-14/bed.mp3",
+      "meaningVi": "cái giường",
+      "answer": "bed",
+      "scrambledLetters": [
+        "b",
+        "d",
+        "e"
+      ],
+      "explanationVi": "Đáp án đúng là \"bed\" (cái giường)."
+    },
+    {
+      "id": "e3-u14-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-14",
+      "promptEn": "Choose the correct words to complete the sentence.",
+      "promptVi": "Chọn cụm từ đúng điền vào chỗ trống nhé!",
+      "questionText": "_____ two windows in my bedroom.",
+      "options": [
+        {
+          "id": "a",
+          "text": "There's"
+        },
+        {
+          "id": "b",
+          "text": "There are"
+        },
+        {
+          "id": "c",
+          "text": "It's"
+        },
+        {
+          "id": "d",
+          "text": "This is"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Giỏi lắm! \"two windows\" là số nhiều (2 cái cửa sổ), nên con dùng \"There are\" nhé!"
+    },
+    {
+      "id": "e3-u14-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-14",
+      "promptEn": "Read and choose the correct answer.",
+      "promptVi": "Đọc đoạn giới thiệu phòng ngủ của Mai và chọn đáp án đúng nhé!",
+      "questionText": "This is Mai's bedroom. The door is big. The windows are small. The chairs are new.\n→ What are the windows like?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They are big."
+        },
+        {
+          "id": "b",
+          "text": "They are new."
+        },
+        {
+          "id": "c",
+          "text": "They are small."
+        },
+        {
+          "id": "d",
+          "text": "They are old."
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Tuyệt vời! Trong bài có câu \"The windows are small.\" (Những cái cửa sổ thì nhỏ)."
+    },
+    {
+      "id": "e3-u14-adv-03",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-14",
+      "promptEn": "Complete the sentence.",
+      "promptVi": "Điền từ còn thiếu vào chỗ trống nhé!",
+      "sentenceWithBlank": "___ a desk in the room.",
+      "acceptedAnswers": [
+        "There's",
+        "There is"
+      ],
+      "explanationVi": "Chính xác! Có 1 cái bàn học (a desk) nên con dùng \"There's\" (hoặc \"There is\")."
+    },
+    {
+      "id": "e3-u14-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-14",
+      "promptEn": "Complete the sentence.",
+      "promptVi": "Điền \"is\" hoặc \"are\" vào chỗ trống cho đúng nhé!",
+      "sentenceWithBlank": "The chairs ___ new.",
+      "acceptedAnswers": [
+        "are"
+      ],
+      "explanationVi": "Xuất sắc! \"The chairs\" là số nhiều nên con dùng \"are\" nhé!"
+    },
+    {
+      "id": "e3-u14-adv-05",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-14",
+      "promptEn": "Reorder the words to make a sentence.",
+      "promptVi": "Sắp xếp các từ thành câu miêu tả phòng ngủ đúng nhé!",
+      "hintVi": "Có một cái giường trong phòng.",
+      "chunks": [
+        "bed",
+        "a",
+        "There's",
+        "in",
+        "room.",
+        "the"
+      ],
+      "acceptedSentences": [
+        "There's a bed in the room.",
+        "There is a bed in the room."
+      ],
+      "explanationVi": "Giỏi quá! Câu hoàn chỉnh là: \"There's a bed in the room.\""
+    },
+    {
+      "id": "e3-u14-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-14",
+      "promptEn": "Reorder the words to make a sentence.",
+      "promptVi": "Sắp xếp các từ thành câu hoàn chỉnh nhé!",
+      "hintVi": "Cái cửa ra vào thì to.",
+      "chunks": [
+        "is",
+        "door",
+        "big.",
+        "The"
+      ],
+      "acceptedSentences": [
+        "The door is big."
+      ],
+      "explanationVi": "Tuyệt vời! Câu hoàn chỉnh là: \"The door is big.\""
+    }
+  ],
+  "guided": {
+    "lessons": {
+      "e3-u14-l1-p1": {
+        "title": "Miêu tả đồ vật có trong phòng",
+        "question": "What's in your bedroom?",
+        "answer": "There's a [số ít] / There are [số nhiều] in the room.",
+        "tip": "1 đồ vật dùng There's a ...; từ 2 đồ vật trở lên dùng There are ...",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Trong phòng ngủ của cậu có gì?",
+            "answerVi": "Có một cái bàn học trong phòng.",
+            "labelVi": "bàn học",
+            "questionHighlight": "bedroom",
+            "answerHighlight": "a desk",
+            "speakingCueVi": "Nói có một cái bàn học (a desk) trong phòng nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Trong phòng ngủ của cậu có gì?",
+            "answerVi": "Có một cái giường trong phòng.",
+            "labelVi": "cái giường",
+            "questionHighlight": "bedroom",
+            "answerHighlight": "a bed",
+            "speakingCueVi": "Nói có một cái giường (a bed) trong phòng nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Trong phòng ngủ của cậu có gì?",
+            "answerVi": "Có hai cái cửa ra vào trong phòng.",
+            "labelVi": "2 cửa ra vào",
+            "questionHighlight": "bedroom",
+            "answerHighlight": "two doors",
+            "speakingCueVi": "Nói có hai cái cửa ra vào (two doors) trong phòng nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Trong phòng ngủ của cậu có gì?",
+            "answerVi": "Có hai cái cửa sổ trong phòng.",
+            "labelVi": "2 cửa sổ",
+            "questionHighlight": "bedroom",
+            "answerHighlight": "two windows",
+            "speakingCueVi": "Nói có hai cái cửa sổ (two windows) trong phòng nhé!"
+          }
+        }
+      },
+      "e3-u14-l2-p1": {
+        "title": "Miêu tả đặc điểm đồ vật",
+        "question": "Look at the [đồ vật].",
+        "answer": "The [đồ vật] is / are [tính từ].",
+        "tip": "Đồ vật số ít đi với is (The door is big), đồ vật số nhiều đi với are (The chairs are new).",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Nhìn cái cửa ra vào kìa.",
+            "answerVi": "Cái cửa ra vào thì to.",
+            "labelVi": "cửa to",
+            "questionHighlight": "door",
+            "answerHighlight": "is big",
+            "speakingCueVi": "Miêu tả cái cửa ra vào thì to (is big) nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Nhìn cái giường kìa.",
+            "answerVi": "Cái giường thì to.",
+            "labelVi": "giường to",
+            "questionHighlight": "bed",
+            "answerHighlight": "is big",
+            "speakingCueVi": "Miêu tả cái giường thì to (is big) nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Nhìn những cái cửa sổ kìa.",
+            "answerVi": "Những cái cửa sổ thì nhỏ.",
+            "labelVi": "cửa sổ nhỏ",
+            "questionHighlight": "windows",
+            "answerHighlight": "are small",
+            "speakingCueVi": "Miêu tả những cái cửa sổ thì nhỏ (are small) nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Nhìn những cái ghế kìa.",
+            "answerVi": "Những cái ghế thì mới.",
+            "labelVi": "ghế mới",
+            "questionHighlight": "chairs",
+            "answerHighlight": "are new",
+            "speakingCueVi": "Miêu tả những cái ghế thì mới (are new) nhé!"
+          }
+        }
+      }
+    }
+  }
+}

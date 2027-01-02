@@ -1,0 +1,786 @@
+{
+  "id": "unit-20",
+  "grade": "e3",
+  "semester": "hk2",
+  "number": 20,
+  "titleEn": "At the zoo",
+  "titleVi": "Ở sở thú",
+  "summaryVi": "Học từ vựng về các con vật ở sở thú (hổ, ngựa, khỉ, công) và hoạt động của chúng (đếm, đánh đu, leo trèo, nhảy múa) cùng mẫu câu \"What can you see?\" và \"What's the ... doing?\".",
+  "icon": "🦁",
+  "themeColor": "#6366F1",
+  "vocab": [
+    {
+      "id": "e3-u20-tiger",
+      "word": "tiger",
+      "partOfSpeech": "n",
+      "ipa": "/ˈtaɪɡə/",
+      "meaningVi": "con hổ",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-20/tiger.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-20/tiger.mp3",
+      "exampleEn": "I can see a tiger.",
+      "exampleVi": "Mình có thể nhìn thấy một con hổ.",
+      "tags": [
+        "hk2",
+        "unit-20"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-20/l1-p02.mp3"
+    },
+    {
+      "id": "e3-u20-horse",
+      "word": "horse",
+      "partOfSpeech": "n",
+      "ipa": "/hɔːs/",
+      "meaningVi": "con ngựa",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-20/horse.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-20/horse.mp3",
+      "exampleEn": "I can see a horse.",
+      "exampleVi": "Mình có thể nhìn thấy một con ngựa.",
+      "tags": [
+        "hk2",
+        "unit-20"
+      ]
+    },
+    {
+      "id": "e3-u20-monkey",
+      "word": "monkey",
+      "partOfSpeech": "n",
+      "ipa": "/ˈmʌŋki/",
+      "meaningVi": "con khỉ",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-20/monkey.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-20/monkey.mp3",
+      "exampleEn": "I can see a monkey.",
+      "exampleVi": "Mình có thể nhìn thấy một con khỉ.",
+      "tags": [
+        "hk2",
+        "unit-20"
+      ]
+    },
+    {
+      "id": "e3-u20-peacock",
+      "word": "peacock",
+      "partOfSpeech": "n",
+      "ipa": "/ˈpiːkɒk/",
+      "meaningVi": "con công",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-20/peacock.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-20/peacock.mp3",
+      "exampleEn": "I can see a peacock.",
+      "exampleVi": "Mình có thể nhìn thấy một con công.",
+      "tags": [
+        "hk2",
+        "unit-20"
+      ]
+    },
+    {
+      "id": "e3-u20-counting",
+      "word": "counting",
+      "partOfSpeech": "v",
+      "ipa": "/ˈkaʊntɪŋ/",
+      "meaningVi": "đang đếm",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-20/counting.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-20/counting.mp3",
+      "exampleEn": "It's counting.",
+      "exampleVi": "Nó đang đếm.",
+      "tags": [
+        "hk2",
+        "unit-20"
+      ]
+    },
+    {
+      "id": "e3-u20-swinging",
+      "word": "swinging",
+      "partOfSpeech": "v",
+      "ipa": "/ˈswɪŋɪŋ/",
+      "meaningVi": "đang đánh đu",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-20/swinging.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-20/swinging.mp3",
+      "exampleEn": "It's swinging.",
+      "exampleVi": "Nó đang đánh đu.",
+      "tags": [
+        "hk2",
+        "unit-20"
+      ]
+    },
+    {
+      "id": "e3-u20-climbing",
+      "word": "climbing",
+      "partOfSpeech": "v",
+      "ipa": "/ˈklaɪmɪŋ/",
+      "meaningVi": "đang leo, trèo",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-20/climbing.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-20/climbing.mp3",
+      "exampleEn": "It's climbing.",
+      "exampleVi": "Nó đang leo trèo.",
+      "tags": [
+        "hk2",
+        "unit-20"
+      ]
+    },
+    {
+      "id": "e3-u20-dancing",
+      "word": "dancing",
+      "partOfSpeech": "v",
+      "ipa": "/ˈdɑːnsɪŋ/",
+      "meaningVi": "đang nhảy múa",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-20/tiger.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-20/dancing.mp3",
+      "exampleEn": "It's dancing.",
+      "exampleVi": "Nó đang nhảy múa.",
+      "tags": [
+        "hk2",
+        "unit-20"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-20/l2-p02.mp3"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e3-u20-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi và trả lời xem bạn nhìn thấy con vật gì ở sở thú",
+      "questionTemplate": "What can you see?",
+      "answerTemplate": "I can see _______.",
+      "grammarTipVi": "Dùng \"I can see a + con vật\" (a tiger, a horse, a monkey, a peacock). Với \"elephant\" bắt đầu bằng nguyên âm e, ta dùng \"an elephant\" nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "tiger",
+              "vi": "con hổ",
+              "questionEn": "What can you see?",
+              "answerEn": "I can see a tiger.",
+              "imageUrl": "/media/e3/vocab/unit-20/tiger.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-20/l1-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-20/l1-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "horse",
+              "vi": "con ngựa",
+              "questionEn": "What can you see?",
+              "answerEn": "I can see a horse.",
+              "imageUrl": "/media/e3/vocab/unit-20/horse.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-20/l1-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-20/l1-p01.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "monkey",
+              "vi": "con khỉ",
+              "questionEn": "What can you see?",
+              "answerEn": "I can see a monkey.",
+              "imageUrl": "/media/e3/vocab/unit-20/monkey.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-20/l1-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-20/l1-p01.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "peacock",
+              "vi": "con công",
+              "questionEn": "What can you see?",
+              "answerEn": "I can see a peacock.",
+              "imageUrl": "/media/e3/vocab/unit-20/peacock.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-20/l1-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-20/l1-p01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "Where are you, Mai?",
+          "vi": "Cậu đang ở đâu thế, Mai?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-20/l1-d01.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "I'm at the zoo.",
+          "vi": "Mình đang ở sở thú.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-20/l1-d02.mp3"
+        },
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "What can you see?",
+          "vi": "Cậu nhìn thấy gì thế?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-20/l1-d03.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "I can see a tiger.",
+          "vi": "Mình nhìn thấy một con hổ.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-20/l1-d04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e3-u20-l2-p1",
+      "lesson": 2,
+      "titleVi": "Hỏi và trả lời xem con vật đang làm gì",
+      "questionTemplate": "What's the _______ doing?",
+      "answerTemplate": "It's _______.",
+      "grammarTipVi": "Để hỏi một con vật đang làm gì, ta dùng \"What's the + con vật + doing?\" và trả lời bằng \"It's + V-ing.\" (It's = It is, dùng cho một con vật).",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "counting",
+              "vi": "đếm",
+              "questionEn": "What's the parrot doing?",
+              "answerEn": "It's counting.",
+              "imageUrl": "/media/e3/vocab/unit-20/counting.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-20/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-20/l2-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "swinging",
+              "vi": "đánh đu",
+              "questionEn": "What's the monkey doing?",
+              "answerEn": "It's swinging.",
+              "imageUrl": "/media/e3/vocab/unit-20/swinging.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-20/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-20/l2-p01.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "climbing",
+              "vi": "leo, trèo",
+              "questionEn": "What's the tiger doing?",
+              "answerEn": "It's climbing.",
+              "imageUrl": "/media/e3/vocab/unit-20/climbing.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-20/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-20/l2-p01.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "dancing",
+              "vi": "nhảy múa",
+              "questionEn": "What's the elephant doing?",
+              "answerEn": "It's dancing.",
+              "imageUrl": "/media/e3/vocab/unit-20/tiger.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-20/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-20/l2-p01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "What can you see?",
+          "vi": "Cậu nhìn thấy gì thế?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-20/l2-d01.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "I can see an elephant.",
+          "vi": "Mình nhìn thấy một con voi.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-20/l2-d02.mp3"
+        },
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "What's the elephant doing?",
+          "vi": "Con voi đang làm gì thế?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-20/l2-d03.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "It's dancing.",
+          "vi": "Nó đang nhảy múa.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-20/l2-d04.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e3-u20-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-20",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-20/climbing.mp3",
+      "transcript": "climbing",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e3/vocab/unit-20/monkey.webp",
+          "label": "monkey"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e3/vocab/unit-20/climbing.webp",
+          "label": "climbing"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e3/vocab/unit-20/peacock.webp",
+          "label": "peacock"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"climbing\" nghĩa là \"leo, trèo\"."
+    },
+    {
+      "id": "e3-u20-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-20",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-20/horse.mp3",
+      "transcript": "horse",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e3/vocab/unit-20/monkey.webp",
+          "label": "monkey"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e3/vocab/unit-20/horse.webp",
+          "label": "horse"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e3/vocab/unit-20/counting.webp",
+          "label": "counting"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"horse\" nghĩa là \"con ngựa\"."
+    },
+    {
+      "id": "e3-u20-std-03",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-20",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-20/monkey.mp3",
+      "transcript": "monkey",
+      "imageUrl": "/media/e3/vocab/unit-20/monkey.webp",
+      "pictureLabel": "monkey",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"monkey\" (con khỉ) khớp với tranh."
+    },
+    {
+      "id": "e3-u20-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-20",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-20/climbing.mp3",
+      "transcript": "climbing",
+      "imageUrl": "/media/e3/vocab/unit-20/tiger.webp",
+      "pictureLabel": "dancing",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"climbing\" (leo, trèo), còn tranh là \"dancing\" (nhảy múa)."
+    },
+    {
+      "id": "e3-u20-std-05",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-20",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e3/vocab/unit-20/peacock.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-20/peacock.mp3",
+      "options": [
+        "peacock",
+        "counting",
+        "swinging",
+        "tiger"
+      ],
+      "answer": "peacock",
+      "explanationVi": "Bức tranh minh họa cho \"peacock\" (con công)."
+    },
+    {
+      "id": "e3-u20-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-20",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e3/vocab/unit-20/swinging.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-20/swinging.mp3",
+      "options": [
+        "swinging",
+        "climbing",
+        "monkey",
+        "dancing"
+      ],
+      "answer": "swinging",
+      "explanationVi": "Bức tranh minh họa cho \"swinging\" (đánh đu)."
+    },
+    {
+      "id": "e3-u20-std-07",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-20",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "tiger",
+          "right": "con hổ",
+          "leftImageUrl": "/media/e3/vocab/unit-20/tiger.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-20/tiger.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "horse",
+          "right": "con ngựa",
+          "leftImageUrl": "/media/e3/vocab/unit-20/horse.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-20/horse.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "monkey",
+          "right": "con khỉ",
+          "leftImageUrl": "/media/e3/vocab/unit-20/monkey.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-20/monkey.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "peacock",
+          "right": "con công",
+          "leftImageUrl": "/media/e3/vocab/unit-20/peacock.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-20/peacock.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e3-u20-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-20",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "counting",
+          "right": "đếm",
+          "leftImageUrl": "/media/e3/vocab/unit-20/counting.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-20/counting.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "swinging",
+          "right": "đánh đu",
+          "leftImageUrl": "/media/e3/vocab/unit-20/swinging.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-20/swinging.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "climbing",
+          "right": "leo, trèo",
+          "leftImageUrl": "/media/e3/vocab/unit-20/climbing.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-20/climbing.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "dancing",
+          "right": "nhảy múa",
+          "leftImageUrl": "/media/e3/vocab/unit-20/tiger.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-20/dancing.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e3-u20-std-09",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-20",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e3/vocab/unit-20/tiger.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-20/tiger.mp3",
+      "meaningVi": "con hổ",
+      "answer": "tiger",
+      "scrambledLetters": [
+        "t",
+        "e",
+        "r",
+        "i",
+        "g"
+      ],
+      "explanationVi": "Đáp án đúng là \"tiger\" (con hổ)."
+    },
+    {
+      "id": "e3-u20-std-10",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-20",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e3/vocab/unit-20/horse.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-20/horse.mp3",
+      "meaningVi": "con ngựa",
+      "answer": "horse",
+      "scrambledLetters": [
+        "e",
+        "r",
+        "o",
+        "s",
+        "h"
+      ],
+      "explanationVi": "Đáp án đúng là \"horse\" (con ngựa)."
+    },
+    {
+      "id": "e3-u20-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-20",
+      "promptEn": "Choose the best answer.",
+      "promptVi": "Chọn câu trả lời phù hợp nhất với câu hỏi của Bill nhé!",
+      "questionText": "Bill: What's the monkey doing?\nMai: ________________________",
+      "options": [
+        {
+          "id": "a",
+          "text": "I can see a monkey."
+        },
+        {
+          "id": "b",
+          "text": "It's swinging."
+        },
+        {
+          "id": "c",
+          "text": "I'm at the zoo."
+        },
+        {
+          "id": "d",
+          "text": "Yes, I do."
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Giỏi lắm! Hỏi con khỉ đang làm gì (\"What's the monkey doing?\") thì trả lời bằng \"It's + V-ing.\" (\"It's swinging.\")."
+    },
+    {
+      "id": "e3-u20-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-20",
+      "promptEn": "Choose the correct sentence.",
+      "promptVi": "Chọn câu dùng đúng mạo từ \"a / an\" nhất nhé!",
+      "questionText": "Câu nào sau đây viết đúng chuẩn tiếng Anh?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I can see a elephant."
+        },
+        {
+          "id": "b",
+          "text": "I can see an tiger."
+        },
+        {
+          "id": "c",
+          "text": "I can see an elephant."
+        },
+        {
+          "id": "d",
+          "text": "I can see an peacock."
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Xuất sắc! Trước \"elephant\" (bắt đầu bằng nguyên âm e) ta dùng \"an\", còn trước tiger/peacock ta dùng \"a\"."
+    },
+    {
+      "id": "e3-u20-adv-03",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-20",
+      "promptEn": "Complete the sentence.",
+      "promptVi": "Điền 1 từ còn thiếu vào câu nói về điều con nhìn thấy nhé!",
+      "sentenceWithBlank": "I can ___ a peacock.",
+      "acceptedAnswers": [
+        "see"
+      ],
+      "explanationVi": "Đúng rồi! Mẫu câu \"I can see a...\" nghĩa là \"Mình có thể nhìn thấy một...\"."
+    },
+    {
+      "id": "e3-u20-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-20",
+      "promptEn": "Complete the answer.",
+      "promptVi": "Điền từ còn thiếu vào câu trả lời về con voi nhé!",
+      "sentenceWithBlank": "What's the elephant doing? – ___ dancing.",
+      "acceptedAnswers": [
+        "It's",
+        "It is"
+      ],
+      "explanationVi": "Tuyệt vời! Để thay thế cho một con vật (the elephant), ta dùng \"It's\" hoặc \"It is\"."
+    },
+    {
+      "id": "e3-u20-adv-05",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-20",
+      "promptEn": "Reorder the words to make a correct question.",
+      "promptVi": "Sắp xếp các từ thành câu hỏi hoàn chỉnh nhé!",
+      "hintVi": "Bạn có thể nhìn thấy gì?",
+      "chunks": [
+        "see?",
+        "you",
+        "What",
+        "can"
+      ],
+      "acceptedSentences": [
+        "What can you see?"
+      ],
+      "explanationVi": "Chuẩn rồi! Câu hỏi: \"What can you see?\""
+    },
+    {
+      "id": "e3-u20-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-20",
+      "promptEn": "Reorder the words to make a correct question.",
+      "promptVi": "Sắp xếp các từ thành câu hỏi về con hổ nhé!",
+      "hintVi": "Con hổ đang làm gì thế?",
+      "chunks": [
+        "doing?",
+        "tiger",
+        "the",
+        "What's"
+      ],
+      "acceptedSentences": [
+        "What's the tiger doing?",
+        "What is the tiger doing?"
+      ],
+      "explanationVi": "Giỏi quá! Câu hỏi đúng là: \"What's the tiger doing?\""
+    }
+  ],
+  "guided": {
+    "lessons": {
+      "e3-u20-l1-p1": {
+        "title": "Hỏi và trả lời bạn nhìn thấy con vật gì",
+        "question": "What can you see?",
+        "answer": "I can see a [con vật].",
+        "tip": "Dùng \"I can see a + con vật\" (a tiger, a horse, a monkey, a peacock). Nhớ có \"a\" trước danh từ số ít nhé!",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Bạn có thể nhìn thấy gì?",
+            "answerVi": "Mình nhìn thấy một con hổ.",
+            "labelVi": "con hổ",
+            "questionHighlight": "see",
+            "answerHighlight": "a tiger",
+            "speakingCueVi": "Con nhìn tranh con hổ và trả lời: \"I can see a tiger.\""
+          },
+          "opt-2": {
+            "questionVi": "Bạn có thể nhìn thấy gì?",
+            "answerVi": "Mình nhìn thấy một con ngựa.",
+            "labelVi": "con ngựa",
+            "questionHighlight": "see",
+            "answerHighlight": "a horse",
+            "speakingCueVi": "Con nhìn tranh con ngựa và trả lời: \"I can see a horse.\""
+          },
+          "opt-3": {
+            "questionVi": "Bạn có thể nhìn thấy gì?",
+            "answerVi": "Mình nhìn thấy một con khỉ.",
+            "labelVi": "con khỉ",
+            "questionHighlight": "see",
+            "answerHighlight": "a monkey",
+            "speakingCueVi": "Con nhìn tranh con khỉ và trả lời: \"I can see a monkey.\""
+          },
+          "opt-4": {
+            "questionVi": "Bạn có thể nhìn thấy gì?",
+            "answerVi": "Mình nhìn thấy một con công.",
+            "labelVi": "con công",
+            "questionHighlight": "see",
+            "answerHighlight": "a peacock",
+            "speakingCueVi": "Con nhìn tranh con công và trả lời: \"I can see a peacock.\""
+          }
+        }
+      },
+      "e3-u20-l2-p1": {
+        "title": "Hỏi và trả lời con vật đang làm gì",
+        "question": "What's the [con vật] doing?",
+        "answer": "It's [V-ing].",
+        "tip": "Khi nói về một con vật đang làm gì, ta luôn dùng \"It's + V-ing.\" nhé!",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Con vẹt đang làm gì thế?",
+            "answerVi": "Nó đang đếm.",
+            "labelVi": "đếm",
+            "questionHighlight": "parrot",
+            "answerHighlight": "counting",
+            "speakingCueVi": "Con nhìn tranh và trả lời: \"It's counting.\""
+          },
+          "opt-2": {
+            "questionVi": "Con khỉ đang làm gì thế?",
+            "answerVi": "Nó đang đánh đu.",
+            "labelVi": "đánh đu",
+            "questionHighlight": "monkey",
+            "answerHighlight": "swinging",
+            "speakingCueVi": "Con nhìn tranh và trả lời: \"It's swinging.\""
+          },
+          "opt-3": {
+            "questionVi": "Con hổ đang làm gì thế?",
+            "answerVi": "Nó đang leo trèo.",
+            "labelVi": "leo, trèo",
+            "questionHighlight": "tiger",
+            "answerHighlight": "climbing",
+            "speakingCueVi": "Con nhìn tranh và trả lời: \"It's climbing.\""
+          },
+          "opt-4": {
+            "questionVi": "Con voi đang làm gì thế?",
+            "answerVi": "Nó đang nhảy múa.",
+            "labelVi": "nhảy múa",
+            "questionHighlight": "elephant",
+            "answerHighlight": "dancing",
+            "speakingCueVi": "Con nhìn tranh và trả lời: \"It's dancing.\""
+          }
+        }
+      }
+    }
+  }
+}

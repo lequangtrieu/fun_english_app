@@ -1,0 +1,804 @@
+{
+  "id": "unit-14",
+  "grade": "e4",
+  "semester": "hk2",
+  "number": 14,
+  "titleEn": "Daily activities",
+  "titleVi": "Hoạt động hằng ngày",
+  "summaryVi": "Hỏi và trả lời về thời điểm làm các hoạt động trong ngày (sáng, trưa, chiều, tối) và các việc nhà hằng ngày.",
+  "icon": "⏰",
+  "themeColor": "#A855F7",
+  "vocab": [
+    {
+      "id": "e4-u14-in-the-morning",
+      "word": "in the morning",
+      "partOfSpeech": "phrase",
+      "ipa": "/ɪn ðə ˈmɔːnɪŋ/",
+      "meaningVi": "vào buổi sáng",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-14/morning.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-14/in-the-morning.mp3",
+      "exampleEn": "I watch TV in the morning.",
+      "exampleVi": "Mình xem ti vi vào buổi sáng.",
+      "tags": [
+        "hk2",
+        "unit-14"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-14/l1-p02.mp3"
+    },
+    {
+      "id": "e4-u14-at-noon",
+      "word": "at noon",
+      "partOfSpeech": "phrase",
+      "ipa": "/æt nuːn/",
+      "meaningVi": "vào buổi trưa",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-14/noon.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-14/at-noon.mp3",
+      "exampleEn": "I watch TV at noon.",
+      "exampleVi": "Mình xem ti vi vào buổi trưa.",
+      "tags": [
+        "hk2",
+        "unit-14"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-14/l1-p04.mp3"
+    },
+    {
+      "id": "e4-u14-in-the-afternoon",
+      "word": "in the afternoon",
+      "partOfSpeech": "phrase",
+      "ipa": "/ɪn ði ˌɑːftəˈnuːn/",
+      "meaningVi": "vào buổi chiều",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-14/afternoon.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-14/in-the-afternoon.mp3",
+      "exampleEn": "I watch TV in the afternoon.",
+      "exampleVi": "Mình xem ti vi vào buổi chiều.",
+      "tags": [
+        "hk2",
+        "unit-14"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-14/l1-p06.mp3"
+    },
+    {
+      "id": "e4-u14-in-the-evening",
+      "word": "in the evening",
+      "partOfSpeech": "phrase",
+      "ipa": "/ɪn ði ˈiːvnɪŋ/",
+      "meaningVi": "vào buổi tối",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-14/evening.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-14/in-the-evening.mp3",
+      "exampleEn": "I watch TV in the evening.",
+      "exampleVi": "Mình xem ti vi vào buổi tối.",
+      "tags": [
+        "hk2",
+        "unit-14"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-14/l1-p08.mp3"
+    },
+    {
+      "id": "e4-u14-wash-the-clothes",
+      "word": "wash (the clothes)",
+      "partOfSpeech": "v",
+      "ipa": "/wɒʃ (ðə ˈkləʊðz)/",
+      "meaningVi": "giặt (quần áo)",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-14/wash-the-clothes.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-14/wash-the-clothes.mp3",
+      "exampleEn": "I wash the clothes.",
+      "exampleVi": "Mình giặt quần áo.",
+      "tags": [
+        "hk2",
+        "unit-14"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-14/l2-p02.mp3"
+    },
+    {
+      "id": "e4-u14-clean-the-floor",
+      "word": "clean (the floor)",
+      "partOfSpeech": "v",
+      "ipa": "/kliːn (ðə flɔː)/",
+      "meaningVi": "lau (sàn nhà)",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-14/clean-the-floor.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-14/clean-the-floor.mp3",
+      "exampleEn": "I clean the floor.",
+      "exampleVi": "Mình lau sàn nhà.",
+      "tags": [
+        "hk2",
+        "unit-14"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-14/l2-p04.mp3"
+    },
+    {
+      "id": "e4-u14-help-with-the-cooking",
+      "word": "help with the cooking",
+      "partOfSpeech": "v. phr.",
+      "ipa": "/help wɪð ðə ˈkʊkɪŋ/",
+      "meaningVi": "giúp đỡ việc nấu ăn",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-14/help-with-the-cooking.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-14/help-with-the-cooking.mp3",
+      "exampleEn": "I help with the cooking.",
+      "exampleVi": "Mình giúp đỡ việc nấu ăn.",
+      "tags": [
+        "hk2",
+        "unit-14"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-14/l2-p06.mp3"
+    },
+    {
+      "id": "e4-u14-wash-the-dishes",
+      "word": "wash (the dishes)",
+      "partOfSpeech": "v",
+      "ipa": "/wɒʃ (ðə ˈdɪʃɪz)/",
+      "meaningVi": "rửa (bát đĩa)",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-14/wash-the-dishes.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-14/wash-the-dishes.mp3",
+      "exampleEn": "I wash the dishes.",
+      "exampleVi": "Mình rửa bát đĩa.",
+      "tags": [
+        "hk2",
+        "unit-14"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-14/l2-p08.mp3"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e4-u14-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi và trả lời khi nào bạn xem ti vi",
+      "questionTemplate": "When do you watch TV?",
+      "answerTemplate": "I watch TV _______.",
+      "grammarTipVi": "Chú ý giới từ chỉ các buổi trong ngày: dùng \"in the morning / afternoon / evening\" nhưng với buổi trưa thì dùng \"at noon\" nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "in the morning",
+              "vi": "vào buổi sáng",
+              "questionEn": "When do you watch TV?",
+              "answerEn": "I watch TV in the morning.",
+              "imageUrl": "/media/e4/vocab/unit-14/morning.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-14/l1-p02.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-14/l1-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "at noon",
+              "vi": "vào buổi trưa",
+              "questionEn": "When do you watch TV?",
+              "answerEn": "I watch TV at noon.",
+              "imageUrl": "/media/e4/vocab/unit-14/noon.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-14/l1-p04.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-14/l1-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "in the afternoon",
+              "vi": "vào buổi chiều",
+              "questionEn": "When do you watch TV?",
+              "answerEn": "I watch TV in the afternoon.",
+              "imageUrl": "/media/e4/vocab/unit-14/afternoon.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-14/l1-p06.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-14/l1-p05.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "in the evening",
+              "vi": "vào buổi tối",
+              "questionEn": "When do you watch TV?",
+              "answerEn": "I watch TV in the evening.",
+              "imageUrl": "/media/e4/vocab/unit-14/evening.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-14/l1-p08.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-14/l1-p07.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "What's your hobby, Mai?",
+          "vi": "Sở thích của cậu là gì, Mai?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-14/l1-d01.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "I like watching TV.",
+          "vi": "Mình thích xem ti vi.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-14/l1-d02.mp3"
+        },
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "When do you watch TV?",
+          "vi": "Cậu xem ti vi khi nào?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-14/l1-d03.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "I watch TV in the evening.",
+          "vi": "Mình xem ti vi vào buổi tối.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-14/l1-d04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e4-u14-l2-p1",
+      "lesson": 2,
+      "titleVi": "Hỏi và trả lời về việc nhà hằng ngày",
+      "questionTemplate": "What do you do in the morning?",
+      "answerTemplate": "I _______.",
+      "grammarTipVi": "Sau \"I\" là động từ nguyên mẫu chỉ việc nhà: wash the clothes, clean the floor, help with the cooking, wash the dishes nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "wash (the clothes)",
+              "vi": "giặt (quần áo)",
+              "questionEn": "What do you do in the morning?",
+              "answerEn": "I wash the clothes.",
+              "imageUrl": "/media/e4/vocab/unit-14/wash-the-clothes.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-14/l2-p02.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-14/l2-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "clean (the floor)",
+              "vi": "lau (sàn nhà)",
+              "questionEn": "What do you do in the morning?",
+              "answerEn": "I clean the floor.",
+              "imageUrl": "/media/e4/vocab/unit-14/clean-the-floor.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-14/l2-p04.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-14/l2-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "help with the cooking",
+              "vi": "giúp đỡ việc nấu ăn",
+              "questionEn": "What do you do in the morning?",
+              "answerEn": "I help with the cooking.",
+              "imageUrl": "/media/e4/vocab/unit-14/help-with-the-cooking.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-14/l2-p06.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-14/l2-p05.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "wash (the dishes)",
+              "vi": "rửa (bát đĩa)",
+              "questionEn": "What do you do in the morning?",
+              "answerEn": "I wash the dishes.",
+              "imageUrl": "/media/e4/vocab/unit-14/wash-the-dishes.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-14/l2-p08.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-14/l2-p07.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "What do you do on Sundays, Linh?",
+          "vi": "Cậu làm gì vào các ngày Chủ nhật, Linh?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-14/l2-d01.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "gender": "girl",
+          "en": "I do housework.",
+          "vi": "Mình làm việc nhà.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-14/l2-d02.mp3"
+        },
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "What do you do in the morning?",
+          "vi": "Cậu làm gì vào buổi sáng?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-14/l2-d03.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "gender": "girl",
+          "en": "I clean the floor.",
+          "vi": "Mình lau sàn nhà.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-14/l2-d04.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e4-u14-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-14",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-14/at-noon.mp3",
+      "transcript": "at noon",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e4/vocab/unit-14/wash-the-clothes.webp",
+          "label": "wash (the clothes)"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e4/vocab/unit-14/afternoon.webp",
+          "label": "in the afternoon"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e4/vocab/unit-14/noon.webp",
+          "label": "at noon"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"at noon\" nghĩa là \"vào buổi trưa\"."
+    },
+    {
+      "id": "e4-u14-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-14",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-14/in-the-evening.mp3",
+      "transcript": "in the evening",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e4/vocab/unit-14/evening.webp",
+          "label": "in the evening"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e4/vocab/unit-14/afternoon.webp",
+          "label": "in the afternoon"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e4/vocab/unit-14/wash-the-dishes.webp",
+          "label": "wash (the dishes)"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"in the evening\" nghĩa là \"vào buổi tối\"."
+    },
+    {
+      "id": "e4-u14-std-03",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-14",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-14/help-with-the-cooking.mp3",
+      "transcript": "help with the cooking",
+      "imageUrl": "/media/e4/vocab/unit-14/help-with-the-cooking.webp",
+      "pictureLabel": "help with the cooking",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"help with the cooking\" (giúp đỡ việc nấu ăn) khớp với tranh."
+    },
+    {
+      "id": "e4-u14-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-14",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-14/wash-the-clothes.mp3",
+      "transcript": "wash (the clothes)",
+      "imageUrl": "/media/e4/vocab/unit-14/evening.webp",
+      "pictureLabel": "in the evening",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"wash (the clothes)\" (giặt quần áo), còn tranh là \"in the evening\" (vào buổi tối)."
+    },
+    {
+      "id": "e4-u14-std-05",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-14",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e4/vocab/unit-14/noon.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-14/at-noon.mp3",
+      "options": [
+        "help with the cooking",
+        "in the afternoon",
+        "at noon",
+        "in the morning"
+      ],
+      "answer": "at noon",
+      "explanationVi": "Bức tranh minh họa cho \"at noon\" (vào buổi trưa)."
+    },
+    {
+      "id": "e4-u14-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-14",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e4/vocab/unit-14/help-with-the-cooking.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-14/help-with-the-cooking.mp3",
+      "options": [
+        "help with the cooking",
+        "clean (the floor)",
+        "in the morning",
+        "at noon"
+      ],
+      "answer": "help with the cooking",
+      "explanationVi": "Bức tranh minh họa cho \"help with the cooking\" (giúp đỡ việc nấu ăn)."
+    },
+    {
+      "id": "e4-u14-std-07",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-14",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "in the morning",
+          "right": "vào buổi sáng",
+          "leftImageUrl": "/media/e4/vocab/unit-14/morning.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-14/in-the-morning.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "at noon",
+          "right": "vào buổi trưa",
+          "leftImageUrl": "/media/e4/vocab/unit-14/noon.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-14/at-noon.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "in the afternoon",
+          "right": "vào buổi chiều",
+          "leftImageUrl": "/media/e4/vocab/unit-14/afternoon.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-14/in-the-afternoon.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "in the evening",
+          "right": "vào buổi tối",
+          "leftImageUrl": "/media/e4/vocab/unit-14/evening.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-14/in-the-evening.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e4-u14-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-14",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "wash (the clothes)",
+          "right": "giặt (quần áo)",
+          "leftImageUrl": "/media/e4/vocab/unit-14/wash-the-clothes.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-14/wash-the-clothes.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "clean (the floor)",
+          "right": "lau (sàn nhà)",
+          "leftImageUrl": "/media/e4/vocab/unit-14/clean-the-floor.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-14/clean-the-floor.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "help with the cooking",
+          "right": "giúp đỡ việc nấu ăn",
+          "leftImageUrl": "/media/e4/vocab/unit-14/help-with-the-cooking.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-14/help-with-the-cooking.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "wash (the dishes)",
+          "right": "rửa (bát đĩa)",
+          "leftImageUrl": "/media/e4/vocab/unit-14/wash-the-dishes.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-14/wash-the-dishes.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e4-u14-std-09",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-14",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e4/vocab/unit-14/morning.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-14/in-the-morning.mp3",
+      "meaningVi": "vào buổi sáng",
+      "answer": "in the morning",
+      "scrambledLetters": [
+        "e",
+        "r",
+        "n",
+        "n",
+        "i",
+        "n",
+        "g",
+        "h",
+        "i",
+        "m",
+        "t",
+        "o"
+      ],
+      "explanationVi": "Đáp án đúng là \"in the morning\" (vào buổi sáng)."
+    },
+    {
+      "id": "e4-u14-std-10",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-14",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e4/vocab/unit-14/noon.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-14/at-noon.mp3",
+      "meaningVi": "vào buổi trưa",
+      "answer": "at noon",
+      "scrambledLetters": [
+        "n",
+        "o",
+        "n",
+        "a",
+        "t",
+        "o"
+      ],
+      "explanationVi": "Đáp án đúng là \"at noon\" (vào buổi trưa)."
+    },
+    {
+      "id": "e4-u14-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-14",
+      "promptEn": "Choose the correct preposition.",
+      "promptVi": "Chọn giới từ đúng để điền trước \"noon\" nhé!",
+      "questionText": "I watch TV _____ noon.",
+      "options": [
+        {
+          "id": "a",
+          "text": "in"
+        },
+        {
+          "id": "b",
+          "text": "on"
+        },
+        {
+          "id": "c",
+          "text": "at"
+        },
+        {
+          "id": "d",
+          "text": "with"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Giỏi lắm! Với buổi trưa \"noon\", ta luôn dùng giới từ \"at\" -> \"at noon\" nhé!"
+    },
+    {
+      "id": "e4-u14-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-14",
+      "promptEn": "Read the dialogue and choose the best answer.",
+      "promptVi": "Đọc đoạn hội thoại và chọn việc nhà mà Linh làm vào buổi sáng nhé!",
+      "questionText": "Bill: What do you do in the morning, Linh?\nLinh: I clean the floor. In the evening, I wash the dishes.\n→ What does Linh do in the morning?",
+      "options": [
+        {
+          "id": "a",
+          "text": "She washes the dishes."
+        },
+        {
+          "id": "b",
+          "text": "She cleans the floor."
+        },
+        {
+          "id": "c",
+          "text": "She washes the clothes."
+        },
+        {
+          "id": "d",
+          "text": "She helps with the cooking."
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Tuyệt vời! Vào buổi sáng (in the morning), Linh lau sàn nhà (clean the floor) nhé!"
+    },
+    {
+      "id": "e4-u14-adv-03",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-14",
+      "promptEn": "Type the missing word to complete the question.",
+      "promptVi": "Gõ 1 từ để hỏi còn thiếu để hỏi thời điểm xem ti vi nhé!",
+      "sentenceWithBlank": "_____ do you watch TV? — I watch TV in the evening.",
+      "acceptedAnswers": [
+        "When",
+        "when"
+      ],
+      "explanationVi": "Chính xác! Để hỏi khi nào làm việc gì, ta dùng từ để hỏi \"When\": \"When do you watch TV?\"."
+    },
+    {
+      "id": "e4-u14-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-14",
+      "promptEn": "Type the missing word to complete the housework phrase.",
+      "promptVi": "Gõ 1 từ tiếng Anh còn thiếu trong cụm từ \"giúp đỡ việc nấu ăn\" nhé!",
+      "sentenceWithBlank": "In the afternoon, I help _____ the cooking.",
+      "acceptedAnswers": [
+        "with"
+      ],
+      "explanationVi": "Xuất sắc! Cụm từ chuẩn SGK là \"help with the cooking\" (giúp đỡ việc nấu ăn)."
+    },
+    {
+      "id": "e4-u14-adv-05",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-14",
+      "promptEn": "Reorder the words to make a correct sentence.",
+      "promptVi": "Sắp xếp các từ thành câu nói về thói quen xem ti vi nhé!",
+      "hintVi": "Mình xem ti vi vào buổi chiều.",
+      "chunks": [
+        "in",
+        "TV",
+        "afternoon.",
+        "watch",
+        "I",
+        "the"
+      ],
+      "acceptedSentences": [
+        "I watch TV in the afternoon."
+      ],
+      "explanationVi": "Rất giỏi! Câu hoàn chỉnh là: \"I watch TV in the afternoon.\"."
+    },
+    {
+      "id": "e4-u14-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-14",
+      "promptEn": "Reorder the words to make a correct sentence.",
+      "promptVi": "Sắp xếp các từ thành câu hỏi về hoạt động buổi sáng nhé!",
+      "hintVi": "Cậu làm gì vào buổi sáng?",
+      "chunks": [
+        "do",
+        "you",
+        "morning?",
+        "What",
+        "the",
+        "in",
+        "do"
+      ],
+      "acceptedSentences": [
+        "What do you do in the morning?"
+      ],
+      "explanationVi": "Tuyệt lắm! Câu hỏi đúng là: \"What do you do in the morning?\"."
+    }
+  ],
+  "guided": {
+    "lessons": {
+      "e4-u14-l1-p1": {
+        "title": "Hỏi và trả lời thời điểm xem ti vi",
+        "question": "When do you watch TV?",
+        "answer": "I watch TV [thời điểm trong ngày].",
+        "tip": "Dùng \"in the morning / afternoon / evening\", còn buổi trưa thì dùng \"at noon\" nhé!",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Cậu xem ti vi khi nào?",
+            "answerVi": "Mình xem ti vi vào buổi sáng.",
+            "labelVi": "vào buổi sáng",
+            "questionHighlight": "When",
+            "answerHighlight": "in the morning",
+            "speakingCueVi": "Nói em xem ti vi vào buổi sáng. Con hãy đọc to câu trả lời nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Cậu xem ti vi khi nào?",
+            "answerVi": "Mình xem ti vi vào buổi trưa.",
+            "labelVi": "vào buổi trưa",
+            "questionHighlight": "When",
+            "answerHighlight": "at noon",
+            "speakingCueVi": "Nói em xem ti vi vào buổi trưa (nhớ \"at noon\"). Con đọc to nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Cậu xem ti vi khi nào?",
+            "answerVi": "Mình xem ti vi vào buổi chiều.",
+            "labelVi": "vào buổi chiều",
+            "questionHighlight": "When",
+            "answerHighlight": "in the afternoon",
+            "speakingCueVi": "Nói em xem ti vi vào buổi chiều. Con hãy đọc to câu trả lời nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Cậu xem ti vi khi nào?",
+            "answerVi": "Mình xem ti vi vào buổi tối.",
+            "labelVi": "vào buổi tối",
+            "questionHighlight": "When",
+            "answerHighlight": "in the evening",
+            "speakingCueVi": "Nói em xem ti vi vào buổi tối. Con hãy đọc to câu trả lời nhé!"
+          }
+        }
+      },
+      "e4-u14-l2-p1": {
+        "title": "Hỏi và trả lời về việc nhà hằng ngày",
+        "question": "What do you do in the morning?",
+        "answer": "I [việc nhà].",
+        "tip": "Nêu hoạt động giúp gia đình bằng \"I\" + cụm động từ nguyên mẫu nhé!",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Cậu làm gì vào buổi sáng?",
+            "answerVi": "Mình giặt quần áo.",
+            "labelVi": "giặt quần áo",
+            "questionHighlight": "in the morning",
+            "answerHighlight": "wash the clothes",
+            "speakingCueVi": "Nói việc nhà giặt quần áo bằng câu \"I wash the clothes.\". Con đọc to nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Cậu làm gì vào buổi sáng?",
+            "answerVi": "Mình lau sàn nhà.",
+            "labelVi": "lau sàn nhà",
+            "questionHighlight": "in the morning",
+            "answerHighlight": "clean the floor",
+            "speakingCueVi": "Nói việc nhà lau sàn nhà bằng câu \"I clean the floor.\". Con đọc to nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Cậu làm gì vào buổi sáng?",
+            "answerVi": "Mình giúp đỡ việc nấu ăn.",
+            "labelVi": "giúp đỡ việc nấu ăn",
+            "questionHighlight": "in the morning",
+            "answerHighlight": "help with the cooking",
+            "speakingCueVi": "Nói em giúp đỡ việc nấu ăn. Con hãy đọc to câu trả lời nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Cậu làm gì vào buổi sáng?",
+            "answerVi": "Mình rửa bát đĩa.",
+            "labelVi": "rửa bát đĩa",
+            "questionHighlight": "in the morning",
+            "answerHighlight": "wash the dishes",
+            "speakingCueVi": "Nói việc nhà rửa bát đĩa bằng câu \"I wash the dishes.\". Con đọc to nhé!"
+          }
+        }
+      }
+    }
+  }
+}

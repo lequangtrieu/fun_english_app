@@ -1,0 +1,788 @@
+{
+  "id": "unit-13",
+  "grade": "e3",
+  "semester": "hk2",
+  "number": 13,
+  "titleEn": "My house",
+  "titleVi": "Ngôi nhà của mình",
+  "summaryVi": "Hỏi và chỉ vị trí các phòng trong nhà cùng các đồ vật ở trong từng phòng.",
+  "icon": "🏠",
+  "themeColor": "#58CC02",
+  "vocab": [
+    {
+      "id": "e3-u13-living-room",
+      "word": "living room",
+      "partOfSpeech": "n",
+      "ipa": "/ˈlɪvɪŋ ruːm/",
+      "meaningVi": "phòng khách",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-13/living-room.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-13/living-room.mp3",
+      "exampleEn": "Where's the living room?",
+      "exampleVi": "Phòng khách ở đâu thế?",
+      "tags": [
+        "hk2",
+        "unit-13"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-13/l1-p01.mp3"
+    },
+    {
+      "id": "e3-u13-bedroom",
+      "word": "bedroom",
+      "partOfSpeech": "n",
+      "ipa": "/ˈbedruːm/",
+      "meaningVi": "phòng ngủ",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-13/bedroom.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-13/bedroom.mp3",
+      "exampleEn": "Where's the bedroom?",
+      "exampleVi": "Phòng ngủ ở đâu thế?",
+      "tags": [
+        "hk2",
+        "unit-13"
+      ]
+    },
+    {
+      "id": "e3-u13-kitchen",
+      "word": "kitchen",
+      "partOfSpeech": "n",
+      "ipa": "/ˈkɪtʃɪn/",
+      "meaningVi": "phòng bếp",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-13/kitchen.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-13/kitchen.mp3",
+      "exampleEn": "Where's the kitchen?",
+      "exampleVi": "Phòng bếp ở đâu thế?",
+      "tags": [
+        "hk2",
+        "unit-13"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-13/l1-p03.mp3"
+    },
+    {
+      "id": "e3-u13-bathroom",
+      "word": "bathroom",
+      "partOfSpeech": "n",
+      "ipa": "/ˈbɑːθruːm/",
+      "meaningVi": "phòng tắm",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-13/bathroom.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-13/bathroom.mp3",
+      "exampleEn": "Where's the bathroom?",
+      "exampleVi": "Phòng tắm ở đâu thế?",
+      "tags": [
+        "hk2",
+        "unit-13"
+      ]
+    },
+    {
+      "id": "e3-u13-tables",
+      "word": "tables",
+      "partOfSpeech": "n",
+      "ipa": "/ˈteɪblz/",
+      "meaningVi": "những cái bàn",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-13/table.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-13/tables.mp3",
+      "exampleEn": "Where are the tables?",
+      "exampleVi": "Những cái bàn ở đâu thế?",
+      "tags": [
+        "hk2",
+        "unit-13"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-13/l2-p01.mp3"
+    },
+    {
+      "id": "e3-u13-in-the-living-room",
+      "word": "in the living room",
+      "partOfSpeech": "phrase",
+      "ipa": "/ɪn ðə ˈlɪvɪŋ ruːm/",
+      "meaningVi": "ở trong phòng khách",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-13/living-room.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-13/in-the-living-room.mp3",
+      "exampleEn": "They're in the living room.",
+      "exampleVi": "Chúng ở trong phòng khách.",
+      "tags": [
+        "hk2",
+        "unit-13"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-13/l2-p02.mp3"
+    },
+    {
+      "id": "e3-u13-chairs",
+      "word": "chairs",
+      "partOfSpeech": "n",
+      "ipa": "/tʃeəz/",
+      "meaningVi": "những cái ghế",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-13/chair.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-13/chairs.mp3",
+      "exampleEn": "Where are the chairs?",
+      "exampleVi": "Những cái ghế ở đâu thế?",
+      "tags": [
+        "hk2",
+        "unit-13"
+      ]
+    },
+    {
+      "id": "e3-u13-on-the-table",
+      "word": "on the table",
+      "partOfSpeech": "phrase",
+      "ipa": "/ɒn ðə ˈteɪbl/",
+      "meaningVi": "ở trên bàn",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-13/table.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-13/on-the-table.mp3",
+      "exampleEn": "They're on the table.",
+      "exampleVi": "Chúng ở trên bàn.",
+      "tags": [
+        "hk2",
+        "unit-13"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-13/l2-p04.mp3"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e3-u13-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi và chỉ vị trí một căn phòng trong nhà",
+      "questionTemplate": "Where's the _______?",
+      "answerTemplate": "It's here / there.",
+      "grammarTipVi": "Dùng \"Where's the + tên phòng?\" để hỏi vị trí 1 căn phòng. Trả lời \"It's here.\" (ở ngay đây) hoặc \"It's there.\" (ở đằng kia).",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "living room",
+              "vi": "phòng khách",
+              "questionEn": "Where's the living room?",
+              "answerEn": "It's here.",
+              "imageUrl": "/media/e3/vocab/unit-13/living-room.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-13/l1-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-13/l1-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "bedroom",
+              "vi": "phòng ngủ",
+              "questionEn": "Where's the bedroom?",
+              "answerEn": "It's there.",
+              "imageUrl": "/media/e3/vocab/unit-13/bedroom.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-13/l1-p04.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-13/l1-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "kitchen",
+              "vi": "phòng bếp",
+              "questionEn": "Where's the kitchen?",
+              "answerEn": "It's there.",
+              "imageUrl": "/media/e3/vocab/unit-13/kitchen.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-13/l1-p04.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-13/l1-p01.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "bathroom",
+              "vi": "phòng tắm",
+              "questionEn": "Where's the bathroom?",
+              "answerEn": "It's here.",
+              "imageUrl": "/media/e3/vocab/unit-13/bathroom.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-13/l1-p04.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-13/l1-p01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "Come in, please!",
+          "vi": "Mời cậu vào nhà nhé!",
+          "audioUrl": "/media/e3/audio/dialogues/unit-13/l1-d01.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "gender": "girl",
+          "en": "Wow, I like your house!",
+          "vi": "Ôi, mình thích ngôi nhà của cậu quá!",
+          "audioUrl": "/media/e3/audio/dialogues/unit-13/l1-d02.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "gender": "girl",
+          "en": "Where's your bedroom?",
+          "vi": "Phòng ngủ của cậu ở đâu thế?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-13/l1-d03.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "It's here.",
+          "vi": "Nó ở ngay đây.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-13/l1-d04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e3-u13-l2-p1",
+      "lesson": 2,
+      "titleVi": "Hỏi và trả lời vị trí của nhiều đồ vật",
+      "questionTemplate": "Where are the _______?",
+      "answerTemplate": "They're _______.",
+      "grammarTipVi": "Khi hỏi vị trí nhiều đồ vật (số nhiều có -s như tables, chairs, books), dùng \"Where are the ...?\" và trả lời bằng \"They're + in / on ...\" nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "tables",
+              "vi": "những cái bàn",
+              "questionEn": "Where are the tables?",
+              "answerEn": "They're in the living room.",
+              "imageUrl": "/media/e3/vocab/unit-13/table.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-13/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-13/l2-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "in the living room",
+              "vi": "ở trong phòng khách",
+              "questionEn": "Where are the chairs?",
+              "answerEn": "They're in the living room.",
+              "imageUrl": "/media/e3/vocab/unit-13/living-room.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-13/l2-p04.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-13/l2-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "chairs",
+              "vi": "những cái ghế",
+              "questionEn": "Where are the chairs?",
+              "answerEn": "They're in the kitchen.",
+              "imageUrl": "/media/e3/vocab/unit-13/chair.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-13/l2-p04.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-13/l2-p01.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "on the table",
+              "vi": "ở trên bàn",
+              "questionEn": "Where are the books?",
+              "answerEn": "They're on the table.",
+              "imageUrl": "/media/e3/vocab/unit-13/table.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-13/l2-p04.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-13/l2-p01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "This is the living room.",
+          "vi": "Đây là phòng khách.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-13/l2-d01.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "gender": "girl",
+          "en": "Where are the chairs?",
+          "vi": "Những cái ghế ở đâu thế?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-13/l2-d02.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "They're in the kitchen.",
+          "vi": "Chúng ở trong phòng bếp.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-13/l2-d03.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e3-u13-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-13",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-13/bathroom.mp3",
+      "transcript": "bathroom",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e3/vocab/unit-13/bedroom.webp",
+          "label": "bedroom"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e3/vocab/unit-13/living-room.webp",
+          "label": "in the living room"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e3/vocab/unit-13/bathroom.webp",
+          "label": "bathroom"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"bathroom\" nghĩa là \"phòng tắm\"."
+    },
+    {
+      "id": "e3-u13-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-13",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-13/on-the-table.mp3",
+      "transcript": "on the table",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e3/vocab/unit-13/living-room.webp",
+          "label": "living room"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e3/vocab/unit-13/table.webp",
+          "label": "on the table"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e3/vocab/unit-13/chair.webp",
+          "label": "chairs"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"on the table\" nghĩa là \"ở trên bàn\"."
+    },
+    {
+      "id": "e3-u13-std-03",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-13",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-13/tables.mp3",
+      "transcript": "tables",
+      "imageUrl": "/media/e3/vocab/unit-13/table.webp",
+      "pictureLabel": "tables",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"tables\" (những cái bàn) khớp với tranh."
+    },
+    {
+      "id": "e3-u13-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-13",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-13/living-room.mp3",
+      "transcript": "living room",
+      "imageUrl": "/media/e3/vocab/unit-13/bathroom.webp",
+      "pictureLabel": "bathroom",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"living room\" (phòng khách), còn tranh là \"bathroom\" (phòng tắm)."
+    },
+    {
+      "id": "e3-u13-std-05",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-13",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e3/vocab/unit-13/living-room.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-13/living-room.mp3",
+      "options": [
+        "bathroom",
+        "kitchen",
+        "chairs",
+        "living room"
+      ],
+      "answer": "living room",
+      "explanationVi": "Bức tranh minh họa cho \"living room\" (phòng khách)."
+    },
+    {
+      "id": "e3-u13-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-13",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e3/vocab/unit-13/table.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-13/tables.mp3",
+      "options": [
+        "on the table",
+        "tables",
+        "kitchen",
+        "in the living room"
+      ],
+      "answer": "tables",
+      "explanationVi": "Bức tranh minh họa cho \"tables\" (những cái bàn)."
+    },
+    {
+      "id": "e3-u13-std-07",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-13",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "living room",
+          "right": "phòng khách",
+          "leftImageUrl": "/media/e3/vocab/unit-13/living-room.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-13/living-room.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "bedroom",
+          "right": "phòng ngủ",
+          "leftImageUrl": "/media/e3/vocab/unit-13/bedroom.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-13/bedroom.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "kitchen",
+          "right": "phòng bếp",
+          "leftImageUrl": "/media/e3/vocab/unit-13/kitchen.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-13/kitchen.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "bathroom",
+          "right": "phòng tắm",
+          "leftImageUrl": "/media/e3/vocab/unit-13/bathroom.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-13/bathroom.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e3-u13-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-13",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "tables",
+          "right": "những cái bàn",
+          "leftImageUrl": "/media/e3/vocab/unit-13/table.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-13/tables.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "in the living room",
+          "right": "ở trong phòng khách",
+          "leftImageUrl": "/media/e3/vocab/unit-13/living-room.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-13/in-the-living-room.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "chairs",
+          "right": "những cái ghế",
+          "leftImageUrl": "/media/e3/vocab/unit-13/chair.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-13/chairs.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "on the table",
+          "right": "ở trên bàn",
+          "leftImageUrl": "/media/e3/vocab/unit-13/table.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-13/on-the-table.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e3-u13-std-09",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-13",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e3/vocab/unit-13/bedroom.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-13/bedroom.mp3",
+      "meaningVi": "phòng ngủ",
+      "answer": "bedroom",
+      "scrambledLetters": [
+        "e",
+        "b",
+        "r",
+        "d",
+        "m",
+        "o",
+        "o"
+      ],
+      "explanationVi": "Đáp án đúng là \"bedroom\" (phòng ngủ)."
+    },
+    {
+      "id": "e3-u13-std-10",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-13",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e3/vocab/unit-13/kitchen.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-13/kitchen.mp3",
+      "meaningVi": "phòng bếp",
+      "answer": "kitchen",
+      "scrambledLetters": [
+        "t",
+        "c",
+        "k",
+        "h",
+        "i",
+        "n",
+        "e"
+      ],
+      "explanationVi": "Đáp án đúng là \"kitchen\" (phòng bếp)."
+    },
+    {
+      "id": "e3-u13-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-13",
+      "promptEn": "Choose the best answer.",
+      "promptVi": "Chọn câu trả lời phù hợp nhất nhé!",
+      "questionText": "Linh: Where are the chairs?\nMai: ________________________",
+      "options": [
+        {
+          "id": "a",
+          "text": "It's here."
+        },
+        {
+          "id": "b",
+          "text": "They're in the kitchen."
+        },
+        {
+          "id": "c",
+          "text": "It's my bedroom."
+        },
+        {
+          "id": "d",
+          "text": "Yes, they are."
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Giỏi lắm! \"the chairs\" là số nhiều nên con trả lời bằng \"They're in the kitchen.\" nhé!"
+    },
+    {
+      "id": "e3-u13-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-13",
+      "promptEn": "Read the dialogue and choose the correct answer.",
+      "promptVi": "Đọc đoạn hội thoại ngắn và chọn đáp án đúng nhé!",
+      "questionText": "Linh: Where's your bedroom, Mai?\nMai: It's here.\nLinh: And where are the books?\nMai: They're on the table.\n→ Where are the books?",
+      "options": [
+        {
+          "id": "a",
+          "text": "In the bathroom."
+        },
+        {
+          "id": "b",
+          "text": "In the kitchen."
+        },
+        {
+          "id": "c",
+          "text": "On the table."
+        },
+        {
+          "id": "d",
+          "text": "In the bedroom."
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Tuyệt vời! Mai trả lời \"They're on the table.\" (Những quyển sách ở trên bàn)."
+    },
+    {
+      "id": "e3-u13-adv-03",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-13",
+      "promptEn": "Complete the question.",
+      "promptVi": "Điền từ còn thiếu vào chỗ trống nhé!",
+      "sentenceWithBlank": "___ the bathroom? — It's there.",
+      "acceptedAnswers": [
+        "Where's",
+        "Where is"
+      ],
+      "explanationVi": "Chính xác! Hỏi vị trí 1 căn phòng ta dùng \"Where's\" (hoặc \"Where is\")."
+    },
+    {
+      "id": "e3-u13-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-13",
+      "promptEn": "Complete the answer.",
+      "promptVi": "Điền từ còn thiếu vào chỗ trống cho câu trả lời số nhiều nhé!",
+      "sentenceWithBlank": "Where are the tables? — ___ in the living room.",
+      "acceptedAnswers": [
+        "They're",
+        "They are"
+      ],
+      "explanationVi": "Xuất sắc! Với câu hỏi \"Where are ...?\", con trả lời bằng \"They're\" (hoặc \"They are\")."
+    },
+    {
+      "id": "e3-u13-adv-05",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-13",
+      "promptEn": "Reorder the words to make a question.",
+      "promptVi": "Sắp xếp các từ thành câu hỏi hoàn chỉnh nhé!",
+      "hintVi": "Phòng khách ở đâu thế?",
+      "chunks": [
+        "living",
+        "the",
+        "Where's",
+        "room?"
+      ],
+      "acceptedSentences": [
+        "Where's the living room?",
+        "Where is the living room?"
+      ],
+      "explanationVi": "Giỏi quá! Câu hỏi chuẩn là: \"Where's the living room?\""
+    },
+    {
+      "id": "e3-u13-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-13",
+      "promptEn": "Reorder the words to make a sentence.",
+      "promptVi": "Sắp xếp các từ thành câu chỉ vị trí hoàn chỉnh nhé!",
+      "hintVi": "Chúng ở trên bàn.",
+      "chunks": [
+        "on",
+        "They're",
+        "table.",
+        "the"
+      ],
+      "acceptedSentences": [
+        "They're on the table.",
+        "They are on the table."
+      ],
+      "explanationVi": "Tuyệt vời! Câu hoàn chỉnh là: \"They're on the table.\""
+    }
+  ],
+  "guided": {
+    "lessons": {
+      "e3-u13-l1-p1": {
+        "title": "Hỏi và chỉ vị trí một căn phòng",
+        "question": "Where's the [tên phòng]?",
+        "answer": "It's here. / It's there.",
+        "tip": "Dùng It's here. khi phòng ở ngay đây, và It's there. khi phòng ở đằng kia.",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Phòng khách ở đâu thế?",
+            "answerVi": "Nó ở ngay đây.",
+            "labelVi": "phòng khách",
+            "questionHighlight": "living room",
+            "answerHighlight": "here",
+            "speakingCueVi": "Chỉ vị trí phòng khách ở ngay đây (here) nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Phòng ngủ ở đâu thế?",
+            "answerVi": "Nó ở đằng kia.",
+            "labelVi": "phòng ngủ",
+            "questionHighlight": "bedroom",
+            "answerHighlight": "there",
+            "speakingCueVi": "Chỉ vị trí phòng ngủ ở đằng kia (there) nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Phòng bếp ở đâu thế?",
+            "answerVi": "Nó ở đằng kia.",
+            "labelVi": "phòng bếp",
+            "questionHighlight": "kitchen",
+            "answerHighlight": "there",
+            "speakingCueVi": "Chỉ vị trí phòng bếp ở đằng kia (there) nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Phòng tắm ở đâu thế?",
+            "answerVi": "Nó ở ngay đây.",
+            "labelVi": "phòng tắm",
+            "questionHighlight": "bathroom",
+            "answerHighlight": "here",
+            "speakingCueVi": "Chỉ vị trí phòng tắm ở ngay đây (here) nhé!"
+          }
+        }
+      },
+      "e3-u13-l2-p1": {
+        "title": "Hỏi và trả lời vị trí nhiều đồ vật",
+        "question": "Where are the [đồ vật số nhiều]?",
+        "answer": "They're [vị trí].",
+        "tip": "Đồ vật số nhiều (tables, chairs, books) luôn dùng Where are ...? và trả lời They're ...",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Những cái bàn ở đâu thế?",
+            "answerVi": "Chúng ở trong phòng khách.",
+            "labelVi": "những cái bàn",
+            "questionHighlight": "tables",
+            "answerHighlight": "in the living room",
+            "speakingCueVi": "Nói vị trí những cái bàn ở trong phòng khách nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Những cái ghế ở đâu thế?",
+            "answerVi": "Chúng ở trong phòng khách.",
+            "labelVi": "trong phòng khách",
+            "questionHighlight": "chairs",
+            "answerHighlight": "in the living room",
+            "speakingCueVi": "Nói vị trí những cái ghế ở trong phòng khách nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Những cái ghế ở đâu thế?",
+            "answerVi": "Chúng ở trong phòng bếp.",
+            "labelVi": "những cái ghế",
+            "questionHighlight": "chairs",
+            "answerHighlight": "in the kitchen",
+            "speakingCueVi": "Nói vị trí những cái ghế ở trong phòng bếp nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Những quyển sách ở đâu thế?",
+            "answerVi": "Chúng ở trên bàn.",
+            "labelVi": "ở trên bàn",
+            "questionHighlight": "books",
+            "answerHighlight": "on the table",
+            "speakingCueVi": "Nói vị trí những quyển sách ở trên bàn nhé!"
+          }
+        }
+      }
+    }
+  }
+}

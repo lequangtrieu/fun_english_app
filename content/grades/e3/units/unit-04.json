@@ -1,0 +1,771 @@
+{
+  "id": "unit-04",
+  "grade": "e3",
+  "semester": "hk1",
+  "number": 4,
+  "titleEn": "Our bodies",
+  "titleVi": "Cơ thể của chúng mình",
+  "summaryVi": "Gọi tên các bộ phận trên cơ thể và thực hiện các câu mệnh lệnh đơn giản (Touch / Open).",
+  "icon": "🙋",
+  "themeColor": "#A855F7",
+  "vocab": [
+    {
+      "id": "e3-u04-face",
+      "word": "face",
+      "partOfSpeech": "n",
+      "ipa": "/feɪs/",
+      "meaningVi": "mặt",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-04/face.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-04/face.mp3",
+      "exampleEn": "It's a face.",
+      "exampleVi": "Đó là khuôn mặt.",
+      "tags": [
+        "hk1",
+        "unit-04"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-04/l1-p02.mp3"
+    },
+    {
+      "id": "e3-u04-hand",
+      "word": "hand",
+      "partOfSpeech": "n",
+      "ipa": "/hænd/",
+      "meaningVi": "bàn tay",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-04/hand.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-04/hand.mp3",
+      "exampleEn": "It's a hand.",
+      "exampleVi": "Đó là một bàn tay.",
+      "tags": [
+        "hk1",
+        "unit-04"
+      ]
+    },
+    {
+      "id": "e3-u04-ear",
+      "word": "ear",
+      "partOfSpeech": "n",
+      "ipa": "/ɪə/",
+      "meaningVi": "tai",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-04/ear.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-04/ear.mp3",
+      "exampleEn": "It's an ear.",
+      "exampleVi": "Đó là một cái tai.",
+      "tags": [
+        "hk1",
+        "unit-04"
+      ]
+    },
+    {
+      "id": "e3-u04-eye",
+      "word": "eye",
+      "partOfSpeech": "n",
+      "ipa": "/aɪ/",
+      "meaningVi": "mắt",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-04/eye.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-04/eye.mp3",
+      "exampleEn": "It's an eye.",
+      "exampleVi": "Đó là một con mắt.",
+      "tags": [
+        "hk1",
+        "unit-04"
+      ]
+    },
+    {
+      "id": "e3-u04-touch",
+      "word": "touch",
+      "partOfSpeech": "v",
+      "ipa": "/tʌtʃ/",
+      "meaningVi": "chạm",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-04/touch.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-04/touch.mp3",
+      "exampleEn": "Touch your hair!",
+      "exampleVi": "Hãy chạm vào tóc của bạn!",
+      "tags": [
+        "hk1",
+        "unit-04"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-04/l2-p01.mp3"
+    },
+    {
+      "id": "e3-u04-hair",
+      "word": "hair",
+      "partOfSpeech": "n",
+      "ipa": "/heə/",
+      "meaningVi": "tóc",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-04/hair.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-04/hair.mp3",
+      "exampleEn": "Touch your hair!",
+      "exampleVi": "Hãy chạm vào tóc của bạn!",
+      "tags": [
+        "hk1",
+        "unit-04"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-04/l2-p01.mp3"
+    },
+    {
+      "id": "e3-u04-ears",
+      "word": "ears",
+      "partOfSpeech": "n",
+      "ipa": "/ɪəz/",
+      "meaningVi": "đôi tai",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-04/ear.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-04/ears.mp3",
+      "exampleEn": "Touch your ears!",
+      "exampleVi": "Hãy chạm vào đôi tai của bạn!",
+      "tags": [
+        "hk1",
+        "unit-04"
+      ]
+    },
+    {
+      "id": "e3-u04-open",
+      "word": "open",
+      "partOfSpeech": "v",
+      "ipa": "/ˈəʊpən/",
+      "meaningVi": "mở, há (miệng)",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-04/open.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-04/open.mp3",
+      "exampleEn": "Open your mouth!",
+      "exampleVi": "Hãy há miệng ra nào!",
+      "tags": [
+        "hk1",
+        "unit-04"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-04/l2-p02.mp3"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e3-u04-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi và trả lời về các bộ phận cơ thể",
+      "questionTemplate": "What's this?",
+      "answerTemplate": "It's _______.",
+      "grammarTipVi": "Hỏi \"What's this?\" và trả lời \"It's a + bộ phận cơ thể.\" (a face, a hand) hoặc \"It's an + từ bắt đầu bằng nguyên âm\" (an ear, an eye) nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "face",
+              "vi": "mặt",
+              "questionEn": "What's this?",
+              "answerEn": "It's a face.",
+              "imageUrl": "/media/e3/vocab/unit-04/face.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-04/l1-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-04/l1-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "hand",
+              "vi": "bàn tay",
+              "questionEn": "What's this?",
+              "answerEn": "It's a hand.",
+              "imageUrl": "/media/e3/vocab/unit-04/hand.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-04/l1-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-04/l1-p01.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "ear",
+              "vi": "tai",
+              "questionEn": "What's this?",
+              "answerEn": "It's an ear.",
+              "imageUrl": "/media/e3/vocab/unit-04/ear.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-04/l1-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-04/l1-p01.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "eye",
+              "vi": "mắt",
+              "questionEn": "What's this?",
+              "answerEn": "It's an eye.",
+              "imageUrl": "/media/e3/vocab/unit-04/eye.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-04/l1-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-04/l1-p01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "Let's play a game!",
+          "vi": "Chúng mình cùng chơi trò chơi nhé!",
+          "audioUrl": "/media/e3/audio/dialogues/unit-04/l1-d01.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "OK.",
+          "vi": "Được thôi.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-04/l1-d02.mp3"
+        },
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "What's this?",
+          "vi": "Đây là cái gì?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-04/l1-d03.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "It's a nose.",
+          "vi": "Đó là cái mũi.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-04/l1-d04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e3-u04-l2-p1",
+      "lesson": 2,
+      "titleVi": "Đưa ra yêu cầu chạm hoặc mở bộ phận cơ thể",
+      "questionTemplate": "Touch / Open your _______!",
+      "answerTemplate": "Touch / Open your _______!",
+      "grammarTipVi": "Dùng \"Touch your + bộ phận cơ thể!\" (Hãy chạm vào...) và \"Open your mouth / eyes!\" (Hãy mở...) để chơi trò chơi làm theo hiệu lệnh nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "touch",
+              "vi": "chạm",
+              "questionEn": "Touch your hair!",
+              "answerEn": "Touch your nose!",
+              "imageUrl": "/media/e3/vocab/unit-04/touch.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-04/l2-p01.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-04/l2-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "hair",
+              "vi": "tóc",
+              "questionEn": "Touch your hair!",
+              "answerEn": "Touch your hair!",
+              "imageUrl": "/media/e3/vocab/unit-04/hair.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-04/l2-p01.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-04/l2-p01.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "ears",
+              "vi": "đôi tai",
+              "questionEn": "Touch your ears!",
+              "answerEn": "Touch your ears!",
+              "imageUrl": "/media/e3/vocab/unit-04/ear.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-04/l2-p01.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-04/l2-p01.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "open",
+              "vi": "mở, há (miệng)",
+              "questionEn": "Open your mouth!",
+              "answerEn": "Open your mouth!",
+              "imageUrl": "/media/e3/vocab/unit-04/open.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-04/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-04/l2-p02.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Ms Hoa",
+          "gender": "woman",
+          "en": "Touch your nose!",
+          "vi": "Hãy chạm vào mũi của con!",
+          "audioUrl": "/media/e3/audio/dialogues/unit-04/l2-d01.mp3"
+        },
+        {
+          "speaker": "Dentist",
+          "gender": "man",
+          "en": "Open your mouth!",
+          "vi": "Hãy há miệng ra nào!",
+          "audioUrl": "/media/e3/audio/dialogues/unit-04/l2-d02.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e3-u04-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-04",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-04/face.mp3",
+      "transcript": "face",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e3/vocab/unit-04/touch.webp",
+          "label": "touch"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e3/vocab/unit-04/hand.webp",
+          "label": "hand"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e3/vocab/unit-04/face.webp",
+          "label": "face"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"face\" nghĩa là \"mặt\"."
+    },
+    {
+      "id": "e3-u04-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-04",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-04/touch.mp3",
+      "transcript": "touch",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e3/vocab/unit-04/hair.webp",
+          "label": "hair"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e3/vocab/unit-04/open.webp",
+          "label": "open"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e3/vocab/unit-04/touch.webp",
+          "label": "touch"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"touch\" nghĩa là \"chạm\"."
+    },
+    {
+      "id": "e3-u04-std-03",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-04",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-04/ears.mp3",
+      "transcript": "ears",
+      "imageUrl": "/media/e3/vocab/unit-04/ear.webp",
+      "pictureLabel": "ears",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"ears\" (đôi tai) khớp với tranh."
+    },
+    {
+      "id": "e3-u04-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-04",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-04/ear.mp3",
+      "transcript": "ear",
+      "imageUrl": "/media/e3/vocab/unit-04/touch.webp",
+      "pictureLabel": "touch",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"ear\" (tai), còn tranh là \"touch\" (chạm)."
+    },
+    {
+      "id": "e3-u04-std-05",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-04",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e3/vocab/unit-04/hair.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-04/hair.mp3",
+      "options": [
+        "face",
+        "open",
+        "hand",
+        "hair"
+      ],
+      "answer": "hair",
+      "explanationVi": "Bức tranh minh họa cho \"hair\" (tóc)."
+    },
+    {
+      "id": "e3-u04-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-04",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e3/vocab/unit-04/hand.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-04/hand.mp3",
+      "options": [
+        "hand",
+        "ears",
+        "open",
+        "eye"
+      ],
+      "answer": "hand",
+      "explanationVi": "Bức tranh minh họa cho \"hand\" (bàn tay)."
+    },
+    {
+      "id": "e3-u04-std-07",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-04",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "face",
+          "right": "mặt",
+          "leftImageUrl": "/media/e3/vocab/unit-04/face.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-04/face.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "hand",
+          "right": "bàn tay",
+          "leftImageUrl": "/media/e3/vocab/unit-04/hand.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-04/hand.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "ear",
+          "right": "tai",
+          "leftImageUrl": "/media/e3/vocab/unit-04/ear.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-04/ear.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "eye",
+          "right": "mắt",
+          "leftImageUrl": "/media/e3/vocab/unit-04/eye.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-04/eye.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e3-u04-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-04",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "touch",
+          "right": "chạm",
+          "leftImageUrl": "/media/e3/vocab/unit-04/touch.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-04/touch.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "hair",
+          "right": "tóc",
+          "leftImageUrl": "/media/e3/vocab/unit-04/hair.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-04/hair.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "ears",
+          "right": "đôi tai",
+          "leftImageUrl": "/media/e3/vocab/unit-04/ear.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-04/ears.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "open",
+          "right": "mở, há (miệng)",
+          "leftImageUrl": "/media/e3/vocab/unit-04/open.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-04/open.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e3-u04-std-09",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-04",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e3/vocab/unit-04/face.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-04/face.mp3",
+      "meaningVi": "mặt",
+      "answer": "face",
+      "scrambledLetters": [
+        "f",
+        "e",
+        "a",
+        "c"
+      ],
+      "explanationVi": "Đáp án đúng là \"face\" (mặt)."
+    },
+    {
+      "id": "e3-u04-std-10",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-04",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e3/vocab/unit-04/hand.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-04/hand.mp3",
+      "meaningVi": "bàn tay",
+      "answer": "hand",
+      "scrambledLetters": [
+        "h",
+        "n",
+        "a",
+        "d"
+      ],
+      "explanationVi": "Đáp án đúng là \"hand\" (bàn tay)."
+    },
+    {
+      "id": "e3-u04-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-04",
+      "promptEn": "Choose the correct word.",
+      "promptVi": "Chọn từ đúng điền vào chỗ trống nhé!",
+      "questionText": "Bill: What's this?\nMai: It's ______ eye.",
+      "options": [
+        {
+          "id": "a",
+          "text": "a"
+        },
+        {
+          "id": "b",
+          "text": "an"
+        },
+        {
+          "id": "c",
+          "text": "is"
+        },
+        {
+          "id": "d",
+          "text": "your"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Giỏi quá! Từ \"eye\" bắt đầu bằng nguyên âm \"e\" nên ta dùng \"an eye\" nhé!"
+    },
+    {
+      "id": "e3-u04-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-04",
+      "promptEn": "Choose the best verb.",
+      "promptVi": "Chọn động từ đúng cho câu yêu cầu của nha sĩ nhé!",
+      "questionText": "Dentist: ______ your mouth!",
+      "options": [
+        {
+          "id": "a",
+          "text": "Open"
+        },
+        {
+          "id": "b",
+          "text": "Hand"
+        },
+        {
+          "id": "c",
+          "text": "Face"
+        },
+        {
+          "id": "d",
+          "text": "Hair"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Tuyệt vời! \"Open your mouth!\" nghĩa là \"Hãy há miệng ra nào!\"."
+    },
+    {
+      "id": "e3-u04-adv-03",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-04",
+      "promptEn": "Fill in the missing verb.",
+      "promptVi": "Điền động từ còn thiếu để hoàn thành câu mệnh lệnh nhé!",
+      "sentenceWithBlank": "___ your hair!",
+      "acceptedAnswers": [
+        "Touch",
+        "touch"
+      ],
+      "explanationVi": "Chính xác! \"Touch your hair!\" nghĩa là \"Hãy chạm vào tóc của bạn!\"."
+    },
+    {
+      "id": "e3-u04-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-04",
+      "promptEn": "Complete the answer.",
+      "promptVi": "Điền từ còn thiếu vào câu trả lời nhé!",
+      "sentenceWithBlank": "What's this? — ___ a face.",
+      "acceptedAnswers": [
+        "It's",
+        "It is"
+      ],
+      "explanationVi": "Rất giỏi! Khi trả lời \"What's this?\", con dùng \"It's a face.\" hoặc \"It is a face.\"."
+    },
+    {
+      "id": "e3-u04-adv-05",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-04",
+      "promptEn": "Reorder the words to make an instruction.",
+      "promptVi": "Sắp xếp các từ thành câu yêu cầu hoàn chỉnh nhé!",
+      "hintVi": "Hãy chạm vào đôi tai của bạn!",
+      "chunks": [
+        "your",
+        "Touch",
+        "ears!"
+      ],
+      "acceptedSentences": [
+        "Touch your ears!"
+      ],
+      "explanationVi": "Xuất sắc! Câu đúng là \"Touch your ears!\"."
+    },
+    {
+      "id": "e3-u04-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-04",
+      "promptEn": "Reorder the words to make a full sentence.",
+      "promptVi": "Sắp xếp các từ thành câu trả lời đúng nhé!",
+      "hintVi": "Đó là một bàn tay.",
+      "chunks": [
+        "a",
+        "It's",
+        "hand."
+      ],
+      "acceptedSentences": [
+        "It's a hand.",
+        "It is a hand."
+      ],
+      "explanationVi": "Con làm tốt lắm! Câu trả lời đúng là \"It's a hand.\"."
+    }
+  ],
+  "guided": {
+    "lessons": {
+      "e3-u04-l1-p1": {
+        "title": "Hỏi và trả lời về các bộ phận cơ thể",
+        "question": "What's this?",
+        "answer": "It's a / an [bộ phận cơ thể].",
+        "tip": "Dùng \"a\" trước phụ âm (a face, a hand) và \"an\" trước nguyên âm (an ear, an eye) nhé!",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Đây là cái gì?",
+            "answerVi": "Đó là khuôn mặt.",
+            "labelVi": "mặt",
+            "questionHighlight": "What's this",
+            "answerHighlight": "a face",
+            "speakingCueVi": "Chỉ vào khuôn mặt và nói \"It's a face.\" thật rõ nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Đây là cái gì?",
+            "answerVi": "Đó là một bàn tay.",
+            "labelVi": "bàn tay",
+            "questionHighlight": "What's this",
+            "answerHighlight": "a hand",
+            "speakingCueVi": "Giơ bàn tay lên và nói \"It's a hand.\" nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Đây là cái gì?",
+            "answerVi": "Đó là một cái tai.",
+            "labelVi": "tai",
+            "questionHighlight": "What's this",
+            "answerHighlight": "an ear",
+            "speakingCueVi": "Chỉ vào tai và nói \"It's an ear.\" (nhớ dùng an nhé)!"
+          },
+          "opt-4": {
+            "questionVi": "Đây là cái gì?",
+            "answerVi": "Đó là một con mắt.",
+            "labelVi": "mắt",
+            "questionHighlight": "What's this",
+            "answerHighlight": "an eye",
+            "speakingCueVi": "Chỉ vào mắt và nói \"It's an eye.\" thật tự tin nhé!"
+          }
+        }
+      },
+      "e3-u04-l2-p1": {
+        "title": "Nói và làm theo yêu cầu với cơ thể",
+        "question": "Touch / Open your [bộ phận]!",
+        "answer": "Touch / Open your [bộ phận]!",
+        "tip": "Dùng \"Touch your ...!\" (Hãy chạm vào...) hoặc \"Open your ...!\" (Hãy mở...).",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Hãy chạm vào tóc của bạn!",
+            "answerVi": "Hãy chạm vào mũi của bạn!",
+            "labelVi": "chạm",
+            "questionHighlight": "Touch",
+            "answerHighlight": "Touch",
+            "speakingCueVi": "Đọc to câu yêu cầu \"Touch your nose!\" và làm động tác theo nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Hãy chạm vào tóc của bạn!",
+            "answerVi": "Hãy chạm vào tóc của bạn!",
+            "labelVi": "tóc",
+            "questionHighlight": "hair",
+            "answerHighlight": "hair",
+            "speakingCueVi": "Đọc to \"Touch your hair!\" rồi chạm tay lên tóc nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Hãy chạm vào đôi tai của bạn!",
+            "answerVi": "Hãy chạm vào đôi tai của bạn!",
+            "labelVi": "đôi tai",
+            "questionHighlight": "ears",
+            "answerHighlight": "ears",
+            "speakingCueVi": "Đọc to \"Touch your ears!\" rồi chạm vào hai tai nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Hãy há miệng ra nào!",
+            "answerVi": "Hãy há miệng ra nào!",
+            "labelVi": "mở, há (miệng)",
+            "questionHighlight": "Open",
+            "answerHighlight": "Open",
+            "speakingCueVi": "Đọc to \"Open your mouth!\" thật rõ ràng nhé!"
+          }
+        }
+      }
+    }
+  }
+}

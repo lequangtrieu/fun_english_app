@@ -1,0 +1,825 @@
+{
+  "id": "unit-16",
+  "grade": "e4",
+  "semester": "hk2",
+  "number": 16,
+  "titleEn": "Weather",
+  "titleVi": "Thời tiết",
+  "summaryVi": "Học từ vựng về thời tiết và các địa điểm quen thuộc; hỏi đáp thời tiết cuối tuần trước và rủ bạn cùng đi chơi.",
+  "icon": "🌤️",
+  "themeColor": "#0EA5E9",
+  "vocab": [
+    {
+      "id": "e4-u16-rainy",
+      "word": "rainy",
+      "partOfSpeech": "adj",
+      "ipa": "/ˈreɪni/",
+      "meaningVi": "có mưa",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-16/rainy.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-16/rainy.mp3",
+      "exampleEn": "It was rainy.",
+      "exampleVi": "Trời đã có mưa.",
+      "tags": [
+        "hk2",
+        "unit-16"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-16/l1-p02.mp3"
+    },
+    {
+      "id": "e4-u16-windy",
+      "word": "windy",
+      "partOfSpeech": "adj",
+      "ipa": "/ˈwɪndi/",
+      "meaningVi": "có gió",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-16/windy.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-16/windy.mp3",
+      "exampleEn": "It was windy.",
+      "exampleVi": "Trời đã có gió.",
+      "tags": [
+        "hk2",
+        "unit-16"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-16/l1-p04.mp3"
+    },
+    {
+      "id": "e4-u16-sunny",
+      "word": "sunny",
+      "partOfSpeech": "adj",
+      "ipa": "/ˈsʌni/",
+      "meaningVi": "có nắng",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-16/sunny.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-16/sunny.mp3",
+      "exampleEn": "It was sunny.",
+      "exampleVi": "Trời đã có nắng.",
+      "tags": [
+        "hk2",
+        "unit-16"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-16/l1-p06.mp3"
+    },
+    {
+      "id": "e4-u16-cloudy",
+      "word": "cloudy",
+      "partOfSpeech": "adj",
+      "ipa": "/ˈklaʊdi/",
+      "meaningVi": "có mây, nhiều mây",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-16/cloudy.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-16/cloudy.mp3",
+      "exampleEn": "It was cloudy.",
+      "exampleVi": "Trời đã nhiều mây.",
+      "tags": [
+        "hk2",
+        "unit-16"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-16/l1-p08.mp3"
+    },
+    {
+      "id": "e4-u16-food-stall",
+      "word": "food stall",
+      "partOfSpeech": "n",
+      "ipa": "/fuːd stɔːl/",
+      "meaningVi": "quầy hàng thực phẩm",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-16/food-stall.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-16/food-stall.mp3",
+      "exampleEn": "Do you want to go to the food stall?",
+      "exampleVi": "Cậu có muốn đi đến quầy hàng thực phẩm không?",
+      "tags": [
+        "hk2",
+        "unit-16"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-16/l2-p01.mp3"
+    },
+    {
+      "id": "e4-u16-bookshop",
+      "word": "bookshop",
+      "partOfSpeech": "n",
+      "ipa": "/ˈbʊkʃɒp/",
+      "meaningVi": "hiệu sách",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-16/bookshop.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-16/bookshop.mp3",
+      "exampleEn": "Do you want to go to the bookshop?",
+      "exampleVi": "Cậu có muốn đi đến hiệu sách không?",
+      "tags": [
+        "hk2",
+        "unit-16"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-16/l2-p03.mp3"
+    },
+    {
+      "id": "e4-u16-supermarket",
+      "word": "supermarket",
+      "partOfSpeech": "n",
+      "ipa": "/ˈsuːpəmɑːkɪt/",
+      "meaningVi": "siêu thị",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-16/supermarket.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-16/supermarket.mp3",
+      "exampleEn": "Do you want to go to the supermarket?",
+      "exampleVi": "Cậu có muốn đi đến siêu thị không?",
+      "tags": [
+        "hk2",
+        "unit-16"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-16/l2-p05.mp3"
+    },
+    {
+      "id": "e4-u16-bakery",
+      "word": "bakery",
+      "partOfSpeech": "n",
+      "ipa": "/ˈbeɪkəri/",
+      "meaningVi": "hiệu bánh mì",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-16/bakery.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-16/bakery.mp3",
+      "exampleEn": "Do you want to go to the bakery?",
+      "exampleVi": "Cậu có muốn đi đến hiệu bánh mì không?",
+      "tags": [
+        "hk2",
+        "unit-16"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-16/l2-p08.mp3"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e4-u16-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi và trả lời về thời tiết cuối tuần trước",
+      "questionTemplate": "What was the weather like last weekend?",
+      "answerTemplate": "It was _______.",
+      "grammarTipVi": "Khi hỏi thời tiết trong quá khứ (last weekend), ta dùng \"was\": What was the weather like...? → It was + tính từ thời tiết.",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "rainy",
+              "vi": "có mưa",
+              "questionEn": "What was the weather like last weekend?",
+              "answerEn": "It was rainy.",
+              "imageUrl": "/media/e4/vocab/unit-16/rainy.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-16/l1-p02.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-16/l1-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "windy",
+              "vi": "có gió",
+              "questionEn": "What was the weather like last weekend?",
+              "answerEn": "It was windy.",
+              "imageUrl": "/media/e4/vocab/unit-16/windy.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-16/l1-p04.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-16/l1-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "sunny",
+              "vi": "có nắng",
+              "questionEn": "What was the weather like last weekend?",
+              "answerEn": "It was sunny.",
+              "imageUrl": "/media/e4/vocab/unit-16/sunny.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-16/l1-p06.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-16/l1-p05.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "cloudy",
+              "vi": "có mây, nhiều mây",
+              "questionEn": "What was the weather like last weekend?",
+              "answerEn": "It was cloudy.",
+              "imageUrl": "/media/e4/vocab/unit-16/cloudy.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-16/l1-p08.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-16/l1-p07.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "Hi, Minh.",
+          "vi": "Chào Minh.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-16/l1-d01.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "Where were you last weekend?",
+          "vi": "Cuối tuần trước cậu đã ở đâu?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-16/l1-d02.mp3"
+        },
+        {
+          "speaker": "Minh",
+          "gender": "boy",
+          "en": "I was in Sa Pa.",
+          "vi": "Mình đã ở Sa Pa.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-16/l1-d03.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "Great!",
+          "vi": "Tuyệt quá!",
+          "audioUrl": "/media/e4/audio/dialogues/unit-16/l1-d04.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "I like Sa Pa.",
+          "vi": "Mình thích Sa Pa.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-16/l1-d05.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "What was the weather like in Sa Pa?",
+          "vi": "Thời tiết ở Sa Pa như thế nào?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-16/l1-d06.mp3"
+        },
+        {
+          "speaker": "Minh",
+          "gender": "boy",
+          "en": "It was sunny.",
+          "vi": "Trời đã có nắng.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-16/l1-d07.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e4-u16-l2-p1",
+      "lesson": 2,
+      "titleVi": "Rủ bạn đi đến một địa điểm và đáp lại lời mời",
+      "questionTemplate": "Do you want to go to the _______?",
+      "answerTemplate": "Great! Let's go. / Sorry, I can't.",
+      "grammarTipVi": "Dùng \"Do you want to go to the + địa điểm?\" để rủ bạn. Đồng ý nói \"Great! Let's go.\", từ chối lịch sự nói \"Sorry, I can't.\".",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "food stall",
+              "vi": "quầy hàng thực phẩm",
+              "questionEn": "Do you want to go to the food stall?",
+              "answerEn": "Great! Let's go.",
+              "imageUrl": "/media/e4/vocab/unit-16/food-stall.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-16/l2-p02.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-16/l2-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "bookshop",
+              "vi": "hiệu sách",
+              "questionEn": "Do you want to go to the bookshop?",
+              "answerEn": "Sorry, I can't.",
+              "imageUrl": "/media/e4/vocab/unit-16/bookshop.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-16/l2-p04.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-16/l2-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "supermarket",
+              "vi": "siêu thị",
+              "questionEn": "Do you want to go to the supermarket?",
+              "answerEn": "Great! Let's go.",
+              "imageUrl": "/media/e4/vocab/unit-16/supermarket.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-16/l2-p02.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-16/l2-p05.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "bakery",
+              "vi": "hiệu bánh mì",
+              "questionEn": "Do you want to go to the bakery?",
+              "answerEn": "Sorry, I can't.",
+              "imageUrl": "/media/e4/vocab/unit-16/bakery.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-16/l2-p04.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-16/l2-p08.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Woman",
+          "gender": "woman",
+          "en": "What's the weather like today?",
+          "vi": "Thời tiết hôm nay như thế nào?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-16/l2-d01.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "It's sunny, Mum.",
+          "vi": "Trời có nắng, mẹ ạ.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-16/l2-d02.mp3"
+        },
+        {
+          "speaker": "Woman",
+          "gender": "woman",
+          "en": "Lovely!",
+          "vi": "Thật dễ chịu!",
+          "audioUrl": "/media/e4/audio/dialogues/unit-16/l2-d03.mp3"
+        },
+        {
+          "speaker": "Woman",
+          "gender": "woman",
+          "en": "Do you want to go to the water park with me?",
+          "vi": "Con có muốn đi công viên nước với mẹ không?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-16/l2-d04.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "Great!",
+          "vi": "Tuyệt quá!",
+          "audioUrl": "/media/e4/audio/dialogues/unit-16/l2-d05.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "Let's go.",
+          "vi": "Chúng ta đi thôi.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-16/l2-d06.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e4-u16-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-16",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-16/sunny.mp3",
+      "transcript": "sunny",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e4/vocab/unit-16/supermarket.webp",
+          "label": "supermarket"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e4/vocab/unit-16/cloudy.webp",
+          "label": "cloudy"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e4/vocab/unit-16/sunny.webp",
+          "label": "sunny"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"sunny\" nghĩa là \"có nắng\"."
+    },
+    {
+      "id": "e4-u16-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-16",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-16/bakery.mp3",
+      "transcript": "bakery",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e4/vocab/unit-16/bakery.webp",
+          "label": "bakery"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e4/vocab/unit-16/rainy.webp",
+          "label": "rainy"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e4/vocab/unit-16/bookshop.webp",
+          "label": "bookshop"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"bakery\" nghĩa là \"hiệu bánh mì\"."
+    },
+    {
+      "id": "e4-u16-std-03",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-16",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-16/bookshop.mp3",
+      "transcript": "bookshop",
+      "imageUrl": "/media/e4/vocab/unit-16/bookshop.webp",
+      "pictureLabel": "bookshop",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"bookshop\" (hiệu sách) khớp với tranh."
+    },
+    {
+      "id": "e4-u16-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-16",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-16/cloudy.mp3",
+      "transcript": "cloudy",
+      "imageUrl": "/media/e4/vocab/unit-16/food-stall.webp",
+      "pictureLabel": "food stall",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"cloudy\" (có mây, nhiều mây), còn tranh là \"food stall\" (quầy hàng thực phẩm)."
+    },
+    {
+      "id": "e4-u16-std-05",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-16",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e4/vocab/unit-16/rainy.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-16/rainy.mp3",
+      "options": [
+        "supermarket",
+        "cloudy",
+        "food stall",
+        "rainy"
+      ],
+      "answer": "rainy",
+      "explanationVi": "Bức tranh minh họa cho \"rainy\" (có mưa)."
+    },
+    {
+      "id": "e4-u16-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-16",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e4/vocab/unit-16/sunny.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-16/sunny.mp3",
+      "options": [
+        "food stall",
+        "windy",
+        "cloudy",
+        "sunny"
+      ],
+      "answer": "sunny",
+      "explanationVi": "Bức tranh minh họa cho \"sunny\" (có nắng)."
+    },
+    {
+      "id": "e4-u16-std-07",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-16",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "rainy",
+          "right": "có mưa",
+          "leftImageUrl": "/media/e4/vocab/unit-16/rainy.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-16/rainy.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "windy",
+          "right": "có gió",
+          "leftImageUrl": "/media/e4/vocab/unit-16/windy.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-16/windy.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "sunny",
+          "right": "có nắng",
+          "leftImageUrl": "/media/e4/vocab/unit-16/sunny.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-16/sunny.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "cloudy",
+          "right": "có mây, nhiều mây",
+          "leftImageUrl": "/media/e4/vocab/unit-16/cloudy.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-16/cloudy.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e4-u16-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-16",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "food stall",
+          "right": "quầy hàng thực phẩm",
+          "leftImageUrl": "/media/e4/vocab/unit-16/food-stall.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-16/food-stall.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "bookshop",
+          "right": "hiệu sách",
+          "leftImageUrl": "/media/e4/vocab/unit-16/bookshop.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-16/bookshop.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "supermarket",
+          "right": "siêu thị",
+          "leftImageUrl": "/media/e4/vocab/unit-16/supermarket.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-16/supermarket.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "bakery",
+          "right": "hiệu bánh mì",
+          "leftImageUrl": "/media/e4/vocab/unit-16/bakery.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-16/bakery.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e4-u16-std-09",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-16",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e4/vocab/unit-16/rainy.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-16/rainy.mp3",
+      "meaningVi": "có mưa",
+      "answer": "rainy",
+      "scrambledLetters": [
+        "y",
+        "r",
+        "a",
+        "n",
+        "i"
+      ],
+      "explanationVi": "Đáp án đúng là \"rainy\" (có mưa)."
+    },
+    {
+      "id": "e4-u16-std-10",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-16",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e4/vocab/unit-16/windy.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-16/windy.mp3",
+      "meaningVi": "có gió",
+      "answer": "windy",
+      "scrambledLetters": [
+        "n",
+        "w",
+        "y",
+        "d",
+        "i"
+      ],
+      "explanationVi": "Đáp án đúng là \"windy\" (có gió)."
+    },
+    {
+      "id": "e4-u16-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-16",
+      "promptEn": "Read and choose the correct answer.",
+      "promptVi": "Đọc câu hỏi và chọn câu trả lời phù hợp nhất nhé!",
+      "questionText": "Lucy: What was the weather like last weekend?\nMinh: ________________________",
+      "options": [
+        {
+          "id": "a",
+          "text": "It was sunny."
+        },
+        {
+          "id": "b",
+          "text": "I was at the bakery."
+        },
+        {
+          "id": "c",
+          "text": "Great! Let's go."
+        },
+        {
+          "id": "d",
+          "text": "Yes, I do."
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Giỏi lắm! Câu hỏi về thời tiết cuối tuần trước (What was the weather like...?) trả lời bằng \"It was + tính từ thời tiết\" (It was sunny.)."
+    },
+    {
+      "id": "e4-u16-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-16",
+      "promptEn": "Read the dialogue and choose the correct answer.",
+      "promptVi": "Đọc đoạn hội thoại ngắn và chọn đáp án đúng nhé!",
+      "questionText": "Mum: It's sunny today. Do you want to go to the bookshop?\nNam: Great! Let's go. I want to buy some comic books.\n→ Where do they want to go?",
+      "options": [
+        {
+          "id": "a",
+          "text": "To the bakery"
+        },
+        {
+          "id": "b",
+          "text": "To the bookshop"
+        },
+        {
+          "id": "c",
+          "text": "To the food stall"
+        },
+        {
+          "id": "d",
+          "text": "To the supermarket"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Xuất sắc! Mẹ rủ Nam đến hiệu sách (bookshop) và Nam đồng ý vì muốn mua truyện tranh."
+    },
+    {
+      "id": "e4-u16-adv-03",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-16",
+      "promptEn": "Type the missing word to complete the question.",
+      "promptVi": "Điền 1 từ còn thiếu để hoàn thành câu hỏi về thời tiết cuối tuần trước nhé!",
+      "sentenceWithBlank": "What _____ the weather like last weekend?",
+      "acceptedAnswers": [
+        "was"
+      ],
+      "explanationVi": "Chuẩn rồi! Vì có \"last weekend\" (cuối tuần trước — quá khứ) nên ta dùng \"was\"."
+    },
+    {
+      "id": "e4-u16-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-16",
+      "promptEn": "Type the missing word to complete the sentence.",
+      "promptVi": "Điền từ còn thiếu vào lời mời rủ bạn đi siêu thị nhé!",
+      "sentenceWithBlank": "Do you _____ to go to the supermarket?",
+      "acceptedAnswers": [
+        "want"
+      ],
+      "explanationVi": "Rất tốt! Mẫu câu rủ bạn đi đâu là \"Do you want to go to the...?\"."
+    },
+    {
+      "id": "e4-u16-adv-05",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-16",
+      "promptEn": "Reorder the words to make a complete question.",
+      "promptVi": "Sắp xếp các từ thành câu hỏi về thời tiết cuối tuần trước nhé!",
+      "hintVi": "Thời tiết cuối tuần trước như thế nào?",
+      "chunks": [
+        "was",
+        "the",
+        "What",
+        "like",
+        "weather",
+        "last weekend?"
+      ],
+      "acceptedSentences": [
+        "What was the weather like last weekend?"
+      ],
+      "explanationVi": "Tuyệt vời! Câu hỏi đúng là: What was the weather like last weekend?"
+    },
+    {
+      "id": "e4-u16-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-16",
+      "promptEn": "Reorder the words to make a complete question.",
+      "promptVi": "Sắp xếp các từ thành câu rủ bạn đi hiệu bánh mì nhé!",
+      "hintVi": "Cậu có muốn đi đến hiệu bánh mì không?",
+      "chunks": [
+        "to",
+        "Do",
+        "want",
+        "you",
+        "go to",
+        "the bakery?"
+      ],
+      "acceptedSentences": [
+        "Do you want to go to the bakery?"
+      ],
+      "explanationVi": "Giỏi quá! Câu đúng là: Do you want to go to the bakery?"
+    }
+  ],
+  "guided": {
+    "lessons": {
+      "e4-u16-l1-p1": {
+        "title": "Hỏi đáp thời tiết cuối tuần trước",
+        "question": "What was the weather like last weekend?",
+        "answer": "It was + tính từ thời tiết.",
+        "tip": "Dùng was cho thời tiết đã xảy ra ở cuối tuần trước (last weekend).",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Thời tiết cuối tuần trước như thế nào?",
+            "answerVi": "Trời đã có mưa.",
+            "labelVi": "có mưa",
+            "answerHighlight": "rainy",
+            "speakingCueVi": "Nhìn tranh trời mưa và nói câu trả lời với It was rainy nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Thời tiết cuối tuần trước như thế nào?",
+            "answerVi": "Trời đã có gió.",
+            "labelVi": "có gió",
+            "answerHighlight": "windy",
+            "speakingCueVi": "Nhìn tranh trời có gió và nói câu trả lời với It was windy nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Thời tiết cuối tuần trước như thế nào?",
+            "answerVi": "Trời đã có nắng.",
+            "labelVi": "có nắng",
+            "answerHighlight": "sunny",
+            "speakingCueVi": "Nhìn tranh trời nắng và nói câu trả lời với It was sunny nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Thời tiết cuối tuần trước như thế nào?",
+            "answerVi": "Trời đã nhiều mây.",
+            "labelVi": "nhiều mây",
+            "answerHighlight": "cloudy",
+            "speakingCueVi": "Nhìn tranh trời nhiều mây và nói câu trả lời với It was cloudy nhé!"
+          }
+        }
+      },
+      "e4-u16-l2-p1": {
+        "title": "Rủ bạn đi đến một địa điểm",
+        "question": "Do you want to go to the + địa điểm?",
+        "answer": "Great! Let's go. / Sorry, I can't.",
+        "tip": "Dùng Great! Let's go. khi đồng ý và Sorry, I can't. khi từ chối lịch sự.",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Cậu có muốn đi đến quầy hàng thực phẩm không?",
+            "answerVi": "Tuyệt quá! Chúng ta đi thôi.",
+            "labelVi": "quầy hàng thực phẩm",
+            "questionHighlight": "food stall",
+            "answerHighlight": "Great! Let's go.",
+            "speakingCueVi": "Con đồng ý đi đến quầy hàng thực phẩm. Hãy nói Great! Let's go. thật vui nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Cậu có muốn đi đến hiệu sách không?",
+            "answerVi": "Xin lỗi, mình không thể đi được.",
+            "labelVi": "hiệu sách",
+            "questionHighlight": "bookshop",
+            "answerHighlight": "Sorry, I can't.",
+            "speakingCueVi": "Con bận nên từ chối lịch sự. Hãy nói Sorry, I can't. nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Cậu có muốn đi đến siêu thị không?",
+            "answerVi": "Tuyệt quá! Chúng ta đi thôi.",
+            "labelVi": "siêu thị",
+            "questionHighlight": "supermarket",
+            "answerHighlight": "Great! Let's go.",
+            "speakingCueVi": "Con đồng ý đi siêu thị. Hãy nói Great! Let's go. nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Cậu có muốn đi đến hiệu bánh mì không?",
+            "answerVi": "Xin lỗi, mình không thể đi được.",
+            "labelVi": "hiệu bánh mì",
+            "questionHighlight": "bakery",
+            "answerHighlight": "Sorry, I can't.",
+            "speakingCueVi": "Con từ chối lịch sự khi không đi được. Hãy nói Sorry, I can't. nhé!"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,809 @@
+{
+  "id": "unit-18",
+  "grade": "e3",
+  "semester": "hk2",
+  "number": 18,
+  "titleEn": "Playing and doing",
+  "titleVi": "Vui chơi và làm việc",
+  "summaryVi": "Học các động từ chỉ hoạt động đang diễn ra (viết, nhảy múa, hát, đọc, chơi bóng rổ, vẽ tranh, xem TV, nghe nhạc) và mẫu câu hỏi đáp \"What are you doing? – I'm + V-ing.\".",
+  "icon": "🎨",
+  "themeColor": "#10B981",
+  "vocab": [
+    {
+      "id": "e3-u18-writing",
+      "word": "writing",
+      "partOfSpeech": "v",
+      "ipa": "/ˈraɪtɪŋ/",
+      "meaningVi": "đang viết",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-18/writing.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-18/writing.mp3",
+      "exampleEn": "I'm writing.",
+      "exampleVi": "Mình đang viết.",
+      "tags": [
+        "hk2",
+        "unit-18"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-18/l1-p01.mp3"
+    },
+    {
+      "id": "e3-u18-dancing",
+      "word": "dancing",
+      "partOfSpeech": "v",
+      "ipa": "/ˈdɑːnsɪŋ/",
+      "meaningVi": "đang nhảy, múa",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-18/dancing.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-18/dancing.mp3",
+      "exampleEn": "I'm dancing.",
+      "exampleVi": "Mình đang nhảy múa.",
+      "tags": [
+        "hk2",
+        "unit-18"
+      ]
+    },
+    {
+      "id": "e3-u18-singing",
+      "word": "singing",
+      "partOfSpeech": "v",
+      "ipa": "/ˈsɪŋɪŋ/",
+      "meaningVi": "đang hát",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-18/singing.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-18/singing.mp3",
+      "exampleEn": "I'm singing.",
+      "exampleVi": "Mình đang hát.",
+      "tags": [
+        "hk2",
+        "unit-18"
+      ]
+    },
+    {
+      "id": "e3-u18-reading",
+      "word": "reading",
+      "partOfSpeech": "v",
+      "ipa": "/ˈriːdɪŋ/",
+      "meaningVi": "đang đọc",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-18/reading.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-18/reading.mp3",
+      "exampleEn": "I'm reading.",
+      "exampleVi": "Mình đang đọc sách.",
+      "tags": [
+        "hk2",
+        "unit-18"
+      ]
+    },
+    {
+      "id": "e3-u18-playing-basketball",
+      "word": "playing basketball",
+      "partOfSpeech": "v",
+      "ipa": "/ˈpleɪɪŋ ˈbɑːskɪtbɔːl/",
+      "meaningVi": "đang chơi bóng rổ",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-18/playing-basketball.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-18/playing-basketball.mp3",
+      "exampleEn": "I'm playing basketball.",
+      "exampleVi": "Mình đang chơi bóng rổ.",
+      "tags": [
+        "hk2",
+        "unit-18"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-18/l2-p02.mp3"
+    },
+    {
+      "id": "e3-u18-drawing-a-picture",
+      "word": "drawing a picture",
+      "partOfSpeech": "v",
+      "ipa": "/ˈdrɔːɪŋ ə ˈpɪktʃə/",
+      "meaningVi": "đang vẽ tranh",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-18/drawing-a-picture.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-18/drawing-a-picture.mp3",
+      "exampleEn": "I'm drawing a picture.",
+      "exampleVi": "Mình đang vẽ một bức tranh.",
+      "tags": [
+        "hk2",
+        "unit-18"
+      ]
+    },
+    {
+      "id": "e3-u18-watching-tv",
+      "word": "watching TV",
+      "partOfSpeech": "v",
+      "ipa": "/ˈwɒtʃɪŋ ˌtiːˈviː/",
+      "meaningVi": "đang xem TV",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-18/watching-tv.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-18/watching-tv.mp3",
+      "exampleEn": "I'm watching TV.",
+      "exampleVi": "Mình đang xem TV.",
+      "tags": [
+        "hk2",
+        "unit-18"
+      ]
+    },
+    {
+      "id": "e3-u18-listening-to-music",
+      "word": "listening to music",
+      "partOfSpeech": "v",
+      "ipa": "/ˈlɪsnɪŋ tə ˈmjuːzɪk/",
+      "meaningVi": "đang nghe nhạc",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-18/listening-to-music.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-18/listening-to-music.mp3",
+      "exampleEn": "I'm listening to music.",
+      "exampleVi": "Mình đang nghe nhạc.",
+      "tags": [
+        "hk2",
+        "unit-18"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e3-u18-l1-p1",
+      "lesson": 1,
+      "titleVi": "Nói về hoạt động mình đang làm",
+      "questionTemplate": "I'm _______.",
+      "answerTemplate": "I'm _______.",
+      "grammarTipVi": "Để nói mình đang làm gì, ta dùng \"I'm + động từ thêm -ing\" (I'm = I am). Chú ý write → writing, dance → dancing (bỏ chữ e rồi thêm -ing) nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "writing",
+              "vi": "viết",
+              "questionEn": "I'm writing.",
+              "answerEn": "I'm writing.",
+              "imageUrl": "/media/e3/vocab/unit-18/writing.webp",
+              "audioUrl": "/media/e3/audio/vocab/unit-18/writing.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-18/l1-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "dancing",
+              "vi": "nhảy, múa",
+              "questionEn": "I'm dancing.",
+              "answerEn": "I'm dancing.",
+              "imageUrl": "/media/e3/vocab/unit-18/dancing.webp",
+              "audioUrl": "/media/e3/audio/vocab/unit-18/dancing.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-18/l1-p01.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "singing",
+              "vi": "hát",
+              "questionEn": "I'm singing.",
+              "answerEn": "I'm singing.",
+              "imageUrl": "/media/e3/vocab/unit-18/singing.webp",
+              "audioUrl": "/media/e3/audio/vocab/unit-18/singing.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-18/l1-p01.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "reading",
+              "vi": "đọc",
+              "questionEn": "I'm reading.",
+              "answerEn": "I'm reading.",
+              "imageUrl": "/media/e3/vocab/unit-18/reading.webp",
+              "audioUrl": "/media/e3/audio/vocab/unit-18/reading.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-18/l1-p01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Mum",
+          "gender": "woman",
+          "en": "Where are you, Linh?",
+          "vi": "Con đang ở đâu thế, Linh?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-18/l1-d01.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "gender": "girl",
+          "en": "I'm in my room.",
+          "vi": "Con đang ở trong phòng ạ.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-18/l1-d02.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "gender": "girl",
+          "en": "Mum, I'm dancing.",
+          "vi": "Mẹ ơi, con đang nhảy múa.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-18/l1-d03.mp3"
+        },
+        {
+          "speaker": "Mum",
+          "gender": "woman",
+          "en": "Have fun!",
+          "vi": "Chơi vui nhé con!",
+          "audioUrl": "/media/e3/audio/dialogues/unit-18/l1-d04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e3-u18-l2-p1",
+      "lesson": 2,
+      "titleVi": "Hỏi và trả lời xem bạn đang làm gì",
+      "questionTemplate": "What are you doing?",
+      "answerTemplate": "I'm _______.",
+      "grammarTipVi": "Hỏi bạn đang làm gì dùng \"What are you doing?\". Trả lời bằng \"I'm + V-ing.\" (nhớ luôn có \"I'm\" trước động từ đuôi -ing nhé!).",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "playing basketball",
+              "vi": "chơi bóng rổ",
+              "questionEn": "What are you doing?",
+              "answerEn": "I'm playing basketball.",
+              "imageUrl": "/media/e3/vocab/unit-18/playing-basketball.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-18/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-18/l2-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "drawing a picture",
+              "vi": "vẽ tranh",
+              "questionEn": "What are you doing?",
+              "answerEn": "I'm drawing a picture.",
+              "imageUrl": "/media/e3/vocab/unit-18/drawing-a-picture.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-18/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-18/l2-p01.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "watching TV",
+              "vi": "xem TV",
+              "questionEn": "What are you doing?",
+              "answerEn": "I'm watching TV.",
+              "imageUrl": "/media/e3/vocab/unit-18/watching-tv.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-18/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-18/l2-p01.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "listening to music",
+              "vi": "nghe nhạc",
+              "questionEn": "What are you doing?",
+              "answerEn": "I'm listening to music.",
+              "imageUrl": "/media/e3/vocab/unit-18/listening-to-music.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-18/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-18/l2-p01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "Hello.",
+          "vi": "Alo, xin chào.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-18/l2-d01.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "Hi, Lucy.",
+          "vi": "Chào Lucy.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-18/l2-d02.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "What are you doing?",
+          "vi": "Cậu đang làm gì thế?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-18/l2-d03.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "I'm singing.",
+          "vi": "Mình đang hát.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-18/l2-d04.mp3"
+        },
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "Hi, Ben.",
+          "vi": "Chào Ben.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-18/l2-d05.mp3"
+        },
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "What are you doing?",
+          "vi": "Cậu đang làm gì thế?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-18/l2-d06.mp3"
+        },
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "I'm watching TV.",
+          "vi": "Mình đang xem TV.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-18/l2-d07.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e3-u18-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-18",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-18/listening-to-music.mp3",
+      "transcript": "listening to music",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e3/vocab/unit-18/singing.webp",
+          "label": "singing"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e3/vocab/unit-18/listening-to-music.webp",
+          "label": "listening to music"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e3/vocab/unit-18/writing.webp",
+          "label": "writing"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"listening to music\" nghĩa là \"nghe nhạc\"."
+    },
+    {
+      "id": "e3-u18-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-18",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-18/dancing.mp3",
+      "transcript": "dancing",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e3/vocab/unit-18/singing.webp",
+          "label": "singing"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e3/vocab/unit-18/writing.webp",
+          "label": "writing"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e3/vocab/unit-18/dancing.webp",
+          "label": "dancing"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"dancing\" nghĩa là \"nhảy, múa\"."
+    },
+    {
+      "id": "e3-u18-std-03",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-18",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-18/dancing.mp3",
+      "transcript": "dancing",
+      "imageUrl": "/media/e3/vocab/unit-18/dancing.webp",
+      "pictureLabel": "dancing",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"dancing\" (nhảy, múa) khớp với tranh."
+    },
+    {
+      "id": "e3-u18-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-18",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-18/singing.mp3",
+      "transcript": "singing",
+      "imageUrl": "/media/e3/vocab/unit-18/watching-tv.webp",
+      "pictureLabel": "watching TV",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"singing\" (hát), còn tranh là \"watching TV\" (xem TV)."
+    },
+    {
+      "id": "e3-u18-std-05",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-18",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e3/vocab/unit-18/playing-basketball.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-18/playing-basketball.mp3",
+      "options": [
+        "playing basketball",
+        "dancing",
+        "writing",
+        "listening to music"
+      ],
+      "answer": "playing basketball",
+      "explanationVi": "Bức tranh minh họa cho \"playing basketball\" (chơi bóng rổ)."
+    },
+    {
+      "id": "e3-u18-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-18",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e3/vocab/unit-18/singing.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-18/singing.mp3",
+      "options": [
+        "dancing",
+        "singing",
+        "drawing a picture",
+        "writing"
+      ],
+      "answer": "singing",
+      "explanationVi": "Bức tranh minh họa cho \"singing\" (hát)."
+    },
+    {
+      "id": "e3-u18-std-07",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-18",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "writing",
+          "right": "viết",
+          "leftImageUrl": "/media/e3/vocab/unit-18/writing.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-18/writing.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "dancing",
+          "right": "nhảy, múa",
+          "leftImageUrl": "/media/e3/vocab/unit-18/dancing.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-18/dancing.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "singing",
+          "right": "hát",
+          "leftImageUrl": "/media/e3/vocab/unit-18/singing.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-18/singing.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "reading",
+          "right": "đọc",
+          "leftImageUrl": "/media/e3/vocab/unit-18/reading.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-18/reading.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e3-u18-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-18",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "playing basketball",
+          "right": "chơi bóng rổ",
+          "leftImageUrl": "/media/e3/vocab/unit-18/playing-basketball.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-18/playing-basketball.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "drawing a picture",
+          "right": "vẽ tranh",
+          "leftImageUrl": "/media/e3/vocab/unit-18/drawing-a-picture.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-18/drawing-a-picture.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "watching TV",
+          "right": "xem TV",
+          "leftImageUrl": "/media/e3/vocab/unit-18/watching-tv.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-18/watching-tv.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "listening to music",
+          "right": "nghe nhạc",
+          "leftImageUrl": "/media/e3/vocab/unit-18/listening-to-music.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-18/listening-to-music.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e3-u18-std-09",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-18",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e3/vocab/unit-18/writing.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-18/writing.mp3",
+      "meaningVi": "viết",
+      "answer": "writing",
+      "scrambledLetters": [
+        "i",
+        "g",
+        "i",
+        "w",
+        "t",
+        "n",
+        "r"
+      ],
+      "explanationVi": "Đáp án đúng là \"writing\" (viết)."
+    },
+    {
+      "id": "e3-u18-std-10",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-18",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e3/vocab/unit-18/dancing.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-18/dancing.mp3",
+      "meaningVi": "nhảy, múa",
+      "answer": "dancing",
+      "scrambledLetters": [
+        "d",
+        "i",
+        "a",
+        "n",
+        "g",
+        "n",
+        "c"
+      ],
+      "explanationVi": "Đáp án đúng là \"dancing\" (nhảy, múa)."
+    },
+    {
+      "id": "e3-u18-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-18",
+      "promptEn": "Choose the best answer.",
+      "promptVi": "Chọn câu trả lời phù hợp nhất với câu hỏi của Mai nhé!",
+      "questionText": "Mai: What are you doing, Lucy?\nLucy: ______________________",
+      "options": [
+        {
+          "id": "a",
+          "text": "I'm eight years old."
+        },
+        {
+          "id": "b",
+          "text": "I'm listening to music."
+        },
+        {
+          "id": "c",
+          "text": "Yes, I do."
+        },
+        {
+          "id": "d",
+          "text": "It's a picture."
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Giỏi lắm! Câu hỏi \"What are you doing?\" (Bạn đang làm gì?) phải trả lời bằng \"I'm + V-ing.\"."
+    },
+    {
+      "id": "e3-u18-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-18",
+      "promptEn": "Choose the correct sentence.",
+      "promptVi": "Chọn câu viết ĐÚNG ngữ pháp nhất nhé!",
+      "questionText": "Câu nào miêu tả đúng \"Mình đang vẽ một bức tranh\"?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I drawing a picture."
+        },
+        {
+          "id": "b",
+          "text": "I'm draw a picture."
+        },
+        {
+          "id": "c",
+          "text": "I'm drawing a picture."
+        },
+        {
+          "id": "d",
+          "text": "I are drawing a picture."
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Xuất sắc! Thì hiện tại tiếp diễn với chủ ngữ I phải có đủ \"I'm\" (I am) + động từ thêm -ing: \"I'm drawing a picture.\"."
+    },
+    {
+      "id": "e3-u18-adv-03",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-18",
+      "promptEn": "Complete the question.",
+      "promptVi": "Điền 1 từ còn thiếu vào câu hỏi nhé!",
+      "sentenceWithBlank": "What ___ you doing?",
+      "acceptedAnswers": [
+        "are"
+      ],
+      "explanationVi": "Tuyệt vời! Với chủ ngữ \"you\", ta dùng động từ to be \"are\": \"What are you doing?\"."
+    },
+    {
+      "id": "e3-u18-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-18",
+      "promptEn": "Complete the sentence.",
+      "promptVi": "Điền từ còn thiếu vào cụm từ \"nghe nhạc\" nhé!",
+      "sentenceWithBlank": "I'm listening ___ music.",
+      "acceptedAnswers": [
+        "to"
+      ],
+      "explanationVi": "Đúng rồi! Cụm từ cố định là \"listening to music\" (đang nghe nhạc)."
+    },
+    {
+      "id": "e3-u18-adv-05",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-18",
+      "promptEn": "Reorder the words to make a correct question.",
+      "promptVi": "Sắp xếp các từ thành câu hỏi hoàn chỉnh nhé!",
+      "hintVi": "Bạn đang làm gì thế?",
+      "chunks": [
+        "doing?",
+        "are",
+        "What",
+        "you"
+      ],
+      "acceptedSentences": [
+        "What are you doing?"
+      ],
+      "explanationVi": "Chuẩn rồi! Câu hỏi: \"What are you doing?\""
+    },
+    {
+      "id": "e3-u18-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-18",
+      "promptEn": "Reorder the words to make a correct sentence.",
+      "promptVi": "Sắp xếp các từ thành câu trả lời đúng nhé!",
+      "hintVi": "Mình đang chơi bóng rổ.",
+      "chunks": [
+        "basketball.",
+        "I'm",
+        "playing"
+      ],
+      "acceptedSentences": [
+        "I'm playing basketball.",
+        "I am playing basketball."
+      ],
+      "explanationVi": "Giỏi quá! Câu trả lời đúng là: \"I'm playing basketball.\""
+    }
+  ],
+  "guided": {
+    "lessons": {
+      "e3-u18-l1-p1": {
+        "title": "Nói về hoạt động mình đang làm",
+        "question": "I'm [V-ing].",
+        "answer": "I'm [V-ing].",
+        "tip": "Dùng \"I'm + động từ thêm -ing\" để nói việc mình đang làm ngay lúc này nhé!",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Mình đang viết.",
+            "answerVi": "Mình đang viết.",
+            "labelVi": "viết",
+            "questionHighlight": "writing",
+            "answerHighlight": "writing",
+            "speakingCueVi": "Con nhìn tranh và tập nói: \"I'm writing.\""
+          },
+          "opt-2": {
+            "questionVi": "Mình đang nhảy múa.",
+            "answerVi": "Mình đang nhảy múa.",
+            "labelVi": "nhảy, múa",
+            "questionHighlight": "dancing",
+            "answerHighlight": "dancing",
+            "speakingCueVi": "Con nhìn tranh và tập nói: \"I'm dancing.\""
+          },
+          "opt-3": {
+            "questionVi": "Mình đang hát.",
+            "answerVi": "Mình đang hát.",
+            "labelVi": "hát",
+            "questionHighlight": "singing",
+            "answerHighlight": "singing",
+            "speakingCueVi": "Con nhìn tranh và tập nói: \"I'm singing.\""
+          },
+          "opt-4": {
+            "questionVi": "Mình đang đọc sách.",
+            "answerVi": "Mình đang đọc sách.",
+            "labelVi": "đọc",
+            "questionHighlight": "reading",
+            "answerHighlight": "reading",
+            "speakingCueVi": "Con nhìn tranh và tập nói: \"I'm reading.\""
+          }
+        }
+      },
+      "e3-u18-l2-p1": {
+        "title": "Hỏi và trả lời bạn đang làm gì",
+        "question": "What are you doing?",
+        "answer": "I'm [hoạt động V-ing].",
+        "tip": "Khi nghe hỏi \"What are you doing?\", con trả lời bắt đầu bằng \"I'm...\" kèm hoạt động đuôi -ing nhé!",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Bạn đang làm gì thế?",
+            "answerVi": "Mình đang chơi bóng rổ.",
+            "labelVi": "chơi bóng rổ",
+            "questionHighlight": "doing",
+            "answerHighlight": "playing basketball",
+            "speakingCueVi": "Bạn hỏi con đang làm gì. Con trả lời: \"I'm playing basketball.\""
+          },
+          "opt-2": {
+            "questionVi": "Bạn đang làm gì thế?",
+            "answerVi": "Mình đang vẽ tranh.",
+            "labelVi": "vẽ tranh",
+            "questionHighlight": "doing",
+            "answerHighlight": "drawing a picture",
+            "speakingCueVi": "Bạn hỏi con đang làm gì. Con trả lời: \"I'm drawing a picture.\""
+          },
+          "opt-3": {
+            "questionVi": "Bạn đang làm gì thế?",
+            "answerVi": "Mình đang xem TV.",
+            "labelVi": "xem TV",
+            "questionHighlight": "doing",
+            "answerHighlight": "watching TV",
+            "speakingCueVi": "Bạn hỏi con đang làm gì. Con trả lời: \"I'm watching TV.\""
+          },
+          "opt-4": {
+            "questionVi": "Bạn đang làm gì thế?",
+            "answerVi": "Mình đang nghe nhạc.",
+            "labelVi": "nghe nhạc",
+            "questionHighlight": "doing",
+            "answerHighlight": "listening to music",
+            "speakingCueVi": "Bạn hỏi con đang làm gì. Con trả lời: \"I'm listening to music.\""
+          }
+        }
+      }
+    }
+  }
+}

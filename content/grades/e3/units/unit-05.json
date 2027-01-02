@@ -1,0 +1,788 @@
+{
+  "id": "unit-05",
+  "grade": "e3",
+  "semester": "hk1",
+  "number": 5,
+  "titleEn": "My hobbies",
+  "titleVi": "Sở thích của mình",
+  "summaryVi": "Hỏi và trả lời về sở thích cá nhân như ca hát, vẽ tranh, nhảy múa, bơi lội, chạy bộ, nấu ăn.",
+  "icon": "🎨",
+  "themeColor": "#F59E0B",
+  "vocab": [
+    {
+      "id": "e3-u05-singing",
+      "word": "singing",
+      "partOfSpeech": "n",
+      "ipa": "/ˈsɪŋɪŋ/",
+      "meaningVi": "ca hát",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-05/singing.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-05/singing.mp3",
+      "exampleEn": "It's singing.",
+      "exampleVi": "Đó là ca hát.",
+      "tags": [
+        "hk1",
+        "unit-05"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-05/l1-p02.mp3"
+    },
+    {
+      "id": "e3-u05-drawing",
+      "word": "drawing",
+      "partOfSpeech": "n",
+      "ipa": "/ˈdrɔːɪŋ/",
+      "meaningVi": "vẽ",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-05/drawing.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-05/drawing.mp3",
+      "exampleEn": "It's drawing.",
+      "exampleVi": "Đó là vẽ tranh.",
+      "tags": [
+        "hk1",
+        "unit-05"
+      ]
+    },
+    {
+      "id": "e3-u05-dancing",
+      "word": "dancing",
+      "partOfSpeech": "n",
+      "ipa": "/ˈdɑːnsɪŋ/",
+      "meaningVi": "nhảy, múa",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-05/dancing.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-05/dancing.mp3",
+      "exampleEn": "It's dancing.",
+      "exampleVi": "Đó là nhảy múa.",
+      "tags": [
+        "hk1",
+        "unit-05"
+      ]
+    },
+    {
+      "id": "e3-u05-swimming",
+      "word": "swimming",
+      "partOfSpeech": "n",
+      "ipa": "/ˈswɪmɪŋ/",
+      "meaningVi": "bơi lội",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-05/swimming.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-05/swimming.mp3",
+      "exampleEn": "It's swimming.",
+      "exampleVi": "Đó là bơi lội.",
+      "tags": [
+        "hk1",
+        "unit-05"
+      ]
+    },
+    {
+      "id": "e3-u05-running",
+      "word": "running",
+      "partOfSpeech": "n",
+      "ipa": "/ˈrʌnɪŋ/",
+      "meaningVi": "chạy",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-05/running.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-05/running.mp3",
+      "exampleEn": "I like running.",
+      "exampleVi": "Mình thích chạy bộ.",
+      "tags": [
+        "hk1",
+        "unit-05"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-05/l2-p02.mp3"
+    },
+    {
+      "id": "e3-u05-painting",
+      "word": "painting",
+      "partOfSpeech": "n",
+      "ipa": "/ˈpeɪntɪŋ/",
+      "meaningVi": "vẽ, tô màu",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-05/painting.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-05/painting.mp3",
+      "exampleEn": "I like painting.",
+      "exampleVi": "Mình thích vẽ tô màu.",
+      "tags": [
+        "hk1",
+        "unit-05"
+      ]
+    },
+    {
+      "id": "e3-u05-walking",
+      "word": "walking",
+      "partOfSpeech": "n",
+      "ipa": "/ˈwɔːkɪŋ/",
+      "meaningVi": "đi bộ",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-05/walking.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-05/walking.mp3",
+      "exampleEn": "I like walking.",
+      "exampleVi": "Mình thích đi bộ.",
+      "tags": [
+        "hk1",
+        "unit-05"
+      ]
+    },
+    {
+      "id": "e3-u05-cooking",
+      "word": "cooking",
+      "partOfSpeech": "n",
+      "ipa": "/ˈkʊkɪŋ/",
+      "meaningVi": "nấu ăn",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-05/cooking.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-05/cooking.mp3",
+      "exampleEn": "I like cooking.",
+      "exampleVi": "Mình thích nấu ăn.",
+      "tags": [
+        "hk1",
+        "unit-05"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e3-u05-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi và trả lời về sở thích (It's ...)",
+      "questionTemplate": "What's your hobby?",
+      "answerTemplate": "It's _______.",
+      "grammarTipVi": "Hỏi sở thích dùng \"What's your hobby?\" và trả lời ngắn gọn \"It's + hoạt động thêm -ing.\" (singing, drawing, dancing, swimming) nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "singing",
+              "vi": "ca hát",
+              "questionEn": "What's your hobby?",
+              "answerEn": "It's singing.",
+              "imageUrl": "/media/e3/vocab/unit-05/singing.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-05/l1-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-05/l1-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "drawing",
+              "vi": "vẽ",
+              "questionEn": "What's your hobby?",
+              "answerEn": "It's drawing.",
+              "imageUrl": "/media/e3/vocab/unit-05/drawing.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-05/l1-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-05/l1-p01.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "dancing",
+              "vi": "nhảy, múa",
+              "questionEn": "What's your hobby?",
+              "answerEn": "It's dancing.",
+              "imageUrl": "/media/e3/vocab/unit-05/dancing.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-05/l1-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-05/l1-p01.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "swimming",
+              "vi": "bơi lội",
+              "questionEn": "What's your hobby?",
+              "answerEn": "It's swimming.",
+              "imageUrl": "/media/e3/vocab/unit-05/swimming.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-05/l1-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-05/l1-p01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "What's your hobby?",
+          "vi": "Sở thích của bạn là gì?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-05/l1-d01.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "gender": "girl",
+          "en": "It's singing.",
+          "vi": "Đó là ca hát.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-05/l1-d02.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "What's your hobby, Ben?",
+          "vi": "Sở thích của cậu là gì, Ben?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-05/l1-d03.mp3"
+        },
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "Dancing.",
+          "vi": "Nhảy múa.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-05/l1-d04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e3-u05-l2-p1",
+      "lesson": 2,
+      "titleVi": "Hỏi và nói sở thích với I like ...",
+      "questionTemplate": "What's your hobby?",
+      "answerTemplate": "I like _______.",
+      "grammarTipVi": "Khi trả lời câu hỏi \"What's your hobby?\", con cũng có thể dùng \"I like + hoạt động thêm -ing.\" (I like running / painting / walking / cooking) nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "running",
+              "vi": "chạy",
+              "questionEn": "What's your hobby?",
+              "answerEn": "I like running.",
+              "imageUrl": "/media/e3/vocab/unit-05/running.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-05/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-05/l2-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "painting",
+              "vi": "vẽ, tô màu",
+              "questionEn": "What's your hobby?",
+              "answerEn": "I like painting.",
+              "imageUrl": "/media/e3/vocab/unit-05/painting.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-05/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-05/l2-p01.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "walking",
+              "vi": "đi bộ",
+              "questionEn": "What's your hobby?",
+              "answerEn": "I like walking.",
+              "imageUrl": "/media/e3/vocab/unit-05/walking.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-05/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-05/l2-p01.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "cooking",
+              "vi": "nấu ăn",
+              "questionEn": "What's your hobby?",
+              "answerEn": "I like cooking.",
+              "imageUrl": "/media/e3/vocab/unit-05/cooking.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-05/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-05/l2-p01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Nam",
+          "gender": "boy",
+          "en": "What's your hobby?",
+          "vi": "Sở thích của bạn là gì?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-05/l2-d01.mp3"
+        },
+        {
+          "speaker": "Mary",
+          "gender": "girl",
+          "en": "I like cooking.",
+          "vi": "Mình thích nấu ăn.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-05/l2-d02.mp3"
+        },
+        {
+          "speaker": "Minh",
+          "gender": "boy",
+          "en": "What's your hobby?",
+          "vi": "Sở thích của bạn là gì?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-05/l2-d03.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "I like walking.",
+          "vi": "Mình thích đi bộ.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-05/l2-d04.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e3-u05-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-05",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-05/singing.mp3",
+      "transcript": "singing",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e3/vocab/unit-05/drawing.webp",
+          "label": "drawing"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e3/vocab/unit-05/cooking.webp",
+          "label": "cooking"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e3/vocab/unit-05/singing.webp",
+          "label": "singing"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"singing\" nghĩa là \"ca hát\"."
+    },
+    {
+      "id": "e3-u05-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-05",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-05/painting.mp3",
+      "transcript": "painting",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e3/vocab/unit-05/cooking.webp",
+          "label": "cooking"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e3/vocab/unit-05/drawing.webp",
+          "label": "drawing"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e3/vocab/unit-05/painting.webp",
+          "label": "painting"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"painting\" nghĩa là \"vẽ, tô màu\"."
+    },
+    {
+      "id": "e3-u05-std-03",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-05",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-05/running.mp3",
+      "transcript": "running",
+      "imageUrl": "/media/e3/vocab/unit-05/running.webp",
+      "pictureLabel": "running",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"running\" (chạy) khớp với tranh."
+    },
+    {
+      "id": "e3-u05-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-05",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-05/painting.mp3",
+      "transcript": "painting",
+      "imageUrl": "/media/e3/vocab/unit-05/cooking.webp",
+      "pictureLabel": "cooking",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"painting\" (vẽ, tô màu), còn tranh là \"cooking\" (nấu ăn)."
+    },
+    {
+      "id": "e3-u05-std-05",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-05",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e3/vocab/unit-05/running.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-05/running.mp3",
+      "options": [
+        "walking",
+        "cooking",
+        "running",
+        "swimming"
+      ],
+      "answer": "running",
+      "explanationVi": "Bức tranh minh họa cho \"running\" (chạy)."
+    },
+    {
+      "id": "e3-u05-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-05",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e3/vocab/unit-05/swimming.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-05/swimming.mp3",
+      "options": [
+        "swimming",
+        "walking",
+        "dancing",
+        "cooking"
+      ],
+      "answer": "swimming",
+      "explanationVi": "Bức tranh minh họa cho \"swimming\" (bơi lội)."
+    },
+    {
+      "id": "e3-u05-std-07",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-05",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "singing",
+          "right": "ca hát",
+          "leftImageUrl": "/media/e3/vocab/unit-05/singing.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-05/singing.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "drawing",
+          "right": "vẽ",
+          "leftImageUrl": "/media/e3/vocab/unit-05/drawing.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-05/drawing.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "dancing",
+          "right": "nhảy, múa",
+          "leftImageUrl": "/media/e3/vocab/unit-05/dancing.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-05/dancing.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "swimming",
+          "right": "bơi lội",
+          "leftImageUrl": "/media/e3/vocab/unit-05/swimming.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-05/swimming.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e3-u05-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-05",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "running",
+          "right": "chạy",
+          "leftImageUrl": "/media/e3/vocab/unit-05/running.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-05/running.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "painting",
+          "right": "vẽ, tô màu",
+          "leftImageUrl": "/media/e3/vocab/unit-05/painting.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-05/painting.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "walking",
+          "right": "đi bộ",
+          "leftImageUrl": "/media/e3/vocab/unit-05/walking.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-05/walking.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "cooking",
+          "right": "nấu ăn",
+          "leftImageUrl": "/media/e3/vocab/unit-05/cooking.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-05/cooking.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e3-u05-std-09",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-05",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e3/vocab/unit-05/singing.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-05/singing.mp3",
+      "meaningVi": "ca hát",
+      "answer": "singing",
+      "scrambledLetters": [
+        "g",
+        "n",
+        "i",
+        "s",
+        "n",
+        "g",
+        "i"
+      ],
+      "explanationVi": "Đáp án đúng là \"singing\" (ca hát)."
+    },
+    {
+      "id": "e3-u05-std-10",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-05",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e3/vocab/unit-05/drawing.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-05/drawing.mp3",
+      "meaningVi": "vẽ",
+      "answer": "drawing",
+      "scrambledLetters": [
+        "g",
+        "a",
+        "i",
+        "w",
+        "n",
+        "d",
+        "r"
+      ],
+      "explanationVi": "Đáp án đúng là \"drawing\" (vẽ)."
+    },
+    {
+      "id": "e3-u05-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-05",
+      "promptEn": "Choose the right word.",
+      "promptVi": "Chọn từ đúng điền vào câu hỏi về sở thích nhé!",
+      "questionText": "Bill: What's your ______?\nLinh: It's singing.",
+      "options": [
+        {
+          "id": "a",
+          "text": "name"
+        },
+        {
+          "id": "b",
+          "text": "hobby"
+        },
+        {
+          "id": "c",
+          "text": "face"
+        },
+        {
+          "id": "d",
+          "text": "hand"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Giỏi lắm! \"What's your hobby?\" nghĩa là \"Sở thích của bạn là gì?\" nhé!"
+    },
+    {
+      "id": "e3-u05-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-05",
+      "promptEn": "Read the dialogue and choose the correct answer.",
+      "promptVi": "Đọc đoạn hội thoại và chọn đúng sở thích của Mary nhé!",
+      "questionText": "Nam: What's your hobby, Mary?\nMary: I like cooking.\nNam: I like swimming.\n→ What's Mary's hobby?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It's swimming."
+        },
+        {
+          "id": "b",
+          "text": "It's singing."
+        },
+        {
+          "id": "c",
+          "text": "It's cooking."
+        },
+        {
+          "id": "d",
+          "text": "It's dancing."
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Tuyệt vời! Mary nói \"I like cooking.\" nên sở thích của bạn ấy là nấu ăn (cooking) nhé!"
+    },
+    {
+      "id": "e3-u05-adv-03",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-05",
+      "promptEn": "Fill in the missing word.",
+      "promptVi": "Điền 1 từ còn thiếu vào câu nói về sở thích nhé!",
+      "sentenceWithBlank": "I ___ cooking.",
+      "acceptedAnswers": [
+        "like"
+      ],
+      "explanationVi": "Chính xác! \"I like cooking.\" nghĩa là \"Mình thích nấu ăn.\"."
+    },
+    {
+      "id": "e3-u05-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-05",
+      "promptEn": "Complete the question.",
+      "promptVi": "Điền từ còn thiếu vào câu hỏi về sở thích nhé!",
+      "sentenceWithBlank": "___ your hobby? — It's drawing.",
+      "acceptedAnswers": [
+        "What's",
+        "What is"
+      ],
+      "explanationVi": "Rất giỏi! Câu hỏi đầy đủ là \"What's your hobby?\" hoặc \"What is your hobby?\"."
+    },
+    {
+      "id": "e3-u05-adv-05",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-05",
+      "promptEn": "Reorder the words to make a question.",
+      "promptVi": "Sắp xếp các từ thành câu hỏi về sở thích nhé!",
+      "hintVi": "Sở thích của bạn là gì?",
+      "chunks": [
+        "your",
+        "hobby?",
+        "What's"
+      ],
+      "acceptedSentences": [
+        "What's your hobby?",
+        "What is your hobby?"
+      ],
+      "explanationVi": "Xuất sắc! Câu hỏi đúng là \"What's your hobby?\"."
+    },
+    {
+      "id": "e3-u05-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-05",
+      "promptEn": "Reorder the words to make a full sentence.",
+      "promptVi": "Sắp xếp các từ thành câu nói về sở thích nhé!",
+      "hintVi": "Mình thích vẽ tô màu.",
+      "chunks": [
+        "painting.",
+        "like",
+        "I"
+      ],
+      "acceptedSentences": [
+        "I like painting."
+      ],
+      "explanationVi": "Con làm tốt lắm! Câu đúng là \"I like painting.\"."
+    }
+  ],
+  "guided": {
+    "lessons": {
+      "e3-u05-l1-p1": {
+        "title": "Hỏi và trả lời về sở thích (It's ...)",
+        "question": "What's your hobby?",
+        "answer": "It's [sở thích].",
+        "tip": "Hỏi \"What's your hobby?\" và trả lời ngắn gọn \"It's + hoạt động thêm -ing.\".",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Sở thích của bạn là gì?",
+            "answerVi": "Đó là ca hát.",
+            "labelVi": "ca hát",
+            "questionHighlight": "hobby",
+            "answerHighlight": "singing",
+            "speakingCueVi": "Nói sở thích của con là ca hát: \"It's singing.\" nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Sở thích của bạn là gì?",
+            "answerVi": "Đó là vẽ tranh.",
+            "labelVi": "vẽ",
+            "questionHighlight": "hobby",
+            "answerHighlight": "drawing",
+            "speakingCueVi": "Nói sở thích của con là vẽ tranh: \"It's drawing.\" nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Sở thích của bạn là gì?",
+            "answerVi": "Đó là nhảy múa.",
+            "labelVi": "nhảy, múa",
+            "questionHighlight": "hobby",
+            "answerHighlight": "dancing",
+            "speakingCueVi": "Nói sở thích của con là nhảy múa: \"It's dancing.\" nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Sở thích của bạn là gì?",
+            "answerVi": "Đó là bơi lội.",
+            "labelVi": "bơi lội",
+            "questionHighlight": "hobby",
+            "answerHighlight": "swimming",
+            "speakingCueVi": "Nói sở thích của con là bơi lội: \"It's swimming.\" nhé!"
+          }
+        }
+      },
+      "e3-u05-l2-p1": {
+        "title": "Hỏi và nói sở thích với I like ...",
+        "question": "What's your hobby?",
+        "answer": "I like [sở thích].",
+        "tip": "Con có thể trả lời \"I like + hoạt động thêm -ing.\" để nói điều mình thích làm nhé!",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Sở thích của bạn là gì?",
+            "answerVi": "Mình thích chạy bộ.",
+            "labelVi": "chạy",
+            "questionHighlight": "hobby",
+            "answerHighlight": "running",
+            "speakingCueVi": "Nói con thích chạy bộ: \"I like running.\" thật vui nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Sở thích của bạn là gì?",
+            "answerVi": "Mình thích vẽ tô màu.",
+            "labelVi": "vẽ, tô màu",
+            "questionHighlight": "hobby",
+            "answerHighlight": "painting",
+            "speakingCueVi": "Nói con thích vẽ tô màu: \"I like painting.\" nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Sở thích của bạn là gì?",
+            "answerVi": "Mình thích đi bộ.",
+            "labelVi": "đi bộ",
+            "questionHighlight": "hobby",
+            "answerHighlight": "walking",
+            "speakingCueVi": "Nói con thích đi bộ: \"I like walking.\" nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Sở thích của bạn là gì?",
+            "answerVi": "Mình thích nấu ăn.",
+            "labelVi": "nấu ăn",
+            "questionHighlight": "hobby",
+            "answerHighlight": "cooking",
+            "speakingCueVi": "Nói con thích nấu ăn: \"I like cooking.\" thật tự tin nhé!"
+          }
+        }
+      }
+    }
+  }
+}

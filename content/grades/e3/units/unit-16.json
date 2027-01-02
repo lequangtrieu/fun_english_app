@@ -1,0 +1,827 @@
+{
+  "id": "unit-16",
+  "grade": "e3",
+  "semester": "hk2",
+  "number": 16,
+  "titleEn": "My pets",
+  "titleVi": "Thú cưng của mình",
+  "summaryVi": "Học từ vựng về các loài thú cưng (chim, vẹt, thỏ, mèo) và cách hỏi đáp bạn có thú cưng nào không cùng số lượng của chúng.",
+  "icon": "🐾",
+  "themeColor": "#0EA5E9",
+  "vocab": [
+    {
+      "id": "e3-u16-birds",
+      "word": "birds",
+      "partOfSpeech": "n",
+      "ipa": "/bɜːdz/",
+      "meaningVi": "những con chim",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-16/bird.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-16/birds.mp3",
+      "exampleEn": "Do you have any birds?",
+      "exampleVi": "Bạn có nuôi con chim nào không?",
+      "tags": [
+        "hk2",
+        "unit-16"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-16/l1-p01.mp3"
+    },
+    {
+      "id": "e3-u16-parrots",
+      "word": "parrots",
+      "partOfSpeech": "n",
+      "ipa": "/ˈpærəts/",
+      "meaningVi": "những con vẹt",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-16/parrot.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-16/parrots.mp3",
+      "exampleEn": "Do you have any parrots?",
+      "exampleVi": "Bạn có nuôi con vẹt nào không?",
+      "tags": [
+        "hk2",
+        "unit-16"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-16/l1-p03.mp3"
+    },
+    {
+      "id": "e3-u16-rabbits",
+      "word": "rabbits",
+      "partOfSpeech": "n",
+      "ipa": "/ˈræbɪts/",
+      "meaningVi": "những con thỏ",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-16/rabbit.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-16/rabbits.mp3",
+      "exampleEn": "Do you have any rabbits?",
+      "exampleVi": "Bạn có nuôi con thỏ nào không?",
+      "tags": [
+        "hk2",
+        "unit-16"
+      ]
+    },
+    {
+      "id": "e3-u16-cats",
+      "word": "cats",
+      "partOfSpeech": "n",
+      "ipa": "/kæts/",
+      "meaningVi": "những con mèo",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-16/cat.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-16/cats.mp3",
+      "exampleEn": "Do you have any cats?",
+      "exampleVi": "Bạn có nuôi con mèo nào không?",
+      "tags": [
+        "hk2",
+        "unit-16"
+      ]
+    },
+    {
+      "id": "e3-u16-parrots-l2",
+      "word": "parrots",
+      "partOfSpeech": "n",
+      "ipa": "/ˈpærəts/",
+      "meaningVi": "những con vẹt",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-16/parrot.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-16/parrots.mp3",
+      "exampleEn": "How many parrots do you have?",
+      "exampleVi": "Bạn có bao nhiêu con vẹt?",
+      "tags": [
+        "hk2",
+        "unit-16"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-16/l2-p01.mp3"
+    },
+    {
+      "id": "e3-u16-some",
+      "word": "some",
+      "partOfSpeech": "det",
+      "ipa": "/sʌm/",
+      "meaningVi": "một vài",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-16/some.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-16/some.mp3",
+      "exampleEn": "I have some.",
+      "exampleVi": "Mình có một vài con.",
+      "tags": [
+        "hk2",
+        "unit-16"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-16/l2-p02.mp3"
+    },
+    {
+      "id": "e3-u16-many",
+      "word": "many",
+      "partOfSpeech": "det",
+      "ipa": "/ˈmeni/",
+      "meaningVi": "nhiều",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-16/many.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-16/many.mp3",
+      "exampleEn": "I have many.",
+      "exampleVi": "Mình có nhiều con.",
+      "tags": [
+        "hk2",
+        "unit-16"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-16/l2-p01.mp3"
+    },
+    {
+      "id": "e3-u16-dogs-some",
+      "word": "dogs / some",
+      "partOfSpeech": "det",
+      "ipa": "/sʌm/",
+      "meaningVi": "những con chó / một vài",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-16/some.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-16/dogs-some.mp3",
+      "exampleEn": "How many dogs do you have? – I have some.",
+      "exampleVi": "Bạn có bao nhiêu con chó? – Mình có một vài con.",
+      "tags": [
+        "hk2",
+        "unit-16"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e3-u16-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi và trả lời xem bạn có nuôi thú cưng nào không",
+      "questionTemplate": "Do you have any _______?",
+      "answerTemplate": "Yes, I do. / No, I don't.",
+      "grammarTipVi": "Sau \"Do you have any ...?\" luôn dùng danh từ số nhiều (thêm -s như birds, parrots, rabbits, cats). Có thì trả lời \"Yes, I do.\", không có thì trả lời \"No, I don't.\".",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "birds",
+              "vi": "những con chim",
+              "questionEn": "Do you have any birds?",
+              "answerEn": "Yes, I do.",
+              "imageUrl": "/media/e3/vocab/unit-16/bird.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-16/l1-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-16/l1-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "parrots",
+              "vi": "những con vẹt",
+              "questionEn": "Do you have any parrots?",
+              "answerEn": "No, I don't.",
+              "imageUrl": "/media/e3/vocab/unit-16/parrot.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-16/l1-p04.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-16/l1-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "rabbits",
+              "vi": "những con thỏ",
+              "questionEn": "Do you have any rabbits?",
+              "answerEn": "Yes, I do.",
+              "imageUrl": "/media/e3/vocab/unit-16/rabbit.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-16/l1-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-16/l1-p01.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "cats",
+              "vi": "những con mèo",
+              "questionEn": "Do you have any cats?",
+              "answerEn": "No, I don't.",
+              "imageUrl": "/media/e3/vocab/unit-16/cat.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-16/l1-p04.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-16/l1-p01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Minh",
+          "gender": "boy",
+          "en": "I have a dog.",
+          "vi": "Mình có một con chó.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-16/l1-d01.mp3"
+        },
+        {
+          "speaker": "Minh",
+          "gender": "boy",
+          "en": "Do you have any dogs?",
+          "vi": "Cậu có nuôi con chó nào không?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-16/l1-d02.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "Yes, I do.",
+          "vi": "Có, mình có.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-16/l1-d03.mp3"
+        },
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "I have two cats.",
+          "vi": "Mình có hai con mèo.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-16/l1-d04.mp3"
+        },
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "Do you have any cats?",
+          "vi": "Cậu có nuôi con mèo nào không?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-16/l1-d05.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "No, I don't.",
+          "vi": "Không, mình không có.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-16/l1-d06.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "I have one dog.",
+          "vi": "Mình có một con chó.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-16/l1-d07.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e3-u16-l2-p1",
+      "lesson": 2,
+      "titleVi": "Hỏi và trả lời về số lượng thú cưng",
+      "questionTemplate": "How many _______ do you have?",
+      "answerTemplate": "I have _______.",
+      "grammarTipVi": "Sau \"How many\" luôn là danh từ số nhiều (parrots, dogs, rabbits). Khi không nói số cụ thể, ta có thể trả lời \"I have some.\" (một vài) hoặc \"I have many.\" (nhiều).",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "parrots",
+              "vi": "những con vẹt",
+              "questionEn": "How many parrots do you have?",
+              "answerEn": "I have some.",
+              "imageUrl": "/media/e3/vocab/unit-16/parrot.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-16/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-16/l2-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "some",
+              "vi": "một vài",
+              "questionEn": "How many dogs do you have?",
+              "answerEn": "I have some.",
+              "imageUrl": "/media/e3/vocab/unit-16/some.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-16/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-16/l2-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "many",
+              "vi": "nhiều",
+              "questionEn": "How many dogs do you have?",
+              "answerEn": "I have many.",
+              "imageUrl": "/media/e3/vocab/unit-16/many.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-16/l2-p04.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-16/l2-p03.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "dogs / some",
+              "vi": "những con chó / một vài",
+              "questionEn": "How many rabbits do you have?",
+              "answerEn": "I have some.",
+              "imageUrl": "/media/e3/vocab/unit-16/some.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-16/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-16/l2-p01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "I have two rabbits.",
+          "vi": "Mình có hai con thỏ.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-16/l2-d01.mp3"
+        },
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "How many rabbits do you have?",
+          "vi": "Cậu có bao nhiêu con thỏ?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-16/l2-d02.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "I have many.",
+          "vi": "Mình có nhiều lắm.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-16/l2-d03.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "gender": "girl",
+          "en": "These are my goldfish.",
+          "vi": "Đây là những con cá vàng của mình.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-16/l2-d04.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "gender": "girl",
+          "en": "How many goldfish do you have?",
+          "vi": "Cậu có bao nhiêu con cá vàng?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-16/l2-d05.mp3"
+        },
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "I have some.",
+          "vi": "Mình có một vài con.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-16/l2-d06.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e3-u16-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-16",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-16/birds.mp3",
+      "transcript": "birds",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e3/vocab/unit-16/many.webp",
+          "label": "many"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e3/vocab/unit-16/some.webp",
+          "label": "dogs / some"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e3/vocab/unit-16/bird.webp",
+          "label": "birds"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"birds\" nghĩa là \"những con chim\"."
+    },
+    {
+      "id": "e3-u16-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-16",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-16/rabbits.mp3",
+      "transcript": "rabbits",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e3/vocab/unit-16/some.webp",
+          "label": "some"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e3/vocab/unit-16/rabbit.webp",
+          "label": "rabbits"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e3/vocab/unit-16/bird.webp",
+          "label": "birds"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"rabbits\" nghĩa là \"những con thỏ\"."
+    },
+    {
+      "id": "e3-u16-std-03",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-16",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-16/birds.mp3",
+      "transcript": "birds",
+      "imageUrl": "/media/e3/vocab/unit-16/bird.webp",
+      "pictureLabel": "birds",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"birds\" (những con chim) khớp với tranh."
+    },
+    {
+      "id": "e3-u16-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-16",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-16/parrots.mp3",
+      "transcript": "parrots",
+      "imageUrl": "/media/e3/vocab/unit-16/cat.webp",
+      "pictureLabel": "cats",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"parrots\" (những con vẹt), còn tranh là \"cats\" (những con mèo)."
+    },
+    {
+      "id": "e3-u16-std-05",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-16",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e3/vocab/unit-16/parrot.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-16/parrots.mp3",
+      "options": [
+        "dogs / some",
+        "parrots",
+        "rabbits",
+        "some"
+      ],
+      "answer": "parrots",
+      "explanationVi": "Bức tranh minh họa cho \"parrots\" (những con vẹt)."
+    },
+    {
+      "id": "e3-u16-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-16",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e3/vocab/unit-16/parrot.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-16/parrots.mp3",
+      "options": [
+        "birds",
+        "parrots",
+        "many",
+        "cats"
+      ],
+      "answer": "parrots",
+      "explanationVi": "Bức tranh minh họa cho \"parrots\" (những con vẹt)."
+    },
+    {
+      "id": "e3-u16-std-07",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-16",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "birds",
+          "right": "những con chim",
+          "leftImageUrl": "/media/e3/vocab/unit-16/bird.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-16/birds.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "parrots",
+          "right": "những con vẹt",
+          "leftImageUrl": "/media/e3/vocab/unit-16/parrot.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-16/parrots.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "rabbits",
+          "right": "những con thỏ",
+          "leftImageUrl": "/media/e3/vocab/unit-16/rabbit.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-16/rabbits.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "cats",
+          "right": "những con mèo",
+          "leftImageUrl": "/media/e3/vocab/unit-16/cat.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-16/cats.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e3-u16-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-16",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "parrots",
+          "right": "những con vẹt",
+          "leftImageUrl": "/media/e3/vocab/unit-16/parrot.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-16/parrots.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "some",
+          "right": "một vài",
+          "leftImageUrl": "/media/e3/vocab/unit-16/some.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-16/some.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "many",
+          "right": "nhiều",
+          "leftImageUrl": "/media/e3/vocab/unit-16/many.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-16/many.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "dogs / some",
+          "right": "những con chó / một vài",
+          "leftImageUrl": "/media/e3/vocab/unit-16/some.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-16/dogs-some.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e3-u16-std-09",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-16",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e3/vocab/unit-16/bird.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-16/birds.mp3",
+      "meaningVi": "những con chim",
+      "answer": "birds",
+      "scrambledLetters": [
+        "i",
+        "b",
+        "d",
+        "r",
+        "s"
+      ],
+      "explanationVi": "Đáp án đúng là \"birds\" (những con chim)."
+    },
+    {
+      "id": "e3-u16-std-10",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-16",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e3/vocab/unit-16/parrot.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-16/parrots.mp3",
+      "meaningVi": "những con vẹt",
+      "answer": "parrots",
+      "scrambledLetters": [
+        "a",
+        "r",
+        "s",
+        "o",
+        "t",
+        "p",
+        "r"
+      ],
+      "explanationVi": "Đáp án đúng là \"parrots\" (những con vẹt)."
+    },
+    {
+      "id": "e3-u16-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-16",
+      "promptEn": "Choose the best answer.",
+      "promptVi": "Chọn câu trả lời phù hợp nhất với câu hỏi của Minh nhé!",
+      "questionText": "Minh: Do you have any cats?\nMai: ___________________",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yes, I am."
+        },
+        {
+          "id": "b",
+          "text": "No, I don't."
+        },
+        {
+          "id": "c",
+          "text": "It's a cat."
+        },
+        {
+          "id": "d",
+          "text": "I'm fine."
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Giỏi lắm! Câu hỏi bắt đầu bằng \"Do you have...?\" thì trả lời bằng \"Yes, I do.\" hoặc \"No, I don't.\" nhé!"
+    },
+    {
+      "id": "e3-u16-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-16",
+      "promptEn": "Read and choose the correct answer.",
+      "promptVi": "Đọc đoạn hội thoại ngắn và chọn đáp án đúng nha!",
+      "questionText": "Ben: I have two rabbits. How many rabbits do you have, Lucy?\nLucy: I have many.\n→ How many rabbits does Ben have?",
+      "options": [
+        {
+          "id": "a",
+          "text": "One rabbit."
+        },
+        {
+          "id": "b",
+          "text": "Two rabbits."
+        },
+        {
+          "id": "c",
+          "text": "Many rabbits."
+        },
+        {
+          "id": "d",
+          "text": "No rabbits."
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Con đọc rất kỹ! Ben nói \"I have two rabbits.\", còn Lucy mới có \"many\" (nhiều)."
+    },
+    {
+      "id": "e3-u16-adv-03",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-16",
+      "promptEn": "Complete the question.",
+      "promptVi": "Điền 1 từ tiếng Anh còn thiếu vào chỗ trống nhé!",
+      "sentenceWithBlank": "Do you have ___ birds?",
+      "acceptedAnswers": [
+        "any"
+      ],
+      "explanationVi": "Xuất sắc! Trong câu hỏi \"Do you have any + thú cưng số nhiều?\", ta dùng từ \"any\" (nào)."
+    },
+    {
+      "id": "e3-u16-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-16",
+      "promptEn": "Complete the question.",
+      "promptVi": "Điền 1 từ để hỏi về số lượng thú cưng nhé!",
+      "sentenceWithBlank": "How ___ parrots do you have?",
+      "acceptedAnswers": [
+        "many"
+      ],
+      "explanationVi": "Tuyệt vời! Cụm \"How many\" dùng để hỏi số lượng (bao nhiêu)."
+    },
+    {
+      "id": "e3-u16-adv-05",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-16",
+      "promptEn": "Reorder the words to make a correct question.",
+      "promptVi": "Sắp xếp các từ thành câu hỏi hoàn chỉnh nhé!",
+      "hintVi": "Bạn có nuôi con thỏ nào không?",
+      "chunks": [
+        "rabbits?",
+        "you",
+        "any",
+        "Do",
+        "have"
+      ],
+      "acceptedSentences": [
+        "Do you have any rabbits?"
+      ],
+      "explanationVi": "Chuẩn rồi! Mẫu câu hỏi: \"Do you have any rabbits?\""
+    },
+    {
+      "id": "e3-u16-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-16",
+      "promptEn": "Reorder the words to make a correct question.",
+      "promptVi": "Sắp xếp các từ thành câu hỏi số lượng đúng nhé!",
+      "hintVi": "Bạn có bao nhiêu con vẹt?",
+      "chunks": [
+        "parrots",
+        "do",
+        "How",
+        "have?",
+        "many",
+        "you"
+      ],
+      "acceptedSentences": [
+        "How many parrots do you have?"
+      ],
+      "explanationVi": "Giỏi quá! Mẫu câu hỏi số lượng: \"How many parrots do you have?\""
+    }
+  ],
+  "guided": {
+    "lessons": {
+      "e3-u16-l1-p1": {
+        "title": "Hỏi xem bạn có nuôi thú cưng nào không",
+        "question": "Do you have any [thú cưng số nhiều]?",
+        "answer": "Yes, I do. / No, I don't.",
+        "tip": "Nhớ thêm -s vào tên thú cưng sau \"any\" (birds, parrots, rabbits, cats). Có nuôi thì đáp \"Yes, I do.\", không có thì đáp \"No, I don't.\".",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Bạn có nuôi con chim nào không?",
+            "answerVi": "Có, mình có.",
+            "labelVi": "những con chim",
+            "questionHighlight": "birds",
+            "answerHighlight": "Yes, I do.",
+            "speakingCueVi": "Bạn hỏi con có nuôi chim không. Con thử nói \"Yes, I do.\" nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Bạn có nuôi con vẹt nào không?",
+            "answerVi": "Không, mình không có.",
+            "labelVi": "những con vẹt",
+            "questionHighlight": "parrots",
+            "answerHighlight": "No, I don't.",
+            "speakingCueVi": "Bạn hỏi con có nuôi vẹt không. Con thử nói \"No, I don't.\" nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Bạn có nuôi con thỏ nào không?",
+            "answerVi": "Có, mình có.",
+            "labelVi": "những con thỏ",
+            "questionHighlight": "rabbits",
+            "answerHighlight": "Yes, I do.",
+            "speakingCueVi": "Bạn hỏi con có nuôi thỏ không. Con thử nói \"Yes, I do.\" nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Bạn có nuôi con mèo nào không?",
+            "answerVi": "Không, mình không có.",
+            "labelVi": "những con mèo",
+            "questionHighlight": "cats",
+            "answerHighlight": "No, I don't.",
+            "speakingCueVi": "Bạn hỏi con có nuôi mèo không. Con thử nói \"No, I don't.\" nhé!"
+          }
+        }
+      },
+      "e3-u16-l2-p1": {
+        "title": "Hỏi và trả lời về số lượng thú cưng",
+        "question": "How many [thú cưng số nhiều] do you have?",
+        "answer": "I have [some / many].",
+        "tip": "Dùng \"I have some.\" khi có một vài con và \"I have many.\" khi có nhiều con nhé!",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Bạn có bao nhiêu con vẹt?",
+            "answerVi": "Mình có một vài con.",
+            "labelVi": "những con vẹt",
+            "questionHighlight": "parrots",
+            "answerHighlight": "some",
+            "speakingCueVi": "Con trả lời mình có một vài con vẹt bằng câu \"I have some.\" nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Bạn có bao nhiêu con chó?",
+            "answerVi": "Mình có một vài con.",
+            "labelVi": "một vài",
+            "questionHighlight": "dogs",
+            "answerHighlight": "some",
+            "speakingCueVi": "Con nói mình có một vài con chó: \"I have some.\""
+          },
+          "opt-3": {
+            "questionVi": "Bạn có bao nhiêu con chó?",
+            "answerVi": "Mình có nhiều con.",
+            "labelVi": "nhiều",
+            "questionHighlight": "dogs",
+            "answerHighlight": "many",
+            "speakingCueVi": "Con nói mình có nhiều con chó: \"I have many.\""
+          },
+          "opt-4": {
+            "questionVi": "Bạn có bao nhiêu con thỏ?",
+            "answerVi": "Mình có một vài con.",
+            "labelVi": "những con thỏ / một vài",
+            "questionHighlight": "rabbits",
+            "answerHighlight": "some",
+            "speakingCueVi": "Con nói mình có một vài con thỏ: \"I have some.\""
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,812 @@
+{
+  "id": "unit-11",
+  "grade": "e4",
+  "semester": "hk2",
+  "number": 11,
+  "titleEn": "My home",
+  "titleVi": "Ngôi nhà của mình",
+  "summaryVi": "Hỏi và trả lời về địa chỉ nơi ở (tên phố, tên đường, số nhà) và miêu tả đặc điểm nơi mình sống (đông đúc, yên tĩnh, ồn ào, rộng lớn).",
+  "icon": "🏠",
+  "themeColor": "#1CB0F6",
+  "vocab": [
+    {
+      "id": "e4-u11-in-tran-hung-dao-street",
+      "word": "in Tran Hung Dao Street",
+      "partOfSpeech": "phrase",
+      "ipa": "/ɪn træn hʌŋ daʊ striːt/",
+      "meaningVi": "ở phố Trần Hưng Đạo",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-11/street.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-11/in-tran-hung-dao-street.mp3",
+      "exampleEn": "I live in Tran Hung Dao Street.",
+      "exampleVi": "Mình sống ở phố Trần Hưng Đạo.",
+      "tags": [
+        "hk2",
+        "unit-11"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-11/l1-p02.mp3"
+    },
+    {
+      "id": "e4-u11-in-quang-trung-road",
+      "word": "in Quang Trung Road",
+      "partOfSpeech": "phrase",
+      "ipa": "/ɪn kwæŋ trʌŋ rəʊd/",
+      "meaningVi": "ở đường Quang Trung",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-11/road.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-11/in-quang-trung-road.mp3",
+      "exampleEn": "I live in Quang Trung Road.",
+      "exampleVi": "Mình sống ở đường Quang Trung.",
+      "tags": [
+        "hk2",
+        "unit-11"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-11/l1-p04.mp3"
+    },
+    {
+      "id": "e4-u11-at-81-tran-hung-dao-street",
+      "word": "at 81 Tran Hung Dao Street",
+      "partOfSpeech": "phrase",
+      "ipa": "/æt ˈeɪti wʌn træn hʌŋ daʊ striːt/",
+      "meaningVi": "ở số 81 phố Trần Hưng Đạo",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-11/street.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-11/at-81-tran-hung-dao-street.mp3",
+      "exampleEn": "I live at 81 Tran Hung Dao Street.",
+      "exampleVi": "Mình sống ở số 81 phố Trần Hưng Đạo.",
+      "tags": [
+        "hk2",
+        "unit-11"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-11/l1-p06.mp3"
+    },
+    {
+      "id": "e4-u11-at-9-quang-trung-road",
+      "word": "at 9 Quang Trung Road",
+      "partOfSpeech": "phrase",
+      "ipa": "/æt naɪn kwæŋ trʌŋ rəʊd/",
+      "meaningVi": "ở số 9 đường Quang Trung",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-11/road.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-11/at-9-quang-trung-road.mp3",
+      "exampleEn": "I live at 9 Quang Trung Road.",
+      "exampleVi": "Mình sống ở số 9 đường Quang Trung.",
+      "tags": [
+        "hk2",
+        "unit-11"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-11/l1-p08.mp3"
+    },
+    {
+      "id": "e4-u11-busy-street",
+      "word": "busy street",
+      "partOfSpeech": "n",
+      "ipa": "/ˈbɪzi striːt/",
+      "meaningVi": "con phố đông đúc",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-11/busy.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-11/busy-street.mp3",
+      "exampleEn": "It's a busy street.",
+      "exampleVi": "Đó là một con phố đông đúc.",
+      "tags": [
+        "hk2",
+        "unit-11"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-11/l2-p02.mp3"
+    },
+    {
+      "id": "e4-u11-quiet-village",
+      "word": "quiet village",
+      "partOfSpeech": "n",
+      "ipa": "/ˈkwaɪət ˈvɪlɪdʒ/",
+      "meaningVi": "ngôi làng yên tĩnh",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-11/quiet.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-11/quiet-village.mp3",
+      "exampleEn": "It's a quiet village.",
+      "exampleVi": "Đó là một ngôi làng yên tĩnh.",
+      "tags": [
+        "hk2",
+        "unit-11"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-11/l2-p04.mp3"
+    },
+    {
+      "id": "e4-u11-noisy-road",
+      "word": "noisy road",
+      "partOfSpeech": "n",
+      "ipa": "/ˈnɔɪzi rəʊd/",
+      "meaningVi": "con đường ồn ào",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-11/noisy.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-11/noisy-road.mp3",
+      "exampleEn": "It's a noisy road.",
+      "exampleVi": "Đó là một con đường ồn ào.",
+      "tags": [
+        "hk2",
+        "unit-11"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-11/l2-p06.mp3"
+    },
+    {
+      "id": "e4-u11-big-city",
+      "word": "big city",
+      "partOfSpeech": "n",
+      "ipa": "/bɪɡ ˈsɪti/",
+      "meaningVi": "thành phố lớn",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-11/big.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-11/big-city.mp3",
+      "exampleEn": "It's a big city.",
+      "exampleVi": "Đó là một thành phố lớn.",
+      "tags": [
+        "hk2",
+        "unit-11"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-11/l2-p08.mp3"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e4-u11-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi và trả lời về địa chỉ nơi sống",
+      "questionTemplate": "Where do you live?",
+      "answerTemplate": "I live _______.",
+      "grammarTipVi": "Dùng \"in\" khi chỉ có tên phố/đường (in Tran Hung Dao Street) và dùng \"at\" khi có cả số nhà cụ thể (at 81 Tran Hung Dao Street) nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "in Tran Hung Dao Street",
+              "vi": "ở phố Trần Hưng Đạo",
+              "questionEn": "Where do you live?",
+              "answerEn": "I live in Tran Hung Dao Street.",
+              "imageUrl": "/media/e4/vocab/unit-11/street.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-11/l1-p02.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-11/l1-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "in Quang Trung Road",
+              "vi": "ở đường Quang Trung",
+              "questionEn": "Where do you live?",
+              "answerEn": "I live in Quang Trung Road.",
+              "imageUrl": "/media/e4/vocab/unit-11/road.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-11/l1-p04.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-11/l1-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "at 81 Tran Hung Dao Street",
+              "vi": "ở số 81 phố Trần Hưng Đạo",
+              "questionEn": "Where do you live?",
+              "answerEn": "I live at 81 Tran Hung Dao Street.",
+              "imageUrl": "/media/e4/vocab/unit-11/street.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-11/l1-p06.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-11/l1-p05.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "at 9 Quang Trung Road",
+              "vi": "ở số 9 đường Quang Trung",
+              "questionEn": "Where do you live?",
+              "answerEn": "I live at 9 Quang Trung Road.",
+              "imageUrl": "/media/e4/vocab/unit-11/road.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-11/l1-p08.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-11/l1-p07.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Mary",
+          "gender": "girl",
+          "en": "My birthday party is on Sunday.",
+          "vi": "Bữa tiệc sinh nhật của mình diễn ra vào Chủ nhật.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-11/l1-d01.mp3"
+        },
+        {
+          "speaker": "Mary",
+          "gender": "girl",
+          "en": "Can you come to my party?",
+          "vi": "Cậu có thể đến dự tiệc của mình không?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-11/l1-d02.mp3"
+        },
+        {
+          "speaker": "Minh",
+          "gender": "boy",
+          "en": "Yes, I can.",
+          "vi": "Có, mình có thể đến.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-11/l1-d03.mp3"
+        },
+        {
+          "speaker": "Mary",
+          "gender": "girl",
+          "en": "Where do you live?",
+          "vi": "Cậu sống ở đâu?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-11/l1-d04.mp3"
+        },
+        {
+          "speaker": "Minh",
+          "gender": "boy",
+          "en": "I live in Tran Hung Dao Street.",
+          "vi": "Mình sống ở phố Trần Hưng Đạo.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-11/l1-d05.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e4-u11-l2-p1",
+      "lesson": 2,
+      "titleVi": "Hỏi và miêu tả đặc điểm nơi ở",
+      "questionTemplate": "What's the _______ like?",
+      "answerTemplate": "It's _______.",
+      "grammarTipVi": "Mẫu câu \"What's the ... like?\" dùng để hỏi nơi nào đó trông như thế nào. Khi trả lời nhớ đặt tính từ đứng trước danh từ (a busy street, a quiet village) nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "busy street",
+              "vi": "con phố đông đúc",
+              "questionEn": "What's the street like?",
+              "answerEn": "It's a busy street.",
+              "imageUrl": "/media/e4/vocab/unit-11/busy.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-11/l2-p02.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-11/l2-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "quiet village",
+              "vi": "ngôi làng yên tĩnh",
+              "questionEn": "What's the village like?",
+              "answerEn": "It's a quiet village.",
+              "imageUrl": "/media/e4/vocab/unit-11/quiet.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-11/l2-p04.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-11/l2-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "noisy road",
+              "vi": "con đường ồn ào",
+              "questionEn": "What's the road like?",
+              "answerEn": "It's a noisy road.",
+              "imageUrl": "/media/e4/vocab/unit-11/noisy.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-11/l2-p06.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-11/l2-p05.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "big city",
+              "vi": "thành phố lớn",
+              "questionEn": "What's the city like?",
+              "answerEn": "It's a big city.",
+              "imageUrl": "/media/e4/vocab/unit-11/big.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-11/l2-p08.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-11/l2-p07.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "Where do you live?",
+          "vi": "Cậu sống ở đâu?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-11/l2-d01.mp3"
+        },
+        {
+          "speaker": "Minh",
+          "gender": "boy",
+          "en": "I live in Hai Ba Trung Street.",
+          "vi": "Mình sống ở phố Hai Bà Trưng.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-11/l2-d02.mp3"
+        },
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "What's the street like?",
+          "vi": "Con phố đó như thế nào?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-11/l2-d03.mp3"
+        },
+        {
+          "speaker": "Minh",
+          "gender": "boy",
+          "en": "It's a busy street.",
+          "vi": "Đó là một con phố đông đúc.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-11/l2-d04.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e4-u11-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-11",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-11/at-9-quang-trung-road.mp3",
+      "transcript": "at 9 Quang Trung Road",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e4/vocab/unit-11/noisy.webp",
+          "label": "noisy road"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e4/vocab/unit-11/quiet.webp",
+          "label": "quiet village"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e4/vocab/unit-11/road.webp",
+          "label": "at 9 Quang Trung Road"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"at 9 Quang Trung Road\" nghĩa là \"ở số 9 đường Quang Trung\"."
+    },
+    {
+      "id": "e4-u11-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-11",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-11/busy-street.mp3",
+      "transcript": "busy street",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e4/vocab/unit-11/street.webp",
+          "label": "at 81 Tran Hung Dao Street"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e4/vocab/unit-11/big.webp",
+          "label": "big city"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e4/vocab/unit-11/busy.webp",
+          "label": "busy street"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"busy street\" nghĩa là \"con phố đông đúc\"."
+    },
+    {
+      "id": "e4-u11-std-03",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-11",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-11/at-81-tran-hung-dao-street.mp3",
+      "transcript": "at 81 Tran Hung Dao Street",
+      "imageUrl": "/media/e4/vocab/unit-11/street.webp",
+      "pictureLabel": "at 81 Tran Hung Dao Street",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"at 81 Tran Hung Dao Street\" (ở số 81 phố Trần Hưng Đạo) khớp với tranh."
+    },
+    {
+      "id": "e4-u11-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-11",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-11/in-quang-trung-road.mp3",
+      "transcript": "in Quang Trung Road",
+      "imageUrl": "/media/e4/vocab/unit-11/busy.webp",
+      "pictureLabel": "busy street",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"in Quang Trung Road\" (ở đường Quang Trung), còn tranh là \"busy street\" (con phố đông đúc)."
+    },
+    {
+      "id": "e4-u11-std-05",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-11",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e4/vocab/unit-11/busy.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-11/busy-street.mp3",
+      "options": [
+        "busy street",
+        "quiet village",
+        "noisy road",
+        "at 81 Tran Hung Dao Street"
+      ],
+      "answer": "busy street",
+      "explanationVi": "Bức tranh minh họa cho \"busy street\" (con phố đông đúc)."
+    },
+    {
+      "id": "e4-u11-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-11",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e4/vocab/unit-11/road.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-11/at-9-quang-trung-road.mp3",
+      "options": [
+        "busy street",
+        "in Quang Trung Road",
+        "at 9 Quang Trung Road",
+        "at 81 Tran Hung Dao Street"
+      ],
+      "answer": "at 9 Quang Trung Road",
+      "explanationVi": "Bức tranh minh họa cho \"at 9 Quang Trung Road\" (ở số 9 đường Quang Trung)."
+    },
+    {
+      "id": "e4-u11-std-07",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-11",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "in Tran Hung Dao Street",
+          "right": "ở phố Trần Hưng Đạo",
+          "leftImageUrl": "/media/e4/vocab/unit-11/street.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-11/in-tran-hung-dao-street.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "in Quang Trung Road",
+          "right": "ở đường Quang Trung",
+          "leftImageUrl": "/media/e4/vocab/unit-11/road.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-11/in-quang-trung-road.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "at 81 Tran Hung Dao Street",
+          "right": "ở số 81 phố Trần Hưng Đạo",
+          "leftImageUrl": "/media/e4/vocab/unit-11/street.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-11/at-81-tran-hung-dao-street.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "at 9 Quang Trung Road",
+          "right": "ở số 9 đường Quang Trung",
+          "leftImageUrl": "/media/e4/vocab/unit-11/road.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-11/at-9-quang-trung-road.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e4-u11-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-11",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "busy street",
+          "right": "con phố đông đúc",
+          "leftImageUrl": "/media/e4/vocab/unit-11/busy.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-11/busy-street.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "quiet village",
+          "right": "ngôi làng yên tĩnh",
+          "leftImageUrl": "/media/e4/vocab/unit-11/quiet.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-11/quiet-village.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "noisy road",
+          "right": "con đường ồn ào",
+          "leftImageUrl": "/media/e4/vocab/unit-11/noisy.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-11/noisy-road.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "big city",
+          "right": "thành phố lớn",
+          "leftImageUrl": "/media/e4/vocab/unit-11/big.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-11/big-city.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e4-u11-std-09",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-11",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e4/vocab/unit-11/busy.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-11/busy-street.mp3",
+      "meaningVi": "con phố đông đúc",
+      "answer": "busy street",
+      "scrambledLetters": [
+        "e",
+        "b",
+        "u",
+        "r",
+        "s",
+        "y",
+        "s",
+        "t",
+        "e",
+        "t"
+      ],
+      "explanationVi": "Đáp án đúng là \"busy street\" (con phố đông đúc)."
+    },
+    {
+      "id": "e4-u11-std-10",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-11",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e4/vocab/unit-11/quiet.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-11/quiet-village.mp3",
+      "meaningVi": "ngôi làng yên tĩnh",
+      "answer": "quiet village",
+      "scrambledLetters": [
+        "i",
+        "t",
+        "e",
+        "g",
+        "l",
+        "l",
+        "a",
+        "q",
+        "v",
+        "u",
+        "i",
+        "e"
+      ],
+      "explanationVi": "Đáp án đúng là \"quiet village\" (ngôi làng yên tĩnh)."
+    },
+    {
+      "id": "e4-u11-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-11",
+      "promptEn": "Choose the correct preposition.",
+      "promptVi": "Chọn giới từ đúng để điền vào câu chỉ địa chỉ có số nhà nhé!",
+      "questionText": "Minh lives _____ 81 Tran Hung Dao Street.",
+      "options": [
+        {
+          "id": "a",
+          "text": "at"
+        },
+        {
+          "id": "b",
+          "text": "in"
+        },
+        {
+          "id": "c",
+          "text": "on"
+        },
+        {
+          "id": "d",
+          "text": "to"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Giỏi lắm! Khi địa chỉ có số nhà cụ thể (81 Tran Hung Dao Street), ta luôn dùng giới từ \"at\" nhé!"
+    },
+    {
+      "id": "e4-u11-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-11",
+      "promptEn": "Read the dialogue and choose the best answer.",
+      "promptVi": "Đọc đoạn hội thoại ngắn và chọn câu trả lời đúng nhất nhé!",
+      "questionText": "Bill: Where do you live, Mai?\nMai: I live in a small village. It's very quiet.\n→ What's Mai's village like?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It's a busy street."
+        },
+        {
+          "id": "b",
+          "text": "It's a quiet village."
+        },
+        {
+          "id": "c",
+          "text": "It's a noisy road."
+        },
+        {
+          "id": "d",
+          "text": "It's a big city."
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Tuyệt vời! Mai nói ngôi làng của bạn ấy rất yên tĩnh (very quiet), nên đáp án là \"It's a quiet village.\"!"
+    },
+    {
+      "id": "e4-u11-adv-03",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-11",
+      "promptEn": "Type the missing word to complete the question.",
+      "promptVi": "Gõ 1 từ tiếng Anh còn thiếu để hoàn thành câu hỏi về địa chỉ nhé!",
+      "sentenceWithBlank": "_____ do you live? — I live in Quang Trung Road.",
+      "acceptedAnswers": [
+        "Where",
+        "where"
+      ],
+      "explanationVi": "Chính xác! Để hỏi nơi sống của ai đó, ta dùng từ để hỏi \"Where\": \"Where do you live?\"."
+    },
+    {
+      "id": "e4-u11-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-11",
+      "promptEn": "Type the missing word to complete the question.",
+      "promptVi": "Gõ 1 từ tiếng Anh còn thiếu để hoàn thành câu hỏi miêu tả nhé!",
+      "sentenceWithBlank": "What's the city _____? — It's a big city.",
+      "acceptedAnswers": [
+        "like"
+      ],
+      "explanationVi": "Xuất sắc! Mẫu câu hỏi miêu tả đặc điểm nơi chốn là \"What's the + nơi chốn + like?\"."
+    },
+    {
+      "id": "e4-u11-adv-05",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-11",
+      "promptEn": "Reorder the words to make a correct sentence.",
+      "promptVi": "Sắp xếp các từ thành câu nói về địa chỉ nhà đúng nhé!",
+      "hintVi": "Mình sống ở số 9 đường Quang Trung.",
+      "chunks": [
+        "at",
+        "live",
+        "Quang Trung Road.",
+        "I",
+        "9"
+      ],
+      "acceptedSentences": [
+        "I live at 9 Quang Trung Road."
+      ],
+      "explanationVi": "Rất tốt! Câu hoàn chỉnh là: \"I live at 9 Quang Trung Road.\"."
+    },
+    {
+      "id": "e4-u11-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-11",
+      "promptEn": "Reorder the words to make a correct sentence.",
+      "promptVi": "Sắp xếp các từ thành câu hỏi miêu tả con phố nhé!",
+      "hintVi": "Con phố đó như thế nào?",
+      "chunks": [
+        "the",
+        "like?",
+        "What's",
+        "street"
+      ],
+      "acceptedSentences": [
+        "What's the street like?",
+        "What is the street like?"
+      ],
+      "explanationVi": "Giỏi quá! Câu hỏi đúng là: \"What's the street like?\"."
+    }
+  ],
+  "guided": {
+    "lessons": {
+      "e4-u11-l1-p1": {
+        "title": "Hỏi và trả lời về địa chỉ nơi sống",
+        "question": "Where do you live?",
+        "answer": "I live in [tên phố/đường]. / I live at [số nhà + tên phố/đường].",
+        "tip": "Chỉ có tên phố/đường thì dùng \"in\", có thêm số nhà thì dùng \"at\" nhé!",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Cậu sống ở đâu?",
+            "answerVi": "Mình sống ở phố Trần Hưng Đạo.",
+            "labelVi": "phố Trần Hưng Đạo",
+            "questionHighlight": "Where",
+            "answerHighlight": "in Tran Hung Dao Street",
+            "speakingCueVi": "Nói địa chỉ sống ở phố Trần Hưng Đạo. Con hãy đọc to câu trả lời nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Cậu sống ở đâu?",
+            "answerVi": "Mình sống ở đường Quang Trung.",
+            "labelVi": "đường Quang Trung",
+            "questionHighlight": "Where",
+            "answerHighlight": "in Quang Trung Road",
+            "speakingCueVi": "Nói địa chỉ sống ở đường Quang Trung. Con hãy đọc to câu trả lời nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Cậu sống ở đâu?",
+            "answerVi": "Mình sống ở số 81 phố Trần Hưng Đạo.",
+            "labelVi": "số 81 phố Trần Hưng Đạo",
+            "questionHighlight": "Where",
+            "answerHighlight": "at 81 Tran Hung Dao Street",
+            "speakingCueVi": "Nói địa chỉ có số nhà 81 phố Trần Hưng Đạo (nhớ dùng \"at\"). Con đọc to nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Cậu sống ở đâu?",
+            "answerVi": "Mình sống ở số 9 đường Quang Trung.",
+            "labelVi": "số 9 đường Quang Trung",
+            "questionHighlight": "Where",
+            "answerHighlight": "at 9 Quang Trung Road",
+            "speakingCueVi": "Nói địa chỉ có số nhà 9 đường Quang Trung (nhớ dùng \"at\"). Con đọc to nhé!"
+          }
+        }
+      },
+      "e4-u11-l2-p1": {
+        "title": "Hỏi và miêu tả đặc điểm nơi sống",
+        "question": "What's the [nơi chốn] like?",
+        "answer": "It's a [tính từ + nơi chốn].",
+        "tip": "Dùng \"It's a ...\" và đặt tính từ (busy, quiet, noisy, big) trước danh từ nhé!",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Con phố đó như thế nào?",
+            "answerVi": "Đó là một con phố đông đúc.",
+            "labelVi": "con phố đông đúc",
+            "questionHighlight": "street",
+            "answerHighlight": "a busy street",
+            "speakingCueVi": "Nhìn tranh và miêu tả con phố đông đúc. Con thử đọc to câu trả lời nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Ngôi làng đó như thế nào?",
+            "answerVi": "Đó là một ngôi làng yên tĩnh.",
+            "labelVi": "ngôi làng yên tĩnh",
+            "questionHighlight": "village",
+            "answerHighlight": "a quiet village",
+            "speakingCueVi": "Nhìn tranh và miêu tả ngôi làng yên tĩnh. Con thử đọc to câu trả lời nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Con đường đó như thế nào?",
+            "answerVi": "Đó là một con đường ồn ào.",
+            "labelVi": "con đường ồn ào",
+            "questionHighlight": "road",
+            "answerHighlight": "a noisy road",
+            "speakingCueVi": "Nhìn tranh và miêu tả con đường ồn ào. Con thử đọc to câu trả lời nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Thành phố đó như thế nào?",
+            "answerVi": "Đó là một thành phố lớn.",
+            "labelVi": "thành phố lớn",
+            "questionHighlight": "city",
+            "answerHighlight": "a big city",
+            "speakingCueVi": "Nhìn tranh và miêu tả thành phố lớn. Con thử đọc to câu trả lời nhé!"
+          }
+        }
+      }
+    }
+  }
+}

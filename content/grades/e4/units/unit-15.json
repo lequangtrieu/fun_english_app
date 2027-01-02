@@ -1,0 +1,816 @@
+{
+  "id": "unit-15",
+  "grade": "e4",
+  "semester": "hk2",
+  "number": 15,
+  "titleEn": "My family's weekends",
+  "titleVi": "Cuối tuần của gia đình mình",
+  "summaryVi": "Hỏi và trả lời về địa điểm các thành viên trong gia đình đi vào thứ Bảy và hoạt động họ làm vào Chủ nhật.",
+  "icon": "👨‍👩‍👧‍👦",
+  "themeColor": "#F59E0B",
+  "vocab": [
+    {
+      "id": "e4-u15-sports-centre",
+      "word": "sports centre",
+      "partOfSpeech": "n",
+      "ipa": "/ˈspɔːts sentə/",
+      "meaningVi": "trung tâm thể thao",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-15/sports-centre.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-15/sports-centre.mp3",
+      "exampleEn": "He goes to the sports centre.",
+      "exampleVi": "Anh ấy đi đến trung tâm thể thao.",
+      "tags": [
+        "hk2",
+        "unit-15"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-15/l1-p02.mp3"
+    },
+    {
+      "id": "e4-u15-shopping-centre",
+      "word": "shopping centre",
+      "partOfSpeech": "n",
+      "ipa": "/ˈʃɒpɪŋ sentə/",
+      "meaningVi": "trung tâm mua sắm",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-15/shopping-centre.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-15/shopping-centre.mp3",
+      "exampleEn": "She goes to the shopping centre.",
+      "exampleVi": "Cô ấy đi đến trung tâm mua sắm.",
+      "tags": [
+        "hk2",
+        "unit-15"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-15/l1-p04.mp3"
+    },
+    {
+      "id": "e4-u15-swimming-pool",
+      "word": "swimming pool",
+      "partOfSpeech": "n",
+      "ipa": "/ˈswɪmɪŋ puːl/",
+      "meaningVi": "bể bơi",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-15/swimming-pool.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-15/swimming-pool.mp3",
+      "exampleEn": "He goes to the swimming pool.",
+      "exampleVi": "Anh ấy đi đến bể bơi.",
+      "tags": [
+        "hk2",
+        "unit-15"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-15/l1-p06.mp3"
+    },
+    {
+      "id": "e4-u15-cinema",
+      "word": "cinema",
+      "partOfSpeech": "n",
+      "ipa": "/ˈsɪnəmə/, /ˈsɪnəmɑː/",
+      "meaningVi": "rạp chiếu phim",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-15/cinema.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-15/cinema.mp3",
+      "exampleEn": "She goes to the cinema.",
+      "exampleVi": "Cô ấy đi đến rạp chiếu phim.",
+      "tags": [
+        "hk2",
+        "unit-15"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-15/l1-p08.mp3"
+    },
+    {
+      "id": "e4-u15-cooks-meals",
+      "word": "cooks meals",
+      "partOfSpeech": "v. phr.",
+      "ipa": "/kʊks miːlz/",
+      "meaningVi": "nấu các bữa ăn",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-15/cook-meals.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-15/cooks-meals.mp3",
+      "exampleEn": "She cooks meals.",
+      "exampleVi": "Cô ấy nấu các bữa ăn.",
+      "tags": [
+        "hk2",
+        "unit-15"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-15/l2-p02.mp3"
+    },
+    {
+      "id": "e4-u15-plays-tennis",
+      "word": "plays tennis",
+      "partOfSpeech": "v. phr.",
+      "ipa": "/pleɪz ˈtenɪs/",
+      "meaningVi": "chơi quần vợt",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-15/play-tennis.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-15/plays-tennis.mp3",
+      "exampleEn": "He plays tennis.",
+      "exampleVi": "Anh ấy chơi quần vợt.",
+      "tags": [
+        "hk2",
+        "unit-15"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-15/l2-p04.mp3"
+    },
+    {
+      "id": "e4-u15-watches-films",
+      "word": "watches films",
+      "partOfSpeech": "v. phr.",
+      "ipa": "/ˈwɒtʃɪz fɪlmz/",
+      "meaningVi": "xem phim",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-15/watch-films.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-15/watches-films.mp3",
+      "exampleEn": "He watches films.",
+      "exampleVi": "Anh ấy xem phim.",
+      "tags": [
+        "hk2",
+        "unit-15"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-15/l2-p06.mp3"
+    },
+    {
+      "id": "e4-u15-does-yoga",
+      "word": "does yoga",
+      "partOfSpeech": "v. phr.",
+      "ipa": "/dʌz ˈjəʊɡə/",
+      "meaningVi": "tập yoga",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-15/do-yoga.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-15/does-yoga.mp3",
+      "exampleEn": "She does yoga.",
+      "exampleVi": "Cô ấy tập yoga.",
+      "tags": [
+        "hk2",
+        "unit-15"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-15/l2-p08.mp3"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e4-u15-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi và trả lời về địa điểm đi vào thứ Bảy",
+      "questionTemplate": "Where does he / she go on Saturdays?",
+      "answerTemplate": "He / She goes to the _______.",
+      "grammarTipVi": "Với \"He / She\", động từ \"go\" đổi thành \"goes\". Chú ý chính tả Anh–Anh chuẩn SGK là \"centre\" (sports centre, shopping centre) nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "sports centre",
+              "vi": "trung tâm thể thao",
+              "questionEn": "Where does he go on Saturdays?",
+              "answerEn": "He goes to the sports centre.",
+              "imageUrl": "/media/e4/vocab/unit-15/sports-centre.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-15/l1-p02.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-15/l1-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "shopping centre",
+              "vi": "trung tâm mua sắm",
+              "questionEn": "Where does she go on Saturdays?",
+              "answerEn": "She goes to the shopping centre.",
+              "imageUrl": "/media/e4/vocab/unit-15/shopping-centre.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-15/l1-p04.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-15/l1-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "swimming pool",
+              "vi": "bể bơi",
+              "questionEn": "Where does he go on Saturdays?",
+              "answerEn": "He goes to the swimming pool.",
+              "imageUrl": "/media/e4/vocab/unit-15/swimming-pool.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-15/l1-p06.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-15/l1-p05.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "cinema",
+              "vi": "rạp chiếu phim",
+              "questionEn": "Where does she go on Saturdays?",
+              "answerEn": "She goes to the cinema.",
+              "imageUrl": "/media/e4/vocab/unit-15/cinema.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-15/l1-p08.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-15/l1-p07.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Mary",
+          "gender": "girl",
+          "en": "Where does your father go on Saturdays?",
+          "vi": "Bố cậu đi đâu vào các ngày thứ Bảy?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-15/l1-d01.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "He goes to the gym.",
+          "vi": "Bố mình đi đến phòng tập thể dục.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-15/l1-d02.mp3"
+        },
+        {
+          "speaker": "Mary",
+          "gender": "girl",
+          "en": "What about your mother?",
+          "vi": "Thế còn mẹ cậu thì sao?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-15/l1-d03.mp3"
+        },
+        {
+          "speaker": "Mary",
+          "gender": "girl",
+          "en": "Where does she go on Saturdays?",
+          "vi": "Mẹ cậu đi đâu vào các ngày thứ Bảy?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-15/l1-d04.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "She goes to the shopping centre.",
+          "vi": "Mẹ mình đi đến trung tâm mua sắm.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-15/l1-d05.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e4-u15-l2-p1",
+      "lesson": 2,
+      "titleVi": "Hỏi và trả lời về hoạt động ngày Chủ nhật",
+      "questionTemplate": "What does he / she do on Sundays?",
+      "answerTemplate": "He / She _______.",
+      "grammarTipVi": "Với \"He / She\", nhớ chia động từ thêm \"-s / -es\": cooks, plays, watches, does nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "cooks meals",
+              "vi": "nấu các bữa ăn",
+              "questionEn": "What does she do on Sundays?",
+              "answerEn": "She cooks meals.",
+              "imageUrl": "/media/e4/vocab/unit-15/cook-meals.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-15/l2-p02.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-15/l2-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "plays tennis",
+              "vi": "chơi quần vợt",
+              "questionEn": "What does he do on Sundays?",
+              "answerEn": "He plays tennis.",
+              "imageUrl": "/media/e4/vocab/unit-15/play-tennis.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-15/l2-p04.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-15/l2-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "watches films",
+              "vi": "xem phim",
+              "questionEn": "What does he do on Sundays?",
+              "answerEn": "He watches films.",
+              "imageUrl": "/media/e4/vocab/unit-15/watch-films.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-15/l2-p06.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-15/l2-p05.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "does yoga",
+              "vi": "tập yoga",
+              "questionEn": "What does she do on Sundays?",
+              "answerEn": "She does yoga.",
+              "imageUrl": "/media/e4/vocab/unit-15/do-yoga.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-15/l2-p08.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-15/l2-p07.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "Where does your father go on Sundays?",
+          "vi": "Bố cậu đi đâu vào các ngày Chủ nhật?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-15/l2-d01.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "gender": "girl",
+          "en": "He goes to the sports centre.",
+          "vi": "Bố mình đi đến trung tâm thể thao.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-15/l2-d02.mp3"
+        },
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "What does he do there?",
+          "vi": "Bố cậu làm gì ở đó?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-15/l2-d03.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "gender": "girl",
+          "en": "He plays tennis.",
+          "vi": "Bố mình chơi quần vợt.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-15/l2-d04.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e4-u15-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-15",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-15/sports-centre.mp3",
+      "transcript": "sports centre",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e4/vocab/unit-15/shopping-centre.webp",
+          "label": "shopping centre"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e4/vocab/unit-15/cinema.webp",
+          "label": "cinema"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e4/vocab/unit-15/sports-centre.webp",
+          "label": "sports centre"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"sports centre\" nghĩa là \"trung tâm thể thao\"."
+    },
+    {
+      "id": "e4-u15-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-15",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-15/does-yoga.mp3",
+      "transcript": "does yoga",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e4/vocab/unit-15/do-yoga.webp",
+          "label": "does yoga"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e4/vocab/unit-15/cinema.webp",
+          "label": "cinema"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e4/vocab/unit-15/sports-centre.webp",
+          "label": "sports centre"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"does yoga\" nghĩa là \"tập yoga\"."
+    },
+    {
+      "id": "e4-u15-std-03",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-15",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-15/cinema.mp3",
+      "transcript": "cinema",
+      "imageUrl": "/media/e4/vocab/unit-15/cinema.webp",
+      "pictureLabel": "cinema",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"cinema\" (rạp chiếu phim) khớp với tranh."
+    },
+    {
+      "id": "e4-u15-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-15",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-15/swimming-pool.mp3",
+      "transcript": "swimming pool",
+      "imageUrl": "/media/e4/vocab/unit-15/play-tennis.webp",
+      "pictureLabel": "plays tennis",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"swimming pool\" (bể bơi), còn tranh là \"plays tennis\" (chơi quần vợt)."
+    },
+    {
+      "id": "e4-u15-std-05",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-15",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e4/vocab/unit-15/cook-meals.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-15/cooks-meals.mp3",
+      "options": [
+        "cooks meals",
+        "cinema",
+        "watches films",
+        "swimming pool"
+      ],
+      "answer": "cooks meals",
+      "explanationVi": "Bức tranh minh họa cho \"cooks meals\" (nấu các bữa ăn)."
+    },
+    {
+      "id": "e4-u15-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-15",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e4/vocab/unit-15/cinema.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-15/cinema.mp3",
+      "options": [
+        "cinema",
+        "cooks meals",
+        "watches films",
+        "plays tennis"
+      ],
+      "answer": "cinema",
+      "explanationVi": "Bức tranh minh họa cho \"cinema\" (rạp chiếu phim)."
+    },
+    {
+      "id": "e4-u15-std-07",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-15",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "sports centre",
+          "right": "trung tâm thể thao",
+          "leftImageUrl": "/media/e4/vocab/unit-15/sports-centre.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-15/sports-centre.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "shopping centre",
+          "right": "trung tâm mua sắm",
+          "leftImageUrl": "/media/e4/vocab/unit-15/shopping-centre.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-15/shopping-centre.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "swimming pool",
+          "right": "bể bơi",
+          "leftImageUrl": "/media/e4/vocab/unit-15/swimming-pool.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-15/swimming-pool.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "cinema",
+          "right": "rạp chiếu phim",
+          "leftImageUrl": "/media/e4/vocab/unit-15/cinema.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-15/cinema.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e4-u15-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-15",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "cooks meals",
+          "right": "nấu các bữa ăn",
+          "leftImageUrl": "/media/e4/vocab/unit-15/cook-meals.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-15/cooks-meals.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "plays tennis",
+          "right": "chơi quần vợt",
+          "leftImageUrl": "/media/e4/vocab/unit-15/play-tennis.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-15/plays-tennis.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "watches films",
+          "right": "xem phim",
+          "leftImageUrl": "/media/e4/vocab/unit-15/watch-films.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-15/watches-films.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "does yoga",
+          "right": "tập yoga",
+          "leftImageUrl": "/media/e4/vocab/unit-15/do-yoga.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-15/does-yoga.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e4-u15-std-09",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-15",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e4/vocab/unit-15/sports-centre.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-15/sports-centre.mp3",
+      "meaningVi": "trung tâm thể thao",
+      "answer": "sports centre",
+      "scrambledLetters": [
+        "r",
+        "e",
+        "s",
+        "t",
+        "t",
+        "s",
+        "c",
+        "o",
+        "p",
+        "n",
+        "e",
+        "r"
+      ],
+      "explanationVi": "Đáp án đúng là \"sports centre\" (trung tâm thể thao)."
+    },
+    {
+      "id": "e4-u15-std-10",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-15",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e4/vocab/unit-15/shopping-centre.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-15/shopping-centre.mp3",
+      "meaningVi": "trung tâm mua sắm",
+      "answer": "shopping centre",
+      "scrambledLetters": [
+        "g",
+        "t",
+        "p",
+        "e",
+        "n",
+        "h",
+        "i",
+        "n",
+        "s",
+        "p",
+        "o",
+        "e",
+        "c",
+        "r"
+      ],
+      "explanationVi": "Đáp án đúng là \"shopping centre\" (trung tâm mua sắm)."
+    },
+    {
+      "id": "e4-u15-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-15",
+      "promptEn": "Choose the correct verb form.",
+      "promptVi": "Chọn đúng dạng động từ cho chủ ngữ \"My mother\" nhé!",
+      "questionText": "On Sundays, my mother _____ yoga at home.",
+      "options": [
+        {
+          "id": "a",
+          "text": "do"
+        },
+        {
+          "id": "b",
+          "text": "does"
+        },
+        {
+          "id": "c",
+          "text": "goes"
+        },
+        {
+          "id": "d",
+          "text": "plays"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Giỏi lắm! Tập yoga dùng cụm \"do yoga\", chia với \"my mother\" thành \"does yoga\" nhé!"
+    },
+    {
+      "id": "e4-u15-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-15",
+      "promptEn": "Read the dialogue and choose the best answer.",
+      "promptVi": "Đọc đoạn hội thoại và chọn đúng hoạt động bố của Linh làm vào Chủ nhật nhé!",
+      "questionText": "Ben: Where does your father go on Sundays?\nLinh: He goes to the sports centre. He plays tennis there.\n→ What does Linh's father do at the sports centre?",
+      "options": [
+        {
+          "id": "a",
+          "text": "He cooks meals."
+        },
+        {
+          "id": "b",
+          "text": "He watches films."
+        },
+        {
+          "id": "c",
+          "text": "He plays tennis."
+        },
+        {
+          "id": "d",
+          "text": "He does yoga."
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Tuyệt vời! Linh nói bố bạn ấy chơi quần vợt ở trung tâm thể thao (He plays tennis there) nhé!"
+    },
+    {
+      "id": "e4-u15-adv-03",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-15",
+      "promptEn": "Type the missing verb to complete the sentence.",
+      "promptVi": "Gõ đúng dạng động từ \"go\" cho chủ ngữ \"He\" nhé!",
+      "sentenceWithBlank": "He _____ to the swimming pool on Saturdays.",
+      "acceptedAnswers": [
+        "goes"
+      ],
+      "explanationVi": "Chuẩn rồi! Với chủ ngữ \"He\", động từ \"go\" thêm \"-es\" thành \"goes\" nhé!"
+    },
+    {
+      "id": "e4-u15-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-15",
+      "promptEn": "Type the missing verb to complete the sentence.",
+      "promptVi": "Gõ đúng dạng động từ \"watch\" cho chủ ngữ \"He\" nhé!",
+      "sentenceWithBlank": "On Sundays, he _____ films at the cinema.",
+      "acceptedAnswers": [
+        "watches"
+      ],
+      "explanationVi": "Xuất sắc! Động từ tận cùng bằng \"ch\" khi đi với \"He\" ta thêm \"-es\" thành \"watches\"!"
+    },
+    {
+      "id": "e4-u15-adv-05",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-15",
+      "promptEn": "Reorder the words to make a correct sentence.",
+      "promptVi": "Sắp xếp các từ thành câu nói về nơi đi vào thứ Bảy nhé!",
+      "hintVi": "Cô ấy đi đến trung tâm mua sắm.",
+      "chunks": [
+        "to",
+        "shopping centre.",
+        "She",
+        "the",
+        "goes"
+      ],
+      "acceptedSentences": [
+        "She goes to the shopping centre."
+      ],
+      "explanationVi": "Rất giỏi! Câu hoàn chỉnh là: \"She goes to the shopping centre.\" (chú ý chính tả Anh–Anh \"centre\")."
+    },
+    {
+      "id": "e4-u15-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-15",
+      "promptEn": "Reorder the words to make a correct sentence.",
+      "promptVi": "Sắp xếp các từ thành câu hỏi về hoạt động ngày Chủ nhật nhé!",
+      "hintVi": "Cô ấy làm gì vào các ngày Chủ nhật?",
+      "chunks": [
+        "do",
+        "Sundays?",
+        "What",
+        "she",
+        "on",
+        "does"
+      ],
+      "acceptedSentences": [
+        "What does she do on Sundays?"
+      ],
+      "explanationVi": "Tuyệt lắm! Câu hỏi đúng là: \"What does she do on Sundays?\"."
+    }
+  ],
+  "guided": {
+    "lessons": {
+      "e4-u15-l1-p1": {
+        "title": "Hỏi và trả lời về địa điểm đi vào thứ Bảy",
+        "question": "Where does he / she go on Saturdays?",
+        "answer": "He / She goes to the [địa điểm].",
+        "tip": "Nhớ chia \"go\" thành \"goes\" với \"He / She\" và viết đúng Anh–Anh \"centre\" nhé!",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Anh ấy đi đâu vào các ngày thứ Bảy?",
+            "answerVi": "Anh ấy đi đến trung tâm thể thao.",
+            "labelVi": "trung tâm thể thao",
+            "questionHighlight": "he",
+            "answerHighlight": "sports centre",
+            "speakingCueVi": "Nói anh ấy đi đến trung tâm thể thao. Con đọc to câu trả lời nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Cô ấy đi đâu vào các ngày thứ Bảy?",
+            "answerVi": "Cô ấy đi đến trung tâm mua sắm.",
+            "labelVi": "trung tâm mua sắm",
+            "questionHighlight": "she",
+            "answerHighlight": "shopping centre",
+            "speakingCueVi": "Nói cô ấy đi đến trung tâm mua sắm. Con đọc to câu trả lời nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Anh ấy đi đâu vào các ngày thứ Bảy?",
+            "answerVi": "Anh ấy đi đến bể bơi.",
+            "labelVi": "bể bơi",
+            "questionHighlight": "he",
+            "answerHighlight": "swimming pool",
+            "speakingCueVi": "Nói anh ấy đi đến bể bơi. Con đọc to câu trả lời nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Cô ấy đi đâu vào các ngày thứ Bảy?",
+            "answerVi": "Cô ấy đi đến rạp chiếu phim.",
+            "labelVi": "rạp chiếu phim",
+            "questionHighlight": "she",
+            "answerHighlight": "cinema",
+            "speakingCueVi": "Nói cô ấy đi đến rạp chiếu phim. Con đọc to câu trả lời nhé!"
+          }
+        }
+      },
+      "e4-u15-l2-p1": {
+        "title": "Hỏi và trả lời về hoạt động ngày Chủ nhật",
+        "question": "What does he / she do on Sundays?",
+        "answer": "He / She [hoạt động chia -s / -es].",
+        "tip": "Nhớ chia động từ với \"He / She\": cooks, plays, watches, does nhé!",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Cô ấy làm gì vào các ngày Chủ nhật?",
+            "answerVi": "Cô ấy nấu các bữa ăn.",
+            "labelVi": "nấu các bữa ăn",
+            "questionHighlight": "she",
+            "answerHighlight": "cooks meals",
+            "speakingCueVi": "Nói cô ấy nấu các bữa ăn bằng câu \"She cooks meals.\". Con đọc to nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Anh ấy làm gì vào các ngày Chủ nhật?",
+            "answerVi": "Anh ấy chơi quần vợt.",
+            "labelVi": "chơi quần vợt",
+            "questionHighlight": "he",
+            "answerHighlight": "plays tennis",
+            "speakingCueVi": "Nói anh ấy chơi quần vợt bằng câu \"He plays tennis.\". Con đọc to nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Anh ấy làm gì vào các ngày Chủ nhật?",
+            "answerVi": "Anh ấy xem phim.",
+            "labelVi": "xem phim",
+            "questionHighlight": "he",
+            "answerHighlight": "watches films",
+            "speakingCueVi": "Nói anh ấy xem phim bằng câu \"He watches films.\". Con đọc to nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Cô ấy làm gì vào các ngày Chủ nhật?",
+            "answerVi": "Cô ấy tập yoga.",
+            "labelVi": "tập yoga",
+            "questionHighlight": "she",
+            "answerHighlight": "does yoga",
+            "speakingCueVi": "Nói cô ấy tập yoga bằng câu \"She does yoga.\". Con đọc to nhé!"
+          }
+        }
+      }
+    }
+  }
+}

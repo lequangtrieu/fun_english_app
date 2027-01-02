@@ -1,0 +1,812 @@
+{
+  "id": "unit-09",
+  "grade": "e4",
+  "semester": "hk1",
+  "number": 9,
+  "titleEn": "Our sports day",
+  "titleVi": "Ngày hội thể thao của trường em",
+  "summaryVi": "Hỏi và trả lời xem ngày hội thể thao có diễn ra vào một tháng cụ thể không và hỏi ngày hội thể thao tổ chức vào tháng mấy.",
+  "icon": "🏅",
+  "themeColor": "#F97316",
+  "vocab": [
+    {
+      "id": "e4-u09-june",
+      "word": "June",
+      "partOfSpeech": "n",
+      "ipa": "/dʒuːn/",
+      "meaningVi": "tháng Sáu",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-09/june.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-09/june.mp3",
+      "exampleEn": "Is your sports day in June?",
+      "exampleVi": "Ngày hội thể thao của trường bạn có phải vào tháng Sáu không?",
+      "tags": [
+        "hk1",
+        "unit-09"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-09/l1-p03.mp3"
+    },
+    {
+      "id": "e4-u09-july",
+      "word": "July",
+      "partOfSpeech": "n",
+      "ipa": "/dʒuˈlaɪ/",
+      "meaningVi": "tháng Bảy",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-09/july.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-09/july.mp3",
+      "exampleEn": "No, it isn't. It's in July.",
+      "exampleVi": "Không phải. Nó diễn ra vào tháng Bảy.",
+      "tags": [
+        "hk1",
+        "unit-09"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-09/l1-p06.mp3"
+    },
+    {
+      "id": "e4-u09-august",
+      "word": "August",
+      "partOfSpeech": "n",
+      "ipa": "/ɔːˈɡʌst/",
+      "meaningVi": "tháng Tám",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-09/august.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-09/august.mp3",
+      "exampleEn": "It's in August.",
+      "exampleVi": "Nó diễn ra vào tháng Tám.",
+      "tags": [
+        "hk1",
+        "unit-09"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-09/l1-p09.mp3"
+    },
+    {
+      "id": "e4-u09-may",
+      "word": "May",
+      "partOfSpeech": "n",
+      "ipa": "/meɪ/",
+      "meaningVi": "tháng Năm",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-09/june.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-09/may.mp3",
+      "exampleEn": "Is your sports day in May?",
+      "exampleVi": "Ngày hội thể thao của trường bạn có phải vào tháng Năm không?",
+      "tags": [
+        "hk1",
+        "unit-09"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-09/l1-p01.mp3"
+    },
+    {
+      "id": "e4-u09-september",
+      "word": "September",
+      "partOfSpeech": "n",
+      "ipa": "/sepˈtembə/",
+      "meaningVi": "tháng Chín",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-09/september.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-09/september.mp3",
+      "exampleEn": "It's in September.",
+      "exampleVi": "Nó diễn ra vào tháng Chín.",
+      "tags": [
+        "hk1",
+        "unit-09"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-09/l2-p02.mp3"
+    },
+    {
+      "id": "e4-u09-october",
+      "word": "October",
+      "partOfSpeech": "n",
+      "ipa": "/ɒkˈtəʊbə/",
+      "meaningVi": "tháng Mười",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-09/october.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-09/october.mp3",
+      "exampleEn": "It's in October.",
+      "exampleVi": "Nó diễn ra vào tháng Mười.",
+      "tags": [
+        "hk1",
+        "unit-09"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-09/l2-p04.mp3"
+    },
+    {
+      "id": "e4-u09-november",
+      "word": "November",
+      "partOfSpeech": "n",
+      "ipa": "/nəʊˈvembə/",
+      "meaningVi": "tháng Mười Một",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-09/november.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-09/november.mp3",
+      "exampleEn": "It's in November.",
+      "exampleVi": "Nó diễn ra vào tháng Mười Một.",
+      "tags": [
+        "hk1",
+        "unit-09"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-09/l2-p06.mp3"
+    },
+    {
+      "id": "e4-u09-december",
+      "word": "December",
+      "partOfSpeech": "n",
+      "ipa": "/dɪˈsembə/",
+      "meaningVi": "tháng Mười hai",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-09/december.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-09/december.mp3",
+      "exampleEn": "It's in December.",
+      "exampleVi": "Nó diễn ra vào tháng Mười Hai.",
+      "tags": [
+        "hk1",
+        "unit-09"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-09/l2-p08.mp3"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e4-u09-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi xác nhận ngày hội thể thao vào tháng mấy",
+      "questionTemplate": "Is your sports day in _______?",
+      "answerTemplate": "Yes, it is. / No, it isn't. It's in _______.",
+      "grammarTipVi": "Trước tên các tháng trong năm luôn dùng giới từ \"in\" và viết hoa chữ cái đầu (in May, in June, in July...).",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "May",
+              "vi": "tháng Năm",
+              "questionEn": "Is your sports day in May?",
+              "answerEn": "Yes, it is.",
+              "imageUrl": "/media/e4/vocab/unit-09/june.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-09/l1-p02.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-09/l1-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "June",
+              "vi": "tháng Sáu",
+              "questionEn": "Is your sports day in June?",
+              "answerEn": "Yes, it is.",
+              "imageUrl": "/media/e4/vocab/unit-09/july.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-09/l1-p04.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-09/l1-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "March → July",
+              "vi": "tháng Ba → tháng Bảy",
+              "questionEn": "Is your sports day in March?",
+              "answerEn": "No, it isn't. It's in July.",
+              "imageUrl": "/media/e4/vocab/unit-09/august.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-09/l1-p06.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-09/l1-p05.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "April",
+              "vi": "tháng Tư",
+              "questionEn": "Is your sports day in April?",
+              "answerEn": "No, it isn't.",
+              "imageUrl": "/media/e4/vocab/unit-09/june.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-09/l1-p08.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-09/l1-p07.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "Our sports day is in May.",
+          "vi": "Ngày hội thể thao của trường mình vào tháng Năm.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-09/l1-d01.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "We play many sports and games.",
+          "vi": "Chúng mình chơi rất nhiều môn thể thao và trò chơi.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-09/l1-d02.mp3"
+        },
+        {
+          "speaker": "Nam",
+          "gender": "boy",
+          "en": "Great!",
+          "vi": "Tuyệt quá!",
+          "audioUrl": "/media/e4/audio/dialogues/unit-09/l1-d03.mp3"
+        },
+        {
+          "speaker": "Nam",
+          "gender": "boy",
+          "en": "I like sports.",
+          "vi": "Mình thích thể thao.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-09/l1-d04.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "Is your sports day in May too?",
+          "vi": "Ngày hội thể thao của trường bạn cũng vào tháng Năm à?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-09/l1-d05.mp3"
+        },
+        {
+          "speaker": "Nam",
+          "gender": "boy",
+          "en": "No, it isn't.",
+          "vi": "Không phải đâu.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-09/l1-d06.mp3"
+        },
+        {
+          "speaker": "Nam",
+          "gender": "boy",
+          "en": "It's in April.",
+          "vi": "Nó diễn ra vào tháng Tư.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-09/l1-d07.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e4-u09-l2-p1",
+      "lesson": 2,
+      "titleVi": "Hỏi và trả lời ngày hội thể thao vào tháng mấy",
+      "questionTemplate": "When's your sports day?",
+      "answerTemplate": "It's in _______.",
+      "grammarTipVi": "Dùng \"When's your sports day?\" (When's = When is) để hỏi khi nào tổ chức ngày hội thể thao và trả lời \"It's in + tháng.\" nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "September",
+              "vi": "tháng Chín",
+              "questionEn": "When's your sports day?",
+              "answerEn": "It's in September.",
+              "imageUrl": "/media/e4/vocab/unit-09/september.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-09/l2-p02.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-09/l2-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "October",
+              "vi": "tháng Mười",
+              "questionEn": "When's your sports day?",
+              "answerEn": "It's in October.",
+              "imageUrl": "/media/e4/vocab/unit-09/october.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-09/l2-p04.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-09/l2-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "November",
+              "vi": "tháng Mười Một",
+              "questionEn": "When's your sports day?",
+              "answerEn": "It's in November.",
+              "imageUrl": "/media/e4/vocab/unit-09/november.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-09/l2-p06.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-09/l2-p05.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "December",
+              "vi": "tháng Mười hai",
+              "questionEn": "When's your sports day?",
+              "answerEn": "It's in December.",
+              "imageUrl": "/media/e4/vocab/unit-09/december.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-09/l2-p08.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-09/l2-p07.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Nam",
+          "gender": "boy",
+          "en": "What's that?",
+          "vi": "Kia là gì thế?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-09/l2-d01.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "It's a picture of our sports day.",
+          "vi": "Đó là bức ảnh ngày hội thể thao của trường mình.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-09/l2-d02.mp3"
+        },
+        {
+          "speaker": "Nam",
+          "gender": "boy",
+          "en": "When's your sports day?",
+          "vi": "Ngày hội thể thao của trường bạn vào khi nào?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-09/l2-d03.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "It's in October.",
+          "vi": "Nó diễn ra vào tháng Mười.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-09/l2-d04.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e4-u09-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-09",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-09/august.mp3",
+      "transcript": "August",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e4/vocab/unit-09/november.webp",
+          "label": "November"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e4/vocab/unit-09/august.webp",
+          "label": "August"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e4/vocab/unit-09/july.webp",
+          "label": "July"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"August\" nghĩa là \"tháng Tám\"."
+    },
+    {
+      "id": "e4-u09-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-09",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-09/july.mp3",
+      "transcript": "July",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e4/vocab/unit-09/july.webp",
+          "label": "July"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e4/vocab/unit-09/june.webp",
+          "label": "June"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e4/vocab/unit-09/august.webp",
+          "label": "August"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"July\" nghĩa là \"tháng Bảy\"."
+    },
+    {
+      "id": "e4-u09-std-03",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-09",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-09/august.mp3",
+      "transcript": "August",
+      "imageUrl": "/media/e4/vocab/unit-09/august.webp",
+      "pictureLabel": "August",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"August\" (tháng Tám) khớp với tranh."
+    },
+    {
+      "id": "e4-u09-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-09",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-09/may.mp3",
+      "transcript": "May",
+      "imageUrl": "/media/e4/vocab/unit-09/november.webp",
+      "pictureLabel": "November",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"May\" (tháng Năm), còn tranh là \"November\" (tháng Mười Một)."
+    },
+    {
+      "id": "e4-u09-std-05",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-09",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e4/vocab/unit-09/november.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-09/november.mp3",
+      "options": [
+        "June",
+        "November",
+        "July",
+        "September"
+      ],
+      "answer": "November",
+      "explanationVi": "Bức tranh minh họa cho \"November\" (tháng Mười Một)."
+    },
+    {
+      "id": "e4-u09-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-09",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e4/vocab/unit-09/june.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-09/may.mp3",
+      "options": [
+        "June",
+        "August",
+        "September",
+        "May"
+      ],
+      "answer": "May",
+      "explanationVi": "Bức tranh minh họa cho \"May\" (tháng Năm)."
+    },
+    {
+      "id": "e4-u09-std-07",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-09",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "June",
+          "right": "tháng Sáu",
+          "leftImageUrl": "/media/e4/vocab/unit-09/june.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-09/june.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "July",
+          "right": "tháng Bảy",
+          "leftImageUrl": "/media/e4/vocab/unit-09/july.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-09/july.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "August",
+          "right": "tháng Tám",
+          "leftImageUrl": "/media/e4/vocab/unit-09/august.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-09/august.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "May",
+          "right": "tháng Năm",
+          "leftImageUrl": "/media/e4/vocab/unit-09/june.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-09/may.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e4-u09-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-09",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "September",
+          "right": "tháng Chín",
+          "leftImageUrl": "/media/e4/vocab/unit-09/september.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-09/september.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "October",
+          "right": "tháng Mười",
+          "leftImageUrl": "/media/e4/vocab/unit-09/october.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-09/october.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "November",
+          "right": "tháng Mười Một",
+          "leftImageUrl": "/media/e4/vocab/unit-09/november.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-09/november.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "December",
+          "right": "tháng Mười hai",
+          "leftImageUrl": "/media/e4/vocab/unit-09/december.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-09/december.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e4-u09-std-09",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-09",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e4/vocab/unit-09/june.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-09/june.mp3",
+      "meaningVi": "tháng Sáu",
+      "answer": "June",
+      "scrambledLetters": [
+        "n",
+        "j",
+        "u",
+        "e"
+      ],
+      "explanationVi": "Đáp án đúng là \"June\" (tháng Sáu)."
+    },
+    {
+      "id": "e4-u09-std-10",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-09",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e4/vocab/unit-09/july.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-09/july.mp3",
+      "meaningVi": "tháng Bảy",
+      "answer": "July",
+      "scrambledLetters": [
+        "y",
+        "j",
+        "u",
+        "l"
+      ],
+      "explanationVi": "Đáp án đúng là \"July\" (tháng Bảy)."
+    },
+    {
+      "id": "e4-u09-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-09",
+      "promptEn": "Choose the best answer.",
+      "promptVi": "Chọn câu trả lời phù hợp nhất với câu hỏi của Nam nhé!",
+      "questionText": "Nam: When's your sports day, Lucy?\nLucy: ________________________",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yes, it is."
+        },
+        {
+          "id": "b",
+          "text": "It's in October."
+        },
+        {
+          "id": "c",
+          "text": "I have it on Mondays."
+        },
+        {
+          "id": "d",
+          "text": "It's in the city."
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Giỏi lắm! Câu hỏi \"When's your sports day?\" hỏi tháng tổ chức, nên ta trả lời \"It's in October.\""
+    },
+    {
+      "id": "e4-u09-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-09",
+      "promptEn": "Read the dialogue and choose the correct answer.",
+      "promptVi": "Đọc đoạn hội thoại và chọn đúng tháng tổ chức ngày hội thể thao của Nam nhé!",
+      "questionText": "Lucy: Our sports day is in May. Is your sports day in May too, Nam?\nNam: No, it isn't. It's in April.\n→ When's Nam's sports day?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It's in May."
+        },
+        {
+          "id": "b",
+          "text": "It's in June."
+        },
+        {
+          "id": "c",
+          "text": "It's in April."
+        },
+        {
+          "id": "d",
+          "text": "It's in August."
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Tuyệt vời! Ngày hội thể thao của Lucy vào tháng Năm, còn của Nam vào tháng Tư (It's in April)."
+    },
+    {
+      "id": "e4-u09-adv-03",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-09",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Điền giới từ đúng trước tên tháng vào chỗ trống nhé!",
+      "sentenceWithBlank": "Our sports day is _____ September.",
+      "acceptedAnswers": [
+        "in"
+      ],
+      "explanationVi": "Chính xác! Trước tên các tháng trong năm ta luôn dùng giới từ \"in\"."
+    },
+    {
+      "id": "e4-u09-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-09",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Điền dạng phủ định thích hợp để hoàn thành câu trả lời nhé!",
+      "sentenceWithBlank": "Is your sports day in June? — No, it _____. It's in July.",
+      "acceptedAnswers": [
+        "isn't",
+        "is not"
+      ],
+      "explanationVi": "Xuất sắc! Với câu hỏi \"Is your sports day...?\", khi trả lời \"No\" ta dùng \"No, it isn't.\""
+    },
+    {
+      "id": "e4-u09-adv-05",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-09",
+      "promptEn": "Reorder the words to make a complete question.",
+      "promptVi": "Sắp xếp các từ thành câu hỏi xác nhận tháng tổ chức ngày hội thể thao nhé!",
+      "hintVi": "Ngày hội thể thao của trường bạn có phải vào tháng Tám không?",
+      "chunks": [
+        "your",
+        "in",
+        "Is",
+        "August?",
+        "sports day"
+      ],
+      "acceptedSentences": [
+        "Is your sports day in August?"
+      ],
+      "explanationVi": "Đúng rồi! Câu hỏi hoàn chỉnh là: \"Is your sports day in August?\""
+    },
+    {
+      "id": "e4-u09-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-09",
+      "promptEn": "Reorder the words to make a complete question.",
+      "promptVi": "Sắp xếp các từ thành câu hỏi khi nào có ngày hội thể thao nhé!",
+      "hintVi": "Ngày hội thể thao của trường bạn vào khi nào?",
+      "chunks": [
+        "sports",
+        "When's",
+        "day?",
+        "your"
+      ],
+      "acceptedSentences": [
+        "When's your sports day?",
+        "When is your sports day?"
+      ],
+      "explanationVi": "Giỏi quá! Mẫu câu hỏi chuẩn là: \"When's your sports day?\""
+    }
+  ],
+  "guided": {
+    "lessons": {
+      "e4-u09-l1-p1": {
+        "title": "Hỏi xác nhận tháng tổ chức ngày hội thể thao",
+        "question": "Is your sports day in [tháng]?",
+        "answer": "Yes, it is. / No, it isn't. It's in [tháng].",
+        "tip": "Nhớ dùng in + tháng (viết hoa chữ cái đầu). Nếu đúng trả lời Yes, it is; nếu sai trả lời No, it isn't.",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Ngày hội thể thao của trường bạn có phải vào tháng Năm không?",
+            "answerVi": "Đúng rồi.",
+            "labelVi": "tháng Năm",
+            "questionHighlight": "in May",
+            "answerHighlight": "Yes, it is",
+            "speakingCueVi": "Trả lời xác nhận đúng bằng Yes, it is nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Ngày hội thể thao của trường bạn có phải vào tháng Sáu không?",
+            "answerVi": "Đúng rồi.",
+            "labelVi": "tháng Sáu",
+            "questionHighlight": "in June",
+            "answerHighlight": "Yes, it is",
+            "speakingCueVi": "Trả lời xác nhận đúng bằng Yes, it is nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Ngày hội thể thao của trường bạn có phải vào tháng Ba không?",
+            "answerVi": "Không phải. Nó diễn ra vào tháng Bảy.",
+            "labelVi": "tháng Bảy",
+            "questionHighlight": "in March",
+            "answerHighlight": "in July",
+            "speakingCueVi": "Trả lời phủ định và nêu tháng đúng là tháng Bảy nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Ngày hội thể thao của trường bạn có phải vào tháng Tư không?",
+            "answerVi": "Không phải.",
+            "labelVi": "tháng Tư",
+            "questionHighlight": "in April",
+            "answerHighlight": "No, it isn't",
+            "speakingCueVi": "Trả lời phủ định bằng No, it isn't nhé!"
+          }
+        }
+      },
+      "e4-u09-l2-p1": {
+        "title": "Hỏi và trả lời ngày hội thể thao vào tháng mấy",
+        "question": "When's your sports day?",
+        "answer": "It's in [tháng].",
+        "tip": "Dùng When's (= When is) để hỏi khi nào và trả lời It's in + tên tháng (September, October, November, December).",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Ngày hội thể thao của trường bạn vào khi nào?",
+            "answerVi": "Nó diễn ra vào tháng Chín.",
+            "labelVi": "tháng Chín",
+            "questionHighlight": "sports day",
+            "answerHighlight": "September",
+            "speakingCueVi": "Nhìn tranh và nói ngày hội thể thao vào tháng Chín nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Ngày hội thể thao của trường bạn vào khi nào?",
+            "answerVi": "Nó diễn ra vào tháng Mười.",
+            "labelVi": "tháng Mười",
+            "questionHighlight": "sports day",
+            "answerHighlight": "October",
+            "speakingCueVi": "Nhìn tranh và nói ngày hội thể thao vào tháng Mười nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Ngày hội thể thao của trường bạn vào khi nào?",
+            "answerVi": "Nó diễn ra vào tháng Mười Một.",
+            "labelVi": "tháng Mười Một",
+            "questionHighlight": "sports day",
+            "answerHighlight": "November",
+            "speakingCueVi": "Nhìn tranh và nói ngày hội thể thao vào tháng Mười Một nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Ngày hội thể thao của trường bạn vào khi nào?",
+            "answerVi": "Nó diễn ra vào tháng Mười Hai.",
+            "labelVi": "tháng Mười Hai",
+            "questionHighlight": "sports day",
+            "answerHighlight": "December",
+            "speakingCueVi": "Nhìn tranh và nói ngày hội thể thao vào tháng Mười Hai nhé!"
+          }
+        }
+      }
+    }
+  }
+}

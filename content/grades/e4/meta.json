@@ -1,0 +1,241 @@
+{
+  "id": "e4",
+  "nameVi": "Tiếng Anh Lớp 4",
+  "bookTitle": "Tiếng Anh 4 — Global Success (Tập 1 & Tập 2)",
+  "semesters": [
+    {
+      "id": "hk1",
+      "nameVi": "Học kỳ 1 (Unit 1 – Unit 10)",
+      "unitSlugs": [
+        "unit-01",
+        "unit-02",
+        "unit-03",
+        "unit-04",
+        "unit-05",
+        "unit-06",
+        "unit-07",
+        "unit-08",
+        "unit-09",
+        "unit-10"
+      ]
+    },
+    {
+      "id": "hk2",
+      "nameVi": "Học kỳ 2 (Unit 11 – Unit 20)",
+      "unitSlugs": [
+        "unit-11",
+        "unit-12",
+        "unit-13",
+        "unit-14",
+        "unit-15",
+        "unit-16",
+        "unit-17",
+        "unit-18",
+        "unit-19",
+        "unit-20"
+      ]
+    }
+  ],
+  "units": [
+    {
+      "slug": "unit-01",
+      "number": 1,
+      "semester": "hk1",
+      "titleEn": "My friends",
+      "titleVi": "Bạn bè của mình",
+      "icon": "🌍",
+      "themeColor": "#1CB0F6",
+      "ready": true
+    },
+    {
+      "slug": "unit-02",
+      "number": 2,
+      "semester": "hk1",
+      "titleEn": "Time and daily routines",
+      "titleVi": "Thời gian và thói quen hằng ngày",
+      "icon": "⏰",
+      "themeColor": "#FF8A3D",
+      "ready": true
+    },
+    {
+      "slug": "unit-03",
+      "number": 3,
+      "semester": "hk1",
+      "titleEn": "My week",
+      "titleVi": "Tuần của mình",
+      "icon": "📅",
+      "themeColor": "#58CC02",
+      "ready": true
+    },
+    {
+      "slug": "unit-04",
+      "number": 4,
+      "semester": "hk1",
+      "titleEn": "My birthday party",
+      "titleVi": "Bữa tiệc sinh nhật của mình",
+      "icon": "🎂",
+      "themeColor": "#A855F7",
+      "ready": true
+    },
+    {
+      "slug": "unit-05",
+      "number": 5,
+      "semester": "hk1",
+      "titleEn": "Things we can do",
+      "titleVi": "Những việc chúng mình có thể làm",
+      "icon": "🚴",
+      "themeColor": "#F59E0B",
+      "ready": true
+    },
+    {
+      "slug": "unit-06",
+      "number": 6,
+      "semester": "hk1",
+      "titleEn": "Our school facilities",
+      "titleVi": "Cơ sở vật chất trường em",
+      "icon": "🏫",
+      "themeColor": "#0EA5E9",
+      "ready": true
+    },
+    {
+      "slug": "unit-07",
+      "number": 7,
+      "semester": "hk1",
+      "titleEn": "Our timetables",
+      "titleVi": "Thời khóa biểu của chúng em",
+      "icon": "📅",
+      "themeColor": "#EC4899",
+      "ready": true
+    },
+    {
+      "slug": "unit-08",
+      "number": 8,
+      "semester": "hk1",
+      "titleEn": "My favourite subjects",
+      "titleVi": "Các môn học yêu thích của em",
+      "icon": "🎨",
+      "themeColor": "#10B981",
+      "ready": true
+    },
+    {
+      "slug": "unit-09",
+      "number": 9,
+      "semester": "hk1",
+      "titleEn": "Our sports day",
+      "titleVi": "Ngày hội thể thao của trường em",
+      "icon": "🏅",
+      "themeColor": "#F97316",
+      "ready": true
+    },
+    {
+      "slug": "unit-10",
+      "number": 10,
+      "semester": "hk1",
+      "titleEn": "Our summer holidays",
+      "titleVi": "Kỳ nghỉ hè của chúng em",
+      "icon": "🏖️",
+      "themeColor": "#6366F1",
+      "ready": true
+    },
+    {
+      "slug": "unit-11",
+      "number": 11,
+      "semester": "hk2",
+      "titleEn": "My home",
+      "titleVi": "Ngôi nhà của mình",
+      "icon": "🏠",
+      "themeColor": "#1CB0F6",
+      "ready": true
+    },
+    {
+      "slug": "unit-12",
+      "number": 12,
+      "semester": "hk2",
+      "titleEn": "Jobs",
+      "titleVi": "Nghề nghiệp",
+      "icon": "👩‍⚕️",
+      "themeColor": "#FF8A3D",
+      "ready": true
+    },
+    {
+      "slug": "unit-13",
+      "number": 13,
+      "semester": "hk2",
+      "titleEn": "Appearance",
+      "titleVi": "Ngoại hình",
+      "icon": "🧑",
+      "themeColor": "#58CC02",
+      "ready": true
+    },
+    {
+      "slug": "unit-14",
+      "number": 14,
+      "semester": "hk2",
+      "titleEn": "Daily activities",
+      "titleVi": "Hoạt động hằng ngày",
+      "icon": "⏰",
+      "themeColor": "#A855F7",
+      "ready": true
+    },
+    {
+      "slug": "unit-15",
+      "number": 15,
+      "semester": "hk2",
+      "titleEn": "My family's weekends",
+      "titleVi": "Cuối tuần của gia đình mình",
+      "icon": "👨‍👩‍👧‍👦",
+      "themeColor": "#F59E0B",
+      "ready": true
+    },
+    {
+      "slug": "unit-16",
+      "number": 16,
+      "semester": "hk2",
+      "titleEn": "Weather",
+      "titleVi": "Thời tiết",
+      "icon": "🌤️",
+      "themeColor": "#0EA5E9",
+      "ready": true
+    },
+    {
+      "slug": "unit-17",
+      "number": 17,
+      "semester": "hk2",
+      "titleEn": "In the city",
+      "titleVi": "Trong thành phố",
+      "icon": "🚦",
+      "themeColor": "#EC4899",
+      "ready": true
+    },
+    {
+      "slug": "unit-18",
+      "number": 18,
+      "semester": "hk2",
+      "titleEn": "At the shopping centre",
+      "titleVi": "Ở trung tâm mua sắm",
+      "icon": "🛍️",
+      "themeColor": "#10B981",
+      "ready": true
+    },
+    {
+      "slug": "unit-19",
+      "number": 19,
+      "semester": "hk2",
+      "titleEn": "The animal world",
+      "titleVi": "Thế giới động vật",
+      "icon": "🦁",
+      "themeColor": "#F97316",
+      "ready": true
+    },
+    {
+      "slug": "unit-20",
+      "number": 20,
+      "semester": "hk2",
+      "titleEn": "At summer camp",
+      "titleVi": "Ở trại hè",
+      "icon": "⛺",
+      "themeColor": "#6366F1",
+      "ready": true
+    }
+  ]
+}

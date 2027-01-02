@@ -1,0 +1,804 @@
+{
+  "id": "unit-19",
+  "grade": "e3",
+  "semester": "hk2",
+  "number": 19,
+  "titleEn": "Outdoor activities",
+  "titleVi": "Các hoạt động ngoài trời",
+  "summaryVi": "Học từ vựng về các hoạt động ngoài trời (chơi cầu lông, chạy, vẽ/tô màu, đi bộ, trượt patanh, đạp xe, thả diều, nhảy dây) và cách hỏi đáp bạn ấy đang làm gì.",
+  "icon": "🪁",
+  "themeColor": "#F97316",
+  "vocab": [
+    {
+      "id": "e3-u19-playing-badminton",
+      "word": "playing badminton",
+      "partOfSpeech": "v",
+      "ipa": "/ˈpleɪɪŋ ˈbædmɪntən/",
+      "meaningVi": "đang chơi cầu lông",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-19/playing-badminton.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-19/playing-badminton.mp3",
+      "exampleEn": "She's playing badminton.",
+      "exampleVi": "Bạn ấy đang chơi cầu lông.",
+      "tags": [
+        "hk2",
+        "unit-19"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-19/l1-p01.mp3"
+    },
+    {
+      "id": "e3-u19-running",
+      "word": "running",
+      "partOfSpeech": "v",
+      "ipa": "/ˈrʌnɪŋ/",
+      "meaningVi": "đang chạy",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-19/running.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-19/running.mp3",
+      "exampleEn": "He's running.",
+      "exampleVi": "Bạn ấy đang chạy.",
+      "tags": [
+        "hk2",
+        "unit-19"
+      ]
+    },
+    {
+      "id": "e3-u19-painting",
+      "word": "painting",
+      "partOfSpeech": "v",
+      "ipa": "/ˈpeɪntɪŋ/",
+      "meaningVi": "đang vẽ, tô màu",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-19/painting.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-19/painting.mp3",
+      "exampleEn": "She's painting.",
+      "exampleVi": "Bạn ấy đang vẽ tranh.",
+      "tags": [
+        "hk2",
+        "unit-19"
+      ]
+    },
+    {
+      "id": "e3-u19-walking",
+      "word": "walking",
+      "partOfSpeech": "v",
+      "ipa": "/ˈwɔːkɪŋ/",
+      "meaningVi": "đang đi bộ",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-19/walking.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-19/walking.mp3",
+      "exampleEn": "He's walking.",
+      "exampleVi": "Bạn ấy đang đi bộ.",
+      "tags": [
+        "hk2",
+        "unit-19"
+      ]
+    },
+    {
+      "id": "e3-u19-skating",
+      "word": "skating",
+      "partOfSpeech": "v",
+      "ipa": "/ˈskeɪtɪŋ/",
+      "meaningVi": "đang trượt patanh",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-19/skating.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-19/skating.mp3",
+      "exampleEn": "He's skating.",
+      "exampleVi": "Bạn ấy đang trượt patanh.",
+      "tags": [
+        "hk2",
+        "unit-19"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-19/l2-p02.mp3"
+    },
+    {
+      "id": "e3-u19-cycling",
+      "word": "cycling",
+      "partOfSpeech": "v",
+      "ipa": "/ˈsaɪklɪŋ/",
+      "meaningVi": "đang đạp xe đạp",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-19/cycling.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-19/cycling.mp3",
+      "exampleEn": "She's cycling.",
+      "exampleVi": "Bạn ấy đang đạp xe đạp.",
+      "tags": [
+        "hk2",
+        "unit-19"
+      ]
+    },
+    {
+      "id": "e3-u19-flying-a-kite",
+      "word": "flying a kite",
+      "partOfSpeech": "v",
+      "ipa": "/ˈflaɪɪŋ ə kaɪt/",
+      "meaningVi": "đang thả diều",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-19/flying-a-kite.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-19/flying-a-kite.mp3",
+      "exampleEn": "He's flying a kite.",
+      "exampleVi": "Bạn ấy đang thả diều.",
+      "tags": [
+        "hk2",
+        "unit-19"
+      ]
+    },
+    {
+      "id": "e3-u19-skipping",
+      "word": "skipping",
+      "partOfSpeech": "v",
+      "ipa": "/ˈskɪpɪŋ/",
+      "meaningVi": "đang nhảy dây",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-19/skipping.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-19/skipping.mp3",
+      "exampleEn": "She's skipping.",
+      "exampleVi": "Bạn ấy đang nhảy dây.",
+      "tags": [
+        "hk2",
+        "unit-19"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e3-u19-l1-p1",
+      "lesson": 1,
+      "titleVi": "Nói bạn ấy (nam/nữ) đang làm gì ngoài trời",
+      "questionTemplate": "He's / She's _______.",
+      "answerTemplate": "He's / She's _______.",
+      "grammarTipVi": "Dùng \"He's\" (= He is) cho bạn nam và \"She's\" (= She is) cho bạn nữ, theo sau là động từ thêm -ing. Chú ý gấp đôi phụ âm cuối ở \"running\" và \"skipping\" nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "playing badminton",
+              "vi": "chơi cầu lông",
+              "questionEn": "She's playing badminton.",
+              "answerEn": "She's playing badminton.",
+              "imageUrl": "/media/e3/vocab/unit-19/playing-badminton.webp",
+              "audioUrl": "/media/e3/audio/vocab/unit-19/playing-badminton.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-19/l1-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "running",
+              "vi": "chạy",
+              "questionEn": "He's running.",
+              "answerEn": "He's running.",
+              "imageUrl": "/media/e3/vocab/unit-19/running.webp",
+              "audioUrl": "/media/e3/audio/vocab/unit-19/running.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-19/l1-p01.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "painting",
+              "vi": "vẽ, tô màu",
+              "questionEn": "She's painting.",
+              "answerEn": "She's painting.",
+              "imageUrl": "/media/e3/vocab/unit-19/painting.webp",
+              "audioUrl": "/media/e3/audio/vocab/unit-19/painting.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-19/l1-p01.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "walking",
+              "vi": "đi bộ",
+              "questionEn": "He's walking.",
+              "answerEn": "He's walking.",
+              "imageUrl": "/media/e3/vocab/unit-19/walking.webp",
+              "audioUrl": "/media/e3/audio/vocab/unit-19/walking.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-19/l1-p01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "Look!",
+          "vi": "Nhìn kìa!",
+          "audioUrl": "/media/e3/audio/dialogues/unit-19/l1-d01.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "Nam is running.",
+          "vi": "Nam đang chạy.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-19/l1-d02.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "Yes, he is.",
+          "vi": "Đúng rồi, bạn ấy đang chạy.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-19/l1-d03.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "Look!",
+          "vi": "Nhìn kìa!",
+          "audioUrl": "/media/e3/audio/dialogues/unit-19/l1-d04.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "Linh is painting.",
+          "vi": "Linh đang vẽ tranh.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-19/l1-d05.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "Yes, she is.",
+          "vi": "Đúng rồi, bạn ấy đang vẽ.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-19/l1-d06.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e3-u19-l2-p1",
+      "lesson": 2,
+      "titleVi": "Hỏi và trả lời xem bạn ấy đang làm gì",
+      "questionTemplate": "What's he / she doing?",
+      "answerTemplate": "He's / She's _______.",
+      "grammarTipVi": "Hỏi \"What's he doing?\" thì trả lời \"He's + V-ing.\"; hỏi \"What's she doing?\" thì trả lời \"She's + V-ing.\" (What's = What is).",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "skating",
+              "vi": "trượt patanh",
+              "questionEn": "What's he doing?",
+              "answerEn": "He's skating.",
+              "imageUrl": "/media/e3/vocab/unit-19/skating.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-19/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-19/l2-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "cycling",
+              "vi": "đạp xe đạp",
+              "questionEn": "What's she doing?",
+              "answerEn": "She's cycling.",
+              "imageUrl": "/media/e3/vocab/unit-19/cycling.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-19/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-19/l2-p01.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "flying a kite",
+              "vi": "thả diều",
+              "questionEn": "What's he doing?",
+              "answerEn": "He's flying a kite.",
+              "imageUrl": "/media/e3/vocab/unit-19/flying-a-kite.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-19/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-19/l2-p01.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "skipping",
+              "vi": "nhảy dây",
+              "questionEn": "What's she doing?",
+              "answerEn": "She's skipping.",
+              "imageUrl": "/media/e3/vocab/unit-19/skipping.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-19/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-19/l2-p01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Minh",
+          "gender": "boy",
+          "en": "Where's Bill?",
+          "vi": "Bill đang ở đâu thế?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-19/l2-d01.mp3"
+        },
+        {
+          "speaker": "Mary",
+          "gender": "girl",
+          "en": "He's in the park.",
+          "vi": "Bạn ấy đang ở công viên.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-19/l2-d02.mp3"
+        },
+        {
+          "speaker": "Minh",
+          "gender": "boy",
+          "en": "What's he doing?",
+          "vi": "Bạn ấy đang làm gì thế?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-19/l2-d03.mp3"
+        },
+        {
+          "speaker": "Mary",
+          "gender": "girl",
+          "en": "He's skating.",
+          "vi": "Bạn ấy đang trượt patanh.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-19/l2-d04.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e3-u19-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-19",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-19/skating.mp3",
+      "transcript": "skating",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e3/vocab/unit-19/skating.webp",
+          "label": "skating"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e3/vocab/unit-19/playing-badminton.webp",
+          "label": "playing badminton"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e3/vocab/unit-19/painting.webp",
+          "label": "painting"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"skating\" nghĩa là \"trượt patanh\"."
+    },
+    {
+      "id": "e3-u19-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-19",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-19/walking.mp3",
+      "transcript": "walking",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e3/vocab/unit-19/walking.webp",
+          "label": "walking"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e3/vocab/unit-19/flying-a-kite.webp",
+          "label": "flying a kite"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e3/vocab/unit-19/skipping.webp",
+          "label": "skipping"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"walking\" nghĩa là \"đi bộ\"."
+    },
+    {
+      "id": "e3-u19-std-03",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-19",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-19/running.mp3",
+      "transcript": "running",
+      "imageUrl": "/media/e3/vocab/unit-19/running.webp",
+      "pictureLabel": "running",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"running\" (chạy) khớp với tranh."
+    },
+    {
+      "id": "e3-u19-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-19",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-19/cycling.mp3",
+      "transcript": "cycling",
+      "imageUrl": "/media/e3/vocab/unit-19/painting.webp",
+      "pictureLabel": "painting",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"cycling\" (đạp xe đạp), còn tranh là \"painting\" (vẽ, tô màu)."
+    },
+    {
+      "id": "e3-u19-std-05",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-19",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e3/vocab/unit-19/playing-badminton.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-19/playing-badminton.mp3",
+      "options": [
+        "skipping",
+        "cycling",
+        "skating",
+        "playing badminton"
+      ],
+      "answer": "playing badminton",
+      "explanationVi": "Bức tranh minh họa cho \"playing badminton\" (chơi cầu lông)."
+    },
+    {
+      "id": "e3-u19-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-19",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e3/vocab/unit-19/running.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-19/running.mp3",
+      "options": [
+        "skating",
+        "skipping",
+        "running",
+        "flying a kite"
+      ],
+      "answer": "running",
+      "explanationVi": "Bức tranh minh họa cho \"running\" (chạy)."
+    },
+    {
+      "id": "e3-u19-std-07",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-19",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "playing badminton",
+          "right": "chơi cầu lông",
+          "leftImageUrl": "/media/e3/vocab/unit-19/playing-badminton.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-19/playing-badminton.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "running",
+          "right": "chạy",
+          "leftImageUrl": "/media/e3/vocab/unit-19/running.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-19/running.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "painting",
+          "right": "vẽ, tô màu",
+          "leftImageUrl": "/media/e3/vocab/unit-19/painting.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-19/painting.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "walking",
+          "right": "đi bộ",
+          "leftImageUrl": "/media/e3/vocab/unit-19/walking.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-19/walking.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e3-u19-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-19",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "skating",
+          "right": "trượt patanh",
+          "leftImageUrl": "/media/e3/vocab/unit-19/skating.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-19/skating.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "cycling",
+          "right": "đạp xe đạp",
+          "leftImageUrl": "/media/e3/vocab/unit-19/cycling.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-19/cycling.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "flying a kite",
+          "right": "thả diều",
+          "leftImageUrl": "/media/e3/vocab/unit-19/flying-a-kite.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-19/flying-a-kite.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "skipping",
+          "right": "nhảy dây",
+          "leftImageUrl": "/media/e3/vocab/unit-19/skipping.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-19/skipping.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e3-u19-std-09",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-19",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e3/vocab/unit-19/running.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-19/running.mp3",
+      "meaningVi": "chạy",
+      "answer": "running",
+      "scrambledLetters": [
+        "n",
+        "n",
+        "n",
+        "i",
+        "g",
+        "u",
+        "r"
+      ],
+      "explanationVi": "Đáp án đúng là \"running\" (chạy)."
+    },
+    {
+      "id": "e3-u19-std-10",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-19",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e3/vocab/unit-19/painting.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-19/painting.mp3",
+      "meaningVi": "vẽ, tô màu",
+      "answer": "painting",
+      "scrambledLetters": [
+        "t",
+        "p",
+        "n",
+        "g",
+        "i",
+        "a",
+        "n",
+        "i"
+      ],
+      "explanationVi": "Đáp án đúng là \"painting\" (vẽ, tô màu)."
+    },
+    {
+      "id": "e3-u19-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-19",
+      "promptEn": "Choose the best answer.",
+      "promptVi": "Chọn câu trả lời khớp với câu hỏi về bạn nữ nhé!",
+      "questionText": "Minh: What's she doing in the park?\nMary: ___________________________",
+      "options": [
+        {
+          "id": "a",
+          "text": "He's skating."
+        },
+        {
+          "id": "b",
+          "text": "She's cycling."
+        },
+        {
+          "id": "c",
+          "text": "I'm reading."
+        },
+        {
+          "id": "d",
+          "text": "They have two kites."
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Giỏi lắm! Câu hỏi dùng \"she\" (bạn nữ) nên câu trả lời cũng dùng \"She's cycling.\" nhé!"
+    },
+    {
+      "id": "e3-u19-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-19",
+      "promptEn": "Read and choose the correct answer.",
+      "promptVi": "Đọc đoạn hội thoại và chọn đúng hoạt động của Bill nha!",
+      "questionText": "Minh: Where's Bill?\nMary: He's in the park. He's skating.\n→ What is Bill doing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "He's walking."
+        },
+        {
+          "id": "b",
+          "text": "He's flying a kite."
+        },
+        {
+          "id": "c",
+          "text": "He's skating."
+        },
+        {
+          "id": "d",
+          "text": "He's skipping."
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Con đọc rất chính xác! Mary nói \"He's skating.\" (Bạn ấy đang trượt patanh)."
+    },
+    {
+      "id": "e3-u19-adv-03",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-19",
+      "promptEn": "Complete the question.",
+      "promptVi": "Điền 1 từ còn thiếu vào câu hỏi nhé!",
+      "sentenceWithBlank": "What's he ___?",
+      "acceptedAnswers": [
+        "doing"
+      ],
+      "explanationVi": "Chuẩn rồi! Mẫu câu hỏi bạn nam đang làm gì là \"What's he doing?\"."
+    },
+    {
+      "id": "e3-u19-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-19",
+      "promptEn": "Complete the sentence.",
+      "promptVi": "Điền động từ \"is\" hoặc dạng viết tắt vào chỗ trống nhé!",
+      "sentenceWithBlank": "He ___ flying a kite.",
+      "acceptedAnswers": [
+        "is",
+        "'s"
+      ],
+      "explanationVi": "Tuyệt vời! Với chủ ngữ He, ta dùng \"is\" (hoặc viết tắt \"He's\"): \"He is flying a kite.\"."
+    },
+    {
+      "id": "e3-u19-adv-05",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-19",
+      "promptEn": "Reorder the words to make a correct question.",
+      "promptVi": "Sắp xếp các từ thành câu hỏi hoàn chỉnh nhé!",
+      "hintVi": "Bạn nữ ấy đang làm gì thế?",
+      "chunks": [
+        "doing?",
+        "she",
+        "What's"
+      ],
+      "acceptedSentences": [
+        "What's she doing?",
+        "What is she doing?"
+      ],
+      "explanationVi": "Xuất sắc! Câu hỏi đúng là: \"What's she doing?\""
+    },
+    {
+      "id": "e3-u19-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-19",
+      "promptEn": "Reorder the words to make a correct sentence.",
+      "promptVi": "Sắp xếp các từ thành câu hoàn chỉnh nhé!",
+      "hintVi": "Bạn ấy đang chơi cầu lông.",
+      "chunks": [
+        "badminton.",
+        "playing",
+        "She's"
+      ],
+      "acceptedSentences": [
+        "She's playing badminton.",
+        "She is playing badminton."
+      ],
+      "explanationVi": "Giỏi quá! Câu đúng là: \"She's playing badminton.\""
+    }
+  ],
+  "guided": {
+    "lessons": {
+      "e3-u19-l1-p1": {
+        "title": "Nói bạn ấy đang làm hoạt động ngoài trời gì",
+        "question": "He's / She's [V-ing].",
+        "answer": "He's / She's [V-ing].",
+        "tip": "Nhớ chọn \"He's\" cho bạn nam và \"She's\" cho bạn nữ, kèm động từ thêm -ing nhé!",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Bạn nữ ấy đang chơi cầu lông.",
+            "answerVi": "Bạn nữ ấy đang chơi cầu lông.",
+            "labelVi": "chơi cầu lông",
+            "questionHighlight": "playing badminton",
+            "answerHighlight": "playing badminton",
+            "speakingCueVi": "Con nhìn tranh và tập nói: \"She's playing badminton.\""
+          },
+          "opt-2": {
+            "questionVi": "Bạn nam ấy đang chạy.",
+            "answerVi": "Bạn nam ấy đang chạy.",
+            "labelVi": "chạy",
+            "questionHighlight": "running",
+            "answerHighlight": "running",
+            "speakingCueVi": "Con nhìn tranh và tập nói: \"He's running.\""
+          },
+          "opt-3": {
+            "questionVi": "Bạn nữ ấy đang vẽ tranh.",
+            "answerVi": "Bạn nữ ấy đang vẽ tranh.",
+            "labelVi": "vẽ, tô màu",
+            "questionHighlight": "painting",
+            "answerHighlight": "painting",
+            "speakingCueVi": "Con nhìn tranh và tập nói: \"She's painting.\""
+          },
+          "opt-4": {
+            "questionVi": "Bạn nam ấy đang đi bộ.",
+            "answerVi": "Bạn nam ấy đang đi bộ.",
+            "labelVi": "đi bộ",
+            "questionHighlight": "walking",
+            "answerHighlight": "walking",
+            "speakingCueVi": "Con nhìn tranh và tập nói: \"He's walking.\""
+          }
+        }
+      },
+      "e3-u19-l2-p1": {
+        "title": "Hỏi và trả lời bạn ấy đang làm gì",
+        "question": "What's he / she doing?",
+        "answer": "He's / She's [V-ing].",
+        "tip": "Nghe kỹ câu hỏi là \"he\" hay \"she\" để trả lời đúng \"He's...\" hay \"She's...\" nhé!",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Bạn nam ấy đang làm gì thế?",
+            "answerVi": "Bạn ấy đang trượt patanh.",
+            "labelVi": "trượt patanh",
+            "questionHighlight": "he",
+            "answerHighlight": "skating",
+            "speakingCueVi": "Bạn hỏi Bill đang làm gì. Con trả lời: \"He's skating.\""
+          },
+          "opt-2": {
+            "questionVi": "Bạn nữ ấy đang làm gì thế?",
+            "answerVi": "Bạn ấy đang đạp xe đạp.",
+            "labelVi": "đạp xe đạp",
+            "questionHighlight": "she",
+            "answerHighlight": "cycling",
+            "speakingCueVi": "Con nhìn tranh và trả lời: \"She's cycling.\""
+          },
+          "opt-3": {
+            "questionVi": "Bạn nam ấy đang làm gì thế?",
+            "answerVi": "Bạn ấy đang thả diều.",
+            "labelVi": "thả diều",
+            "questionHighlight": "he",
+            "answerHighlight": "flying a kite",
+            "speakingCueVi": "Con nhìn tranh và trả lời: \"He's flying a kite.\""
+          },
+          "opt-4": {
+            "questionVi": "Bạn nữ ấy đang làm gì thế?",
+            "answerVi": "Bạn ấy đang nhảy dây.",
+            "labelVi": "nhảy dây",
+            "questionHighlight": "she",
+            "answerHighlight": "skipping",
+            "speakingCueVi": "Con nhìn tranh và trả lời: \"She's skipping.\""
+          }
+        }
+      }
+    }
+  }
+}

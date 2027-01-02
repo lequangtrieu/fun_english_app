@@ -1,0 +1,790 @@
+{
+  "id": "unit-13",
+  "grade": "e4",
+  "semester": "hk2",
+  "number": 13,
+  "titleEn": "Appearance",
+  "titleVi": "Ngoại hình",
+  "summaryVi": "Hỏi và miêu tả ngoại hình (vóc dáng cao, thấp, mảnh mai, to lớn và đặc điểm tóc, khuôn mặt, đôi mắt).",
+  "icon": "🧑",
+  "themeColor": "#58CC02",
+  "vocab": [
+    {
+      "id": "e4-u13-tall",
+      "word": "tall",
+      "partOfSpeech": "adj",
+      "ipa": "/tɔːl/",
+      "meaningVi": "cao",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-13/tall.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-13/tall.mp3",
+      "exampleEn": "She's tall.",
+      "exampleVi": "Cô ấy cao.",
+      "tags": [
+        "hk2",
+        "unit-13"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-13/l1-p02.mp3"
+    },
+    {
+      "id": "e4-u13-short",
+      "word": "short",
+      "partOfSpeech": "adj",
+      "ipa": "/ʃɔːt/",
+      "meaningVi": "thấp, ngắn",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-13/short.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-13/short.mp3",
+      "exampleEn": "He's short.",
+      "exampleVi": "Cậu ấy thấp.",
+      "tags": [
+        "hk2",
+        "unit-13"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-13/l1-p04.mp3"
+    },
+    {
+      "id": "e4-u13-slim",
+      "word": "slim",
+      "partOfSpeech": "adj",
+      "ipa": "/slɪm/",
+      "meaningVi": "mảnh mai",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-13/slim.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-13/slim.mp3",
+      "exampleEn": "She's slim.",
+      "exampleVi": "Cô ấy mảnh mai.",
+      "tags": [
+        "hk2",
+        "unit-13"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-13/l1-p06.mp3"
+    },
+    {
+      "id": "e4-u13-big",
+      "word": "big",
+      "partOfSpeech": "adj",
+      "ipa": "/bɪɡ/",
+      "meaningVi": "to, lớn (vóc dáng)",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-13/big.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-13/big.mp3",
+      "exampleEn": "He's big.",
+      "exampleVi": "Anh ấy to lớn.",
+      "tags": [
+        "hk2",
+        "unit-13"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-13/l1-p08.mp3"
+    },
+    {
+      "id": "e4-u13-short-hair",
+      "word": "short hair",
+      "partOfSpeech": "n",
+      "ipa": "/ʃɔːt heə/",
+      "meaningVi": "tóc ngắn",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-13/hair.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-13/short-hair.mp3",
+      "exampleEn": "She has short hair.",
+      "exampleVi": "Cô ấy có mái tóc ngắn.",
+      "tags": [
+        "hk2",
+        "unit-13"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-13/l2-p02.mp3"
+    },
+    {
+      "id": "e4-u13-long-hair",
+      "word": "long hair",
+      "partOfSpeech": "n",
+      "ipa": "/lɒŋ heə/",
+      "meaningVi": "tóc dài",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-13/hair.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-13/long-hair.mp3",
+      "exampleEn": "She has long hair.",
+      "exampleVi": "Cô ấy có mái tóc dài.",
+      "tags": [
+        "hk2",
+        "unit-13"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-13/l2-p04.mp3"
+    },
+    {
+      "id": "e4-u13-round-face",
+      "word": "round face",
+      "partOfSpeech": "n",
+      "ipa": "/raʊnd feɪs/",
+      "meaningVi": "khuôn mặt tròn",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-13/face.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-13/round-face.mp3",
+      "exampleEn": "He has a round face.",
+      "exampleVi": "Anh ấy có khuôn mặt tròn.",
+      "tags": [
+        "hk2",
+        "unit-13"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-13/l2-p06.mp3"
+    },
+    {
+      "id": "e4-u13-big-eyes",
+      "word": "big eyes",
+      "partOfSpeech": "n",
+      "ipa": "/bɪɡ aɪz/",
+      "meaningVi": "đôi mắt to",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-13/eyes.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-13/big-eyes.mp3",
+      "exampleEn": "He has big eyes.",
+      "exampleVi": "Cậu ấy có đôi mắt to.",
+      "tags": [
+        "hk2",
+        "unit-13"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-13/l2-p08.mp3"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e4-u13-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi và miêu tả vóc dáng",
+      "questionTemplate": "What does he / she look like?",
+      "answerTemplate": "He's / She's _______.",
+      "grammarTipVi": "Để miêu tả vóc dáng bằng tính từ (tall, short, slim, big), ta dùng \"He's / She's + tính từ\" nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "tall",
+              "vi": "cao",
+              "questionEn": "What does she look like?",
+              "answerEn": "She's tall.",
+              "imageUrl": "/media/e4/vocab/unit-13/tall.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-13/l1-p02.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-13/l1-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "short",
+              "vi": "thấp, ngắn",
+              "questionEn": "What does he look like?",
+              "answerEn": "He's short.",
+              "imageUrl": "/media/e4/vocab/unit-13/short.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-13/l1-p04.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-13/l1-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "slim",
+              "vi": "mảnh mai",
+              "questionEn": "What does she look like?",
+              "answerEn": "She's slim.",
+              "imageUrl": "/media/e4/vocab/unit-13/slim.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-13/l1-p06.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-13/l1-p05.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "big",
+              "vi": "to, lớn (vóc dáng)",
+              "questionEn": "What does he look like?",
+              "answerEn": "He's big.",
+              "imageUrl": "/media/e4/vocab/unit-13/big.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-13/l1-p08.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-13/l1-p07.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Nam",
+          "gender": "boy",
+          "en": "Do you have a brother, Lucy?",
+          "vi": "Cậu có anh hay em trai không, Lucy?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-13/l1-d01.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "Yes, I do.",
+          "vi": "Có, mình có.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-13/l1-d02.mp3"
+        },
+        {
+          "speaker": "Nam",
+          "gender": "boy",
+          "en": "What does he look like?",
+          "vi": "Anh ấy trông như thế nào?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-13/l1-d03.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "He's tall.",
+          "vi": "Anh ấy cao.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-13/l1-d04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e4-u13-l2-p1",
+      "lesson": 2,
+      "titleVi": "Hỏi và miêu tả đặc điểm khuôn mặt, mái tóc",
+      "questionTemplate": "What does he / she look like?",
+      "answerTemplate": "He / She has _______.",
+      "grammarTipVi": "Dùng \"He / She has ...\" khi miêu tả bộ phận cơ thể. Nhớ thêm \"a\" trước \"round face\" (a round face), còn \"hair\" và \"big eyes\" thì không dùng \"a\" nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "short hair",
+              "vi": "tóc ngắn",
+              "questionEn": "What does she look like?",
+              "answerEn": "She has short hair.",
+              "imageUrl": "/media/e4/vocab/unit-13/hair.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-13/l2-p02.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-13/l2-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "long hair",
+              "vi": "tóc dài",
+              "questionEn": "What does she look like?",
+              "answerEn": "She has long hair.",
+              "imageUrl": "/media/e4/vocab/unit-13/hair.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-13/l2-p04.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-13/l2-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "round face",
+              "vi": "khuôn mặt tròn",
+              "questionEn": "What does he look like?",
+              "answerEn": "He has a round face.",
+              "imageUrl": "/media/e4/vocab/unit-13/face.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-13/l2-p06.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-13/l2-p05.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "big eyes",
+              "vi": "đôi mắt to",
+              "questionEn": "What does he look like?",
+              "answerEn": "He has big eyes.",
+              "imageUrl": "/media/e4/vocab/unit-13/eyes.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-13/l2-p08.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-13/l2-p07.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "How old is your father, Mai?",
+          "vi": "Bố cậu bao nhiêu tuổi rồi, Mai?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-13/l2-d01.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "He's forty.",
+          "vi": "Bố mình bốn mươi tuổi.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-13/l2-d02.mp3"
+        },
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "What does he look like?",
+          "vi": "Bố cậu trông như thế nào?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-13/l2-d03.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "He has a round face.",
+          "vi": "Bố mình có khuôn mặt tròn.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-13/l2-d04.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e4-u13-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-13",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-13/slim.mp3",
+      "transcript": "slim",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e4/vocab/unit-13/hair.webp",
+          "label": "long hair"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e4/vocab/unit-13/face.webp",
+          "label": "round face"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e4/vocab/unit-13/slim.webp",
+          "label": "slim"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"slim\" nghĩa là \"mảnh mai\"."
+    },
+    {
+      "id": "e4-u13-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-13",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-13/short.mp3",
+      "transcript": "short",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e4/vocab/unit-13/tall.webp",
+          "label": "tall"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e4/vocab/unit-13/short.webp",
+          "label": "short"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e4/vocab/unit-13/big.webp",
+          "label": "big"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"short\" nghĩa là \"thấp, ngắn\"."
+    },
+    {
+      "id": "e4-u13-std-03",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-13",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-13/big.mp3",
+      "transcript": "big",
+      "imageUrl": "/media/e4/vocab/unit-13/big.webp",
+      "pictureLabel": "big",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"big\" (to, lớn) khớp với tranh."
+    },
+    {
+      "id": "e4-u13-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-13",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-13/tall.mp3",
+      "transcript": "tall",
+      "imageUrl": "/media/e4/vocab/unit-13/hair.webp",
+      "pictureLabel": "long hair",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"tall\" (cao), còn tranh là \"long hair\" (tóc dài)."
+    },
+    {
+      "id": "e4-u13-std-05",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-13",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e4/vocab/unit-13/hair.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-13/long-hair.mp3",
+      "options": [
+        "long hair",
+        "big",
+        "short hair",
+        "tall"
+      ],
+      "answer": "long hair",
+      "explanationVi": "Bức tranh minh họa cho \"long hair\" (tóc dài)."
+    },
+    {
+      "id": "e4-u13-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-13",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e4/vocab/unit-13/slim.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-13/slim.mp3",
+      "options": [
+        "long hair",
+        "slim",
+        "short hair",
+        "big eyes"
+      ],
+      "answer": "slim",
+      "explanationVi": "Bức tranh minh họa cho \"slim\" (mảnh mai)."
+    },
+    {
+      "id": "e4-u13-std-07",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-13",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "tall",
+          "right": "cao",
+          "leftImageUrl": "/media/e4/vocab/unit-13/tall.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-13/tall.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "short",
+          "right": "thấp, ngắn",
+          "leftImageUrl": "/media/e4/vocab/unit-13/short.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-13/short.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "slim",
+          "right": "mảnh mai",
+          "leftImageUrl": "/media/e4/vocab/unit-13/slim.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-13/slim.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "big",
+          "right": "to, lớn (vóc dáng)",
+          "leftImageUrl": "/media/e4/vocab/unit-13/big.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-13/big.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e4-u13-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-13",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "short hair",
+          "right": "tóc ngắn",
+          "leftImageUrl": "/media/e4/vocab/unit-13/hair.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-13/short-hair.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "long hair",
+          "right": "tóc dài",
+          "leftImageUrl": "/media/e4/vocab/unit-13/hair.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-13/long-hair.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "round face",
+          "right": "khuôn mặt tròn",
+          "leftImageUrl": "/media/e4/vocab/unit-13/face.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-13/round-face.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "big eyes",
+          "right": "đôi mắt to",
+          "leftImageUrl": "/media/e4/vocab/unit-13/eyes.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-13/big-eyes.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e4-u13-std-09",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-13",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e4/vocab/unit-13/tall.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-13/tall.mp3",
+      "meaningVi": "cao",
+      "answer": "tall",
+      "scrambledLetters": [
+        "a",
+        "l",
+        "t",
+        "l"
+      ],
+      "explanationVi": "Đáp án đúng là \"tall\" (cao)."
+    },
+    {
+      "id": "e4-u13-std-10",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-13",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e4/vocab/unit-13/short.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-13/short.mp3",
+      "meaningVi": "thấp, ngắn",
+      "answer": "short",
+      "scrambledLetters": [
+        "t",
+        "s",
+        "r",
+        "o",
+        "h"
+      ],
+      "explanationVi": "Đáp án đúng là \"short\" (thấp, ngắn)."
+    },
+    {
+      "id": "e4-u13-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-13",
+      "promptEn": "Choose the correct answer.",
+      "promptVi": "Chọn từ đúng để hoàn thành câu miêu tả ngoại hình nhé!",
+      "questionText": "My sister _____ long hair and big eyes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "is"
+        },
+        {
+          "id": "b",
+          "text": "has"
+        },
+        {
+          "id": "c",
+          "text": "have"
+        },
+        {
+          "id": "d",
+          "text": "are"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Giỏi lắm! Miêu tả tóc và mắt với chủ ngữ số ít \"My sister\", ta dùng động từ \"has\" nhé!"
+    },
+    {
+      "id": "e4-u13-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-13",
+      "promptEn": "Read and choose the correct sentence.",
+      "promptVi": "Chọn câu viết đúng ngữ pháp nhất về ngoại hình nhé!",
+      "questionText": "Câu nào miêu tả đúng ngoại hình của bạn Minh?",
+      "options": [
+        {
+          "id": "a",
+          "text": "He has a round face."
+        },
+        {
+          "id": "b",
+          "text": "He is a round face."
+        },
+        {
+          "id": "c",
+          "text": "He have a round face."
+        },
+        {
+          "id": "d",
+          "text": "He has round face."
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Tuyệt vời! \"face\" là danh từ đếm được số ít, nên ta viết \"He has a round face.\" nhé!"
+    },
+    {
+      "id": "e4-u13-adv-03",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-13",
+      "promptEn": "Type the missing word to complete the question.",
+      "promptVi": "Gõ 1 từ tiếng Anh còn thiếu trong câu hỏi về ngoại hình nhé!",
+      "sentenceWithBlank": "What does she _____ like? — She's slim.",
+      "acceptedAnswers": [
+        "look"
+      ],
+      "explanationVi": "Chính xác! Mẫu câu hỏi ngoại hình là \"What does he / she look like?\"."
+    },
+    {
+      "id": "e4-u13-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-13",
+      "promptEn": "Type the missing word to complete the sentence.",
+      "promptVi": "Gõ 1 từ tiếng Anh còn thiếu để hoàn thành câu miêu tả nhé!",
+      "sentenceWithBlank": "My mother is tall and _____. She has long hair.",
+      "acceptedAnswers": [
+        "slim"
+      ],
+      "explanationVi": "Xuất sắc! Ta dùng tính từ \"slim\" (mảnh mai) để miêu tả vóc dáng sau \"is\"."
+    },
+    {
+      "id": "e4-u13-adv-05",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-13",
+      "promptEn": "Reorder the words to make a correct sentence.",
+      "promptVi": "Sắp xếp các từ thành câu hỏi về ngoại hình nhé!",
+      "hintVi": "Anh ấy trông như thế nào?",
+      "chunks": [
+        "look",
+        "What",
+        "like?",
+        "he",
+        "does"
+      ],
+      "acceptedSentences": [
+        "What does he look like?"
+      ],
+      "explanationVi": "Rất giỏi! Câu hỏi hoàn chỉnh là: \"What does he look like?\"."
+    },
+    {
+      "id": "e4-u13-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-13",
+      "promptEn": "Reorder the words to make a correct sentence.",
+      "promptVi": "Sắp xếp các từ thành câu miêu tả ngoại hình hoàn chỉnh nhé!",
+      "hintVi": "Cô ấy có mái tóc ngắn.",
+      "chunks": [
+        "hair.",
+        "She",
+        "short",
+        "has"
+      ],
+      "acceptedSentences": [
+        "She has short hair."
+      ],
+      "explanationVi": "Tuyệt lắm! Câu đúng là: \"She has short hair.\"."
+    }
+  ],
+  "guided": {
+    "lessons": {
+      "e4-u13-l1-p1": {
+        "title": "Hỏi và miêu tả vóc dáng",
+        "question": "What does he / she look like?",
+        "answer": "He's / She's [tính từ vóc dáng].",
+        "tip": "Dùng \"He's / She's\" + tính từ (tall, short, slim, big) để miêu tả vóc dáng nhé!",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Cô ấy trông như thế nào?",
+            "answerVi": "Cô ấy cao.",
+            "labelVi": "cao",
+            "questionHighlight": "she",
+            "answerHighlight": "tall",
+            "speakingCueVi": "Miêu tả cô ấy cao bằng câu \"She's tall.\". Con đọc to nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Cậu ấy trông như thế nào?",
+            "answerVi": "Cậu ấy thấp.",
+            "labelVi": "thấp",
+            "questionHighlight": "he",
+            "answerHighlight": "short",
+            "speakingCueVi": "Miêu tả cậu ấy thấp bằng câu \"He's short.\". Con đọc to nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Cô ấy trông như thế nào?",
+            "answerVi": "Cô ấy mảnh mai.",
+            "labelVi": "mảnh mai",
+            "questionHighlight": "she",
+            "answerHighlight": "slim",
+            "speakingCueVi": "Miêu tả cô ấy mảnh mai bằng câu \"She's slim.\". Con đọc to nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Anh ấy trông như thế nào?",
+            "answerVi": "Anh ấy to lớn.",
+            "labelVi": "to lớn",
+            "questionHighlight": "he",
+            "answerHighlight": "big",
+            "speakingCueVi": "Miêu tả anh ấy to lớn bằng câu \"He's big.\". Con đọc to nhé!"
+          }
+        }
+      },
+      "e4-u13-l2-p1": {
+        "title": "Hỏi và miêu tả mái tóc, khuôn mặt, đôi mắt",
+        "question": "What does he / she look like?",
+        "answer": "He / She has [đặc điểm ngoại hình].",
+        "tip": "Dùng \"has\" với \"He / She\". Nhớ \"a round face\" có \"a\", còn \"short hair / long hair / big eyes\" không có \"a\" nhé!",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Cô ấy trông như thế nào?",
+            "answerVi": "Cô ấy có mái tóc ngắn.",
+            "labelVi": "tóc ngắn",
+            "questionHighlight": "she",
+            "answerHighlight": "short hair",
+            "speakingCueVi": "Miêu tả cô ấy có mái tóc ngắn. Con thử đọc to câu trả lời nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Cô ấy trông như thế nào?",
+            "answerVi": "Cô ấy có mái tóc dài.",
+            "labelVi": "tóc dài",
+            "questionHighlight": "she",
+            "answerHighlight": "long hair",
+            "speakingCueVi": "Miêu tả cô ấy có mái tóc dài. Con thử đọc to câu trả lời nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Anh ấy trông như thế nào?",
+            "answerVi": "Anh ấy có khuôn mặt tròn.",
+            "labelVi": "khuôn mặt tròn",
+            "questionHighlight": "he",
+            "answerHighlight": "a round face",
+            "speakingCueVi": "Miêu tả anh ấy có khuôn mặt tròn (nhớ \"a round face\"). Con đọc to nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Cậu ấy trông như thế nào?",
+            "answerVi": "Cậu ấy có đôi mắt to.",
+            "labelVi": "đôi mắt to",
+            "questionHighlight": "he",
+            "answerHighlight": "big eyes",
+            "speakingCueVi": "Miêu tả cậu ấy có đôi mắt to. Con thử đọc to câu trả lời nhé!"
+          }
+        }
+      }
+    }
+  }
+}

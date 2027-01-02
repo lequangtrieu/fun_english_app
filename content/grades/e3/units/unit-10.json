@@ -1,0 +1,814 @@
+{
+  "id": "unit-10",
+  "grade": "e3",
+  "semester": "hk1",
+  "number": 10,
+  "titleEn": "Break time activities",
+  "titleVi": "Các hoạt động giờ ra chơi",
+  "summaryVi": "Học từ vựng về các trò chơi, môn thể thao giờ ra chơi và cách hỏi đáp \"What do you do at break time?\" — \"I ...\".",
+  "icon": "⚽",
+  "themeColor": "#6366F1",
+  "vocab": [
+    {
+      "id": "e3-u10-play-chess",
+      "word": "play chess",
+      "partOfSpeech": "v",
+      "ipa": "/pleɪ tʃes/",
+      "meaningVi": "chơi cờ",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-10/play-chess.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-10/play-chess.mp3",
+      "exampleEn": "I play chess at break time.",
+      "exampleVi": "Mình chơi cờ vào giờ ra chơi.",
+      "tags": [
+        "hk1",
+        "unit-10"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-10/l1-p01.mp3"
+    },
+    {
+      "id": "e3-u10-play-volleyball",
+      "word": "play volleyball",
+      "partOfSpeech": "v",
+      "ipa": "/pleɪ ˈvɒlibɔːl/",
+      "meaningVi": "chơi bóng chuyền",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-10/play-volleyball.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-10/play-volleyball.mp3",
+      "exampleEn": "I play volleyball at break time.",
+      "exampleVi": "Mình chơi bóng chuyền vào giờ ra chơi.",
+      "tags": [
+        "hk1",
+        "unit-10"
+      ]
+    },
+    {
+      "id": "e3-u10-play-basketball",
+      "word": "play basketball",
+      "partOfSpeech": "v",
+      "ipa": "/pleɪ ˈbɑːskɪtbɔːl/",
+      "meaningVi": "chơi bóng rổ",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-10/play-basketball.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-10/play-basketball.mp3",
+      "exampleEn": "I play basketball at break time.",
+      "exampleVi": "Mình chơi bóng rổ vào giờ ra chơi.",
+      "tags": [
+        "hk1",
+        "unit-10"
+      ]
+    },
+    {
+      "id": "e3-u10-play-badminton",
+      "word": "play badminton",
+      "partOfSpeech": "v",
+      "ipa": "/pleɪ ˈbædmɪntən/",
+      "meaningVi": "chơi cầu lông",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-10/play-badminton.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-10/play-badminton.mp3",
+      "exampleEn": "I play badminton at break time.",
+      "exampleVi": "Mình chơi cầu lông vào giờ ra chơi.",
+      "tags": [
+        "hk1",
+        "unit-10"
+      ]
+    },
+    {
+      "id": "e3-u10-do-word-puzzles",
+      "word": "do word puzzles",
+      "partOfSpeech": "v",
+      "ipa": "/duː ˈwɜːd pʌzlz/",
+      "meaningVi": "giải trò chơi ô chữ",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-10/do-word-puzzles.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-10/do-word-puzzles.mp3",
+      "exampleEn": "I do word puzzles.",
+      "exampleVi": "Mình giải trò chơi ô chữ.",
+      "tags": [
+        "hk1",
+        "unit-10"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-10/l2-p02.mp3"
+    },
+    {
+      "id": "e3-u10-chat-with-my-friends",
+      "word": "chat with my friends",
+      "partOfSpeech": "v",
+      "ipa": "/tʃæt/",
+      "meaningVi": "nói chuyện với bạn bè",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-10/chat.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-10/chat-with-my-friends.mp3",
+      "exampleEn": "I chat with my friends.",
+      "exampleVi": "Mình nói chuyện với bạn bè.",
+      "tags": [
+        "hk1",
+        "unit-10"
+      ]
+    },
+    {
+      "id": "e3-u10-play-football",
+      "word": "play football",
+      "partOfSpeech": "v",
+      "ipa": "/pleɪ ˈfʊtbɔːl/",
+      "meaningVi": "chơi bóng đá",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-10/play-football.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-10/play-football.mp3",
+      "exampleEn": "I play football.",
+      "exampleVi": "Mình chơi bóng đá.",
+      "tags": [
+        "hk1",
+        "unit-10"
+      ]
+    },
+    {
+      "id": "e3-u10-play-table-tennis",
+      "word": "play table tennis",
+      "partOfSpeech": "v",
+      "ipa": "/pleɪ ˈteɪbl tenɪs/",
+      "meaningVi": "chơi bóng bàn",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-10/play-table-tennis.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-10/play-table-tennis.mp3",
+      "exampleEn": "I play table tennis.",
+      "exampleVi": "Mình chơi bóng bàn.",
+      "tags": [
+        "hk1",
+        "unit-10"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e3-u10-l1-p1",
+      "lesson": 1,
+      "titleVi": "Nói về hoạt động mình làm vào giờ ra chơi",
+      "questionTemplate": "I _______ at break time.",
+      "answerTemplate": "I _______ at break time.",
+      "grammarTipVi": "Dùng \"I + hoạt động + at break time.\" để kể mình chơi gì vào giờ ra chơi. Nhớ cụm \"at break time\" nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "play chess",
+              "vi": "chơi cờ",
+              "questionEn": "I play chess at break time.",
+              "answerEn": "I play chess at break time.",
+              "imageUrl": "/media/e3/vocab/unit-10/play-chess.webp",
+              "audioUrl": "/media/e3/audio/vocab/unit-10/play-chess.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-10/l1-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "play volleyball",
+              "vi": "chơi bóng chuyền",
+              "questionEn": "I play volleyball at break time.",
+              "answerEn": "I play volleyball at break time.",
+              "imageUrl": "/media/e3/vocab/unit-10/play-volleyball.webp",
+              "audioUrl": "/media/e3/audio/vocab/unit-10/play-volleyball.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-10/l1-p01.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "play basketball",
+              "vi": "chơi bóng rổ",
+              "questionEn": "I play basketball at break time.",
+              "answerEn": "I play basketball at break time.",
+              "imageUrl": "/media/e3/vocab/unit-10/play-basketball.webp",
+              "audioUrl": "/media/e3/audio/vocab/unit-10/play-basketball.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-10/l1-p01.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "play badminton",
+              "vi": "chơi cầu lông",
+              "questionEn": "I play badminton at break time.",
+              "answerEn": "I play badminton at break time.",
+              "imageUrl": "/media/e3/vocab/unit-10/play-badminton.webp",
+              "audioUrl": "/media/e3/audio/vocab/unit-10/play-badminton.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-10/l1-p01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "It's break time.",
+          "vi": "Đến giờ ra chơi rồi.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-10/l1-d01.mp3"
+        },
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "Let's play chess.",
+          "vi": "Chúng mình cùng chơi cờ nhé.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-10/l1-d02.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "OK!",
+          "vi": "Được thôi!",
+          "audioUrl": "/media/e3/audio/dialogues/unit-10/l1-d03.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "I play volleyball at break time.",
+          "vi": "Mình chơi bóng chuyền vào giờ ra chơi.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-10/l1-d04.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "What about you, Minh?",
+          "vi": "Còn cậu thì sao, Minh?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-10/l1-d05.mp3"
+        },
+        {
+          "speaker": "Minh",
+          "gender": "boy",
+          "en": "I play basketball.",
+          "vi": "Mình chơi bóng rổ.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-10/l1-d06.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e3-u10-l2-p1",
+      "lesson": 2,
+      "titleVi": "Hỏi và trả lời bạn làm gì vào giờ ra chơi",
+      "questionTemplate": "What do you do at break time?",
+      "answerTemplate": "I _______.",
+      "grammarTipVi": "Dùng \"What do you do at break time?\" để hỏi bạn làm gì vào giờ ra chơi, và trả lời \"I + hoạt động.\".",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "do word puzzles",
+              "vi": "giải trò chơi ô chữ",
+              "questionEn": "What do you do at break time?",
+              "answerEn": "I do word puzzles.",
+              "imageUrl": "/media/e3/vocab/unit-10/do-word-puzzles.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-10/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-10/l2-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "chat with my friends",
+              "vi": "nói chuyện với bạn bè",
+              "questionEn": "What do you do at break time?",
+              "answerEn": "I chat with my friends.",
+              "imageUrl": "/media/e3/vocab/unit-10/chat.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-10/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-10/l2-p01.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "play football",
+              "vi": "chơi bóng đá",
+              "questionEn": "What do you do at break time?",
+              "answerEn": "I play football.",
+              "imageUrl": "/media/e3/vocab/unit-10/play-football.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-10/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-10/l2-p01.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "play table tennis",
+              "vi": "chơi bóng bàn",
+              "questionEn": "What do you do at break time?",
+              "answerEn": "I play table tennis.",
+              "imageUrl": "/media/e3/vocab/unit-10/play-table-tennis.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-10/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-10/l2-p01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "What do you do at break time?",
+          "vi": "Cậu làm gì vào giờ ra chơi?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-10/l2-d01.mp3"
+        },
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "I play football.",
+          "vi": "Mình chơi bóng đá.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-10/l2-d02.mp3"
+        },
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "What do you do at break time?",
+          "vi": "Cậu làm gì vào giờ ra chơi?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-10/l2-d03.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "gender": "girl",
+          "en": "I play badminton.",
+          "vi": "Mình chơi cầu lông.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-10/l2-d04.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e3-u10-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-10",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-10/play-basketball.mp3",
+      "transcript": "play basketball",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e3/vocab/unit-10/play-basketball.webp",
+          "label": "play basketball"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e3/vocab/unit-10/play-chess.webp",
+          "label": "play chess"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e3/vocab/unit-10/play-volleyball.webp",
+          "label": "play volleyball"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"play basketball\" nghĩa là \"chơi bóng rổ\"."
+    },
+    {
+      "id": "e3-u10-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-10",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-10/play-chess.mp3",
+      "transcript": "play chess",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e3/vocab/unit-10/play-chess.webp",
+          "label": "play chess"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e3/vocab/unit-10/do-word-puzzles.webp",
+          "label": "do word puzzles"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e3/vocab/unit-10/chat.webp",
+          "label": "chat with my friends"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"play chess\" nghĩa là \"chơi cờ\"."
+    },
+    {
+      "id": "e3-u10-std-03",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-10",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-10/play-table-tennis.mp3",
+      "transcript": "play table tennis",
+      "imageUrl": "/media/e3/vocab/unit-10/play-table-tennis.webp",
+      "pictureLabel": "play table tennis",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"play table tennis\" (chơi bóng bàn) khớp với tranh."
+    },
+    {
+      "id": "e3-u10-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-10",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-10/chat-with-my-friends.mp3",
+      "transcript": "chat with my friends",
+      "imageUrl": "/media/e3/vocab/unit-10/play-table-tennis.webp",
+      "pictureLabel": "play table tennis",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"chat with my friends\" (nói chuyện với bạn bè), còn tranh là \"play table tennis\" (chơi bóng bàn)."
+    },
+    {
+      "id": "e3-u10-std-05",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-10",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e3/vocab/unit-10/play-football.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-10/play-football.mp3",
+      "options": [
+        "play football",
+        "do word puzzles",
+        "chat with my friends",
+        "play volleyball"
+      ],
+      "answer": "play football",
+      "explanationVi": "Bức tranh minh họa cho \"play football\" (chơi bóng đá)."
+    },
+    {
+      "id": "e3-u10-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-10",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e3/vocab/unit-10/play-volleyball.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-10/play-volleyball.mp3",
+      "options": [
+        "play table tennis",
+        "do word puzzles",
+        "play volleyball",
+        "play badminton"
+      ],
+      "answer": "play volleyball",
+      "explanationVi": "Bức tranh minh họa cho \"play volleyball\" (chơi bóng chuyền)."
+    },
+    {
+      "id": "e3-u10-std-07",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-10",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "play chess",
+          "right": "chơi cờ",
+          "leftImageUrl": "/media/e3/vocab/unit-10/play-chess.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-10/play-chess.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "play volleyball",
+          "right": "chơi bóng chuyền",
+          "leftImageUrl": "/media/e3/vocab/unit-10/play-volleyball.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-10/play-volleyball.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "play basketball",
+          "right": "chơi bóng rổ",
+          "leftImageUrl": "/media/e3/vocab/unit-10/play-basketball.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-10/play-basketball.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "play badminton",
+          "right": "chơi cầu lông",
+          "leftImageUrl": "/media/e3/vocab/unit-10/play-badminton.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-10/play-badminton.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e3-u10-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-10",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "do word puzzles",
+          "right": "giải trò chơi ô chữ",
+          "leftImageUrl": "/media/e3/vocab/unit-10/do-word-puzzles.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-10/do-word-puzzles.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "chat with my friends",
+          "right": "nói chuyện với bạn bè",
+          "leftImageUrl": "/media/e3/vocab/unit-10/chat.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-10/chat-with-my-friends.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "play football",
+          "right": "chơi bóng đá",
+          "leftImageUrl": "/media/e3/vocab/unit-10/play-football.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-10/play-football.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "play table tennis",
+          "right": "chơi bóng bàn",
+          "leftImageUrl": "/media/e3/vocab/unit-10/play-table-tennis.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-10/play-table-tennis.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e3-u10-std-09",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-10",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e3/vocab/unit-10/play-chess.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-10/play-chess.mp3",
+      "meaningVi": "chơi cờ",
+      "answer": "play chess",
+      "scrambledLetters": [
+        "h",
+        "s",
+        "e",
+        "l",
+        "a",
+        "c",
+        "p",
+        "y",
+        "s"
+      ],
+      "explanationVi": "Đáp án đúng là \"play chess\" (chơi cờ)."
+    },
+    {
+      "id": "e3-u10-std-10",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-10",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e3/vocab/unit-10/play-volleyball.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-10/play-volleyball.mp3",
+      "meaningVi": "chơi bóng chuyền",
+      "answer": "play volleyball",
+      "scrambledLetters": [
+        "y",
+        "l",
+        "e",
+        "o",
+        "y",
+        "b",
+        "l",
+        "v",
+        "p",
+        "a",
+        "l",
+        "l",
+        "l",
+        "a"
+      ],
+      "explanationVi": "Đáp án đúng là \"play volleyball\" (chơi bóng chuyền)."
+    },
+    {
+      "id": "e3-u10-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-10",
+      "promptEn": "Choose the best answer.",
+      "promptVi": "Chọn câu trả lời phù hợp nhất với câu hỏi của Mai nhé!",
+      "questionText": "Mai: What do you do at break time?\nBill: _______________",
+      "options": [
+        {
+          "id": "a",
+          "text": "I play football."
+        },
+        {
+          "id": "b",
+          "text": "Yes, I do."
+        },
+        {
+          "id": "c",
+          "text": "It's blue."
+        },
+        {
+          "id": "d",
+          "text": "OK, let's go."
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Giỏi lắm! Khi bạn hỏi \"What do you do at break time?\", con trả lời bằng hoạt động của mình như \"I play football.\"."
+    },
+    {
+      "id": "e3-u10-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-10",
+      "promptEn": "Read the dialogue and choose the correct answer.",
+      "promptVi": "Đọc đoạn hội thoại ngắn và chọn đáp án đúng nhé!",
+      "questionText": "Lucy: I play volleyball at break time. What about you, Minh?\nMinh: I play basketball.\n→ What does Minh do at break time?",
+      "options": [
+        {
+          "id": "a",
+          "text": "He plays volleyball."
+        },
+        {
+          "id": "b",
+          "text": "He plays chess."
+        },
+        {
+          "id": "c",
+          "text": "He plays basketball."
+        },
+        {
+          "id": "d",
+          "text": "He plays badminton."
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Tuyệt vời! Minh trả lời \"I play basketball.\" nên vào giờ ra chơi bạn ấy chơi bóng rổ."
+    },
+    {
+      "id": "e3-u10-adv-03",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-10",
+      "promptEn": "Complete the sentence.",
+      "promptVi": "Điền động từ đúng cho cụm từ \"giải trò chơi ô chữ\" nhé!",
+      "sentenceWithBlank": "I ___ word puzzles at break time.",
+      "acceptedAnswers": [
+        "do"
+      ],
+      "explanationVi": "Xuất sắc! Cụm từ đúng là \"do word puzzles\" (giải trò chơi ô chữ)."
+    },
+    {
+      "id": "e3-u10-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-10",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Gõ giới từ còn thiếu trong cụm \"vào giờ ra chơi\" nhé!",
+      "sentenceWithBlank": "What do you do ___ break time?",
+      "acceptedAnswers": [
+        "at"
+      ],
+      "explanationVi": "Con nhớ bài rất tốt! Chúng ta luôn nói \"at break time\" (vào giờ ra chơi)."
+    },
+    {
+      "id": "e3-u10-adv-05",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-10",
+      "promptEn": "Reorder the words to make a full sentence.",
+      "promptVi": "Sắp xếp các từ thành câu kể hoạt động giờ ra chơi hoàn chỉnh nhé!",
+      "hintVi": "Mình chơi cầu lông vào giờ ra chơi.",
+      "chunks": [
+        "at",
+        "play",
+        "I",
+        "break time.",
+        "badminton"
+      ],
+      "acceptedSentences": [
+        "I play badminton at break time."
+      ],
+      "explanationVi": "Chính xác! Câu hoàn chỉnh là: \"I play badminton at break time.\"."
+    },
+    {
+      "id": "e3-u10-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-10",
+      "promptEn": "Reorder the words to make a question.",
+      "promptVi": "Sắp xếp các từ thành câu hỏi hoàn chỉnh nhé!",
+      "hintVi": "Cậu làm gì vào giờ ra chơi?",
+      "chunks": [
+        "do",
+        "break time?",
+        "What",
+        "at",
+        "you",
+        "do"
+      ],
+      "acceptedSentences": [
+        "What do you do at break time?"
+      ],
+      "explanationVi": "Giỏi quá! Câu hỏi đúng là: \"What do you do at break time?\"."
+    }
+  ],
+  "guided": {
+    "lessons": {
+      "e3-u10-l1-p1": {
+        "title": "Kể hoạt động mình chơi vào giờ ra chơi",
+        "question": "I + [hoạt động] + at break time.",
+        "answer": "I + [hoạt động] + at break time.",
+        "tip": "Dùng \"I play + môn thể thao/trò chơi + at break time.\" để kể hoạt động giờ ra chơi của mình.",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Mình chơi cờ vào giờ ra chơi.",
+            "answerVi": "Mình chơi cờ vào giờ ra chơi.",
+            "labelVi": "chơi cờ",
+            "questionHighlight": "play chess",
+            "answerHighlight": "play chess",
+            "speakingCueVi": "Nhìn tranh chơi cờ và tập nói \"I play chess at break time.\" nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Mình chơi bóng chuyền vào giờ ra chơi.",
+            "answerVi": "Mình chơi bóng chuyền vào giờ ra chơi.",
+            "labelVi": "chơi bóng chuyền",
+            "questionHighlight": "play volleyball",
+            "answerHighlight": "play volleyball",
+            "speakingCueVi": "Nhìn tranh bóng chuyền và tập nói \"I play volleyball at break time.\" nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Mình chơi bóng rổ vào giờ ra chơi.",
+            "answerVi": "Mình chơi bóng rổ vào giờ ra chơi.",
+            "labelVi": "chơi bóng rổ",
+            "questionHighlight": "play basketball",
+            "answerHighlight": "play basketball",
+            "speakingCueVi": "Nhìn tranh bóng rổ và tập nói \"I play basketball at break time.\" nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Mình chơi cầu lông vào giờ ra chơi.",
+            "answerVi": "Mình chơi cầu lông vào giờ ra chơi.",
+            "labelVi": "chơi cầu lông",
+            "questionHighlight": "play badminton",
+            "answerHighlight": "play badminton",
+            "speakingCueVi": "Nhìn tranh cầu lông và tập nói \"I play badminton at break time.\" nhé!"
+          }
+        }
+      },
+      "e3-u10-l2-p1": {
+        "title": "Hỏi đáp bạn làm gì vào giờ ra chơi",
+        "question": "What do you do at break time?",
+        "answer": "I + [hoạt động].",
+        "tip": "Dùng \"What do you do at break time?\" để hỏi bạn và trả lời ngắn gọn \"I + hoạt động.\".",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Cậu làm gì vào giờ ra chơi?",
+            "answerVi": "Mình giải trò chơi ô chữ.",
+            "labelVi": "giải trò chơi ô chữ",
+            "questionHighlight": "break time",
+            "answerHighlight": "do word puzzles",
+            "speakingCueVi": "Nhìn tranh giải ô chữ và tập nói \"I do word puzzles.\" nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Cậu làm gì vào giờ ra chơi?",
+            "answerVi": "Mình nói chuyện với bạn bè.",
+            "labelVi": "nói chuyện với bạn bè",
+            "questionHighlight": "break time",
+            "answerHighlight": "chat with my friends",
+            "speakingCueVi": "Nhìn tranh nói chuyện cùng bạn và tập nói \"I chat with my friends.\" nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Cậu làm gì vào giờ ra chơi?",
+            "answerVi": "Mình chơi bóng đá.",
+            "labelVi": "chơi bóng đá",
+            "questionHighlight": "break time",
+            "answerHighlight": "play football",
+            "speakingCueVi": "Nhìn tranh bóng đá và tập nói \"I play football.\" nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Cậu làm gì vào giờ ra chơi?",
+            "answerVi": "Mình chơi bóng bàn.",
+            "labelVi": "chơi bóng bàn",
+            "questionHighlight": "break time",
+            "answerHighlight": "play table tennis",
+            "speakingCueVi": "Nhìn tranh bóng bàn và tập nói \"I play table tennis.\" nhé!"
+          }
+        }
+      }
+    }
+  }
+}

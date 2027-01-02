@@ -1,0 +1,69 @@
+{
+  "grade": "e4",
+  "titleVi": "Ngữ pháp Trọng tâm Lớp 4 (Global Success)",
+  "pointsTitleVi": "4 Điểm Ngữ pháp \"Ôn tủ\" Lớp 4",
+  "pointsTabLabelVi": "📘 4 Điểm ngữ pháp cốt lõi",
+  "points": [
+    {
+      "id": "info-time-days",
+      "color": "sky",
+      "badgeVi": "1. Thông tin, Thời gian & Ngày tháng",
+      "formulaEn": "Where are you from? • What time do you...? • When's your birthday? • What do you do on...?",
+      "signalsEn": "from, at + giờ, in + tháng, on + thứ (on Mondays, at weekends)",
+      "exampleHtml": {
+        "prefix": "When's your birthday? – It's ",
+        "bold1": "in May",
+        "mid": ". / I get up ",
+        "bold2": "at six o'clock",
+        "suffix": "."
+      },
+      "tipVi": "Nhớ bộ 3 giới từ vàng: \"at\" đi với giờ (at 6:30), \"in\" đi với tháng (in May), \"on\" đi với thứ trong tuần (on Sundays)."
+    },
+    {
+      "id": "can-would-like",
+      "color": "amber",
+      "badgeVi": "2. Khả năng (Can / Can't) & Lời mời (Would you like...?)",
+      "formulaEn": "Can you / he / she + V? → Yes, S can. / No, S can't. • Would you like some...?",
+      "signalsEn": "can, can't, would like, Yes, please. / No, thanks.",
+      "exampleHtml": {
+        "prefix": "Can you swim? – Yes, ",
+        "bold1": "I can",
+        "mid": ". / Would you like some milk? – ",
+        "bold2": "Yes, please",
+        "suffix": "."
+      },
+      "tipVi": "Sau \"can / can't\" động từ luôn giữ nguyên mẫu. Đáp lại lời mời \"Would you like...?\" thật lịch sự bằng \"Yes, please.\" hoặc \"No, thanks.\"."
+    },
+    {
+      "id": "present-continuous",
+      "color": "meadow",
+      "badgeVi": "3. Hiện tại tiếp diễn (Đang làm gì)",
+      "formulaEn": "What are you / they doing? • What's he / she doing? → S + am/is/are + V-ing",
+      "signalsEn": "now, at the moment, at the campsite, Look!",
+      "exampleHtml": {
+        "prefix": "What's he doing? – ",
+        "bold1": "He's putting up",
+        "mid": " a tent. / ",
+        "bold2": "They're singing",
+        "suffix": " songs."
+      },
+      "tipVi": "Nhớ chia đúng động từ to be (I'm / He's / She's / They're) rồi cộng động từ thêm -ing (put → putting, take → taking, dance → dancing)."
+    },
+    {
+      "id": "past-was-were-price-way",
+      "color": "violet",
+      "badgeVi": "4. Quá khứ (was / were) & Hỏi giá / Đường đi",
+      "formulaEn": "Were you at...? → Yes, I was. • How much is...? → It's... dong. • How can I get to...?",
+      "signalsEn": "yesterday, last weekend, thousand dong, go straight, turn left/right",
+      "exampleHtml": {
+        "prefix": "Were you at the zoo? – Yes, ",
+        "bold1": "I was",
+        "mid": ". / How much is the skirt? – It's ",
+        "bold2": "eighty thousand dong",
+        "suffix": "."
+      },
+      "tipVi": "Quá khứ dùng \"was\" với I/He/She/It và \"were\" với You/We/They. Hỏi giá dùng \"How much is...?\" (dong không thêm s); hỏi đường dùng \"How can I get to...?\"."
+    }
+  ],
+  "irregularVerbs": []
+}

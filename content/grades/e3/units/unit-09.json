@@ -1,0 +1,785 @@
+{
+  "id": "unit-09",
+  "grade": "e3",
+  "semester": "hk1",
+  "number": 9,
+  "titleEn": "Colours",
+  "titleVi": "Màu sắc",
+  "summaryVi": "Học từ vựng về các màu sắc cơ bản và cách hỏi đáp màu sắc của một đồ vật (\"What colour is it?\") và nhiều đồ vật (\"What colour are they?\").",
+  "icon": "🎨",
+  "themeColor": "#F97316",
+  "vocab": [
+    {
+      "id": "e3-u09-blue",
+      "word": "blue",
+      "partOfSpeech": "adj",
+      "ipa": "/bluː/",
+      "meaningVi": "màu xanh da trời",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-09/blue.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-09/blue.mp3",
+      "exampleEn": "It's blue.",
+      "exampleVi": "Nó có màu xanh da trời.",
+      "tags": [
+        "hk1",
+        "unit-09"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-09/l1-p02.mp3"
+    },
+    {
+      "id": "e3-u09-brown",
+      "word": "brown",
+      "partOfSpeech": "adj",
+      "ipa": "/braʊn/",
+      "meaningVi": "màu nâu",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-09/brown.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-09/brown.mp3",
+      "exampleEn": "It's brown.",
+      "exampleVi": "Nó có màu nâu.",
+      "tags": [
+        "hk1",
+        "unit-09"
+      ]
+    },
+    {
+      "id": "e3-u09-red",
+      "word": "red",
+      "partOfSpeech": "adj",
+      "ipa": "/red/",
+      "meaningVi": "màu đỏ",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-09/red.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-09/red.mp3",
+      "exampleEn": "It's red.",
+      "exampleVi": "Nó có màu đỏ.",
+      "tags": [
+        "hk1",
+        "unit-09"
+      ]
+    },
+    {
+      "id": "e3-u09-yellow",
+      "word": "yellow",
+      "partOfSpeech": "adj",
+      "ipa": "/ˈjeləʊ/",
+      "meaningVi": "màu vàng",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-09/yellow.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-09/yellow.mp3",
+      "exampleEn": "It's yellow.",
+      "exampleVi": "Nó có màu vàng.",
+      "tags": [
+        "hk1",
+        "unit-09"
+      ]
+    },
+    {
+      "id": "e3-u09-orange",
+      "word": "orange",
+      "partOfSpeech": "adj",
+      "ipa": "/ˈɒrɪndʒ/",
+      "meaningVi": "màu da cam",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-09/orange.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-09/orange.mp3",
+      "exampleEn": "They're orange.",
+      "exampleVi": "Chúng có màu da cam.",
+      "tags": [
+        "hk1",
+        "unit-09"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-09/l2-p02.mp3"
+    },
+    {
+      "id": "e3-u09-green",
+      "word": "green",
+      "partOfSpeech": "adj",
+      "ipa": "/ɡriːn/",
+      "meaningVi": "màu xanh lá cây",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-09/green.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-09/green.mp3",
+      "exampleEn": "They're green.",
+      "exampleVi": "Chúng có màu xanh lá cây.",
+      "tags": [
+        "hk1",
+        "unit-09"
+      ]
+    },
+    {
+      "id": "e3-u09-white",
+      "word": "white",
+      "partOfSpeech": "adj",
+      "ipa": "/waɪt/",
+      "meaningVi": "màu trắng",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-09/white.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-09/white.mp3",
+      "exampleEn": "They're white.",
+      "exampleVi": "Chúng có màu trắng.",
+      "tags": [
+        "hk1",
+        "unit-09"
+      ]
+    },
+    {
+      "id": "e3-u09-black",
+      "word": "black",
+      "partOfSpeech": "adj",
+      "ipa": "/blæk/",
+      "meaningVi": "màu đen",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-09/black.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-09/black.mp3",
+      "exampleEn": "They're black.",
+      "exampleVi": "Chúng có màu đen.",
+      "tags": [
+        "hk1",
+        "unit-09"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e3-u09-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi và trả lời màu sắc của một đồ vật",
+      "questionTemplate": "What colour is it?",
+      "answerTemplate": "It's _______.",
+      "grammarTipVi": "Với 1 đồ vật (số ít), con hỏi \"What colour is it?\" và trả lời \"It's + màu sắc.\". Nhớ viết \"colour\" có chữ \"u\" theo chuẩn Anh–Anh nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "blue",
+              "vi": "màu xanh da trời",
+              "questionEn": "What colour is it?",
+              "answerEn": "It's blue.",
+              "imageUrl": "/media/e3/vocab/unit-09/blue.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-09/l1-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-09/l1-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "brown",
+              "vi": "màu nâu",
+              "questionEn": "What colour is it?",
+              "answerEn": "It's brown.",
+              "imageUrl": "/media/e3/vocab/unit-09/brown.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-09/l1-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-09/l1-p01.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "red",
+              "vi": "màu đỏ",
+              "questionEn": "What colour is it?",
+              "answerEn": "It's red.",
+              "imageUrl": "/media/e3/vocab/unit-09/red.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-09/l1-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-09/l1-p01.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "yellow",
+              "vi": "màu vàng",
+              "questionEn": "What colour is it?",
+              "answerEn": "It's yellow.",
+              "imageUrl": "/media/e3/vocab/unit-09/yellow.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-09/l1-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-09/l1-p01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Mary",
+          "gender": "girl",
+          "en": "Do you have an eraser?",
+          "vi": "Cậu có cục tẩy không?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-09/l1-d01.mp3"
+        },
+        {
+          "speaker": "Minh",
+          "gender": "boy",
+          "en": "Yes, I do.",
+          "vi": "Có, mình có.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-09/l1-d02.mp3"
+        },
+        {
+          "speaker": "Mary",
+          "gender": "girl",
+          "en": "What colour is it?",
+          "vi": "Nó có màu gì vậy?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-09/l1-d03.mp3"
+        },
+        {
+          "speaker": "Minh",
+          "gender": "boy",
+          "en": "It's blue.",
+          "vi": "Nó có màu xanh da trời.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-09/l1-d04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e3-u09-l2-p1",
+      "lesson": 2,
+      "titleVi": "Hỏi và trả lời màu sắc của nhiều đồ vật",
+      "questionTemplate": "What colour are they?",
+      "answerTemplate": "They're _______.",
+      "grammarTipVi": "Với từ 2 đồ vật trở lên (số nhiều), con hỏi \"What colour are they?\" và trả lời \"They're + màu sắc.\".",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "orange",
+              "vi": "màu da cam",
+              "questionEn": "What colour are they?",
+              "answerEn": "They're orange.",
+              "imageUrl": "/media/e3/vocab/unit-09/orange.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-09/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-09/l2-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "green",
+              "vi": "màu xanh lá cây",
+              "questionEn": "What colour are they?",
+              "answerEn": "They're green.",
+              "imageUrl": "/media/e3/vocab/unit-09/green.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-09/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-09/l2-p01.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "white",
+              "vi": "màu trắng",
+              "questionEn": "What colour are they?",
+              "answerEn": "They're white.",
+              "imageUrl": "/media/e3/vocab/unit-09/white.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-09/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-09/l2-p01.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "black",
+              "vi": "màu đen",
+              "questionEn": "What colour are they?",
+              "answerEn": "They're black.",
+              "imageUrl": "/media/e3/vocab/unit-09/black.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-09/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-09/l2-p01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "Do you have pencils?",
+          "vi": "Cậu có những cây bút chì không?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-09/l2-d01.mp3"
+        },
+        {
+          "speaker": "Minh",
+          "gender": "boy",
+          "en": "Yes, I do.",
+          "vi": "Có, mình có.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-09/l2-d02.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "What colour are they?",
+          "vi": "Chúng có màu gì vậy?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-09/l2-d03.mp3"
+        },
+        {
+          "speaker": "Minh",
+          "gender": "boy",
+          "en": "They're green.",
+          "vi": "Chúng có màu xanh lá cây.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-09/l2-d04.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e3-u09-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-09",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-09/black.mp3",
+      "transcript": "black",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e3/vocab/unit-09/black.webp",
+          "label": "black"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e3/vocab/unit-09/white.webp",
+          "label": "white"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e3/vocab/unit-09/brown.webp",
+          "label": "brown"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"black\" nghĩa là \"màu đen\"."
+    },
+    {
+      "id": "e3-u09-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-09",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-09/brown.mp3",
+      "transcript": "brown",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e3/vocab/unit-09/white.webp",
+          "label": "white"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e3/vocab/unit-09/brown.webp",
+          "label": "brown"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e3/vocab/unit-09/blue.webp",
+          "label": "blue"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"brown\" nghĩa là \"màu nâu\"."
+    },
+    {
+      "id": "e3-u09-std-03",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-09",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-09/yellow.mp3",
+      "transcript": "yellow",
+      "imageUrl": "/media/e3/vocab/unit-09/yellow.webp",
+      "pictureLabel": "yellow",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"yellow\" (màu vàng) khớp với tranh."
+    },
+    {
+      "id": "e3-u09-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-09",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-09/red.mp3",
+      "transcript": "red",
+      "imageUrl": "/media/e3/vocab/unit-09/yellow.webp",
+      "pictureLabel": "yellow",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"red\" (màu đỏ), còn tranh là \"yellow\" (màu vàng)."
+    },
+    {
+      "id": "e3-u09-std-05",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-09",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e3/vocab/unit-09/black.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-09/black.mp3",
+      "options": [
+        "black",
+        "red",
+        "green",
+        "white"
+      ],
+      "answer": "black",
+      "explanationVi": "Bức tranh minh họa cho \"black\" (màu đen)."
+    },
+    {
+      "id": "e3-u09-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-09",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e3/vocab/unit-09/red.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-09/red.mp3",
+      "options": [
+        "brown",
+        "yellow",
+        "blue",
+        "red"
+      ],
+      "answer": "red",
+      "explanationVi": "Bức tranh minh họa cho \"red\" (màu đỏ)."
+    },
+    {
+      "id": "e3-u09-std-07",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-09",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "blue",
+          "right": "màu xanh da trời",
+          "leftImageUrl": "/media/e3/vocab/unit-09/blue.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-09/blue.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "brown",
+          "right": "màu nâu",
+          "leftImageUrl": "/media/e3/vocab/unit-09/brown.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-09/brown.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "red",
+          "right": "màu đỏ",
+          "leftImageUrl": "/media/e3/vocab/unit-09/red.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-09/red.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "yellow",
+          "right": "màu vàng",
+          "leftImageUrl": "/media/e3/vocab/unit-09/yellow.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-09/yellow.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e3-u09-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-09",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "orange",
+          "right": "màu da cam",
+          "leftImageUrl": "/media/e3/vocab/unit-09/orange.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-09/orange.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "green",
+          "right": "màu xanh lá cây",
+          "leftImageUrl": "/media/e3/vocab/unit-09/green.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-09/green.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "white",
+          "right": "màu trắng",
+          "leftImageUrl": "/media/e3/vocab/unit-09/white.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-09/white.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "black",
+          "right": "màu đen",
+          "leftImageUrl": "/media/e3/vocab/unit-09/black.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-09/black.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e3-u09-std-09",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-09",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e3/vocab/unit-09/blue.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-09/blue.mp3",
+      "meaningVi": "màu xanh da trời",
+      "answer": "blue",
+      "scrambledLetters": [
+        "b",
+        "e",
+        "u",
+        "l"
+      ],
+      "explanationVi": "Đáp án đúng là \"blue\" (màu xanh da trời)."
+    },
+    {
+      "id": "e3-u09-std-10",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-09",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e3/vocab/unit-09/brown.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-09/brown.mp3",
+      "meaningVi": "màu nâu",
+      "answer": "brown",
+      "scrambledLetters": [
+        "b",
+        "w",
+        "n",
+        "r",
+        "o"
+      ],
+      "explanationVi": "Đáp án đúng là \"brown\" (màu nâu)."
+    },
+    {
+      "id": "e3-u09-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-09",
+      "promptEn": "Choose the best answer.",
+      "promptVi": "Chọn câu trả lời đúng với câu hỏi về nhiều đồ vật nhé!",
+      "questionText": "Lucy: What colour are they?\nMinh: _______________",
+      "options": [
+        {
+          "id": "a",
+          "text": "It's green."
+        },
+        {
+          "id": "b",
+          "text": "They're green."
+        },
+        {
+          "id": "c",
+          "text": "Yes, they are."
+        },
+        {
+          "id": "d",
+          "text": "I have green."
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Giỏi lắm! Câu hỏi dùng \"are they\" (số nhiều) nên con trả lời \"They're green.\" nhé!"
+    },
+    {
+      "id": "e3-u09-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-09",
+      "promptEn": "Choose the odd one out.",
+      "promptVi": "Chọn từ khác nhóm chủ đề với các từ còn lại nhé!",
+      "questionText": "Tìm từ KHÔNG phải là màu sắc:",
+      "options": [
+        {
+          "id": "a",
+          "text": "yellow"
+        },
+        {
+          "id": "b",
+          "text": "orange"
+        },
+        {
+          "id": "c",
+          "text": "ruler"
+        },
+        {
+          "id": "d",
+          "text": "white"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Tuyệt vời! \"ruler\" (thước kẻ) là đồ dùng học tập, còn yellow, orange, white đều là màu sắc."
+    },
+    {
+      "id": "e3-u09-adv-03",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-09",
+      "promptEn": "Complete the dialogue.",
+      "promptVi": "Điền từ còn thiếu để trả lời màu sắc của 1 đồ vật nhé!",
+      "sentenceWithBlank": "What colour is it? — ___ red.",
+      "acceptedAnswers": [
+        "It's",
+        "It is"
+      ],
+      "explanationVi": "Xuất sắc! Với câu hỏi \"What colour is it?\", con trả lời \"It's red.\" (hoặc \"It is red.\")."
+    },
+    {
+      "id": "e3-u09-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-09",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Gõ từ còn thiếu để hoàn thành câu hỏi màu sắc số nhiều nhé!",
+      "sentenceWithBlank": "What ___ are they? — They're black.",
+      "acceptedAnswers": [
+        "colour",
+        "color"
+      ],
+      "explanationVi": "Con làm tốt lắm! Chuẩn chính tả Anh–Anh SGK viết là \"colour\" nhé!"
+    },
+    {
+      "id": "e3-u09-adv-05",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-09",
+      "promptEn": "Reorder the words to make a question.",
+      "promptVi": "Sắp xếp các từ thành câu hỏi màu sắc hoàn chỉnh nhé!",
+      "hintVi": "Nó có màu gì vậy?",
+      "chunks": [
+        "colour",
+        "it?",
+        "What",
+        "is"
+      ],
+      "acceptedSentences": [
+        "What colour is it?"
+      ],
+      "explanationVi": "Chính xác! Câu hỏi đúng là: \"What colour is it?\"."
+    },
+    {
+      "id": "e3-u09-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-09",
+      "promptEn": "Reorder the words to make a question.",
+      "promptVi": "Sắp xếp các từ thành câu hỏi màu sắc của nhiều đồ vật nhé!",
+      "hintVi": "Chúng có màu gì vậy?",
+      "chunks": [
+        "they?",
+        "What",
+        "are",
+        "colour"
+      ],
+      "acceptedSentences": [
+        "What colour are they?"
+      ],
+      "explanationVi": "Giỏi quá! Câu hỏi đúng là: \"What colour are they?\"."
+    }
+  ],
+  "guided": {
+    "lessons": {
+      "e3-u09-l1-p1": {
+        "title": "Hỏi đáp màu sắc của một đồ vật",
+        "question": "What colour is it?",
+        "answer": "It's + [màu sắc].",
+        "tip": "Hỏi màu của 1 đồ vật dùng \"What colour is it?\" và trả lời \"It's + màu sắc.\".",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Nó có màu gì vậy?",
+            "answerVi": "Nó có màu xanh da trời.",
+            "labelVi": "màu xanh da trời",
+            "questionHighlight": "is it",
+            "answerHighlight": "blue",
+            "speakingCueVi": "Nhìn tranh màu xanh da trời và tập nói \"It's blue.\" nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Nó có màu gì vậy?",
+            "answerVi": "Nó có màu nâu.",
+            "labelVi": "màu nâu",
+            "questionHighlight": "is it",
+            "answerHighlight": "brown",
+            "speakingCueVi": "Nhìn tranh màu nâu và tập nói \"It's brown.\" nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Nó có màu gì vậy?",
+            "answerVi": "Nó có màu đỏ.",
+            "labelVi": "màu đỏ",
+            "questionHighlight": "is it",
+            "answerHighlight": "red",
+            "speakingCueVi": "Nhìn tranh màu đỏ và tập nói \"It's red.\" nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Nó có màu gì vậy?",
+            "answerVi": "Nó có màu vàng.",
+            "labelVi": "màu vàng",
+            "questionHighlight": "is it",
+            "answerHighlight": "yellow",
+            "speakingCueVi": "Nhìn tranh màu vàng và tập nói \"It's yellow.\" nhé!"
+          }
+        }
+      },
+      "e3-u09-l2-p1": {
+        "title": "Hỏi đáp màu sắc của nhiều đồ vật",
+        "question": "What colour are they?",
+        "answer": "They're + [màu sắc].",
+        "tip": "Hỏi màu của nhiều đồ vật dùng \"What colour are they?\" và trả lời \"They're + màu sắc.\".",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Chúng có màu gì vậy?",
+            "answerVi": "Chúng có màu da cam.",
+            "labelVi": "màu da cam",
+            "questionHighlight": "are they",
+            "answerHighlight": "orange",
+            "speakingCueVi": "Nhìn tranh màu da cam và tập nói \"They're orange.\" nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Chúng có màu gì vậy?",
+            "answerVi": "Chúng có màu xanh lá cây.",
+            "labelVi": "màu xanh lá cây",
+            "questionHighlight": "are they",
+            "answerHighlight": "green",
+            "speakingCueVi": "Nhìn tranh màu xanh lá cây và tập nói \"They're green.\" nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Chúng có màu gì vậy?",
+            "answerVi": "Chúng có màu trắng.",
+            "labelVi": "màu trắng",
+            "questionHighlight": "are they",
+            "answerHighlight": "white",
+            "speakingCueVi": "Nhìn tranh màu trắng và tập nói \"They're white.\" nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Chúng có màu gì vậy?",
+            "answerVi": "Chúng có màu đen.",
+            "labelVi": "màu đen",
+            "questionHighlight": "are they",
+            "answerHighlight": "black",
+            "speakingCueVi": "Nhìn tranh màu đen và tập nói \"They're black.\" nhé!"
+          }
+        }
+      }
+    }
+  }
+}

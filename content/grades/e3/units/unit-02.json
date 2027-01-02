@@ -1,0 +1,797 @@
+{
+  "id": "unit-02",
+  "grade": "e3",
+  "semester": "hk1",
+  "number": 2,
+  "titleEn": "Our names",
+  "titleVi": "Tên của chúng mình",
+  "summaryVi": "Hỏi và trả lời về tên và tuổi (từ 7 đến 10 tuổi) cùng các bạn nhỏ.",
+  "icon": "🏷️",
+  "themeColor": "#FF8A3D",
+  "vocab": [
+    {
+      "id": "e3-u02-nam",
+      "word": "Nam",
+      "partOfSpeech": "n",
+      "ipa": "/næm/",
+      "meaningVi": "bạn Nam",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-02/eight.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-02/nam.mp3",
+      "exampleEn": "My name's Nam.",
+      "exampleVi": "Tên mình là Nam.",
+      "tags": [
+        "hk1",
+        "unit-02"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-02/l1-p02.mp3"
+    },
+    {
+      "id": "e3-u02-bill",
+      "word": "Bill",
+      "partOfSpeech": "n",
+      "ipa": "/bɪl/",
+      "meaningVi": "bạn Bill",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-02/my.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-02/bill.mp3",
+      "exampleEn": "My name's Bill.",
+      "exampleVi": "Tên mình là Bill.",
+      "tags": [
+        "hk1",
+        "unit-02"
+      ]
+    },
+    {
+      "id": "e3-u02-linh",
+      "word": "Linh",
+      "partOfSpeech": "n",
+      "ipa": "/lɪn/",
+      "meaningVi": "bạn Linh",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-02/name.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-02/linh.mp3",
+      "exampleEn": "My name's Linh.",
+      "exampleVi": "Tên mình là Linh.",
+      "tags": [
+        "hk1",
+        "unit-02"
+      ]
+    },
+    {
+      "id": "e3-u02-mary",
+      "word": "Mary",
+      "partOfSpeech": "n",
+      "ipa": "/ˈmeəri/",
+      "meaningVi": "bạn Mary",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-02/nine.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-02/mary.mp3",
+      "exampleEn": "My name's Mary.",
+      "exampleVi": "Tên mình là Mary.",
+      "tags": [
+        "hk1",
+        "unit-02"
+      ]
+    },
+    {
+      "id": "e3-u02-seven",
+      "word": "seven",
+      "partOfSpeech": "num",
+      "ipa": "/ˈsevn/",
+      "meaningVi": "bảy (7)",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-02/seven.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-02/seven.mp3",
+      "exampleEn": "I'm seven years old.",
+      "exampleVi": "Mình bảy tuổi.",
+      "tags": [
+        "hk1",
+        "unit-02"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-02/l2-p02.mp3"
+    },
+    {
+      "id": "e3-u02-eight",
+      "word": "eight",
+      "partOfSpeech": "num",
+      "ipa": "/eɪt/",
+      "meaningVi": "tám (8)",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-02/eight.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-02/eight.mp3",
+      "exampleEn": "I'm eight years old.",
+      "exampleVi": "Mình tám tuổi.",
+      "tags": [
+        "hk1",
+        "unit-02"
+      ]
+    },
+    {
+      "id": "e3-u02-nine",
+      "word": "nine",
+      "partOfSpeech": "num",
+      "ipa": "/naɪn/",
+      "meaningVi": "chín (9)",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-02/nine.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-02/nine.mp3",
+      "exampleEn": "I'm nine years old.",
+      "exampleVi": "Mình chín tuổi.",
+      "tags": [
+        "hk1",
+        "unit-02"
+      ]
+    },
+    {
+      "id": "e3-u02-ten",
+      "word": "ten",
+      "partOfSpeech": "num",
+      "ipa": "/ten/",
+      "meaningVi": "mười (10)",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-02/ten.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-02/ten.mp3",
+      "exampleEn": "I'm ten years old.",
+      "exampleVi": "Mình mười tuổi.",
+      "tags": [
+        "hk1",
+        "unit-02"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e3-u02-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi và trả lời về tên",
+      "questionTemplate": "What's your name?",
+      "answerTemplate": "My name's _______.",
+      "grammarTipVi": "Hỏi tên bạn dùng \"What's your name?\" (What's = What is) và trả lời \"My name's + tên.\" (My name's = My name is) nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "Nam",
+              "vi": "bạn Nam",
+              "questionEn": "What's your name?",
+              "answerEn": "My name's Nam.",
+              "imageUrl": "/media/e3/vocab/unit-02/eight.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-02/l1-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-02/l1-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "Bill",
+              "vi": "bạn Bill",
+              "questionEn": "What's your name?",
+              "answerEn": "My name's Bill.",
+              "imageUrl": "/media/e3/vocab/unit-02/my.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-02/l1-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-02/l1-p01.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "Linh",
+              "vi": "bạn Linh",
+              "questionEn": "What's your name?",
+              "answerEn": "My name's Linh.",
+              "imageUrl": "/media/e3/vocab/unit-02/name.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-02/l1-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-02/l1-p01.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "Mary",
+              "vi": "bạn Mary",
+              "questionEn": "What's your name?",
+              "answerEn": "My name's Mary.",
+              "imageUrl": "/media/e3/vocab/unit-02/nine.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-02/l1-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-02/l1-p01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Linh",
+          "gender": "girl",
+          "en": "Hi.",
+          "vi": "Xin chào.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-02/l1-d01.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "gender": "girl",
+          "en": "I'm Linh.",
+          "vi": "Mình là Linh.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-02/l1-d02.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "gender": "girl",
+          "en": "What's your name?",
+          "vi": "Tên bạn là gì?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-02/l1-d03.mp3"
+        },
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "My name's Ben.",
+          "vi": "Tên mình là Ben.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-02/l1-d04.mp3"
+        },
+        {
+          "speaker": "Minh",
+          "gender": "boy",
+          "en": "What's your name?",
+          "vi": "Tên bạn là gì?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-02/l1-d05.mp3"
+        },
+        {
+          "speaker": "Mary",
+          "gender": "girl",
+          "en": "My name's Mary.",
+          "vi": "Tên mình là Mary.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-02/l1-d06.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e3-u02-l2-p1",
+      "lesson": 2,
+      "titleVi": "Hỏi và trả lời về tuổi",
+      "questionTemplate": "How old are you?",
+      "answerTemplate": "I'm _______ years old.",
+      "grammarTipVi": "Hỏi tuổi dùng \"How old are you?\" và trả lời \"I'm + số tuổi + years old.\". Nhớ thêm \"s\" sau \"year\" khi từ 2 tuổi trở lên nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "seven",
+              "vi": "bảy (7)",
+              "questionEn": "How old are you?",
+              "answerEn": "I'm seven years old.",
+              "imageUrl": "/media/e3/vocab/unit-02/seven.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-02/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-02/l2-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "eight",
+              "vi": "tám (8)",
+              "questionEn": "How old are you?",
+              "answerEn": "I'm eight years old.",
+              "imageUrl": "/media/e3/vocab/unit-02/eight.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-02/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-02/l2-p01.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "nine",
+              "vi": "chín (9)",
+              "questionEn": "How old are you?",
+              "answerEn": "I'm nine years old.",
+              "imageUrl": "/media/e3/vocab/unit-02/nine.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-02/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-02/l2-p01.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "ten",
+              "vi": "mười (10)",
+              "questionEn": "How old are you?",
+              "answerEn": "I'm ten years old.",
+              "imageUrl": "/media/e3/vocab/unit-02/ten.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-02/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-02/l2-p01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Nam",
+          "gender": "boy",
+          "en": "What's your name?",
+          "vi": "Tên bạn là gì?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-02/l2-d01.mp3"
+        },
+        {
+          "speaker": "Mary",
+          "gender": "girl",
+          "en": "My name's Mary.",
+          "vi": "Tên mình là Mary.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-02/l2-d02.mp3"
+        },
+        {
+          "speaker": "Nam",
+          "gender": "boy",
+          "en": "How old are you?",
+          "vi": "Bạn bao nhiêu tuổi?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-02/l2-d03.mp3"
+        },
+        {
+          "speaker": "Mary",
+          "gender": "girl",
+          "en": "I'm eight years old.",
+          "vi": "Mình tám tuổi.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-02/l2-d04.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e3-u02-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-02",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-02/eight.mp3",
+      "transcript": "eight",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e3/vocab/unit-02/eight.webp",
+          "label": "Nam"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e3/vocab/unit-02/eight.webp",
+          "label": "eight"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e3/vocab/unit-02/my.webp",
+          "label": "Bill"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"eight\" nghĩa là \"tám (8)\"."
+    },
+    {
+      "id": "e3-u02-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-02",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-02/ten.mp3",
+      "transcript": "ten",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e3/vocab/unit-02/ten.webp",
+          "label": "ten"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e3/vocab/unit-02/nine.webp",
+          "label": "Mary"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e3/vocab/unit-02/eight.webp",
+          "label": "Nam"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"ten\" nghĩa là \"mười (10)\"."
+    },
+    {
+      "id": "e3-u02-std-03",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-02",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-02/mary.mp3",
+      "transcript": "Mary",
+      "imageUrl": "/media/e3/vocab/unit-02/nine.webp",
+      "pictureLabel": "Mary",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"Mary\" (bạn Mary) khớp với tranh."
+    },
+    {
+      "id": "e3-u02-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-02",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-02/eight.mp3",
+      "transcript": "eight",
+      "imageUrl": "/media/e3/vocab/unit-02/eight.webp",
+      "pictureLabel": "Nam",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"eight\" (tám (8)), còn tranh là \"Nam\" (bạn Nam)."
+    },
+    {
+      "id": "e3-u02-std-05",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-02",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e3/vocab/unit-02/name.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-02/linh.mp3",
+      "options": [
+        "eight",
+        "seven",
+        "nine",
+        "Linh"
+      ],
+      "answer": "Linh",
+      "explanationVi": "Bức tranh minh họa cho \"Linh\" (bạn Linh)."
+    },
+    {
+      "id": "e3-u02-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-02",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e3/vocab/unit-02/nine.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-02/nine.mp3",
+      "options": [
+        "eight",
+        "Nam",
+        "Bill",
+        "nine"
+      ],
+      "answer": "nine",
+      "explanationVi": "Bức tranh minh họa cho \"nine\" (chín (9))."
+    },
+    {
+      "id": "e3-u02-std-07",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-02",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Nam",
+          "right": "bạn Nam",
+          "leftImageUrl": "/media/e3/vocab/unit-02/eight.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-02/nam.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "Bill",
+          "right": "bạn Bill",
+          "leftImageUrl": "/media/e3/vocab/unit-02/my.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-02/bill.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "Linh",
+          "right": "bạn Linh",
+          "leftImageUrl": "/media/e3/vocab/unit-02/name.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-02/linh.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "Mary",
+          "right": "bạn Mary",
+          "leftImageUrl": "/media/e3/vocab/unit-02/nine.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-02/mary.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e3-u02-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-02",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "seven",
+          "right": "bảy (7)",
+          "leftImageUrl": "/media/e3/vocab/unit-02/seven.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-02/seven.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "eight",
+          "right": "tám (8)",
+          "leftImageUrl": "/media/e3/vocab/unit-02/eight.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-02/eight.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "nine",
+          "right": "chín (9)",
+          "leftImageUrl": "/media/e3/vocab/unit-02/nine.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-02/nine.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "ten",
+          "right": "mười (10)",
+          "leftImageUrl": "/media/e3/vocab/unit-02/ten.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-02/ten.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e3-u02-std-09",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-02",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e3/vocab/unit-02/eight.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-02/nam.mp3",
+      "meaningVi": "bạn Nam",
+      "answer": "Nam",
+      "scrambledLetters": [
+        "n",
+        "m",
+        "a"
+      ],
+      "explanationVi": "Đáp án đúng là \"Nam\" (bạn Nam)."
+    },
+    {
+      "id": "e3-u02-std-10",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-02",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e3/vocab/unit-02/my.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-02/bill.mp3",
+      "meaningVi": "bạn Bill",
+      "answer": "Bill",
+      "scrambledLetters": [
+        "l",
+        "l",
+        "i",
+        "b"
+      ],
+      "explanationVi": "Đáp án đúng là \"Bill\" (bạn Bill)."
+    },
+    {
+      "id": "e3-u02-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-02",
+      "promptEn": "Choose the best answer.",
+      "promptVi": "Chọn câu trả lời phù hợp nhất với câu hỏi của Minh nhé!",
+      "questionText": "Minh: What's your name?\nMary: ________________________",
+      "options": [
+        {
+          "id": "a",
+          "text": "I'm eight years old."
+        },
+        {
+          "id": "b",
+          "text": "My name's Mary."
+        },
+        {
+          "id": "c",
+          "text": "Fine, thank you."
+        },
+        {
+          "id": "d",
+          "text": "Goodbye, Minh."
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Giỏi quá! Khi hỏi \"What's your name?\" (Tên bạn là gì?), mình trả lời \"My name's Mary.\" nhé!"
+    },
+    {
+      "id": "e3-u02-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-02",
+      "promptEn": "Choose the correct question.",
+      "promptVi": "Chọn câu hỏi đúng cho câu trả lời về tuổi nhé!",
+      "questionText": "Nam: ________________________\nMary: I'm eight years old.",
+      "options": [
+        {
+          "id": "a",
+          "text": "What's your name?"
+        },
+        {
+          "id": "b",
+          "text": "How are you?"
+        },
+        {
+          "id": "c",
+          "text": "How old are you?"
+        },
+        {
+          "id": "d",
+          "text": "Hi, Mary."
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Chuẩn rồi! Để hỏi tuổi bạn, ta dùng câu hỏi \"How old are you?\" nhé!"
+    },
+    {
+      "id": "e3-u02-adv-03",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-02",
+      "promptEn": "Fill in the blank to ask someone's name.",
+      "promptVi": "Điền từ còn thiếu vào câu hỏi tên nhé!",
+      "sentenceWithBlank": "___ your name? — My name's Nam.",
+      "acceptedAnswers": [
+        "What's",
+        "What is"
+      ],
+      "explanationVi": "Tuyệt vời! Câu hỏi tên đầy đủ là \"What's your name?\" hoặc \"What is your name?\"."
+    },
+    {
+      "id": "e3-u02-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-02",
+      "promptEn": "Fill in the missing word.",
+      "promptVi": "Điền từ còn thiếu vào câu nói về tuổi nhé!",
+      "sentenceWithBlank": "I'm nine ___ old.",
+      "acceptedAnswers": [
+        "years"
+      ],
+      "explanationVi": "Rất chính xác! Từ 2 tuổi trở lên ta dùng \"years old\" có chữ \"s\" nhé!"
+    },
+    {
+      "id": "e3-u02-adv-05",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-02",
+      "promptEn": "Reorder the words to make a question.",
+      "promptVi": "Sắp xếp các từ thành câu hỏi tên hoàn chỉnh nhé!",
+      "hintVi": "Tên bạn là gì?",
+      "chunks": [
+        "name?",
+        "your",
+        "What's"
+      ],
+      "acceptedSentences": [
+        "What's your name?",
+        "What is your name?"
+      ],
+      "explanationVi": "Con làm giỏi lắm! Câu hỏi đúng là \"What's your name?\"."
+    },
+    {
+      "id": "e3-u02-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-02",
+      "promptEn": "Reorder the words to make a full sentence.",
+      "promptVi": "Sắp xếp các từ thành câu giới thiệu tuổi nhé!",
+      "hintVi": "Mình tám tuổi.",
+      "chunks": [
+        "years",
+        "I'm",
+        "old.",
+        "eight"
+      ],
+      "acceptedSentences": [
+        "I'm eight years old.",
+        "I am eight years old."
+      ],
+      "explanationVi": "Xuất sắc! Mẫu câu nói tuổi là \"I'm eight years old.\"."
+    }
+  ],
+  "guided": {
+    "lessons": {
+      "e3-u02-l1-p1": {
+        "title": "Hỏi và trả lời về tên",
+        "question": "What's your name?",
+        "answer": "My name's [tên].",
+        "tip": "Hỏi \"What's your name?\" và trả lời \"My name's + tên của con.\".",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Tên bạn là gì?",
+            "answerVi": "Tên mình là Nam.",
+            "labelVi": "bạn Nam",
+            "questionHighlight": "your name",
+            "answerHighlight": "Nam",
+            "speakingCueVi": "Đóng vai bạn Nam trả lời câu hỏi về tên. Con hãy nói to nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Tên bạn là gì?",
+            "answerVi": "Tên mình là Bill.",
+            "labelVi": "bạn Bill",
+            "questionHighlight": "your name",
+            "answerHighlight": "Bill",
+            "speakingCueVi": "Đóng vai bạn Bill trả lời câu hỏi về tên. Con thử nói nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Tên bạn là gì?",
+            "answerVi": "Tên mình là Linh.",
+            "labelVi": "bạn Linh",
+            "questionHighlight": "your name",
+            "answerHighlight": "Linh",
+            "speakingCueVi": "Đóng vai bạn Linh giới thiệu tên của mình nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Tên bạn là gì?",
+            "answerVi": "Tên mình là Mary.",
+            "labelVi": "bạn Mary",
+            "questionHighlight": "your name",
+            "answerHighlight": "Mary",
+            "speakingCueVi": "Đóng vai bạn Mary trả lời câu hỏi \"What's your name?\" nhé!"
+          }
+        }
+      },
+      "e3-u02-l2-p1": {
+        "title": "Hỏi và trả lời về tuổi",
+        "question": "How old are you?",
+        "answer": "I'm [số tuổi] years old.",
+        "tip": "Dùng \"How old are you?\" để hỏi tuổi và trả lời \"I'm + số tuổi + years old.\".",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Bạn bao nhiêu tuổi?",
+            "answerVi": "Mình bảy tuổi.",
+            "labelVi": "bảy (7)",
+            "questionHighlight": "How old",
+            "answerHighlight": "seven",
+            "speakingCueVi": "Nói mình 7 tuổi bằng tiếng Anh. Con hãy nói to nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Bạn bao nhiêu tuổi?",
+            "answerVi": "Mình tám tuổi.",
+            "labelVi": "tám (8)",
+            "questionHighlight": "How old",
+            "answerHighlight": "eight",
+            "speakingCueVi": "Nói mình 8 tuổi bằng tiếng Anh. Con thử nói nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Bạn bao nhiêu tuổi?",
+            "answerVi": "Mình chín tuổi.",
+            "labelVi": "chín (9)",
+            "questionHighlight": "How old",
+            "answerHighlight": "nine",
+            "speakingCueVi": "Nói mình 9 tuổi bằng tiếng Anh nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Bạn bao nhiêu tuổi?",
+            "answerVi": "Mình mười tuổi.",
+            "labelVi": "mười (10)",
+            "questionHighlight": "How old",
+            "answerHighlight": "ten",
+            "speakingCueVi": "Nói mình 10 tuổi bằng tiếng Anh thật tự tin nhé!"
+          }
+        }
+      }
+    }
+  }
+}

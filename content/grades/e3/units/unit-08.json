@@ -1,0 +1,800 @@
+{
+  "id": "unit-08",
+  "grade": "e3",
+  "semester": "hk1",
+  "number": 8,
+  "titleEn": "My school things",
+  "titleVi": "Đồ dùng học tập của mình",
+  "summaryVi": "Học từ vựng về các đồ dùng học tập quen thuộc, cách giới thiệu đồ mình có \"I have a/an ...\" và hỏi bạn \"Do you have a/an ...?\".",
+  "icon": "🎒",
+  "themeColor": "#10B981",
+  "vocab": [
+    {
+      "id": "e3-u08-pen",
+      "word": "pen",
+      "partOfSpeech": "n",
+      "ipa": "/pen/",
+      "meaningVi": "bút mực",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-08/pen.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-08/pen.mp3",
+      "exampleEn": "I have a pen.",
+      "exampleVi": "Mình có một cây bút mực.",
+      "tags": [
+        "hk1",
+        "unit-08"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-08/l1-p01.mp3"
+    },
+    {
+      "id": "e3-u08-ruler",
+      "word": "ruler",
+      "partOfSpeech": "n",
+      "ipa": "/ˈruːlə/",
+      "meaningVi": "thước kẻ",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-08/ruler.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-08/ruler.mp3",
+      "exampleEn": "I have a ruler.",
+      "exampleVi": "Mình có một cây thước kẻ.",
+      "tags": [
+        "hk1",
+        "unit-08"
+      ]
+    },
+    {
+      "id": "e3-u08-book",
+      "word": "book",
+      "partOfSpeech": "n",
+      "ipa": "/bʊk/",
+      "meaningVi": "quyển sách",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-08/book.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-08/book.mp3",
+      "exampleEn": "I have a book.",
+      "exampleVi": "Mình có một quyển sách.",
+      "tags": [
+        "hk1",
+        "unit-08"
+      ]
+    },
+    {
+      "id": "e3-u08-school-bag",
+      "word": "school bag",
+      "partOfSpeech": "n",
+      "ipa": "/ˈskuːl bæɡ/",
+      "meaningVi": "cặp sách",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-08/school-bag.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-08/school-bag.mp3",
+      "exampleEn": "I have a school bag.",
+      "exampleVi": "Mình có một chiếc cặp sách.",
+      "tags": [
+        "hk1",
+        "unit-08"
+      ]
+    },
+    {
+      "id": "e3-u08-pencil",
+      "word": "pencil",
+      "partOfSpeech": "n",
+      "ipa": "/ˈpensl/",
+      "meaningVi": "bút chì",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-08/pencil.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-08/pencil.mp3",
+      "exampleEn": "Do you have a pencil?",
+      "exampleVi": "Cậu có bút chì không?",
+      "tags": [
+        "hk1",
+        "unit-08"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-08/l2-p01.mp3"
+    },
+    {
+      "id": "e3-u08-pencil-case",
+      "word": "pencil case",
+      "partOfSpeech": "n",
+      "ipa": "/ˈpensl keɪs/",
+      "meaningVi": "hộp bút",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-08/pencil-case.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-08/pencil-case.mp3",
+      "exampleEn": "Do you have a pencil case?",
+      "exampleVi": "Cậu có hộp bút không?",
+      "tags": [
+        "hk1",
+        "unit-08"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-08/l2-p03.mp3"
+    },
+    {
+      "id": "e3-u08-notebook",
+      "word": "notebook",
+      "partOfSpeech": "n",
+      "ipa": "/ˈnəʊtbʊk/",
+      "meaningVi": "vở viết",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-08/notebook.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-08/notebook.mp3",
+      "exampleEn": "Do you have a notebook?",
+      "exampleVi": "Cậu có vở viết không?",
+      "tags": [
+        "hk1",
+        "unit-08"
+      ]
+    },
+    {
+      "id": "e3-u08-eraser",
+      "word": "eraser",
+      "partOfSpeech": "n",
+      "ipa": "/ɪˈreɪzə/",
+      "meaningVi": "cục tẩy",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-08/eraser.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-08/eraser.mp3",
+      "exampleEn": "Do you have an eraser?",
+      "exampleVi": "Cậu có cục tẩy không?",
+      "tags": [
+        "hk1",
+        "unit-08"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e3-u08-l1-p1",
+      "lesson": 1,
+      "titleVi": "Nói về đồ dùng học tập mình có",
+      "questionTemplate": "I have _______.",
+      "answerTemplate": "I have _______.",
+      "grammarTipVi": "Dùng \"I have a + đồ vật số ít.\" để giới thiệu đồ dùng học tập mình có (nhớ dùng \"an\" trước \"eraser\": an eraser).",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "pen",
+              "vi": "bút mực",
+              "questionEn": "I have a pen.",
+              "answerEn": "I have a pen.",
+              "imageUrl": "/media/e3/vocab/unit-08/pen.webp",
+              "audioUrl": "/media/e3/audio/vocab/unit-08/pen.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-08/l1-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "ruler",
+              "vi": "thước kẻ",
+              "questionEn": "I have a ruler.",
+              "answerEn": "I have a ruler.",
+              "imageUrl": "/media/e3/vocab/unit-08/ruler.webp",
+              "audioUrl": "/media/e3/audio/vocab/unit-08/ruler.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-08/l1-p01.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "book",
+              "vi": "quyển sách",
+              "questionEn": "I have a book.",
+              "answerEn": "I have a book.",
+              "imageUrl": "/media/e3/vocab/unit-08/book.webp",
+              "audioUrl": "/media/e3/audio/vocab/unit-08/book.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-08/l1-p01.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "school bag",
+              "vi": "cặp sách",
+              "questionEn": "I have a school bag.",
+              "answerEn": "I have a school bag.",
+              "imageUrl": "/media/e3/vocab/unit-08/school-bag.webp",
+              "audioUrl": "/media/e3/audio/vocab/unit-08/school-bag.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-08/l1-p01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Linh",
+          "gender": "girl",
+          "en": "Look, Ben.",
+          "vi": "Nhìn này, Ben.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-08/l1-d01.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "gender": "girl",
+          "en": "I have a pen.",
+          "vi": "Mình có một cây bút mực.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-08/l1-d02.mp3"
+        },
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "It's nice.",
+          "vi": "Nó đẹp quá.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-08/l1-d03.mp3"
+        },
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "I like it.",
+          "vi": "Mình thích nó.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-08/l1-d04.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "gender": "girl",
+          "en": "I have a ruler, too.",
+          "vi": "Mình cũng có một cây thước kẻ nữa.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-08/l1-d05.mp3"
+        },
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "It's nice.",
+          "vi": "Nó đẹp thật đấy.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-08/l1-d06.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e3-u08-l2-p1",
+      "lesson": 2,
+      "titleVi": "Hỏi và trả lời xem bạn có đồ dùng học tập không",
+      "questionTemplate": "Do you have _______?",
+      "answerTemplate": "Yes, I do. / No, I don't.",
+      "grammarTipVi": "Dùng \"Do you have a/an + đồ vật?\" để hỏi bạn có đồ dùng đó không. Có trả lời \"Yes, I do.\", không có trả lời \"No, I don't.\". Chú ý dùng \"an eraser\" nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "pencil",
+              "vi": "bút chì",
+              "questionEn": "Do you have a pencil?",
+              "answerEn": "Yes, I do.",
+              "imageUrl": "/media/e3/vocab/unit-08/pencil.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-08/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-08/l2-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "pencil case",
+              "vi": "hộp bút",
+              "questionEn": "Do you have a pencil case?",
+              "answerEn": "No, I don't.",
+              "imageUrl": "/media/e3/vocab/unit-08/pencil-case.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-08/l2-p04.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-08/l2-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "notebook",
+              "vi": "vở viết",
+              "questionEn": "Do you have a notebook?",
+              "answerEn": "Yes, I do.",
+              "imageUrl": "/media/e3/vocab/unit-08/notebook.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-08/l2-p04.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-08/l2-p01.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "eraser",
+              "vi": "cục tẩy",
+              "questionEn": "Do you have an eraser?",
+              "answerEn": "No, I don't.",
+              "imageUrl": "/media/e3/vocab/unit-08/eraser.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-08/l2-p04.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-08/l2-p01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Mary",
+          "gender": "girl",
+          "en": "Do you have a pen?",
+          "vi": "Cậu có bút mực không?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-08/l2-d01.mp3"
+        },
+        {
+          "speaker": "Nam",
+          "gender": "boy",
+          "en": "Yes, I do.",
+          "vi": "Có, mình có.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-08/l2-d02.mp3"
+        },
+        {
+          "speaker": "Mary",
+          "gender": "girl",
+          "en": "Do you have a ruler?",
+          "vi": "Cậu có thước kẻ không?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-08/l2-d03.mp3"
+        },
+        {
+          "speaker": "Nam",
+          "gender": "boy",
+          "en": "No, I don't.",
+          "vi": "Không, mình không có.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-08/l2-d04.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e3-u08-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-08",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-08/pencil.mp3",
+      "transcript": "pencil",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e3/vocab/unit-08/eraser.webp",
+          "label": "eraser"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e3/vocab/unit-08/notebook.webp",
+          "label": "notebook"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e3/vocab/unit-08/pencil.webp",
+          "label": "pencil"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"pencil\" nghĩa là \"bút chì\"."
+    },
+    {
+      "id": "e3-u08-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-08",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-08/ruler.mp3",
+      "transcript": "ruler",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e3/vocab/unit-08/pen.webp",
+          "label": "pen"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e3/vocab/unit-08/eraser.webp",
+          "label": "eraser"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e3/vocab/unit-08/ruler.webp",
+          "label": "ruler"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"ruler\" nghĩa là \"thước kẻ\"."
+    },
+    {
+      "id": "e3-u08-std-03",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-08",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-08/pen.mp3",
+      "transcript": "pen",
+      "imageUrl": "/media/e3/vocab/unit-08/pen.webp",
+      "pictureLabel": "pen",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"pen\" (bút mực) khớp với tranh."
+    },
+    {
+      "id": "e3-u08-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-08",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-08/ruler.mp3",
+      "transcript": "ruler",
+      "imageUrl": "/media/e3/vocab/unit-08/notebook.webp",
+      "pictureLabel": "notebook",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"ruler\" (thước kẻ), còn tranh là \"notebook\" (vở viết)."
+    },
+    {
+      "id": "e3-u08-std-05",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-08",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e3/vocab/unit-08/pencil-case.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-08/pencil-case.mp3",
+      "options": [
+        "notebook",
+        "pen",
+        "pencil case",
+        "eraser"
+      ],
+      "answer": "pencil case",
+      "explanationVi": "Bức tranh minh họa cho \"pencil case\" (hộp bút)."
+    },
+    {
+      "id": "e3-u08-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-08",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e3/vocab/unit-08/book.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-08/book.mp3",
+      "options": [
+        "ruler",
+        "pen",
+        "pencil",
+        "book"
+      ],
+      "answer": "book",
+      "explanationVi": "Bức tranh minh họa cho \"book\" (quyển sách)."
+    },
+    {
+      "id": "e3-u08-std-07",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-08",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "pen",
+          "right": "bút mực",
+          "leftImageUrl": "/media/e3/vocab/unit-08/pen.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-08/pen.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "ruler",
+          "right": "thước kẻ",
+          "leftImageUrl": "/media/e3/vocab/unit-08/ruler.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-08/ruler.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "book",
+          "right": "quyển sách",
+          "leftImageUrl": "/media/e3/vocab/unit-08/book.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-08/book.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "school bag",
+          "right": "cặp sách",
+          "leftImageUrl": "/media/e3/vocab/unit-08/school-bag.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-08/school-bag.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e3-u08-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-08",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "pencil",
+          "right": "bút chì",
+          "leftImageUrl": "/media/e3/vocab/unit-08/pencil.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-08/pencil.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "pencil case",
+          "right": "hộp bút",
+          "leftImageUrl": "/media/e3/vocab/unit-08/pencil-case.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-08/pencil-case.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "notebook",
+          "right": "vở viết",
+          "leftImageUrl": "/media/e3/vocab/unit-08/notebook.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-08/notebook.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "eraser",
+          "right": "cục tẩy",
+          "leftImageUrl": "/media/e3/vocab/unit-08/eraser.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-08/eraser.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e3-u08-std-09",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-08",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e3/vocab/unit-08/pen.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-08/pen.mp3",
+      "meaningVi": "bút mực",
+      "answer": "pen",
+      "scrambledLetters": [
+        "e",
+        "n",
+        "p"
+      ],
+      "explanationVi": "Đáp án đúng là \"pen\" (bút mực)."
+    },
+    {
+      "id": "e3-u08-std-10",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-08",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e3/vocab/unit-08/ruler.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-08/ruler.mp3",
+      "meaningVi": "thước kẻ",
+      "answer": "ruler",
+      "scrambledLetters": [
+        "e",
+        "l",
+        "r",
+        "r",
+        "u"
+      ],
+      "explanationVi": "Đáp án đúng là \"ruler\" (thước kẻ)."
+    },
+    {
+      "id": "e3-u08-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-08",
+      "promptEn": "Choose the correct answer.",
+      "promptVi": "Chọn câu trả lời phù hợp nhất với câu hỏi của Mary nhé!",
+      "questionText": "Mary: Do you have a pencil case?\nNam: _______________",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yes, I do."
+        },
+        {
+          "id": "b",
+          "text": "Yes, it is."
+        },
+        {
+          "id": "c",
+          "text": "Yes, you can."
+        },
+        {
+          "id": "d",
+          "text": "It's a ruler."
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Giỏi lắm! Với câu hỏi \"Do you have ...?\", con trả lời \"Yes, I do.\" hoặc \"No, I don't.\"."
+    },
+    {
+      "id": "e3-u08-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-08",
+      "promptEn": "Choose the correct sentence.",
+      "promptVi": "Chọn câu viết đúng ngữ pháp nhất nhé!",
+      "questionText": "Câu nào dùng đúng \"a\" hoặc \"an\" với từ \"eraser\"?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Do you have a eraser?"
+        },
+        {
+          "id": "b",
+          "text": "Do you have an eraser?"
+        },
+        {
+          "id": "c",
+          "text": "Do you have eraser?"
+        },
+        {
+          "id": "d",
+          "text": "Are you have an eraser?"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Tuyệt vời! \"eraser\" bắt đầu bằng nguyên âm \"e\", nên con phải dùng \"an eraser\" nhé!"
+    },
+    {
+      "id": "e3-u08-adv-03",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-08",
+      "promptEn": "Complete the dialogue.",
+      "promptVi": "Điền từ còn thiếu để hoàn thành câu trả lời phủ định nhé!",
+      "sentenceWithBlank": "Do you have a ruler? — No, I ___.",
+      "acceptedAnswers": [
+        "don't",
+        "do not"
+      ],
+      "explanationVi": "Xuất sắc! Câu trả lời phủ định cho \"Do you have ...?\" là \"No, I don't.\" (hoặc \"No, I do not.\")."
+    },
+    {
+      "id": "e3-u08-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-08",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Gõ 1 từ tiếng Anh còn thiếu vào câu giới thiệu đồ dùng nhé!",
+      "sentenceWithBlank": "I ___ a new school bag.",
+      "acceptedAnswers": [
+        "have"
+      ],
+      "explanationVi": "Đúng rồi! \"I have ...\" nghĩa là \"Mình có ...\"."
+    },
+    {
+      "id": "e3-u08-adv-05",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-08",
+      "promptEn": "Reorder the words to make a full sentence.",
+      "promptVi": "Sắp xếp các từ thành câu giới thiệu đồ dùng hoàn chỉnh nhé!",
+      "hintVi": "Mình có một chiếc cặp sách.",
+      "chunks": [
+        "school",
+        "I",
+        "bag.",
+        "a",
+        "have"
+      ],
+      "acceptedSentences": [
+        "I have a school bag."
+      ],
+      "explanationVi": "Chính xác! Câu hoàn chỉnh là: \"I have a school bag.\"."
+    },
+    {
+      "id": "e3-u08-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-08",
+      "promptEn": "Reorder the words to make a question.",
+      "promptVi": "Sắp xếp các từ thành câu hỏi hoàn chỉnh nhé!",
+      "hintVi": "Cậu có vở viết không?",
+      "chunks": [
+        "have",
+        "Do",
+        "notebook?",
+        "a",
+        "you"
+      ],
+      "acceptedSentences": [
+        "Do you have a notebook?"
+      ],
+      "explanationVi": "Giỏi quá! Câu hỏi đúng là: \"Do you have a notebook?\"."
+    }
+  ],
+  "guided": {
+    "lessons": {
+      "e3-u08-l1-p1": {
+        "title": "Giới thiệu đồ dùng học tập mình có",
+        "question": "I have a + [đồ dùng học tập].",
+        "answer": "I have a + [đồ dùng học tập].",
+        "tip": "Dùng \"I have a ...\" để giới thiệu đồ dùng học tập của mình. Nhớ thêm \"a\" trước danh từ số ít nhé!",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Mình có một cây bút mực.",
+            "answerVi": "Mình có một cây bút mực.",
+            "labelVi": "bút mực",
+            "questionHighlight": "a pen",
+            "answerHighlight": "a pen",
+            "speakingCueVi": "Nhìn tranh bút mực và tập nói \"I have a pen.\" nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Mình có một cây thước kẻ.",
+            "answerVi": "Mình có một cây thước kẻ.",
+            "labelVi": "thước kẻ",
+            "questionHighlight": "a ruler",
+            "answerHighlight": "a ruler",
+            "speakingCueVi": "Nhìn tranh thước kẻ và tập nói \"I have a ruler.\" nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Mình có một quyển sách.",
+            "answerVi": "Mình có một quyển sách.",
+            "labelVi": "quyển sách",
+            "questionHighlight": "a book",
+            "answerHighlight": "a book",
+            "speakingCueVi": "Nhìn tranh quyển sách và tập nói \"I have a book.\" nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Mình có một chiếc cặp sách.",
+            "answerVi": "Mình có một chiếc cặp sách.",
+            "labelVi": "cặp sách",
+            "questionHighlight": "a school bag",
+            "answerHighlight": "a school bag",
+            "speakingCueVi": "Nhìn tranh cặp sách và tập nói \"I have a school bag.\" nhé!"
+          }
+        }
+      },
+      "e3-u08-l2-p1": {
+        "title": "Hỏi đáp xem bạn có đồ dùng học tập không",
+        "question": "Do you have a/an + [đồ dùng học tập]?",
+        "answer": "Yes, I do. / No, I don't.",
+        "tip": "Dùng \"Do you have a/an ...?\" để hỏi bạn có đồ dùng nào không. Lưu ý nói \"an eraser\" nhé!",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Cậu có bút chì không?",
+            "answerVi": "Có, mình có.",
+            "labelVi": "bút chì",
+            "questionHighlight": "a pencil",
+            "answerHighlight": "Yes, I do.",
+            "speakingCueVi": "Tập trả lời \"Yes, I do.\" khi bạn hỏi về bút chì nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Cậu có hộp bút không?",
+            "answerVi": "Không, mình không có.",
+            "labelVi": "hộp bút",
+            "questionHighlight": "a pencil case",
+            "answerHighlight": "No, I don't.",
+            "speakingCueVi": "Tập trả lời \"No, I don't.\" khi bạn hỏi về hộp bút nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Cậu có vở viết không?",
+            "answerVi": "Có, mình có.",
+            "labelVi": "vở viết",
+            "questionHighlight": "a notebook",
+            "answerHighlight": "Yes, I do.",
+            "speakingCueVi": "Tập trả lời \"Yes, I do.\" khi bạn hỏi về vở viết nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Cậu có cục tẩy không?",
+            "answerVi": "Không, mình không có.",
+            "labelVi": "cục tẩy",
+            "questionHighlight": "an eraser",
+            "answerHighlight": "No, I don't.",
+            "speakingCueVi": "Tập trả lời \"No, I don't.\" khi bạn hỏi về cục tẩy nhé!"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,831 @@
+{
+  "id": "unit-02",
+  "grade": "e4",
+  "semester": "hk1",
+  "number": 2,
+  "titleEn": "Time and daily routines",
+  "titleVi": "Thời gian và thói quen hằng ngày",
+  "summaryVi": "Học cách hỏi đáp giờ giấc (What time is it?) và kể về thời gian thực hiện các hoạt động hằng ngày như thức dậy, ăn sáng, đi học, đi ngủ.",
+  "icon": "⏰",
+  "themeColor": "#FF8A3D",
+  "vocab": [
+    {
+      "id": "e4-u02-six-o-clock",
+      "word": "six o'clock",
+      "partOfSpeech": "phrase",
+      "ipa": "/sɪks əˈklɒk/",
+      "meaningVi": "6 giờ đúng",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-02/o-clock.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-02/six-o-clock.mp3",
+      "exampleEn": "It's six o'clock.",
+      "exampleVi": "Bây giờ là 6 giờ đúng.",
+      "tags": [
+        "hk1",
+        "unit-02"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-02/l1-p02.mp3"
+    },
+    {
+      "id": "e4-u02-six-fifteen",
+      "word": "six fifteen",
+      "partOfSpeech": "phrase",
+      "ipa": "/sɪks ˌfɪfˈtiːn/",
+      "meaningVi": "6 giờ 15 phút",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-02/fifteen.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-02/six-fifteen.mp3",
+      "exampleEn": "It's six fifteen.",
+      "exampleVi": "Bây giờ là 6 giờ 15 phút.",
+      "tags": [
+        "hk1",
+        "unit-02"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-02/l1-p04.mp3"
+    },
+    {
+      "id": "e4-u02-six-thirty",
+      "word": "six thirty",
+      "partOfSpeech": "phrase",
+      "ipa": "/sɪks ˈθɜːti/",
+      "meaningVi": "6 giờ 30 phút",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-02/thirty.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-02/six-thirty.mp3",
+      "exampleEn": "It's six thirty.",
+      "exampleVi": "Bây giờ là 6 giờ 30 phút.",
+      "tags": [
+        "hk1",
+        "unit-02"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-02/l1-p06.mp3"
+    },
+    {
+      "id": "e4-u02-six-forty-five",
+      "word": "six forty-five",
+      "partOfSpeech": "phrase",
+      "ipa": "/sɪks ˌfɔːti ˈfaɪv/",
+      "meaningVi": "6 giờ 45 phút",
+      "lesson": 1,
+      "imageUrl": "/media/e4/vocab/unit-02/forty-five.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-02/six-forty-five.mp3",
+      "exampleEn": "It's six forty-five.",
+      "exampleVi": "Bây giờ là 6 giờ 45 phút.",
+      "tags": [
+        "hk1",
+        "unit-02"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-02/l1-p08.mp3"
+    },
+    {
+      "id": "e4-u02-five-o-clock",
+      "word": "five o'clock",
+      "partOfSpeech": "phrase",
+      "ipa": "/faɪv əˈklɒk/",
+      "meaningVi": "5 giờ đúng",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-02/o-clock.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-02/five-o-clock.mp3",
+      "exampleEn": "I get up at five o'clock.",
+      "exampleVi": "Mình thức dậy lúc 5 giờ đúng.",
+      "tags": [
+        "hk1",
+        "unit-02"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-02/l2-p02.mp3"
+    },
+    {
+      "id": "e4-u02-get-up",
+      "word": "get up",
+      "partOfSpeech": "v",
+      "ipa": "/ɡet ˈʌp/",
+      "meaningVi": "thức dậy",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-02/get-up.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-02/get-up.mp3",
+      "exampleEn": "What time do you get up?",
+      "exampleVi": "Cậu thức dậy lúc mấy giờ?",
+      "tags": [
+        "hk1",
+        "unit-02"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-02/l2-p01.mp3"
+    },
+    {
+      "id": "e4-u02-six-fifteen-l2",
+      "word": "six fifteen",
+      "partOfSpeech": "phrase",
+      "ipa": "/sɪks ˌfɪfˈtiːn/",
+      "meaningVi": "6 giờ 15 phút",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-02/fifteen.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-02/six-fifteen.mp3",
+      "exampleEn": "I have breakfast at six fifteen.",
+      "exampleVi": "Mình ăn sáng lúc 6 giờ 15 phút.",
+      "tags": [
+        "hk1",
+        "unit-02"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-02/l2-p04.mp3"
+    },
+    {
+      "id": "e4-u02-have-breakfast",
+      "word": "have (breakfast)",
+      "partOfSpeech": "v",
+      "ipa": "/hæv (ˈbrekfəst)/",
+      "meaningVi": "dùng (bữa sáng)",
+      "lesson": 2,
+      "imageUrl": "/media/e4/vocab/unit-02/have-breakfast.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-02/have-breakfast.mp3",
+      "exampleEn": "What time do you have breakfast?",
+      "exampleVi": "Cậu ăn sáng lúc mấy giờ?",
+      "tags": [
+        "hk1",
+        "unit-02"
+      ],
+      "exampleAudioUrl": "/media/e4/audio/patterns/unit-02/l2-p03.mp3"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e4-u02-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi và trả lời bây giờ là mấy giờ",
+      "questionTemplate": "What time is it?",
+      "answerTemplate": "It's _______.",
+      "grammarTipVi": "Giờ đúng thêm \"o'clock\" (It's six o'clock). Giờ lẻ đọc giờ trước rồi đọc phút (It's six fifteen / six thirty / six forty-five).",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "six o'clock",
+              "vi": "6 giờ đúng",
+              "questionEn": "What time is it?",
+              "answerEn": "It's six o'clock.",
+              "imageUrl": "/media/e4/vocab/unit-02/o-clock.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-02/l1-p02.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-02/l1-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "six fifteen",
+              "vi": "6 giờ 15 phút",
+              "questionEn": "What time is it?",
+              "answerEn": "It's six fifteen.",
+              "imageUrl": "/media/e4/vocab/unit-02/fifteen.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-02/l1-p04.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-02/l1-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "six thirty",
+              "vi": "6 giờ 30 phút",
+              "questionEn": "What time is it?",
+              "answerEn": "It's six thirty.",
+              "imageUrl": "/media/e4/vocab/unit-02/thirty.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-02/l1-p06.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-02/l1-p05.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "six forty-five",
+              "vi": "6 giờ 45 phút",
+              "questionEn": "What time is it?",
+              "answerEn": "It's six forty-five.",
+              "imageUrl": "/media/e4/vocab/unit-02/forty-five.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-02/l1-p08.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-02/l1-p07.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Ms Hoa",
+          "gender": "woman",
+          "en": "What time is it?",
+          "vi": "Bây giờ là mấy giờ rồi?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-02/l1-d01.mp3"
+        },
+        {
+          "speaker": "Children",
+          "gender": "boy",
+          "en": "It's eight thirty.",
+          "vi": "8 giờ 30 phút ạ.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-02/l1-d02.mp3"
+        },
+        {
+          "speaker": "Ms Hoa",
+          "gender": "woman",
+          "en": "Let's have a break.",
+          "vi": "Chúng ta cùng nghỉ giải lao nhé.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-02/l1-d03.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "What time is it?",
+          "vi": "Mấy giờ rồi cậu?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-02/l1-d04.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "It's three fifteen.",
+          "vi": "3 giờ 15 phút rồi.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-02/l1-d05.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "Let's go into the classroom.",
+          "vi": "Chúng mình vào lớp học thôi.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-02/l1-d06.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e4-u02-l2-p1",
+      "lesson": 2,
+      "titleVi": "Hỏi và trả lời giờ làm các hoạt động hằng ngày",
+      "questionTemplate": "What time do you _______?",
+      "answerTemplate": "I _______ at _______.",
+      "grammarTipVi": "Trước giờ giấc luôn dùng giới từ \"at\" nhé! Ví dụ: I get up at five o'clock.",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "get up → five o'clock",
+              "vi": "thức dậy → 5 giờ đúng",
+              "questionEn": "What time do you get up?",
+              "answerEn": "I get up at five o'clock.",
+              "imageUrl": "/media/e4/vocab/unit-02/get-up.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-02/l2-p02.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-02/l2-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "have breakfast → six fifteen",
+              "vi": "ăn sáng → 6 giờ 15 phút",
+              "questionEn": "What time do you have breakfast?",
+              "answerEn": "I have breakfast at six fifteen.",
+              "imageUrl": "/media/e4/vocab/unit-02/have-breakfast.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-02/l2-p04.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-02/l2-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "go to school → one fifteen",
+              "vi": "đi học → 1 giờ 15 phút",
+              "questionEn": "What time do you go to school?",
+              "answerEn": "I go to school at one fifteen.",
+              "imageUrl": "/media/e4/vocab/unit-02/go-to-school.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-02/l2-p06.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-02/l2-p05.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "go to bed → nine o'clock",
+              "vi": "đi ngủ → 9 giờ đúng",
+              "questionEn": "What time do you go to bed?",
+              "answerEn": "I go to bed at nine o'clock.",
+              "imageUrl": "/media/e4/vocab/unit-02/go-to-bed.webp",
+              "audioUrl": "/media/e4/audio/patterns/unit-02/l2-p08.mp3",
+              "questionAudioUrl": "/media/e4/audio/patterns/unit-02/l2-p07.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "What time do you get up?",
+          "vi": "Cậu thức dậy lúc mấy giờ?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-02/l2-d01.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "I get up at six o'clock.",
+          "vi": "Mình thức dậy lúc 6 giờ đúng.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-02/l2-d02.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "And you?",
+          "vi": "Còn cậu thì sao?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-02/l2-d03.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "At five forty-five.",
+          "vi": "Lúc 5 giờ 45 phút.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-02/l2-d04.mp3"
+        },
+        {
+          "speaker": "Girl",
+          "gender": "girl",
+          "en": "What time do you have breakfast?",
+          "vi": "Cậu ăn sáng lúc mấy giờ?",
+          "audioUrl": "/media/e4/audio/dialogues/unit-02/l2-d05.mp3"
+        },
+        {
+          "speaker": "Boy",
+          "gender": "boy",
+          "en": "At six fifteen.",
+          "vi": "Lúc 6 giờ 15 phút.",
+          "audioUrl": "/media/e4/audio/dialogues/unit-02/l2-d06.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e4-u02-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-02",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-02/six-forty-five.mp3",
+      "transcript": "six forty-five",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e4/vocab/unit-02/forty-five.webp",
+          "label": "six forty-five"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e4/vocab/unit-02/have-breakfast.webp",
+          "label": "have (breakfast)"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e4/vocab/unit-02/get-up.webp",
+          "label": "get up"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"six forty-five\" nghĩa là \"6 giờ 45 phút\"."
+    },
+    {
+      "id": "e4-u02-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-02",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-02/six-o-clock.mp3",
+      "transcript": "six o'clock",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e4/vocab/unit-02/have-breakfast.webp",
+          "label": "have (breakfast)"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e4/vocab/unit-02/thirty.webp",
+          "label": "six thirty"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e4/vocab/unit-02/o-clock.webp",
+          "label": "six o'clock"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Trong băng đọc \"six o'clock\" nghĩa là \"6 giờ đúng\"."
+    },
+    {
+      "id": "e4-u02-std-03",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-02",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-02/six-o-clock.mp3",
+      "transcript": "six o'clock",
+      "imageUrl": "/media/e4/vocab/unit-02/o-clock.webp",
+      "pictureLabel": "six o'clock",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"six o'clock\" (6 giờ đúng) khớp với tranh."
+    },
+    {
+      "id": "e4-u02-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-02",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e4/audio/vocab/unit-02/six-forty-five.mp3",
+      "transcript": "six forty-five",
+      "imageUrl": "/media/e4/vocab/unit-02/o-clock.webp",
+      "pictureLabel": "six o'clock",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"six forty-five\" (6 giờ 45 phút), còn tranh là \"six o'clock\" (6 giờ đúng)."
+    },
+    {
+      "id": "e4-u02-std-05",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-02",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e4/vocab/unit-02/o-clock.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-02/five-o-clock.mp3",
+      "options": [
+        "six thirty",
+        "have (breakfast)",
+        "six fifteen",
+        "five o'clock"
+      ],
+      "answer": "five o'clock",
+      "explanationVi": "Bức tranh minh họa cho \"five o'clock\" (5 giờ đúng)."
+    },
+    {
+      "id": "e4-u02-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-02",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e4/vocab/unit-02/get-up.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-02/get-up.mp3",
+      "options": [
+        "six o'clock",
+        "get up",
+        "six forty-five",
+        "six fifteen"
+      ],
+      "answer": "get up",
+      "explanationVi": "Bức tranh minh họa cho \"get up\" (thức dậy)."
+    },
+    {
+      "id": "e4-u02-std-07",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-02",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "six o'clock",
+          "right": "6 giờ đúng",
+          "leftImageUrl": "/media/e4/vocab/unit-02/o-clock.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-02/six-o-clock.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "six fifteen",
+          "right": "6 giờ 15 phút",
+          "leftImageUrl": "/media/e4/vocab/unit-02/fifteen.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-02/six-fifteen.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "six thirty",
+          "right": "6 giờ 30 phút",
+          "leftImageUrl": "/media/e4/vocab/unit-02/thirty.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-02/six-thirty.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "six forty-five",
+          "right": "6 giờ 45 phút",
+          "leftImageUrl": "/media/e4/vocab/unit-02/forty-five.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-02/six-forty-five.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e4-u02-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-02",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "five o'clock",
+          "right": "5 giờ đúng",
+          "leftImageUrl": "/media/e4/vocab/unit-02/o-clock.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-02/five-o-clock.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "get up",
+          "right": "thức dậy",
+          "leftImageUrl": "/media/e4/vocab/unit-02/get-up.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-02/get-up.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "six fifteen",
+          "right": "6 giờ 15 phút",
+          "leftImageUrl": "/media/e4/vocab/unit-02/fifteen.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-02/six-fifteen.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "have (breakfast)",
+          "right": "dùng (bữa sáng)",
+          "leftImageUrl": "/media/e4/vocab/unit-02/have-breakfast.webp",
+          "leftAudioUrl": "/media/e4/audio/vocab/unit-02/have-breakfast.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e4-u02-std-09",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-02",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e4/vocab/unit-02/o-clock.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-02/six-o-clock.mp3",
+      "meaningVi": "6 giờ đúng",
+      "answer": "six o'clock",
+      "scrambledLetters": [
+        "o",
+        "c",
+        "c",
+        "i",
+        "k",
+        "x",
+        "l",
+        "s",
+        "o"
+      ],
+      "explanationVi": "Đáp án đúng là \"six o'clock\" (6 giờ đúng)."
+    },
+    {
+      "id": "e4-u02-std-10",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-02",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e4/vocab/unit-02/fifteen.webp",
+      "audioUrl": "/media/e4/audio/vocab/unit-02/six-fifteen.mp3",
+      "meaningVi": "6 giờ 15 phút",
+      "answer": "six fifteen",
+      "scrambledLetters": [
+        "i",
+        "f",
+        "x",
+        "n",
+        "e",
+        "s",
+        "e",
+        "i",
+        "t",
+        "f"
+      ],
+      "explanationVi": "Đáp án đúng là \"six fifteen\" (6 giờ 15 phút)."
+    },
+    {
+      "id": "e4-u02-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-02",
+      "promptEn": "Choose the best answer.",
+      "promptVi": "Chọn câu trả lời phù hợp nhất cho câu hỏi của Nam nhé!",
+      "questionText": "Nam: What time do you go to school?\nMai: ________________________",
+      "options": [
+        {
+          "id": "a",
+          "text": "I go to school at six forty-five."
+        },
+        {
+          "id": "b",
+          "text": "It's six forty-five."
+        },
+        {
+          "id": "c",
+          "text": "I'm from Viet Nam."
+        },
+        {
+          "id": "d",
+          "text": "Yes, I do."
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Giỏi lắm! Câu hỏi \"What time do you go to school?\" cần trả lời bằng \"I go to school at + giờ\" nhé!"
+    },
+    {
+      "id": "e4-u02-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-02",
+      "promptEn": "Read the dialogue and choose the correct answer.",
+      "promptVi": "Đọc đoạn hội thoại và xem bạn nam ăn sáng lúc mấy giờ nhé!",
+      "questionText": "Girl: What time do you get up?\nBoy: I get up at five forty-five.\nGirl: What time do you have breakfast?\nBoy: At six fifteen.\n→ What time does the boy have breakfast?",
+      "options": [
+        {
+          "id": "a",
+          "text": "At five forty-five."
+        },
+        {
+          "id": "b",
+          "text": "At six o'clock."
+        },
+        {
+          "id": "c",
+          "text": "At six fifteen."
+        },
+        {
+          "id": "d",
+          "text": "At six thirty."
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Xuất sắc! Bạn nam thức dậy lúc 5:45 và ăn sáng lúc 6:15 (At six fifteen)."
+    },
+    {
+      "id": "e4-u02-adv-03",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-02",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Điền giới từ đúng trước giờ giấc nhé!",
+      "sentenceWithBlank": "I go to bed _____ nine o'clock.",
+      "acceptedAnswers": [
+        "at"
+      ],
+      "explanationVi": "Chính xác! Trước giờ giấc, chúng ta luôn dùng giới từ \"at\" (at nine o'clock)."
+    },
+    {
+      "id": "e4-u02-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-02",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Điền từ còn thiếu để hoàn thành câu hỏi giờ nhé!",
+      "sentenceWithBlank": "What _____ is it? — It's eight thirty.",
+      "acceptedAnswers": [
+        "time"
+      ],
+      "explanationVi": "Tuyệt vời! Mẫu câu hỏi giờ là \"What time is it?\""
+    },
+    {
+      "id": "e4-u02-adv-05",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-02",
+      "promptEn": "Reorder the words to make a correct sentence.",
+      "promptVi": "Sắp xếp các từ thành câu hỏi hoàn chỉnh nhé!",
+      "hintVi": "Cậu ăn sáng lúc mấy giờ?",
+      "chunks": [
+        "do",
+        "breakfast?",
+        "What",
+        "you",
+        "time",
+        "have"
+      ],
+      "acceptedSentences": [
+        "What time do you have breakfast?"
+      ],
+      "explanationVi": "Rất giỏi! Câu hỏi đúng là \"What time do you have breakfast?\""
+    },
+    {
+      "id": "e4-u02-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-02",
+      "promptEn": "Reorder the words to make a correct sentence.",
+      "promptVi": "Sắp xếp các từ thành câu kể về giờ thức dậy của mình nhé!",
+      "hintVi": "Mình thức dậy lúc 6 giờ đúng.",
+      "chunks": [
+        "at",
+        "up",
+        "I",
+        "o'clock.",
+        "get",
+        "six"
+      ],
+      "acceptedSentences": [
+        "I get up at six o'clock."
+      ],
+      "explanationVi": "Tuyệt lắm! Câu hoàn chỉnh là \"I get up at six o'clock.\""
+    }
+  ],
+  "guided": {
+    "lessons": {
+      "e4-u02-l1-p1": {
+        "title": "Hỏi và trả lời bây giờ là mấy giờ",
+        "question": "What time is it?",
+        "answer": "It's [giờ] [phút / o'clock].",
+        "tip": "Giờ đúng dùng o'clock. Giờ lẻ đọc giờ trước rồi đọc phút (six fifteen, six thirty, six forty-five).",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Bây giờ là mấy giờ?",
+            "answerVi": "Bây giờ là 6 giờ đúng.",
+            "labelVi": "6 giờ đúng",
+            "questionHighlight": "time",
+            "answerHighlight": "six o'clock",
+            "speakingCueVi": "Nhìn đồng hồ và nói bây giờ là 6 giờ đúng nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Bây giờ là mấy giờ?",
+            "answerVi": "Bây giờ là 6 giờ 15 phút.",
+            "labelVi": "6 giờ 15 phút",
+            "questionHighlight": "time",
+            "answerHighlight": "six fifteen",
+            "speakingCueVi": "Nhìn đồng hồ và nói bây giờ là 6 giờ 15 phút nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Bây giờ là mấy giờ?",
+            "answerVi": "Bây giờ là 6 giờ 30 phút.",
+            "labelVi": "6 giờ 30 phút",
+            "questionHighlight": "time",
+            "answerHighlight": "six thirty",
+            "speakingCueVi": "Nhìn đồng hồ và nói bây giờ là 6 giờ 30 phút nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Bây giờ là mấy giờ?",
+            "answerVi": "Bây giờ là 6 giờ 45 phút.",
+            "labelVi": "6 giờ 45 phút",
+            "questionHighlight": "time",
+            "answerHighlight": "six forty-five",
+            "speakingCueVi": "Nhìn đồng hồ và nói bây giờ là 6 giờ 45 phút nhé!"
+          }
+        }
+      },
+      "e4-u02-l2-p1": {
+        "title": "Hỏi và trả lời giờ làm các hoạt động hằng ngày",
+        "question": "What time do you [hoạt động]?",
+        "answer": "I [hoạt động] at [giờ].",
+        "tip": "Nhớ dùng giới từ at trước giờ giấc (at five o'clock, at six fifteen).",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Cậu thức dậy lúc mấy giờ?",
+            "answerVi": "Mình thức dậy lúc 5 giờ đúng.",
+            "labelVi": "thức dậy – 5:00",
+            "questionHighlight": "get up",
+            "answerHighlight": "five o'clock",
+            "speakingCueVi": "Nói em thức dậy lúc 5 giờ đúng nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Cậu ăn sáng lúc mấy giờ?",
+            "answerVi": "Mình ăn sáng lúc 6 giờ 15 phút.",
+            "labelVi": "ăn sáng – 6:15",
+            "questionHighlight": "have breakfast",
+            "answerHighlight": "six fifteen",
+            "speakingCueVi": "Nói em ăn sáng lúc 6 giờ 15 phút nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Cậu đi học lúc mấy giờ?",
+            "answerVi": "Mình đi học lúc 1 giờ 15 phút.",
+            "labelVi": "đi học – 1:15",
+            "questionHighlight": "go to school",
+            "answerHighlight": "one fifteen",
+            "speakingCueVi": "Nói em đi học lúc 1 giờ 15 phút nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Cậu đi ngủ lúc mấy giờ?",
+            "answerVi": "Mình đi ngủ lúc 9 giờ đúng.",
+            "labelVi": "đi ngủ – 9:00",
+            "questionHighlight": "go to bed",
+            "answerHighlight": "nine o'clock",
+            "speakingCueVi": "Nói em đi ngủ lúc 9 giờ đúng nhé!"
+          }
+        }
+      }
+    }
+  }
+}

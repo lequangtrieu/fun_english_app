@@ -1,0 +1,808 @@
+{
+  "id": "unit-06",
+  "grade": "e3",
+  "semester": "hk1",
+  "number": 6,
+  "titleEn": "Our school",
+  "titleVi": "Trường học của chúng mình",
+  "summaryVi": "Học từ vựng về các khu vực, phòng học trong trường và cách hỏi đáp \"Is this our ...?\" cùng lời rủ bạn \"Let's go to the ...\".",
+  "icon": "🏫",
+  "themeColor": "#0EA5E9",
+  "vocab": [
+    {
+      "id": "e3-u06-school",
+      "word": "school",
+      "partOfSpeech": "n",
+      "ipa": "/skuːl/",
+      "meaningVi": "trường học",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-06/school.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-06/school.mp3",
+      "exampleEn": "Is this our school?",
+      "exampleVi": "Đây có phải là trường học của chúng mình không?",
+      "tags": [
+        "hk1",
+        "unit-06"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-06/l1-p01.mp3"
+    },
+    {
+      "id": "e3-u06-classroom",
+      "word": "classroom",
+      "partOfSpeech": "n",
+      "ipa": "/ˈklɑːsruːm/",
+      "meaningVi": "lớp học",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-06/classroom.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-06/classroom.mp3",
+      "exampleEn": "Is this our classroom?",
+      "exampleVi": "Đây có phải là lớp học của chúng mình không?",
+      "tags": [
+        "hk1",
+        "unit-06"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-06/l1-p03.mp3"
+    },
+    {
+      "id": "e3-u06-library",
+      "word": "library",
+      "partOfSpeech": "n",
+      "ipa": "/ˈlaɪbrəri/",
+      "meaningVi": "thư viện",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-06/library.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-06/library.mp3",
+      "exampleEn": "Is this our library?",
+      "exampleVi": "Đây có phải là thư viện của chúng mình không?",
+      "tags": [
+        "hk1",
+        "unit-06"
+      ]
+    },
+    {
+      "id": "e3-u06-playground",
+      "word": "playground",
+      "partOfSpeech": "n",
+      "ipa": "/ˈpleɪɡraʊnd/",
+      "meaningVi": "sân chơi",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-06/playground.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-06/playground.mp3",
+      "exampleEn": "Is this our playground?",
+      "exampleVi": "Đây có phải là sân chơi của chúng mình không?",
+      "tags": [
+        "hk1",
+        "unit-06"
+      ]
+    },
+    {
+      "id": "e3-u06-computer-room",
+      "word": "computer room",
+      "partOfSpeech": "n",
+      "ipa": "/kəmˈpjuːtə ruːm/",
+      "meaningVi": "phòng tin học",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-06/computer-room.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-06/computer-room.mp3",
+      "exampleEn": "Let's go to the computer room.",
+      "exampleVi": "Chúng mình cùng đi đến phòng tin học nhé.",
+      "tags": [
+        "hk1",
+        "unit-06"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-06/l2-p01.mp3"
+    },
+    {
+      "id": "e3-u06-art-room",
+      "word": "art room",
+      "partOfSpeech": "n",
+      "ipa": "/ɑːt ruːm/",
+      "meaningVi": "phòng mĩ thuật",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-06/art-room.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-06/art-room.mp3",
+      "exampleEn": "Let's go to the art room.",
+      "exampleVi": "Chúng mình cùng đi đến phòng mĩ thuật nhé.",
+      "tags": [
+        "hk1",
+        "unit-06"
+      ]
+    },
+    {
+      "id": "e3-u06-music-room",
+      "word": "music room",
+      "partOfSpeech": "n",
+      "ipa": "/ˈmjuːzɪk ruːm/",
+      "meaningVi": "phòng âm nhạc",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-06/music-room.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-06/music-room.mp3",
+      "exampleEn": "Let's go to the music room.",
+      "exampleVi": "Chúng mình cùng đi đến phòng âm nhạc nhé.",
+      "tags": [
+        "hk1",
+        "unit-06"
+      ]
+    },
+    {
+      "id": "e3-u06-gym",
+      "word": "gym",
+      "partOfSpeech": "n",
+      "ipa": "/dʒɪm/",
+      "meaningVi": "nhà thể chất",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-06/gym.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-06/gym.mp3",
+      "exampleEn": "Let's go to the gym.",
+      "exampleVi": "Chúng mình cùng đi đến nhà thể chất nhé.",
+      "tags": [
+        "hk1",
+        "unit-06"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e3-u06-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi và xác nhận các khu vực trong trường",
+      "questionTemplate": "Is this our _______?",
+      "answerTemplate": "Yes, it is. / No, it isn't.",
+      "grammarTipVi": "Dùng \"Is this our + tên phòng/khu vực?\" để hỏi xác nhận. Nếu đúng trả lời \"Yes, it is.\", nếu sai trả lời \"No, it isn't.\".",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "school",
+              "vi": "trường học",
+              "questionEn": "Is this our school?",
+              "answerEn": "Yes, it is.",
+              "imageUrl": "/media/e3/vocab/unit-06/school.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-06/l1-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-06/l1-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "classroom",
+              "vi": "lớp học",
+              "questionEn": "Is this our classroom?",
+              "answerEn": "No, it isn't.",
+              "imageUrl": "/media/e3/vocab/unit-06/classroom.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-06/l1-p04.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-06/l1-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "library",
+              "vi": "thư viện",
+              "questionEn": "Is this our library?",
+              "answerEn": "Yes, it is.",
+              "imageUrl": "/media/e3/vocab/unit-06/library.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-06/l1-p04.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-06/l1-p01.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "playground",
+              "vi": "sân chơi",
+              "questionEn": "Is this our playground?",
+              "answerEn": "No, it isn't.",
+              "imageUrl": "/media/e3/vocab/unit-06/playground.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-06/l1-p04.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-06/l1-p01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Ms Hoa",
+          "gender": "woman",
+          "en": "Look at this picture.",
+          "vi": "Các em hãy nhìn bức tranh này nhé.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-06/l1-d01.mp3"
+        },
+        {
+          "speaker": "Ms Hoa",
+          "gender": "woman",
+          "en": "Is this our school?",
+          "vi": "Đây có phải là trường học của chúng ta không?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-06/l1-d02.mp3"
+        },
+        {
+          "speaker": "Minh",
+          "gender": "boy",
+          "en": "Yes, it is.",
+          "vi": "Vâng, đúng ạ.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-06/l1-d03.mp3"
+        },
+        {
+          "speaker": "Minh",
+          "gender": "boy",
+          "en": "It's our school.",
+          "vi": "Đó là trường học của chúng em.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-06/l1-d04.mp3"
+        },
+        {
+          "speaker": "Ms Hoa",
+          "gender": "woman",
+          "en": "Is this our school?",
+          "vi": "Đây có phải là trường học của chúng ta không?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-06/l1-d05.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "No, it isn't.",
+          "vi": "Không, không phải ạ.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-06/l1-d06.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e3-u06-l2-p1",
+      "lesson": 2,
+      "titleVi": "Rủ bạn cùng đi đến một phòng trong trường",
+      "questionTemplate": "Let's go to the _______.",
+      "answerTemplate": "OK, let's go.",
+      "grammarTipVi": "Dùng \"Let's go to the + tên phòng.\" để rủ bạn đi cùng và đáp lại đồng ý bằng \"OK, let's go.\". Nhớ có \"the\" trước tên phòng nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "computer room",
+              "vi": "phòng tin học",
+              "questionEn": "Let's go to the computer room.",
+              "answerEn": "OK, let's go.",
+              "imageUrl": "/media/e3/vocab/unit-06/computer-room.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-06/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-06/l2-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "art room",
+              "vi": "phòng mĩ thuật",
+              "questionEn": "Let's go to the art room.",
+              "answerEn": "OK, let's go.",
+              "imageUrl": "/media/e3/vocab/unit-06/art-room.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-06/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-06/l2-p01.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "music room",
+              "vi": "phòng âm nhạc",
+              "questionEn": "Let's go to the music room.",
+              "answerEn": "OK, let's go.",
+              "imageUrl": "/media/e3/vocab/unit-06/music-room.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-06/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-06/l2-p01.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "gym",
+              "vi": "nhà thể chất",
+              "questionEn": "Let's go to the gym.",
+              "answerEn": "OK, let's go.",
+              "imageUrl": "/media/e3/vocab/unit-06/gym.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-06/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-06/l2-p01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Mary",
+          "gender": "girl",
+          "en": "Let's go to the art room.",
+          "vi": "Chúng mình cùng đi đến phòng mĩ thuật nhé.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-06/l2-d01.mp3"
+        },
+        {
+          "speaker": "Minh",
+          "gender": "boy",
+          "en": "OK, let's go.",
+          "vi": "Được thôi, đi nào.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-06/l2-d02.mp3"
+        },
+        {
+          "speaker": "Ben",
+          "gender": "boy",
+          "en": "Let's go to the music room.",
+          "vi": "Chúng mình cùng đi đến phòng âm nhạc nhé.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-06/l2-d03.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "OK, let's go.",
+          "vi": "Được thôi, đi nào.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-06/l2-d04.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e3-u06-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-06",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-06/playground.mp3",
+      "transcript": "playground",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e3/vocab/unit-06/school.webp",
+          "label": "school"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e3/vocab/unit-06/playground.webp",
+          "label": "playground"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e3/vocab/unit-06/music-room.webp",
+          "label": "music room"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"playground\" nghĩa là \"sân chơi\"."
+    },
+    {
+      "id": "e3-u06-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-06",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-06/music-room.mp3",
+      "transcript": "music room",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e3/vocab/unit-06/art-room.webp",
+          "label": "art room"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e3/vocab/unit-06/music-room.webp",
+          "label": "music room"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e3/vocab/unit-06/classroom.webp",
+          "label": "classroom"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"music room\" nghĩa là \"phòng âm nhạc\"."
+    },
+    {
+      "id": "e3-u06-std-03",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-06",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-06/playground.mp3",
+      "transcript": "playground",
+      "imageUrl": "/media/e3/vocab/unit-06/playground.webp",
+      "pictureLabel": "playground",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"playground\" (sân chơi) khớp với tranh."
+    },
+    {
+      "id": "e3-u06-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-06",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-06/art-room.mp3",
+      "transcript": "art room",
+      "imageUrl": "/media/e3/vocab/unit-06/school.webp",
+      "pictureLabel": "school",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"art room\" (phòng mĩ thuật), còn tranh là \"school\" (trường học)."
+    },
+    {
+      "id": "e3-u06-std-05",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-06",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e3/vocab/unit-06/playground.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-06/playground.mp3",
+      "options": [
+        "playground",
+        "computer room",
+        "classroom",
+        "art room"
+      ],
+      "answer": "playground",
+      "explanationVi": "Bức tranh minh họa cho \"playground\" (sân chơi)."
+    },
+    {
+      "id": "e3-u06-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-06",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e3/vocab/unit-06/gym.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-06/gym.mp3",
+      "options": [
+        "library",
+        "music room",
+        "classroom",
+        "gym"
+      ],
+      "answer": "gym",
+      "explanationVi": "Bức tranh minh họa cho \"gym\" (nhà thể chất)."
+    },
+    {
+      "id": "e3-u06-std-07",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-06",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "school",
+          "right": "trường học",
+          "leftImageUrl": "/media/e3/vocab/unit-06/school.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-06/school.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "classroom",
+          "right": "lớp học",
+          "leftImageUrl": "/media/e3/vocab/unit-06/classroom.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-06/classroom.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "library",
+          "right": "thư viện",
+          "leftImageUrl": "/media/e3/vocab/unit-06/library.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-06/library.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "playground",
+          "right": "sân chơi",
+          "leftImageUrl": "/media/e3/vocab/unit-06/playground.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-06/playground.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e3-u06-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-06",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "computer room",
+          "right": "phòng tin học",
+          "leftImageUrl": "/media/e3/vocab/unit-06/computer-room.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-06/computer-room.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "art room",
+          "right": "phòng mĩ thuật",
+          "leftImageUrl": "/media/e3/vocab/unit-06/art-room.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-06/art-room.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "music room",
+          "right": "phòng âm nhạc",
+          "leftImageUrl": "/media/e3/vocab/unit-06/music-room.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-06/music-room.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "gym",
+          "right": "nhà thể chất",
+          "leftImageUrl": "/media/e3/vocab/unit-06/gym.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-06/gym.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e3-u06-std-09",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-06",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e3/vocab/unit-06/school.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-06/school.mp3",
+      "meaningVi": "trường học",
+      "answer": "school",
+      "scrambledLetters": [
+        "o",
+        "h",
+        "l",
+        "c",
+        "s",
+        "o"
+      ],
+      "explanationVi": "Đáp án đúng là \"school\" (trường học)."
+    },
+    {
+      "id": "e3-u06-std-10",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-06",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e3/vocab/unit-06/classroom.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-06/classroom.mp3",
+      "meaningVi": "lớp học",
+      "answer": "classroom",
+      "scrambledLetters": [
+        "m",
+        "r",
+        "o",
+        "a",
+        "s",
+        "c",
+        "o",
+        "s",
+        "l"
+      ],
+      "explanationVi": "Đáp án đúng là \"classroom\" (lớp học)."
+    },
+    {
+      "id": "e3-u06-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-06",
+      "promptEn": "Choose the best answer.",
+      "promptVi": "Chọn câu trả lời phù hợp nhất với câu hỏi nhé!",
+      "questionText": "Ms Hoa: Is this our library?\nMinh: _______________",
+      "options": [
+        {
+          "id": "a",
+          "text": "Yes, it is."
+        },
+        {
+          "id": "b",
+          "text": "OK, let's go."
+        },
+        {
+          "id": "c",
+          "text": "Yes, I am."
+        },
+        {
+          "id": "d",
+          "text": "My name's Minh."
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Giỏi lắm! Với câu hỏi \"Is this our ...?\", con trả lời \"Yes, it is.\" hoặc \"No, it isn't.\"."
+    },
+    {
+      "id": "e3-u06-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-06",
+      "promptEn": "Read the dialogue and choose the correct answer.",
+      "promptVi": "Đọc đoạn hội thoại ngắn và chọn đáp án đúng nhé!",
+      "questionText": "Mary: Let's go to the art room.\nMinh: OK, let's go.\n→ Where do Mary and Minh go?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The music room"
+        },
+        {
+          "id": "b",
+          "text": "The art room"
+        },
+        {
+          "id": "c",
+          "text": "The computer room"
+        },
+        {
+          "id": "d",
+          "text": "The playground"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Tuyệt vời! Mary rủ \"Let's go to the art room.\" nên hai bạn cùng đến phòng mĩ thuật."
+    },
+    {
+      "id": "e3-u06-adv-03",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-06",
+      "promptEn": "Complete the dialogue.",
+      "promptVi": "Điền từ còn thiếu để hoàn thành câu trả lời phủ định nhé!",
+      "sentenceWithBlank": "Is this our classroom? — No, it ___.",
+      "acceptedAnswers": [
+        "isn't",
+        "is not"
+      ],
+      "explanationVi": "Xuất sắc! Câu trả lời phủ định cho \"Is this ...?\" là \"No, it isn't.\" (hoặc \"No, it is not.\")."
+    },
+    {
+      "id": "e3-u06-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-06",
+      "promptEn": "Type the missing word.",
+      "promptVi": "Gõ từ còn thiếu vào lời rủ bạn đến phòng âm nhạc nhé!",
+      "sentenceWithBlank": "___ go to the music room.",
+      "acceptedAnswers": [
+        "Let's",
+        "Let us"
+      ],
+      "explanationVi": "Con nhớ bài rất tốt! Mẫu câu rủ bạn cùng đi là \"Let's go to the ...\"."
+    },
+    {
+      "id": "e3-u06-adv-05",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-06",
+      "promptEn": "Reorder the words to make a correct question.",
+      "promptVi": "Sắp xếp các từ thành câu hỏi hoàn chỉnh nhé!",
+      "hintVi": "Đây có phải là sân chơi của chúng mình không?",
+      "chunks": [
+        "our",
+        "Is",
+        "playground?",
+        "this"
+      ],
+      "acceptedSentences": [
+        "Is this our playground?"
+      ],
+      "explanationVi": "Chính xác! Câu hỏi đúng là: \"Is this our playground?\"."
+    },
+    {
+      "id": "e3-u06-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-06",
+      "promptEn": "Reorder the words to make a full sentence.",
+      "promptVi": "Sắp xếp các từ thành câu rủ bạn hoàn chỉnh nhé!",
+      "hintVi": "Chúng mình cùng đi đến phòng tin học nhé.",
+      "chunks": [
+        "to",
+        "computer room.",
+        "Let's",
+        "the",
+        "go"
+      ],
+      "acceptedSentences": [
+        "Let's go to the computer room.",
+        "Let us go to the computer room."
+      ],
+      "explanationVi": "Giỏi quá! Câu đúng là: \"Let's go to the computer room.\"."
+    }
+  ],
+  "guided": {
+    "lessons": {
+      "e3-u06-l1-p1": {
+        "title": "Hỏi và xác nhận các khu vực trong trường",
+        "question": "Is this our + [khu vực/phòng]?",
+        "answer": "Yes, it is. / No, it isn't.",
+        "tip": "Dùng \"Is this our ...?\" để hỏi đây có phải phòng/khu vực của trường mình không. Đúng trả lời \"Yes, it is.\", sai trả lời \"No, it isn't.\".",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Đây có phải là trường học của chúng mình không?",
+            "answerVi": "Đúng rồi, phải đấy.",
+            "labelVi": "trường học",
+            "questionHighlight": "school",
+            "answerHighlight": "Yes, it is.",
+            "speakingCueVi": "Nhìn tranh trường học và tập nói câu trả lời xác nhận nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Đây có phải là lớp học của chúng mình không?",
+            "answerVi": "Không, không phải đâu.",
+            "labelVi": "lớp học",
+            "questionHighlight": "classroom",
+            "answerHighlight": "No, it isn't.",
+            "speakingCueVi": "Nhìn tranh lớp học và tập nói câu trả lời \"No, it isn't.\" nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Đây có phải là thư viện của chúng mình không?",
+            "answerVi": "Đúng rồi, phải đấy.",
+            "labelVi": "thư viện",
+            "questionHighlight": "library",
+            "answerHighlight": "Yes, it is.",
+            "speakingCueVi": "Nhìn tranh thư viện và tập nói câu trả lời \"Yes, it is.\" nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Đây có phải là sân chơi của chúng mình không?",
+            "answerVi": "Không, không phải đâu.",
+            "labelVi": "sân chơi",
+            "questionHighlight": "playground",
+            "answerHighlight": "No, it isn't.",
+            "speakingCueVi": "Nhìn tranh sân chơi và tập nói câu trả lời \"No, it isn't.\" nhé!"
+          }
+        }
+      },
+      "e3-u06-l2-p1": {
+        "title": "Rủ bạn đến các phòng chức năng trong trường",
+        "question": "Let's go to the + [tên phòng].",
+        "answer": "OK, let's go.",
+        "tip": "Muốn rủ bạn cùng đi đâu trong trường, con nói \"Let's go to the ...\" và đáp lại \"OK, let's go.\".",
+        "speakRole": "question",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Chúng mình cùng đi đến phòng tin học nhé.",
+            "answerVi": "Được thôi, đi nào.",
+            "labelVi": "phòng tin học",
+            "questionHighlight": "computer room",
+            "answerHighlight": "OK, let's go.",
+            "speakingCueVi": "Tập rủ bạn đến phòng tin học bằng câu \"Let's go to the computer room.\" nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Chúng mình cùng đi đến phòng mĩ thuật nhé.",
+            "answerVi": "Được thôi, đi nào.",
+            "labelVi": "phòng mĩ thuật",
+            "questionHighlight": "art room",
+            "answerHighlight": "OK, let's go.",
+            "speakingCueVi": "Tập rủ bạn đến phòng mĩ thuật bằng câu \"Let's go to the art room.\" nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Chúng mình cùng đi đến phòng âm nhạc nhé.",
+            "answerVi": "Được thôi, đi nào.",
+            "labelVi": "phòng âm nhạc",
+            "questionHighlight": "music room",
+            "answerHighlight": "OK, let's go.",
+            "speakingCueVi": "Tập rủ bạn đến phòng âm nhạc bằng câu \"Let's go to the music room.\" nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Chúng mình cùng đi đến nhà thể chất nhé.",
+            "answerVi": "Được thôi, đi nào.",
+            "labelVi": "nhà thể chất",
+            "questionHighlight": "gym",
+            "answerHighlight": "OK, let's go.",
+            "speakingCueVi": "Tập rủ bạn đến nhà thể chất bằng câu \"Let's go to the gym.\" nhé!"
+          }
+        }
+      }
+    }
+  }
+}

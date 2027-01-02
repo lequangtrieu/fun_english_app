@@ -1,0 +1,810 @@
+{
+  "id": "unit-12",
+  "grade": "e3",
+  "semester": "hk2",
+  "number": 12,
+  "titleEn": "Jobs",
+  "titleVi": "Nghề nghiệp",
+  "summaryVi": "Hỏi đáp về nghề nghiệp của người thân và hỏi xác nhận nghề nghiệp của một người.",
+  "icon": "👩‍⚕️",
+  "themeColor": "#FF8A3D",
+  "vocab": [
+    {
+      "id": "e3-u12-doctor",
+      "word": "doctor",
+      "partOfSpeech": "n",
+      "ipa": "/ˈdɒktə/",
+      "meaningVi": "bác sĩ",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-12/doctor.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-12/doctor.mp3",
+      "exampleEn": "She's a doctor.",
+      "exampleVi": "Cô ấy là bác sĩ.",
+      "tags": [
+        "hk2",
+        "unit-12"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-12/l1-p02.mp3"
+    },
+    {
+      "id": "e3-u12-driver",
+      "word": "driver",
+      "partOfSpeech": "n",
+      "ipa": "/ˈdraɪvə/",
+      "meaningVi": "tài xế",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-12/driver.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-12/driver.mp3",
+      "exampleEn": "He's a driver.",
+      "exampleVi": "Chú ấy là tài xế.",
+      "tags": [
+        "hk2",
+        "unit-12"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-12/l1-p04.mp3"
+    },
+    {
+      "id": "e3-u12-teacher",
+      "word": "teacher",
+      "partOfSpeech": "n",
+      "ipa": "/ˈtiːtʃə/",
+      "meaningVi": "giáo viên",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-12/teacher.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-12/teacher.mp3",
+      "exampleEn": "She's a teacher.",
+      "exampleVi": "Cô ấy là giáo viên.",
+      "tags": [
+        "hk2",
+        "unit-12"
+      ]
+    },
+    {
+      "id": "e3-u12-worker",
+      "word": "worker",
+      "partOfSpeech": "n",
+      "ipa": "/ˈwɜːkə/",
+      "meaningVi": "công nhân",
+      "lesson": 1,
+      "imageUrl": "/media/e3/vocab/unit-12/worker.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-12/worker.mp3",
+      "exampleEn": "He's a worker.",
+      "exampleVi": "Chú ấy là công nhân.",
+      "tags": [
+        "hk2",
+        "unit-12"
+      ]
+    },
+    {
+      "id": "e3-u12-cook",
+      "word": "cook",
+      "partOfSpeech": "n",
+      "ipa": "/kʊk/",
+      "meaningVi": "đầu bếp",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-12/cook.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-12/cook.mp3",
+      "exampleEn": "Is he a cook?",
+      "exampleVi": "Chú ấy có phải là đầu bếp không?",
+      "tags": [
+        "hk2",
+        "unit-12"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-12/l2-p01.mp3"
+    },
+    {
+      "id": "e3-u12-farmer",
+      "word": "farmer",
+      "partOfSpeech": "n",
+      "ipa": "/ˈfɑːmə/",
+      "meaningVi": "người nông dân",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-12/farmer.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-12/farmer.mp3",
+      "exampleEn": "He's a farmer.",
+      "exampleVi": "Chú ấy là người nông dân.",
+      "tags": [
+        "hk2",
+        "unit-12"
+      ]
+    },
+    {
+      "id": "e3-u12-singer",
+      "word": "singer",
+      "partOfSpeech": "n",
+      "ipa": "/ˈsɪŋə/",
+      "meaningVi": "ca sĩ",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-12/singer.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-12/singer.mp3",
+      "exampleEn": "She's a singer.",
+      "exampleVi": "Cô ấy là ca sĩ.",
+      "tags": [
+        "hk2",
+        "unit-12"
+      ],
+      "exampleAudioUrl": "/media/e3/audio/patterns/unit-12/l2-p05.mp3"
+    },
+    {
+      "id": "e3-u12-nurse",
+      "word": "nurse",
+      "partOfSpeech": "n",
+      "ipa": "/nɜːs/",
+      "meaningVi": "y tá",
+      "lesson": 2,
+      "imageUrl": "/media/e3/vocab/unit-12/nurse.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-12/nurse.mp3",
+      "exampleEn": "She's a nurse.",
+      "exampleVi": "Cô ấy là y tá.",
+      "tags": [
+        "hk2",
+        "unit-12"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "e3-u12-l1-p1",
+      "lesson": 1,
+      "titleVi": "Hỏi và trả lời về nghề nghiệp",
+      "questionTemplate": "What's his / her job?",
+      "answerTemplate": "He's / She's a _______.",
+      "grammarTipVi": "Dùng \"his\" khi hỏi về nam (trả lời \"He's a ...\") và \"her\" khi hỏi về nữ (trả lời \"She's a ...\"). Đừng quên \"a\" trước tên nghề nghiệp nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "doctor",
+              "vi": "bác sĩ",
+              "questionEn": "What's her job?",
+              "answerEn": "She's a doctor.",
+              "imageUrl": "/media/e3/vocab/unit-12/doctor.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-12/l1-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-12/l1-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "driver",
+              "vi": "tài xế",
+              "questionEn": "What's his job?",
+              "answerEn": "He's a driver.",
+              "imageUrl": "/media/e3/vocab/unit-12/driver.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-12/l1-p04.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-12/l1-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "teacher",
+              "vi": "giáo viên",
+              "questionEn": "What's her job?",
+              "answerEn": "She's a teacher.",
+              "imageUrl": "/media/e3/vocab/unit-12/teacher.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-12/l1-p04.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-12/l1-p01.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "worker",
+              "vi": "công nhân",
+              "questionEn": "What's his job?",
+              "answerEn": "He's a worker.",
+              "imageUrl": "/media/e3/vocab/unit-12/worker.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-12/l1-p04.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-12/l1-p01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Minh",
+          "gender": "boy",
+          "en": "This is my mother.",
+          "vi": "Đây là mẹ của mình.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-12/l1-d01.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "What's her job?",
+          "vi": "Mẹ cậu làm nghề gì?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-12/l1-d02.mp3"
+        },
+        {
+          "speaker": "Minh",
+          "gender": "boy",
+          "en": "She's a doctor.",
+          "vi": "Mẹ mình là bác sĩ.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-12/l1-d03.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "This is my father.",
+          "vi": "Đây là bố của mình.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-12/l1-d04.mp3"
+        },
+        {
+          "speaker": "Minh",
+          "gender": "boy",
+          "en": "What's his job?",
+          "vi": "Bố cậu làm nghề gì?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-12/l1-d05.mp3"
+        },
+        {
+          "speaker": "Lucy",
+          "gender": "girl",
+          "en": "He's a teacher.",
+          "vi": "Bố mình là giáo viên.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-12/l1-d06.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e3-u12-l2-p1",
+      "lesson": 2,
+      "titleVi": "Hỏi xác nhận nghề nghiệp của ai đó",
+      "questionTemplate": "Is he / she a _______?",
+      "answerTemplate": "Yes, he / she is. / No, he / she isn't.",
+      "grammarTipVi": "Với câu hỏi \"Is he / she a ...?\", đúng thì trả lời \"Yes, he / she is.\", sai thì trả lời \"No, he / she isn't.\" rồi nói thêm nghề đúng nhé!",
+      "slots": [
+        {
+          "key": "choice",
+          "labelVi": "Chọn tranh minh họa",
+          "options": [
+            {
+              "id": "opt-1",
+              "en": "cook",
+              "vi": "đầu bếp",
+              "questionEn": "Is he a cook?",
+              "answerEn": "Yes, he is.",
+              "imageUrl": "/media/e3/vocab/unit-12/cook.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-12/l2-p02.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-12/l2-p01.mp3"
+            },
+            {
+              "id": "opt-2",
+              "en": "farmer",
+              "vi": "người nông dân",
+              "questionEn": "Is she a cook?",
+              "answerEn": "No, she isn't.",
+              "imageUrl": "/media/e3/vocab/unit-12/farmer.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-12/l2-p04.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-12/l2-p03.mp3"
+            },
+            {
+              "id": "opt-3",
+              "en": "singer",
+              "vi": "ca sĩ",
+              "questionEn": "Is she a doctor?",
+              "answerEn": "No, she isn't. She's a singer.",
+              "imageUrl": "/media/e3/vocab/unit-12/singer.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-12/l2-p04.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-12/l2-p01.mp3"
+            },
+            {
+              "id": "opt-4",
+              "en": "nurse",
+              "vi": "y tá",
+              "questionEn": "Is she a nurse?",
+              "answerEn": "Yes, she is.",
+              "imageUrl": "/media/e3/vocab/unit-12/nurse.webp",
+              "audioUrl": "/media/e3/audio/patterns/unit-12/l2-p05.mp3",
+              "questionAudioUrl": "/media/e3/audio/patterns/unit-12/l2-p01.mp3"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "Is she a worker?",
+          "vi": "Cô ấy có phải là công nhân không?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-12/l2-d01.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "gender": "girl",
+          "en": "Yes, she is.",
+          "vi": "Đúng rồi, cô ấy là công nhân.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-12/l2-d02.mp3"
+        },
+        {
+          "speaker": "Bill",
+          "gender": "boy",
+          "en": "Is he a doctor?",
+          "vi": "Chú ấy có phải là bác sĩ không?",
+          "audioUrl": "/media/e3/audio/dialogues/unit-12/l2-d03.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "gender": "girl",
+          "en": "No, he isn't.",
+          "vi": "Không phải đâu.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-12/l2-d04.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "gender": "girl",
+          "en": "He's a nurse.",
+          "vi": "Chú ấy là y tá.",
+          "audioUrl": "/media/e3/audio/dialogues/unit-12/l2-d05.mp3"
+        }
+      ]
+    }
+  ],
+  "phonics": [],
+  "exercises": [
+    {
+      "id": "e3-u12-std-01",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-12",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-12/singer.mp3",
+      "transcript": "singer",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e3/vocab/unit-12/cook.webp",
+          "label": "cook"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e3/vocab/unit-12/singer.webp",
+          "label": "singer"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e3/vocab/unit-12/farmer.webp",
+          "label": "farmer"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Trong băng đọc \"singer\" nghĩa là \"ca sĩ\"."
+    },
+    {
+      "id": "e3-u12-std-02",
+      "kind": "listen_choose_picture",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-12",
+      "promptEn": "Listen and choose the correct picture.",
+      "promptVi": "Nghe giọng SGK và chọn bức tranh đúng nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-12/teacher.mp3",
+      "transcript": "teacher",
+      "options": [
+        {
+          "id": "a",
+          "imageUrl": "/media/e3/vocab/unit-12/teacher.webp",
+          "label": "teacher"
+        },
+        {
+          "id": "b",
+          "imageUrl": "/media/e3/vocab/unit-12/worker.webp",
+          "label": "worker"
+        },
+        {
+          "id": "c",
+          "imageUrl": "/media/e3/vocab/unit-12/doctor.webp",
+          "label": "doctor"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "Trong băng đọc \"teacher\" nghĩa là \"giáo viên\"."
+    },
+    {
+      "id": "e3-u12-std-03",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-12",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-12/farmer.mp3",
+      "transcript": "farmer",
+      "imageUrl": "/media/e3/vocab/unit-12/farmer.webp",
+      "pictureLabel": "farmer",
+      "expectedTick": true,
+      "explanationVi": "Đúng rồi! Băng đọc \"farmer\" (người nông dân) khớp với tranh."
+    },
+    {
+      "id": "e3-u12-std-04",
+      "kind": "listen_tick_cross",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-12",
+      "promptEn": "Listen and choose Tick (✓) or Cross (✗).",
+      "promptVi": "Nghe từ và xem có khớp với bức tranh không nhé!",
+      "audioUrl": "/media/e3/audio/vocab/unit-12/singer.mp3",
+      "transcript": "singer",
+      "imageUrl": "/media/e3/vocab/unit-12/nurse.webp",
+      "pictureLabel": "nurse",
+      "expectedTick": false,
+      "explanationVi": "Chưa khớp! Băng đọc \"singer\" (ca sĩ), còn tranh là \"nurse\" (y tá)."
+    },
+    {
+      "id": "e3-u12-std-05",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-12",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e3/vocab/unit-12/worker.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-12/worker.mp3",
+      "options": [
+        "cook",
+        "nurse",
+        "singer",
+        "worker"
+      ],
+      "answer": "worker",
+      "explanationVi": "Bức tranh minh họa cho \"worker\" (công nhân)."
+    },
+    {
+      "id": "e3-u12-std-06",
+      "kind": "picture_to_word",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-12",
+      "promptEn": "Look at the picture and choose the correct word.",
+      "promptVi": "Nhìn tranh và chọn từ tiếng Anh đúng!",
+      "imageUrl": "/media/e3/vocab/unit-12/cook.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-12/cook.mp3",
+      "options": [
+        "cook",
+        "nurse",
+        "farmer",
+        "doctor"
+      ],
+      "answer": "cook",
+      "explanationVi": "Bức tranh minh họa cho \"cook\" (đầu bếp)."
+    },
+    {
+      "id": "e3-u12-std-07",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-12",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "doctor",
+          "right": "bác sĩ",
+          "leftImageUrl": "/media/e3/vocab/unit-12/doctor.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-12/doctor.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "driver",
+          "right": "tài xế",
+          "leftImageUrl": "/media/e3/vocab/unit-12/driver.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-12/driver.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "teacher",
+          "right": "giáo viên",
+          "leftImageUrl": "/media/e3/vocab/unit-12/teacher.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-12/teacher.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "worker",
+          "right": "công nhân",
+          "leftImageUrl": "/media/e3/vocab/unit-12/worker.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-12/worker.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e3-u12-std-08",
+      "kind": "match_pairs",
+      "tier": "standard",
+      "cognitiveLevel": "M1",
+      "unitRef": "unit-12",
+      "promptEn": "Match each English word with its Vietnamese meaning.",
+      "promptVi": "Nối mỗi từ tiếng Anh với nghĩa tiếng Việt đúng nhé!",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "cook",
+          "right": "đầu bếp",
+          "leftImageUrl": "/media/e3/vocab/unit-12/cook.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-12/cook.mp3"
+        },
+        {
+          "id": "p2",
+          "left": "farmer",
+          "right": "người nông dân",
+          "leftImageUrl": "/media/e3/vocab/unit-12/farmer.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-12/farmer.mp3"
+        },
+        {
+          "id": "p3",
+          "left": "singer",
+          "right": "ca sĩ",
+          "leftImageUrl": "/media/e3/vocab/unit-12/singer.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-12/singer.mp3"
+        },
+        {
+          "id": "p4",
+          "left": "nurse",
+          "right": "y tá",
+          "leftImageUrl": "/media/e3/vocab/unit-12/nurse.webp",
+          "leftAudioUrl": "/media/e3/audio/vocab/unit-12/nurse.mp3"
+        }
+      ],
+      "explanationVi": "Tuyệt vời! Con đã nối đúng trọn bộ từ vựng của bài học."
+    },
+    {
+      "id": "e3-u12-std-09",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-12",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e3/vocab/unit-12/doctor.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-12/doctor.mp3",
+      "meaningVi": "bác sĩ",
+      "answer": "doctor",
+      "scrambledLetters": [
+        "c",
+        "o",
+        "r",
+        "d",
+        "t",
+        "o"
+      ],
+      "explanationVi": "Đáp án đúng là \"doctor\" (bác sĩ)."
+    },
+    {
+      "id": "e3-u12-std-10",
+      "kind": "word_spelling",
+      "tier": "standard",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-12",
+      "promptEn": "Arrange the letters to make the correct word.",
+      "promptVi": "Ghép các chữ cái thành từ tiếng Anh đúng nhé!",
+      "imageUrl": "/media/e3/vocab/unit-12/driver.webp",
+      "audioUrl": "/media/e3/audio/vocab/unit-12/driver.mp3",
+      "meaningVi": "tài xế",
+      "answer": "driver",
+      "scrambledLetters": [
+        "e",
+        "d",
+        "r",
+        "r",
+        "v",
+        "i"
+      ],
+      "explanationVi": "Đáp án đúng là \"driver\" (tài xế)."
+    },
+    {
+      "id": "e3-u12-adv-01",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-12",
+      "promptEn": "Choose the best answer.",
+      "promptVi": "Chọn câu trả lời phù hợp nhất nhé!",
+      "questionText": "Lucy: What's his job?\nMinh: ________________________",
+      "options": [
+        {
+          "id": "a",
+          "text": "She's a doctor."
+        },
+        {
+          "id": "b",
+          "text": "He's a driver."
+        },
+        {
+          "id": "c",
+          "text": "Yes, he is."
+        },
+        {
+          "id": "d",
+          "text": "It's my father."
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "Tuyệt vời! Câu hỏi dùng \"his\" (của anh ấy/chú ấy), nên con trả lời \"He's a driver.\" nhé!"
+    },
+    {
+      "id": "e3-u12-adv-02",
+      "kind": "multiple_choice",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-12",
+      "promptEn": "Read the dialogue and choose the correct answer.",
+      "promptVi": "Đọc đoạn hội thoại ngắn và chọn đáp án đúng nhé!",
+      "questionText": "Bill: Is he a doctor?\nLinh: No, he isn't. He's a nurse.\n→ What's his job?",
+      "options": [
+        {
+          "id": "a",
+          "text": "He's a doctor."
+        },
+        {
+          "id": "b",
+          "text": "He's a cook."
+        },
+        {
+          "id": "c",
+          "text": "He's a nurse."
+        },
+        {
+          "id": "d",
+          "text": "He's a farmer."
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "Giỏi lắm! Linh đã nói rõ \"He's a nurse.\" (Chú ấy là y tá)."
+    },
+    {
+      "id": "e3-u12-adv-03",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M2",
+      "unitRef": "unit-12",
+      "promptEn": "Complete the question.",
+      "promptVi": "Điền từ còn thiếu vào chỗ trống nhé!",
+      "sentenceWithBlank": "What's ___ job? — She's a teacher.",
+      "acceptedAnswers": [
+        "her"
+      ],
+      "explanationVi": "Chính xác! Câu trả lời là \"She's a teacher.\" nên câu hỏi dùng \"her\" (của cô ấy)."
+    },
+    {
+      "id": "e3-u12-adv-04",
+      "kind": "fill_in_blank",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-12",
+      "promptEn": "Complete the answer.",
+      "promptVi": "Điền từ còn thiếu để hoàn thành câu trả lời phủ định nhé!",
+      "sentenceWithBlank": "Is he a cook? — No, he ___.",
+      "acceptedAnswers": [
+        "isn't",
+        "is not"
+      ],
+      "explanationVi": "Xuất sắc! Trả lời phủ định với \"Is he ...?\" là \"No, he isn't.\" (hoặc \"No, he is not.\")."
+    },
+    {
+      "id": "e3-u12-adv-05",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-12",
+      "promptEn": "Reorder the words to make a question.",
+      "promptVi": "Sắp xếp các từ thành câu hỏi nghề nghiệp hoàn chỉnh nhé!",
+      "hintVi": "Cô ấy làm nghề gì?",
+      "chunks": [
+        "job?",
+        "her",
+        "What's"
+      ],
+      "acceptedSentences": [
+        "What's her job?",
+        "What is her job?"
+      ],
+      "explanationVi": "Giỏi quá! Câu hỏi hoàn chỉnh là: \"What's her job?\""
+    },
+    {
+      "id": "e3-u12-adv-06",
+      "kind": "reorder_words",
+      "tier": "advance",
+      "cognitiveLevel": "M3",
+      "unitRef": "unit-12",
+      "promptEn": "Reorder the words to make a sentence.",
+      "promptVi": "Sắp xếp các từ thành câu giới thiệu nghề nghiệp đúng nhé!",
+      "hintVi": "Cô ấy là ca sĩ.",
+      "chunks": [
+        "a",
+        "is",
+        "She",
+        "singer."
+      ],
+      "acceptedSentences": [
+        "She is a singer."
+      ],
+      "explanationVi": "Tuyệt vời! Câu hoàn chỉnh là: \"She is a singer.\""
+    }
+  ],
+  "guided": {
+    "lessons": {
+      "e3-u12-l1-p1": {
+        "title": "Hỏi và trả lời về nghề nghiệp",
+        "question": "What's his / her job?",
+        "answer": "He's / She's a [nghề nghiệp].",
+        "tip": "Hỏi về nam dùng his → He's a ...; hỏi về nữ dùng her → She's a ...",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Cô ấy làm nghề gì?",
+            "answerVi": "Cô ấy là bác sĩ.",
+            "labelVi": "bác sĩ",
+            "questionHighlight": "her",
+            "answerHighlight": "a doctor",
+            "speakingCueVi": "Nhìn tranh và nói cô ấy là bác sĩ nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Chú ấy làm nghề gì?",
+            "answerVi": "Chú ấy là tài xế.",
+            "labelVi": "tài xế",
+            "questionHighlight": "his",
+            "answerHighlight": "a driver",
+            "speakingCueVi": "Nhìn tranh và nói chú ấy là tài xế nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Cô ấy làm nghề gì?",
+            "answerVi": "Cô ấy là giáo viên.",
+            "labelVi": "giáo viên",
+            "questionHighlight": "her",
+            "answerHighlight": "a teacher",
+            "speakingCueVi": "Nhìn tranh và nói cô ấy là giáo viên nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Chú ấy làm nghề gì?",
+            "answerVi": "Chú ấy là công nhân.",
+            "labelVi": "công nhân",
+            "questionHighlight": "his",
+            "answerHighlight": "a worker",
+            "speakingCueVi": "Nhìn tranh và nói chú ấy là công nhân nhé!"
+          }
+        }
+      },
+      "e3-u12-l2-p1": {
+        "title": "Hỏi xác nhận nghề nghiệp",
+        "question": "Is he / she a [nghề nghiệp]?",
+        "answer": "Yes, he / she is. / No, he / she isn't.",
+        "tip": "Nếu đúng nghề trong tranh thì nói Yes, he/she is. Nếu không đúng thì nói No, he/she isn't.",
+        "speakRole": "answer",
+        "choices": {
+          "opt-1": {
+            "questionVi": "Chú ấy có phải là đầu bếp không?",
+            "answerVi": "Đúng rồi, chú ấy là đầu bếp.",
+            "labelVi": "đầu bếp",
+            "questionHighlight": "a cook",
+            "answerHighlight": "Yes, he is.",
+            "speakingCueVi": "Tranh đúng là đầu bếp, con trả lời Yes nhé!"
+          },
+          "opt-2": {
+            "questionVi": "Cô ấy có phải là đầu bếp không?",
+            "answerVi": "Không phải đâu.",
+            "labelVi": "nông dân",
+            "questionHighlight": "a cook",
+            "answerHighlight": "No, she isn't.",
+            "speakingCueVi": "Tranh là nông dân chứ không phải đầu bếp, con trả lời No nhé!"
+          },
+          "opt-3": {
+            "questionVi": "Cô ấy có phải là bác sĩ không?",
+            "answerVi": "Không phải đâu. Cô ấy là ca sĩ.",
+            "labelVi": "ca sĩ",
+            "questionHighlight": "a doctor",
+            "answerHighlight": "She's a singer.",
+            "speakingCueVi": "Tranh là ca sĩ, con trả lời phủ định rồi nói nghề đúng nhé!"
+          },
+          "opt-4": {
+            "questionVi": "Cô ấy có phải là y tá không?",
+            "answerVi": "Đúng rồi, cô ấy là y tá.",
+            "labelVi": "y tá",
+            "questionHighlight": "a nurse",
+            "answerHighlight": "Yes, she is.",
+            "speakingCueVi": "Tranh đúng là y tá, con trả lời Yes nhé!"
+          }
+        }
+      }
+    }
+  }
+}

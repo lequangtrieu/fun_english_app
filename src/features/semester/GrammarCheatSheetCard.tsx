@@ -37,7 +37,12 @@ export function GrammarCheatSheetCard({ grammar }: { grammar: GradeGrammar }) {
           </h3>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+        <div
+          className={cn(
+            'grid grid-cols-1 gap-3',
+            grammar.points.length === 4 ? 'md:grid-cols-2' : 'md:grid-cols-3'
+          )}
+        >
           {grammar.points.map((pt) => {
             const theme = POINT_THEMES[pt.color] ?? POINT_THEMES.sky;
             return (
