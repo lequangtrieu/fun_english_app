@@ -3,10 +3,11 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import confetti from 'canvas-confetti';
 import { Flame, RotateCcw, Share2, Trophy, X } from 'lucide-react';
-import type { ExerciseItem } from '@/types/schema';
+import type { ExerciseItem, GradeId } from '@/types/schema';
 import { audioManager } from '@/lib/audio/AudioManager';
 import { useProgressStore } from '@/lib/storage/useProgressStore';
 import { getTT27Encouragement } from '@/lib/scoring/normalize';
+import { lockPageScroll } from '@/lib/ui/scrollLock';
 import { KidButton } from '@/components/ui/KidButton';
 import { SurfaceCard } from '@/components/ui/SurfaceCard';
 import { ProgressBar } from '@/components/ui/ProgressBar';
@@ -23,6 +24,7 @@ import { ReorderWordsView } from './types/ReorderWordsView';
 import { MultipleChoiceView } from './types/MultipleChoiceView';
 
 interface ExerciseRunnerProps {
+  grade: GradeId;
   unitId: string;
   unitNumber: number;
   unitTitleEn: string;
@@ -42,6 +44,7 @@ const PRAISE_TITLES = [
 ];
 
 export function ExerciseRunner({
+  grade,
   unitId,
   unitNumber,
   unitTitleEn,
@@ -70,8 +73,15 @@ export function ExerciseRunner({
   const [finished, setFinished] = useState(false);
   const [earnedStars, setEarnedStars] = useState<1 | 2 | 3>(1);
   const [showPraiseModal, setShowPraiseModal] = useState(false);
+  const [showExitConfirm, setShowExitConfirm] = useState(false);
 
   const currentEntry = queue[currentIdx];
+
+  useEffect(() => {
+    if (!showExitConfirm) return;
+    const unlock = lockPageScroll();
+    return () => unlock();
+  }, [showExitConfirm]);
 
   // Preload audio for current & next exercise so tapping play is instant on 4G
   useEffect(() => {
@@ -108,7 +118,7 @@ export function ExerciseRunner({
     } else {
       audioManager.playSfx('wrong');
       setCombo(0);
-      recordMistake(item.id, item.unitRef || unitId);
+      recordMistake(item.id, item.unitRef || unitId, grade);
       // Gentle mastery loop: re-queue missed item once so student practices it again!
       if (!isRetry) {
         setQueue((prev) => [
@@ -135,7 +145,7 @@ export function ExerciseRunner({
           : finalPct >= 70
             ? 2
             : 1
-        : recordPracticeResult(unitId, tier, finalPct);
+        : recordPracticeResult(grade, unitId, tier, finalPct);
       setEarnedStars(stars);
       setFinished(true);
       audioManager.playSfx('celebrate');
@@ -223,6 +233,7 @@ export function ExerciseRunner({
 
         {showPraiseModal && (
           <PraiseCardModal
+            grade={grade}
             activityTitle={sessionLabel ?? `Unit ${unitNumber}: ${unitTitleEn}`}
             modeLabel={
               sessionLabel
@@ -250,7 +261,14 @@ export function ExerciseRunner({
       <div className="flex items-center gap-3 sm:gap-4">
         <button
           type="button"
-          onClick={onExit}
+          onClick={() => {
+            if (currentIdx > 0 || Boolean(feedback)) {
+              setShowExitConfirm(true);
+            } else {
+              audioManager.stop();
+              onExit();
+            }
+          }}
           aria-label="Thoát bài tập"
           className="w-11 h-11 rounded-2xl border-2 border-[#E6ECF5] bg-white hover:bg-[#FFF0F2] hover:border-[#FF5C6C] flex items-center justify-center text-[#64748B] hover:text-[#FF5C6C] cursor-pointer shrink-0 transition-colors"
         >
@@ -280,8 +298,8 @@ export function ExerciseRunner({
               </span>
             )}
           </div>
-          <span className="px-3 py-1 rounded-full bg-[#F1F5F9] text-[#64748B] font-bold text-xs uppercase">
-            {tier === 'standard' ? 'Cơ bản' : 'Thử thách'} • {item.cognitiveLevel}
+          <span className="px-3 py-1 rounded-full bg-[#F1F5F9] text-[#64748B] font-bold text-xs">
+            {tier === 'standard' ? '⭐ Cơ bản' : '🚀 Thử thách'}
           </span>
         </div>
 
@@ -329,6 +347,46 @@ export function ExerciseRunner({
           onContinue={handleContinue}
           continueLabel={currentIdx + 1 >= queue.length ? 'Xem kết quả 🎉' : 'Câu tiếp theo'}
         />
+      )}
+
+      {showExitConfirm && (
+        <div
+          className="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-center justify-center p-4"
+          role="dialog"
+          aria-modal="true"
+          aria-label="Xác nhận thoát bài tập"
+        >
+          <SurfaceCard className="w-full max-w-sm p-5 sm:p-6 text-center space-y-4">
+            <h3 className="font-display font-extrabold text-xl text-[#1E293B]">
+              Con muốn thoát bài tập?
+            </h3>
+            <p className="text-sm sm:text-base font-semibold text-[#64748B]">
+              Con đang làm tới câu {currentIdx + 1}/{queue.length}. Nếu thoát lúc này, bài đang làm sẽ chưa được tính sao đâu nhé!
+            </p>
+            <div className="flex flex-col sm:flex-row gap-2.5 pt-1">
+              <KidButton
+                variant="success"
+                size="md"
+                className="flex-1"
+                onClick={() => setShowExitConfirm(false)}
+              >
+                Làm tiếp
+              </KidButton>
+              <KidButton
+                variant="ghost"
+                size="md"
+                className="flex-1 text-[#E11D48] hover:bg-[#FFF1F2]"
+                onClick={() => {
+                  audioManager.stop();
+                  setShowExitConfirm(false);
+                  onExit();
+                }}
+              >
+                Thoát bài
+              </KidButton>
+            </div>
+          </SurfaceCard>
+        </div>
       )}
     </div>
   );

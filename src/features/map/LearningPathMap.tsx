@@ -12,28 +12,43 @@ import {
 } from 'lucide-react';
 import type { GradeMeta } from '@/types/schema';
 import { FEATURE_FLAGS } from '@/config/featureFlags';
+import { getGradeProfile } from '@/config/gradeProfiles';
 import { useProgressStore } from '@/lib/storage/useProgressStore';
+import { getUnitProgress } from '@/lib/storage/progressKeys';
 import { SurfaceCard } from '@/components/ui/SurfaceCard';
 import { ProgressBar } from '@/components/ui/ProgressBar';
 import { StarRating } from '@/components/ui/StarRating';
 import { cn } from '@/lib/cn';
 
-export function LearningPathMap({ meta }: { meta: GradeMeta }) {
+export function LearningPathMap({
+  meta,
+  hasExams = false,
+}: {
+  meta: GradeMeta;
+  hasExams?: boolean;
+}) {
+  const profile = getGradeProfile(meta.id);
   const [semesterTab, setSemesterTab] = useState<'hk1' | 'hk2'>('hk1');
   const userPickedSemester = useRef(false);
-  const { progress, hydrated } = useProgressStore();
+  const { progress, hydrated, setActiveGrade } = useProgressStore();
+
+  useEffect(() => {
+    if (hydrated) {
+      setActiveGrade(meta.id);
+    }
+  }, [hydrated, meta.id, setActiveGrade]);
 
   useEffect(() => {
     if (!hydrated || userPickedSemester.current) return;
 
-    // 1. Ưu tiên học kỳ của Unit học sinh vừa học gần nhất
+    // 1. Ưu tiên học kỳ của Unit học sinh vừa học gần nhất trong khối này
     const unitSemesterMap = new Map(meta.units.map((u) => [u.slug, u.semester]));
     let latestSem: 'hk1' | 'hk2' | null = null;
     let latestTime = '';
     let highestTouchedNum = -1;
 
     for (const u of meta.units) {
-      const up = progress.unitProgress[u.slug];
+      const up = getUnitProgress(progress, meta.id, u.slug);
       if (!up) continue;
       if (up.completedAt && up.completedAt > latestTime) {
         latestTime = up.completedAt;
@@ -56,7 +71,7 @@ export function LearningPathMap({ meta }: { meta: GradeMeta }) {
     // 2. Học sinh mới chưa có tiến độ: tự chọn theo lịch năm học (tháng 1–5 -> HK2)
     const month = new Date().getMonth(); // 0 = Jan .. 4 = May
     setSemesterTab(month >= 0 && month <= 4 ? 'hk2' : 'hk1');
-  }, [hydrated, meta.units, progress.unitProgress]);
+  }, [hydrated, meta.id, meta.units, progress]);
 
   const handlePickSemester = (next: 'hk1' | 'hk2') => {
     userPickedSemester.current = true;
@@ -65,10 +80,18 @@ export function LearningPathMap({ meta }: { meta: GradeMeta }) {
 
   const hk1Units = meta.units.filter((u) => u.semester === 'hk1');
   const hk2Units = meta.units.filter((u) => u.semester === 'hk2');
+  const hk1RangeLabel =
+    hk1Units.length > 0
+      ? `Unit ${hk1Units[0].number}–${hk1Units[hk1Units.length - 1].number}`
+      : 'HK1';
+  const hk2RangeLabel =
+    hk2Units.length > 0
+      ? `Unit ${hk2Units[0].number}–${hk2Units[hk2Units.length - 1].number}`
+      : 'HK2';
   const displayedUnits = semesterTab === 'hk1' ? hk1Units : hk2Units;
 
   const earnedStars = displayedUnits.reduce(
-    (sum, u) => sum + (progress.unitProgress[u.slug]?.starsEarned ?? 0),
+    (sum, u) => sum + (getUnitProgress(progress, meta.id, u.slug)?.starsEarned ?? 0),
     0
   );
   const maxStars = displayedUnits.length * 3;
@@ -76,8 +99,12 @@ export function LearningPathMap({ meta }: { meta: GradeMeta }) {
 
   // Tự động gợi ý Unit kế tiếp chưa đạt 3 sao trong học kỳ hiện tại
   const nextRecommendedUnit =
-    displayedUnits.find((u) => u.ready && (progress.unitProgress[u.slug]?.starsEarned ?? 0) < 3) ??
-    displayedUnits[0];
+    displayedUnits.find(
+      (u) => u.ready && (getUnitProgress(progress, meta.id, u.slug)?.starsEarned ?? 0) < 3
+    ) ?? displayedUnits[0];
+
+  const showSemesterBtn = profile.student.showSemesterReview;
+  const showExamsBtn = profile.student.showMockExams && hasExams;
 
   return (
     <div className="space-y-4 sm:space-y-5">
@@ -93,7 +120,7 @@ export function LearningPathMap({ meta }: { meta: GradeMeta }) {
               : 'text-[#64748B] hover:text-[#1E293B]'
           )}
         >
-          📘 Học kỳ 1 (Unit 1–10)
+          📘 Học kỳ 1 ({hk1RangeLabel})
         </button>
         <button
           type="button"
@@ -105,7 +132,7 @@ export function LearningPathMap({ meta }: { meta: GradeMeta }) {
               : 'text-[#64748B] hover:text-[#1E293B]'
           )}
         >
-          📙 Học kỳ 2 (Unit 11–20)
+          📙 Học kỳ 2 ({hk2RangeLabel})
         </button>
       </div>
 
@@ -153,7 +180,7 @@ export function LearningPathMap({ meta }: { meta: GradeMeta }) {
       {/* 3. Danh sách 10 Unit to rõ, dễ chạm ngay trên màn hình đầu */}
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-3.5">
         {displayedUnits.map((unit) => {
-          const uProg = progress.unitProgress[unit.slug];
+          const uProg = getUnitProgress(progress, meta.id, unit.slug);
           const stars = uProg?.starsEarned ?? 0;
 
           const card = (
@@ -222,30 +249,37 @@ export function LearningPathMap({ meta }: { meta: GradeMeta }) {
         })}
       </div>
 
-      {/* 4. Đúng 1 khối phụ gọn ở cuối học kỳ: Ôn tập & Thi thử Học kỳ */}
-      {FEATURE_FLAGS.student.semesterAndExamsEntry && (
+      {/* 4. Khối phụ gọn ở cuối học kỳ: Ôn tập & Thi thử Học kỳ (chỉ hiện theo GradeProfile) */}
+      {FEATURE_FLAGS.student.semesterAndExamsEntry && (showSemesterBtn || showExamsBtn) && (
         <SurfaceCard className="p-4 sm:p-5 bg-gradient-to-r from-[#FEFCE8] via-white to-[#EFF6FF] border-[#FDE047] flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div>
             <p className="font-display font-extrabold text-lg text-[#1E293B]">
-              🏆 Ôn tập &amp; Thi thử {semesterTab === 'hk1' ? 'Học kỳ 1' : 'Học kỳ 2'}
+              🏆 {showExamsBtn ? 'Ôn tập & Thi thử' : 'Ôn tập tổng hợp'}{' '}
+              {semesterTab === 'hk1' ? 'Học kỳ 1' : 'Học kỳ 2'}
             </p>
             <p className="text-xs sm:text-sm font-semibold text-[#64748B]">
-              Dành cho bé ôn tổng hợp và làm đề thi thử 10 điểm trước kỳ kiểm tra.
+              {showExamsBtn
+                ? 'Dành cho bé ôn tổng hợp và làm đề thi thử 10 điểm trước kỳ kiểm tra.'
+                : 'Dành cho bé ôn tổng hợp từ vựng, mẫu câu và ngữ pháp trước kỳ kiểm tra.'}
             </p>
           </div>
           <div className="flex flex-wrap gap-2 shrink-0">
-            <Link
-              href={`/${meta.id}/semester/${semesterTab}`}
-              className="min-h-[44px] px-4 py-2 rounded-2xl bg-white border-2 border-[#BFDBFE] hover:border-[#1CB0F6] font-display font-extrabold text-sm text-[#1D4ED8] inline-flex items-center gap-1.5"
-            >
-              <Layers className="w-4 h-4" /> Ôn {semesterTab === 'hk1' ? 'HK1' : 'HK2'}
-            </Link>
-            <Link
-              href={`/${meta.id}/exams`}
-              className="min-h-[44px] px-4 py-2 rounded-2xl bg-[#FFC800] hover:bg-[#F59E0B] border-b-4 border-[#D97706] font-display font-extrabold text-sm text-[#713F12] inline-flex items-center gap-1.5"
-            >
-              <ClipboardCheck className="w-4 h-4" /> Thi thử 10đ
-            </Link>
+            {showSemesterBtn && (
+              <Link
+                href={`/${meta.id}/semester/${semesterTab}`}
+                className="min-h-[44px] px-4 py-2 rounded-2xl bg-white border-2 border-[#BFDBFE] hover:border-[#1CB0F6] font-display font-extrabold text-sm text-[#1D4ED8] inline-flex items-center gap-1.5"
+              >
+                <Layers className="w-4 h-4" /> Ôn {semesterTab === 'hk1' ? 'HK1' : 'HK2'}
+              </Link>
+            )}
+            {showExamsBtn && (
+              <Link
+                href={`/${meta.id}/exams`}
+                className="min-h-[44px] px-4 py-2 rounded-2xl bg-[#FFC800] hover:bg-[#F59E0B] border-b-4 border-[#D97706] font-display font-extrabold text-sm text-[#713F12] inline-flex items-center gap-1.5"
+              >
+                <ClipboardCheck className="w-4 h-4" /> Thi thử 10đ
+              </Link>
+            )}
           </div>
         </SurfaceCard>
       )}

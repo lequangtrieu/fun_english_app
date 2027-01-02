@@ -40,7 +40,7 @@ export function TeacherPresentClient({ unit }: { unit: UnitData }) {
       unit={unit}
       initialMode={mode}
       initialLesson={lesson}
-      onClose={() => router.push('/teacher')}
+      onClose={() => router.push(`/teacher/${unit.grade}`)}
     />
   );
 }

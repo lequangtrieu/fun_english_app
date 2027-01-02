@@ -11,6 +11,7 @@ export interface TeacherSessionState {
   teamCount: 2 | 4;
   teamScores: [number, number, number, number];
   calledNamesByRoster: Record<string, string[]>;
+  activeRosterId: string | null;
 }
 
 const DEFAULT_SESSION: TeacherSessionState = {
@@ -19,6 +20,7 @@ const DEFAULT_SESSION: TeacherSessionState = {
   teamCount: 2,
   teamScores: [0, 0, 0, 0],
   calledNamesByRoster: {},
+  activeRosterId: null,
 };
 
 export function getCalendarDefaultSemester(): 'hk1' | 'hk2' {
@@ -52,6 +54,10 @@ function readSession(): TeacherSessionState {
         parsed.calledNamesByRoster && typeof parsed.calledNamesByRoster === 'object'
           ? parsed.calledNamesByRoster
           : {},
+      activeRosterId:
+        typeof parsed.activeRosterId === 'string' && parsed.activeRosterId.length > 0
+          ? parsed.activeRosterId
+          : null,
     };
   } catch {
     return DEFAULT_SESSION;
@@ -166,6 +172,13 @@ export function useTeacherSession() {
     [update]
   );
 
+  const setActiveRosterId = useCallback(
+    (activeRosterId: string) => {
+      update((prev) => ({ ...prev, activeRosterId }));
+    },
+    [update]
+  );
+
   return {
     session,
     hydrated,
@@ -175,5 +188,6 @@ export function useTeacherSession() {
     resetTeamScores,
     recordCalledName,
     clearCalledNames,
+    setActiveRosterId,
   };
 }

@@ -6,6 +6,7 @@ import {
   type StudentProgress,
 } from '@/types/schema';
 import type { ProgressRepository } from './ProgressRepository';
+import { migrateLegacyProgress } from './progressKeys';
 
 const STORAGE_KEY = 'funenglish_progress_v1';
 
@@ -19,7 +20,13 @@ export class LocalProgressRepository implements ProgressRepository {
       if (!raw) return createDefaultProgress();
       const parsed = JSON.parse(raw);
       const validated = StudentProgressSchema.safeParse(parsed);
-      return validated.success ? validated.data : createDefaultProgress();
+      if (!validated.success) return createDefaultProgress();
+
+      const { progress, migrated } = migrateLegacyProgress(validated.data);
+      if (migrated) {
+        await this.save(progress);
+      }
+      return progress;
     } catch {
       return createDefaultProgress();
     }

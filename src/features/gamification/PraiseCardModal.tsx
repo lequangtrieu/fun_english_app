@@ -2,12 +2,15 @@
 
 import React, { useEffect, useRef, useState } from 'react';
 import { Copy, Check, Download, X } from 'lucide-react';
+import type { GradeId } from '@/types/schema';
+import { getGradeNumber } from '@/config/gradeProfiles';
 import { useProgressStore } from '@/lib/storage/useProgressStore';
-import { getAvatarById, getFrameById } from '@/lib/gamification/catalog';
+import { BADGE_CATALOG, getAvatarById, getFrameById } from '@/lib/gamification/catalog';
 import { KidButton } from '@/components/ui/KidButton';
 import { lockPageScroll } from '@/lib/ui/scrollLock';
 
 interface PraiseCardModalProps {
+  grade?: GradeId;
   activityTitle: string;
   modeLabel: string;
   scoreText: string;
@@ -38,6 +41,7 @@ function drawRoundedRect(
 }
 
 export function PraiseCardModal({
+  grade,
   activityTitle,
   modeLabel,
   scoreText,
@@ -47,8 +51,12 @@ export function PraiseCardModal({
 }: PraiseCardModalProps) {
   const { progress, updateProfile } = useProgressStore();
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
-  const [studentName, setStudentName] = useState(progress.profile.displayName || 'Bạn nhỏ lớp 5');
-  const [className, setClassName] = useState(progress.profile.className || '5A');
+  const resolvedGrade = grade ?? progress.profile.grade ?? 'e5';
+  const gradeNum = getGradeNumber(resolvedGrade);
+  const [studentName, setStudentName] = useState(
+    progress.profile.displayName || `Bạn nhỏ lớp ${gradeNum}`
+  );
+  const [className, setClassName] = useState(progress.profile.className || `${gradeNum}A`);
   const [copied, setCopied] = useState(false);
 
   const todayVi = new Date().toLocaleDateString('vi-VN');
@@ -56,6 +64,7 @@ export function PraiseCardModal({
   const frame = getFrameById(progress.gamification.equippedFrame);
   const streakDays = progress.gamification.streakDays;
   const badgeCount = progress.gamification.unlockedBadges.length;
+  const totalBadges = BADGE_CATALOG.length;
 
   useEffect(() => {
     const canvas = canvasRef.current;
@@ -128,7 +137,7 @@ export function PraiseCardModal({
 
     ctx.fillStyle = '#FF8A3D';
     ctx.font = '800 30px "Baloo 2", sans-serif';
-    ctx.fillText(`Lớp ${className.trim() || '5'}  •  ${frame.badgeEmoji} ${frame.nameVi}`, W / 2, 486);
+    ctx.fillText(`Lớp ${className.trim() || String(gradeNum)}  •  ${frame.badgeEmoji} ${frame.nameVi}`, W / 2, 486);
 
     // Stars row
     ctx.font = '72px sans-serif';
@@ -165,7 +174,7 @@ export function PraiseCardModal({
     ctx.fillStyle = '#C2410C';
     ctx.font = '800 25px "Baloo 2", sans-serif';
     ctx.fillText(
-      `🔥 Chuỗi chăm chỉ: ${streakDays} ngày   •   🏅 Huy hiệu: ${badgeCount}/15`,
+      `🔥 Chuỗi chăm chỉ: ${streakDays} ngày   •   🏅 Huy hiệu: ${badgeCount}/${totalBadges}`,
       W / 2,
       863
     );
@@ -173,7 +182,7 @@ export function PraiseCardModal({
     // Footer Date
     ctx.fillStyle = '#64748B';
     ctx.font = '700 23px "Nunito", sans-serif';
-    ctx.fillText(`Ngày hoàn thành: ${todayVi}  •  FunEnglish Lớp 5`, W / 2, 932);
+    ctx.fillText(`Ngày hoàn thành: ${todayVi}  •  FunEnglish Lớp ${gradeNum}`, W / 2, 932);
   }, [
     activityTitle,
     avatar.emoji,
@@ -183,12 +192,14 @@ export function PraiseCardModal({
     frame.badgeEmoji,
     frame.cardAccentHex,
     frame.nameVi,
+    gradeNum,
     modeLabel,
     scoreText,
     stars,
     streakDays,
     studentName,
     todayVi,
+    totalBadges,
   ]);
 
   const handleDownload = () => {

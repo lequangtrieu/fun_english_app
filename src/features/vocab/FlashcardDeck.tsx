@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import {
   RotateCw,
   LayoutGrid,
@@ -8,9 +8,12 @@ import {
   ChevronLeft,
   ChevronRight,
   CheckCircle2,
+  Eye,
+  EyeOff,
   RefreshCcw,
 } from 'lucide-react';
-import type { VocabItem } from '@/types/schema';
+import type { GradeId, VocabItem } from '@/types/schema';
+import { getGradeProfile } from '@/config/gradeProfiles';
 import { getMediaUrl } from '@/lib/media/mediaUrl';
 import { audioManager } from '@/lib/audio/AudioManager';
 import { useProgressStore } from '@/lib/storage/useProgressStore';
@@ -21,17 +24,21 @@ import { AudioPlayButton } from '@/components/audio/AudioPlayButton';
 import { cn } from '@/lib/cn';
 
 interface FlashcardDeckProps {
+  grade: GradeId;
   unitId: string;
   items: VocabItem[];
   initialLesson?: 1 | 2;
 }
 
-export function FlashcardDeck({ unitId, items, initialLesson }: FlashcardDeckProps) {
+export function FlashcardDeck({ grade, unitId, items, initialLesson }: FlashcardDeckProps) {
+  const profile = getGradeProfile(grade);
   const [mode, setMode] = useState<'deck' | 'grid'>('deck');
-  const [lessonFilter, setLessonFilter] = useState<'all' | 1 | 2>(initialLesson ?? 'all');
+  const [lessonFilter, setLessonFilter] = useState<'all' | 1 | 2>(
+    profile.student.hasLessonFilter ? (initialLesson ?? 'all') : 'all'
+  );
   const [index, setIndex] = useState(0);
   const [flipped, setFlipped] = useState(false);
-  const hideWord = false;
+  const [hideWord, setHideWord] = useState(false);
   const autoRead = true;
 
   const touchStartX = useRef<number | null>(null);
@@ -40,18 +47,20 @@ export function FlashcardDeck({ unitId, items, initialLesson }: FlashcardDeckPro
   const { progress, markVocabStatus, recordUnitStation } = useProgressStore();
 
   useEffect(() => {
-    setLessonFilter(initialLesson ?? 'all');
+    setLessonFilter(profile.student.hasLessonFilter ? (initialLesson ?? 'all') : 'all');
     setIndex(0);
     setFlipped(false);
-  }, [unitId, initialLesson]);
+  }, [unitId, initialLesson, profile.student.hasLessonFilter]);
 
   const l1Count = items.filter((v) => v.lesson === 1).length;
   const l2Count = items.filter((v) => v.lesson === 2).length;
-  const hasMultipleLessons = l1Count > 0 && l2Count > 0;
+  const hasMultipleLessons = profile.student.hasLessonFilter && l1Count > 0 && l2Count > 0;
 
-  const visibleItems =
-    lessonFilter === 'all' ? items : items.filter((v) => v.lesson === lessonFilter);
-  const activeItems = visibleItems.length > 0 ? visibleItems : items;
+  const activeItems = useMemo(() => {
+    if (lessonFilter === 'all') return items;
+    const filtered = items.filter((v) => v.lesson === lessonFilter);
+    return filtered.length > 0 ? filtered : items;
+  }, [items, lessonFilter]);
   const safeIndex = Math.min(index, Math.max(0, activeItems.length - 1));
   const current = activeItems[safeIndex];
 
@@ -98,8 +107,11 @@ export function FlashcardDeck({ unitId, items, initialLesson }: FlashcardDeckPro
     markVocabStatus(current.id, status);
     audioManager.playSfx(status === 'mastered' ? 'correct' : 'pop');
     const nextMasteredAll = totalMasteredAll + (status === 'mastered' && !wasMastered ? 1 : 0);
+    const nextMasteredActive = masteredCount + (status === 'mastered' && !wasMastered ? 1 : 0);
     if (status === 'mastered' && nextMasteredAll >= items.length) {
-      recordUnitStation(unitId, 'vocabDone');
+      recordUnitStation(grade, unitId, 'vocabDone');
+      audioManager.playSfx('celebrate');
+    } else if (status === 'mastered' && nextMasteredActive >= activeItems.length) {
       audioManager.playSfx('celebrate');
     }
     if (safeIndex < activeItems.length - 1) {
@@ -174,6 +186,28 @@ export function FlashcardDeck({ unitId, items, initialLesson }: FlashcardDeckPro
         </div>
 
         <div className="flex items-center gap-2">
+          {mode === 'deck' && (
+            <button
+              type="button"
+              aria-pressed={hideWord}
+              onClick={() => {
+                audioManager.playSfx('pop');
+                setHideWord((v) => !v);
+                setFlipped(false);
+              }}
+              className={cn(
+                'min-h-[40px] inline-flex items-center gap-1.5 px-3 py-1.5 rounded-2xl border-2 font-display font-bold text-xs sm:text-sm cursor-pointer transition-colors',
+                hideWord
+                  ? 'bg-[#FFF7ED] border-[#FF8A3D] text-[#C2410C]'
+                  : 'bg-white border-[#E6ECF5] text-[#64748B] hover:border-[#FF8A3D]'
+              )}
+              title="Che chữ tiếng Anh ở mặt trước để nhìn tranh tự đoán từ"
+            >
+              {hideWord ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
+              <span>{hideWord ? 'Đang che chữ' : 'Tự đố'}</span>
+            </button>
+          )}
+
           <div className="inline-flex rounded-2xl bg-[#EFF6FF] p-1 border-2 border-[#DBEAFE]">
             <button
               type="button"
@@ -200,6 +234,16 @@ export function FlashcardDeck({ unitId, items, initialLesson }: FlashcardDeckPro
           </div>
         </div>
       </div>
+
+      {masteredCount >= activeItems.length && activeItems.length > 0 && (
+        <div className="rounded-2xl bg-[#ECFDDF] border-2 border-[#86EFAC] px-4 py-2.5 flex items-center justify-between gap-2">
+          <p className="font-display font-extrabold text-sm sm:text-base text-[#166534]">
+            🎉 Giỏi quá! Con đã thuộc trọn bộ {activeItems.length} từ
+            {lessonFilter === 'all' ? ' của Unit này' : ` Lesson ${lessonFilter}`}!
+          </p>
+          <CheckCircle2 className="w-5 h-5 text-[#16A34A] shrink-0" />
+        </div>
+      )}
 
       {mode === 'deck' && current ? (
         <div className="max-w-xl mx-auto space-y-4">
@@ -270,6 +314,7 @@ export function FlashcardDeck({ unitId, items, initialLesson }: FlashcardDeckPro
                     audioUrl={current.audioUrl}
                     fallbackText={current.word}
                     size="sm"
+                    showSlow={true}
                   />
                 </div>
               </SurfaceCard>

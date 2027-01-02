@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useCallback, useEffect, useState } from 'react';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
 import {
   BookOpen,
   ChevronLeft,
@@ -15,9 +15,11 @@ import {
   MessageSquareText,
   Minimize2,
   Minus,
+  Play,
   Plus,
   RotateCcw,
   Shuffle,
+  Square,
   Timer,
   Trophy,
   Users,
@@ -26,6 +28,7 @@ import {
 } from 'lucide-react';
 import type { UnitData, VocabItem } from '@/types/schema';
 import { FEATURE_FLAGS } from '@/config/featureFlags';
+import { getGradeProfile } from '@/config/gradeProfiles';
 import { getMediaUrl } from '@/lib/media/mediaUrl';
 import { audioManager } from '@/lib/audio/AudioManager';
 import { AudioPlayButton } from '@/components/audio/AudioPlayButton';
@@ -60,7 +63,12 @@ export function ClassroomModeStage({
   initialLesson,
   onClose,
 }: ClassroomModeStageProps) {
-  const [stageMode, setStageMode] = useState<StageMode>(initialMode);
+  const profile = getGradeProfile(unit.grade);
+  const allowedModes = profile.teacher.presentModes;
+  const resolvedInitialMode: StageMode = allowedModes.includes(initialMode)
+    ? initialMode
+    : allowedModes[0] ?? 'vocab';
+  const [stageMode, setStageMode] = useState<StageMode>(resolvedInitialMode);
   const [isBrowserFullscreen, setIsBrowserFullscreen] = useState(false);
 
   // Phiên điểm tổ dùng chung toàn khu vực Giáo viên
@@ -85,10 +93,15 @@ export function ClassroomModeStage({
   );
 
   // Đồng bộ Lesson đang chọn giữa Từ vựng / Lý thuyết / Mẫu câu / Hội thoại
-  const [lessonFilter, setLessonFilter] = useState<'all' | 1 | 2>(initialLesson ?? 'all');
+  // Khi mở thẳng tab Lý thuyết mà chưa truyền initialLesson, mặc định gọn Lesson 1 để đỡ cuộn dài
+  const [lessonFilter, setLessonFilter] = useState<'all' | 1 | 2>(
+    initialLesson ?? (initialMode === 'theory' ? 1 : 'all')
+  );
 
   // Flashcard classroom state
-  const [deck, setDeck] = useState<VocabItem[]>(() => getFilteredVocab(initialLesson ?? 'all'));
+  const [deck, setDeck] = useState<VocabItem[]>(() =>
+    getFilteredVocab(initialLesson ?? (initialMode === 'theory' ? 1 : 'all'))
+  );
   const [cardIdx, setCardIdx] = useState(0);
   const [showWord, setShowWord] = useState(true);
   const [showVi, setShowVi] = useState(true);
@@ -106,6 +119,14 @@ export function ClassroomModeStage({
   const [rpVisibleCount, setRpVisibleCount] = useState(1);
   const [rpMutedSide, setRpMutedSide] = useState<'none' | 'A' | 'B'>('none');
   const [rpShowVi, setRpShowVi] = useState(true);
+  const [rpPlayingIdx, setRpPlayingIdx] = useState<number | null>(null);
+  const rpPlayTokenRef = useRef(0);
+
+  const stopDialogueAutoPlay = useCallback(() => {
+    rpPlayTokenRef.current += 1;
+    audioManager.stop();
+    setRpPlayingIdx(null);
+  }, []);
 
   // Optional Classroom Tools
   const [showTimer, setShowTimer] = useState(false);
@@ -148,6 +169,7 @@ export function ClassroomModeStage({
   useEffect(() => {
     const unlock = lockPageScroll();
     return () => {
+      rpPlayTokenRef.current += 1;
       unlock();
       audioManager.stop();
       if (document.fullscreenElement) {
@@ -345,7 +367,7 @@ export function ClassroomModeStage({
           </div>
         </div>
 
-        {/* Center: 5 Projector Mode Tabs theo đúng trình tự 1 tiết học */}
+        {/* Center: Projector Mode Tabs filtered by GradeProfile */}
         <div className="inline-flex bg-[#F1F5F9] p-1 rounded-2xl border border-[#E2E8F0] overflow-x-auto max-w-full">
           {(
             [
@@ -355,15 +377,20 @@ export function ClassroomModeStage({
               { id: 'roleplay', label: 'Hội thoại', icon: MessageCircle, activeBg: 'bg-[#58CC02]' },
               { id: 'quiz', label: 'Chữa bài', icon: ClipboardCheck, activeBg: 'bg-[#0EA5E9]' },
             ] as const
-          ).map((m) => {
+          )
+            .filter((m) => allowedModes.includes(m.id))
+            .map((m) => {
             const Icon = m.icon;
             return (
               <button
                 key={m.id}
                 type="button"
                 onClick={() => {
-                  audioManager.stop();
+                  stopDialogueAutoPlay();
                   audioManager.playSfx('pop');
+                  if (m.id === 'theory' && lessonFilter === 'all') {
+                    handleSyncLessonFilter(1);
+                  }
                   setStageMode(m.id);
                 }}
                 className={cn(
@@ -942,6 +969,7 @@ export function ClassroomModeStage({
                     key={p.id}
                     type="button"
                     onClick={() => {
+                      stopDialogueAutoPlay();
                       audioManager.playSfx('pop');
                       setRpLessonIdx(idx);
                       setRpVisibleCount(1);
@@ -982,6 +1010,51 @@ export function ClassroomModeStage({
 
                 <button
                   type="button"
+                  onClick={() => {
+                    if (rpPlayingIdx !== null) {
+                      stopDialogueAutoPlay();
+                      return;
+                    }
+                    if (rpDialogues.length === 0) return;
+                    const token = rpPlayTokenRef.current + 1;
+                    rpPlayTokenRef.current = token;
+                    setRpVisibleCount(rpDialogues.length);
+                    const playLineAt = (idx: number) => {
+                      if (rpPlayTokenRef.current !== token) return;
+                      if (idx >= rpDialogues.length) {
+                        setRpPlayingIdx(null);
+                        return;
+                      }
+                      const targetLine = rpDialogues[idx];
+                      setRpPlayingIdx(idx);
+                      void audioManager.playClip(targetLine.audioUrl, {
+                        fallbackText: targetLine.en,
+                        onEnd: () => playLineAt(idx + 1),
+                        onError: () => playLineAt(idx + 1),
+                      });
+                    };
+                    playLineAt(0);
+                  }}
+                  className={cn(
+                    'min-h-[36px] px-3 rounded-xl border-2 font-display font-extrabold text-xs sm:text-sm inline-flex items-center gap-1.5 cursor-pointer transition-colors',
+                    rpPlayingIdx !== null
+                      ? 'bg-[#FFF1F2] border-[#FECDD3] text-[#BE123C]'
+                      : 'bg-[#EFF6FF] border-[#BAE6FD] text-[#0369A1] hover:bg-[#DBEAFE]'
+                  )}
+                >
+                  {rpPlayingIdx !== null ? (
+                    <>
+                      <Square className="w-3.5 h-3.5 fill-current" /> Dừng đọc
+                    </>
+                  ) : (
+                    <>
+                      <Play className="w-3.5 h-3.5 fill-current" /> Nghe cả đoạn
+                    </>
+                  )}
+                </button>
+
+                <button
+                  type="button"
                   onClick={() => setRpShowVi((v) => !v)}
                   className="min-h-[36px] px-3 rounded-xl bg-white border-2 border-[#E6ECF5] font-display font-bold text-xs sm:text-sm text-[#475569] inline-flex items-center gap-1.5 cursor-pointer"
                 >
@@ -1001,14 +1074,16 @@ export function ClassroomModeStage({
                     className={cn('flex items-start gap-3', isRight ? 'justify-end' : 'justify-start')}
                   >
                     <div
-                      onClick={() =>
-                        void audioManager.playClip(line.audioUrl, { fallbackText: line.en })
-                      }
+                      onClick={() => {
+                        stopDialogueAutoPlay();
+                        void audioManager.playClip(line.audioUrl, { fallbackText: line.en });
+                      }}
                       className={cn(
                         'max-w-[88%] rounded-3xl border-2 p-3.5 sm:p-5 cursor-pointer transition-all hover:scale-[1.01]',
                         isRight
                           ? 'bg-[#F7FEE7] border-[#86EFAC] rounded-tr-sm'
-                          : 'bg-[#F0F9FF] border-[#BAE6FD] rounded-tl-sm'
+                          : 'bg-[#F0F9FF] border-[#BAE6FD] rounded-tl-sm',
+                        rpPlayingIdx === i && 'ring-4 ring-[#1CB0F6] scale-[1.01]'
                       )}
                     >
                       <div className="flex items-center justify-between gap-4 mb-1">
@@ -1126,7 +1201,7 @@ export function ClassroomModeStage({
               </button>
             </div>
             <div className="p-4 sm:p-5 overflow-y-auto">
-              <RandomNamePicker />
+              <RandomNamePicker grade={unit.grade} />
             </div>
           </div>
         </div>

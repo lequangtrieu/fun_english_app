@@ -16,10 +16,14 @@ import {
 } from 'lucide-react';
 import type { UnitData } from '@/types/schema';
 import { FEATURE_FLAGS } from '@/config/featureFlags';
+import { getGradeProfile } from '@/config/gradeProfiles';
 import { audioManager } from '@/lib/audio/AudioManager';
 import { useProgressStore } from '@/lib/storage/useProgressStore';
+import { getUnitProgress } from '@/lib/storage/progressKeys';
 import { FlashcardDeck } from '@/features/vocab/FlashcardDeck';
 import { GuidedPatterns } from '@/features/patterns/GuidedPatterns';
+import { LessonDialogue } from '@/features/patterns/LessonDialogue';
+import { AudioPlayButton } from '@/components/audio/AudioPlayButton';
 import { ExerciseRunner } from '@/features/exercises/ExerciseRunner';
 import { PraiseCardModal } from '@/features/gamification/PraiseCardModal';
 import { SurfaceCard } from '@/components/ui/SurfaceCard';
@@ -37,18 +41,19 @@ const TAB_LABELS_FOCUS: Record<TabId, string> = {
 };
 
 function UnitShowcaseInner({ unit }: { unit: UnitData }) {
+  const profile = getGradeProfile(unit.grade);
   const searchParams = useSearchParams();
   const qTab = searchParams.get('tab');
   const qLesson = searchParams.get('lesson');
   const initialLesson: 1 | 2 | undefined =
-    qLesson === '1' ? 1 : qLesson === '2' ? 2 : undefined;
+    profile.student.hasLessonFilter ? (qLesson === '1' ? 1 : qLesson === '2' ? 2 : undefined) : undefined;
   const focusMode =
     FEATURE_FLAGS.student.focusModeSupport && searchParams.get('focus') === '1';
 
   const [tab, setTab] = useState<TabId>('vocab');
   const [activeTier, setActiveTier] = useState<null | 'standard' | 'advance'>(null);
   const [showPraiseModal, setShowPraiseModal] = useState(false);
-  const { progress } = useProgressStore();
+  const { progress, recordUnitStation } = useProgressStore();
 
   useEffect(() => {
     if (qTab === 'summary') {
@@ -61,9 +66,11 @@ function UnitShowcaseInner({ unit }: { unit: UnitData }) {
     }
   }, [unit.id, qTab]);
 
-  const uProg = progress.unitProgress[unit.id];
+  const uProg = getUnitProgress(progress, unit.grade, unit.id);
   const standardExercises = unit.exercises.filter((e) => e.tier === 'standard');
   const advanceExercises = unit.exercises.filter((e) => e.tier === 'advance');
+  const supportsAdvanceTier =
+    profile.student.practiceTiers.includes('advance') && advanceExercises.length > 0;
 
   const focusVocabItems = initialLesson
     ? unit.vocab.filter((v) => v.lesson === initialLesson)
@@ -73,9 +80,15 @@ function UnitShowcaseInner({ unit }: { unit: UnitData }) {
   ).length;
 
   if (activeTier) {
-    const list = activeTier === 'standard' ? standardExercises : advanceExercises;
+    const list =
+      activeTier === 'standard'
+        ? supportsAdvanceTier
+          ? standardExercises
+          : unit.exercises
+        : advanceExercises;
     return (
       <ExerciseRunner
+        grade={unit.grade}
         unitId={unit.id}
         unitNumber={unit.number}
         unitTitleEn={unit.titleEn}
@@ -95,22 +108,22 @@ function UnitShowcaseInner({ unit }: { unit: UnitData }) {
   }> = [
     {
       id: 'vocab',
-      label: `1. Học từ (${unit.vocab.length})`,
-      shortLabel: 'Học từ',
+      label: `1. ${profile.student.stageLabels.vocab} (${unit.vocab.length})`,
+      shortLabel: profile.student.stageLabels.vocab,
       icon: <BookOpen className="w-5 h-5" />,
       done: uProg?.vocabDone,
     },
     {
       id: 'patterns',
-      label: `2. Mẫu câu (${unit.patterns.length})`,
-      shortLabel: 'Mẫu câu',
+      label: `2. ${profile.student.stageLabels.patterns} (${unit.patterns.length})`,
+      shortLabel: profile.student.stageLabels.patterns,
       icon: <MessageSquareText className="w-5 h-5" />,
       done: uProg?.patternsDone,
     },
     {
       id: 'practice',
-      label: '3. Luyện tập',
-      shortLabel: 'Luyện tập',
+      label: `3. ${profile.student.stageLabels.practice}`,
+      shortLabel: profile.student.stageLabels.practice,
       icon: <PencilLine className="w-5 h-5" />,
       done: (uProg?.practiceBestScore ?? 0) >= 70,
     },
@@ -222,13 +235,18 @@ function UnitShowcaseInner({ unit }: { unit: UnitData }) {
       {/* Chặng 1: Học Từ vựng */}
       {tab === 'vocab' && (
         <div className="space-y-4">
-          <FlashcardDeck unitId={unit.id} items={unit.vocab} initialLesson={initialLesson} />
+          <FlashcardDeck
+            grade={unit.grade}
+            unitId={unit.id}
+            items={unit.vocab}
+            initialLesson={initialLesson}
+          />
 
           {/* Dẫn dắt tuyến tính sang Bước 2 */}
           {!focusMode && (
             <div className="rounded-2xl bg-[#FFF7ED] border-2 border-[#FED7AA] p-4 flex flex-col sm:flex-row items-center justify-between gap-3">
               <p className="font-display font-bold text-base text-[#9A3412] text-center sm:text-left">
-                👏 Nhớ các từ vựng rồi? Mình chuyển sang học <strong>Mẫu câu</strong> nhé!
+                👏 Nhớ các từ vựng rồi? Mình chuyển sang học <strong>{profile.student.stageLabels.patterns}</strong> nhé!
               </p>
               <KidButton
                 variant="coral"
@@ -236,23 +254,82 @@ function UnitShowcaseInner({ unit }: { unit: UnitData }) {
                 onClick={() => handleSelectTab('patterns')}
                 className="w-full sm:w-auto shrink-0"
               >
-                Qua Bước 2: Mẫu câu <ArrowRight className="w-4 h-4" />
+                Qua Bước 2: {profile.student.stageLabels.patterns} <ArrowRight className="w-4 h-4" />
               </KidButton>
             </div>
           )}
         </div>
       )}
 
-      {/* Chặng 2: Học Mẫu câu */}
-      {tab === 'patterns' && unit.guided && (
+      {/* Chặng 2: Học Mẫu câu (có fallback sạch khi Unit chưa có khối guided) */}
+      {tab === 'patterns' && (
         <div className="space-y-4">
-          <GuidedPatterns unit={unit} guide={unit.guided} initialLesson={initialLesson} />
+          {unit.guided ? (
+            <GuidedPatterns unit={unit} guide={unit.guided} initialLesson={initialLesson} />
+          ) : (
+            <div className="space-y-4">
+              {unit.patterns.map((p) => {
+                const options = p.slots[0]?.options ?? [];
+                return (
+                  <SurfaceCard key={p.id} className="p-4 sm:p-6 space-y-4">
+                    <div className="space-y-1">
+                      <span className="inline-block px-3 py-0.5 rounded-full bg-[#FFF7ED] text-[#C2410C] font-display font-extrabold text-xs">
+                        Lesson {p.lesson}
+                      </span>
+                      <h2 className="font-display font-extrabold text-xl sm:text-2xl text-[#1E293B]">
+                        {p.titleVi}
+                      </h2>
+                    </div>
+
+                    <div className="rounded-2xl bg-[#EFF6FF] border-2 border-[#BFDBFE] p-4 space-y-1.5">
+                      <p className="font-display font-extrabold text-lg sm:text-xl text-[#0369A1]" lang="en-GB">
+                        {p.questionTemplate}
+                      </p>
+                      <p className="font-display font-extrabold text-lg sm:text-xl text-[#166534]" lang="en-GB">
+                        {p.answerTemplate}
+                      </p>
+                      <p className="text-sm font-semibold text-[#475569] pt-1">💡 {p.grammarTipVi}</p>
+                    </div>
+
+                    {options.length > 0 && (
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        {options.map((opt) => (
+                          <div
+                            key={opt.id}
+                            className="rounded-2xl bg-[#F8FAFC] border-2 border-[#E6ECF5] p-3 flex items-center justify-between gap-3"
+                          >
+                            <div className="min-w-0">
+                              <p className="font-display font-extrabold text-base sm:text-lg text-[#1E293B]" lang="en-GB">
+                                {opt.answerEn ?? opt.en}
+                              </p>
+                              <p className="text-sm font-semibold text-[#64748B]">{opt.vi}</p>
+                            </div>
+                            {opt.audioUrl && (
+                              <AudioPlayButton
+                                audioUrl={opt.audioUrl}
+                                fallbackText={opt.answerEn ?? opt.en}
+                                size="sm"
+                                showSlow={false}
+                                onPlayStart={() => recordUnitStation(unit.grade, unit.id, 'patternsDone')}
+                              />
+                            )}
+                          </div>
+                        ))}
+                      </div>
+                    )}
+
+                    <LessonDialogue pattern={p} />
+                  </SurfaceCard>
+                );
+              })}
+            </div>
+          )}
 
           {/* Dẫn dắt tuyến tính sang Bước 3 */}
           {!focusMode && (
             <div className="after-lesson rounded-2xl bg-[#F0FDF4] border-2 border-[#BBF7D0] p-4 flex flex-col sm:flex-row items-center justify-between gap-3">
               <p className="font-display font-bold text-base text-[#166534] text-center sm:text-left">
-                ⭐ Sẵn sàng rồi chứ? Vào <strong>Luyện tập</strong> để gom đủ 3 sao vàng nào!
+                ⭐ Sẵn sàng rồi chứ? Vào <strong>{profile.student.stageLabels.practice}</strong> để gom đủ 3 sao vàng nào!
               </p>
               <KidButton
                 variant="success"
@@ -260,7 +337,7 @@ function UnitShowcaseInner({ unit }: { unit: UnitData }) {
                 onClick={() => handleSelectTab('practice')}
                 className="w-full sm:w-auto shrink-0"
               >
-                Qua Bước 3: Luyện tập <ArrowRight className="w-4 h-4" />
+                Qua Bước 3: {profile.student.stageLabels.practice} <ArrowRight className="w-4 h-4" />
               </KidButton>
             </div>
           )}
@@ -270,20 +347,33 @@ function UnitShowcaseInner({ unit }: { unit: UnitData }) {
       {/* Chặng 3: Luyện tập */}
       {tab === 'practice' && (
         <div className="space-y-6">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
+          <div className={cn('grid grid-cols-1 gap-4 sm:gap-5', supportsAdvanceTier && 'md:grid-cols-2')}>
             <SurfaceCard className="border-[#58CC02]/60 bg-gradient-to-b from-white to-[#F7FEE7] flex flex-col justify-between gap-4">
               <div className="space-y-2.5">
                 <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#ECFDDF] text-[#166534] font-display font-bold text-sm">
                   <Sparkles className="w-4 h-4" /> Bắt đầu từ đây
                 </span>
                 <h3 className="font-display font-extrabold text-2xl text-[#1E293B]">
-                  🎯 Luyện tập Cơ bản
+                  {supportsAdvanceTier ? '🎯 Luyện tập Cơ bản' : '🎯 Chơi bài tập vui'}
                 </h3>
                 <p className="text-base font-semibold text-[#475569]">
-                  <strong>{standardExercises.length} câu hỏi</strong> dễ → vừa: Nghe chọn tranh,
-                  Nhìn tranh chọn từ, Nối cặp, Đánh vần &amp; Sắp xếp câu.
+                  {supportsAdvanceTier ? (
+                    <>
+                      <strong>{standardExercises.length} câu hỏi</strong> dễ → vừa: Nghe chọn tranh,
+                      Nhìn tranh chọn từ, Nối cặp, Đánh vần &amp; Sắp xếp câu.
+                    </>
+                  ) : (
+                    <>
+                      <strong>{unit.exercises.length} câu hỏi</strong> trực quan Nghe &amp; Chạm tranh —
+                      không cần gõ bàn phím!
+                    </>
+                  )}
                 </p>
-                <p className="text-sm font-bold text-[#64748B]">⏱️ 4–5 phút • Đạt ≥70% nhận ⭐⭐</p>
+                <p className="text-sm font-bold text-[#64748B]">
+                  {supportsAdvanceTier
+                    ? '⏱️ 4–5 phút • Đạt ≥70% nhận ⭐⭐'
+                    : '⏱️ 2–3 phút • Đạt ≥90% nhận ⭐⭐⭐'}
+                </p>
               </div>
               <KidButton
                 variant="success"
@@ -291,34 +381,35 @@ function UnitShowcaseInner({ unit }: { unit: UnitData }) {
                 className="w-full"
                 onClick={() => setActiveTier('standard')}
               >
-                Bắt đầu ngay ({standardExercises.length} câu)
+                Bắt đầu ngay ({supportsAdvanceTier ? standardExercises.length : unit.exercises.length} câu)
               </KidButton>
             </SurfaceCard>
 
-            <SurfaceCard className="border-[#FF8A3D]/60 bg-gradient-to-b from-white to-[#FFF7ED] flex flex-col justify-between gap-4">
-              <div className="space-y-2.5">
-                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FFF7ED] text-[#C2410C] font-display font-bold text-sm">
-                  <Trophy className="w-4 h-4" /> Chinh phục 3 Sao vàng
-                </span>
-                <h3 className="font-display font-extrabold text-2xl text-[#1E293B]">
-                  🚀 Thử thách Nâng cao
-                </h3>
-                <p className="text-base font-semibold text-[#475569]">
-                  <strong>{advanceExercises.length} câu hỏi</strong> vận dụng mẫu câu tình huống,
-                  đọc hiểu hội thoại và sắp xếp câu dài.
-                </p>
-                <p className="text-sm font-bold text-[#64748B]">⏱️ 4–5 phút • Đạt ≥80% nhận ⭐⭐⭐</p>
-              </div>
-              <KidButton
-                variant="coral"
-                size="lg"
-                className="w-full"
-                disabled={advanceExercises.length === 0}
-                onClick={() => setActiveTier('advance')}
-              >
-                Chinh phục Thử thách ({advanceExercises.length} câu)
-              </KidButton>
-            </SurfaceCard>
+            {supportsAdvanceTier && (
+              <SurfaceCard className="border-[#FF8A3D]/60 bg-gradient-to-b from-white to-[#FFF7ED] flex flex-col justify-between gap-4">
+                <div className="space-y-2.5">
+                  <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FFF7ED] text-[#C2410C] font-display font-bold text-sm">
+                    <Trophy className="w-4 h-4" /> Chinh phục 3 Sao vàng
+                  </span>
+                  <h3 className="font-display font-extrabold text-2xl text-[#1E293B]">
+                    🚀 Thử thách Nâng cao
+                  </h3>
+                  <p className="text-base font-semibold text-[#475569]">
+                    <strong>{advanceExercises.length} câu hỏi</strong> vận dụng mẫu câu tình huống,
+                    đọc hiểu hội thoại và sắp xếp câu dài.
+                  </p>
+                  <p className="text-sm font-bold text-[#64748B]">⏱️ 4–5 phút • Đạt ≥80% nhận ⭐⭐⭐</p>
+                </div>
+                <KidButton
+                  variant="coral"
+                  size="lg"
+                  className="w-full"
+                  onClick={() => setActiveTier('advance')}
+                >
+                  Chinh phục Thử thách ({advanceExercises.length} câu)
+                </KidButton>
+              </SurfaceCard>
+            )}
           </div>
         </div>
       )}
@@ -350,6 +441,7 @@ function UnitShowcaseInner({ unit }: { unit: UnitData }) {
 
       {showPraiseModal && (
         <PraiseCardModal
+          grade={unit.grade}
           activityTitle={`Unit ${unit.number}: ${unit.titleEn}`}
           modeLabel={`Bài ôn cô giao • ${TAB_LABELS_FOCUS[tab]}${focusLessonSuffix}`}
           scoreText={focusScoreText}

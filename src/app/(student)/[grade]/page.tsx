@@ -2,7 +2,13 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ArrowLeft } from 'lucide-react';
-import { getActiveGradeIds, getGradeMeta, isGradeActive } from '@/lib/content/loader';
+import {
+  getActiveGradeIds,
+  getAllExams,
+  getGradeMeta,
+  isGradeActive,
+} from '@/lib/content/loader';
+import { getGradeProfile } from '@/config/gradeProfiles';
 import { LearningPathMap } from '@/features/map/LearningPathMap';
 
 export function generateStaticParams() {
@@ -17,8 +23,15 @@ export async function generateMetadata({
   const { grade } = await params;
   if (!isGradeActive(grade)) return {};
   const meta = getGradeMeta(grade);
-  const title = `Bản đồ ${meta.nameVi} (Unit 1–20)`;
-  const description = `Trọn bộ 20 Unit ${meta.bookTitle}: Từ vựng chuẩn giọng SGK, Mẫu câu tương tác, Ôn Học kỳ & 6 Đề thi thử TT27.`;
+  const profile = getGradeProfile(grade);
+  const examsCount = profile.student.showMockExams ? getAllExams(grade).length : 0;
+  const total = meta.units.length;
+  const title = `Bản đồ ${meta.nameVi} (Unit 1–${total})`;
+  const extras: string[] = [];
+  if (profile.student.showSemesterReview) extras.push('Ôn Học kỳ');
+  if (examsCount > 0) extras.push(`${examsCount} Đề thi thử TT27`);
+  const extraText = extras.length > 0 ? `, ${extras.join(' & ')}` : '';
+  const description = `Trọn bộ ${total} Unit ${meta.bookTitle}: Từ vựng chuẩn giọng SGK, Mẫu câu tương tác${extraText}.`;
   return {
     title,
     description,
@@ -41,6 +54,9 @@ export default async function GradeMapPage({
   }
 
   const meta = getGradeMeta(grade);
+  const profile = getGradeProfile(grade);
+  const hasExams = profile.student.showMockExams && getAllExams(grade).length > 0;
+  const total = meta.units.length;
 
   return (
     <div className="space-y-6">
@@ -58,11 +74,11 @@ export default async function GradeMapPage({
           <p className="text-base font-semibold text-[#64748B] mt-1">{meta.bookTitle}</p>
         </div>
         <span className="px-4 py-2 rounded-2xl bg-[#ECFDDF] border-2 border-[#BBF7D0] font-display font-bold text-sm text-[#166534]">
-          ✅ Trọn bộ cả năm (Unit 1–20) đã sẵn sàng!
+          ✅ Trọn bộ cả năm (Unit 1–{total}) đã sẵn sàng!
         </span>
       </div>
 
-      <LearningPathMap meta={meta} />
+      <LearningPathMap meta={meta} hasExams={hasExams} />
     </div>
   );
 }

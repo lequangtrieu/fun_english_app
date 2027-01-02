@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import confetti from 'canvas-confetti';
 import {
@@ -78,6 +78,8 @@ export function ExamRunner({ grade, exam, unitTitles }: ExamRunnerProps) {
   const [answers, setAnswers] = useState<ExamAnswersMap>({});
   const [audioPlays, setAudioPlays] = useState<Record<string, number>>({});
   const [secondsLeft, setSecondsLeft] = useState(exam.durationMinutes * 60);
+  const secondsLeftRef = useRef(secondsLeft);
+  secondsLeftRef.current = secondsLeft;
   const [showTimer, setShowTimer] = useState(true);
   const [showPalette, setShowPalette] = useState(false);
   const [showSubmitConfirm, setShowSubmitConfirm] = useState(false);
@@ -139,7 +141,7 @@ export function ExamRunner({ grade, exam, unitTitles }: ExamRunnerProps) {
     }
   }, [draftKey, exam, flatQuestions]);
 
-  // Auto-save draft whenever answers, audio plays, or current question changes
+  // Auto-save draft whenever answers, audio plays, or current question changes (avoids 1s I/O thrash)
   useEffect(() => {
     if (typeof window === 'undefined' || result || pendingDraft) return;
     const stats = countAnsweredUnits(exam, answers);
@@ -150,7 +152,7 @@ export function ExamRunner({ grade, exam, unitTitles }: ExamRunnerProps) {
         JSON.stringify({
           answers,
           audioPlays,
-          secondsLeft,
+          secondsLeft: secondsLeftRef.current,
           currentIdx,
           savedAt: Date.now(),
         })
@@ -158,12 +160,18 @@ export function ExamRunner({ grade, exam, unitTitles }: ExamRunnerProps) {
     } catch {
       // Ignore storage quota errors
     }
-  }, [answers, audioPlays, currentIdx, draftKey, exam, pendingDraft, result, secondsLeft]);
+  }, [answers, audioPlays, currentIdx, draftKey, exam, pendingDraft, result]);
 
-  // Stop any active audio when switching question or unmounting
+  // Stop any active audio when switching question or unmounting (e.g. browser Back)
   useEffect(() => {
     audioManager.stop();
   }, [currentIdx]);
+
+  useEffect(() => {
+    return () => {
+      audioManager.stop();
+    };
+  }, []);
 
   // Countdown timer (paused while viewing resume-draft banner or after submit)
   useEffect(() => {
@@ -213,6 +221,7 @@ export function ExamRunner({ grade, exam, unitTitles }: ExamRunnerProps) {
     setShowSubmitConfirm(false);
 
     recordExamAttempt({
+      grade,
       examId: exam.id,
       score: graded.totalScore,
       durationSeconds: used,
@@ -220,9 +229,9 @@ export function ExamRunner({ grade, exam, unitTitles }: ExamRunnerProps) {
       weakUnits: graded.weakUnits.map((w) => w.unitRef),
     });
 
-    // Save missed unit-linked questions to Mistakes Notebook if desired
+    // Save missed unit-linked questions to Mistakes Notebook
     for (const w of graded.wrongQuestionRefs) {
-      recordMistake(w.questionId, w.unitRef);
+      recordMistake(w.questionId, w.unitRef, grade);
     }
 
     if (graded.totalScore >= 7) {
@@ -378,17 +387,18 @@ export function ExamRunner({ grade, exam, unitTitles }: ExamRunnerProps) {
         </KidButton>
       </div>
 
-      {/* 3-Skill Section Switcher */}
+      {/* 3-Skill Section Switcher (points read dynamically from exam.sections) */}
       <div className="grid grid-cols-3 gap-1.5 bg-white p-1.5 rounded-2xl border-2 border-[#E6ECF5]">
         {(
           [
-            { id: 'listening', label: 'Nghe (3đ)', icon: Headphones, activeBg: 'bg-[#1CB0F6]' },
-            { id: 'reading', label: 'Đọc (3.5đ)', icon: BookOpen, activeBg: 'bg-[#58CC02]' },
-            { id: 'writing', label: 'Viết (3.5đ)', icon: PenTool, activeBg: 'bg-[#FF8A3D]' },
+            { id: 'listening', name: 'Nghe', icon: Headphones, activeBg: 'bg-[#1CB0F6]' },
+            { id: 'reading', name: 'Đọc', icon: BookOpen, activeBg: 'bg-[#58CC02]' },
+            { id: 'writing', name: 'Viết', icon: PenTool, activeBg: 'bg-[#FF8A3D]' },
           ] as const
         ).map((s) => {
           const Icon = s.icon;
           const active = current.sectionId === s.id;
+          const pts = exam.sections.find((sec) => sec.id === s.id)?.points ?? 0;
           return (
             <button
               key={s.id}
@@ -400,7 +410,7 @@ export function ExamRunner({ grade, exam, unitTitles }: ExamRunnerProps) {
               )}
             >
               <Icon className="w-4 h-4 shrink-0" />
-              <span>{s.label}</span>
+              <span>{s.name} ({pts}đ)</span>
             </button>
           );
         })}
@@ -453,6 +463,7 @@ export function ExamRunner({ grade, exam, unitTitles }: ExamRunnerProps) {
                     )}
                   >
                     <div className="w-full aspect-[4/3] rounded-xl overflow-hidden bg-[#F8FAFC] relative">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img
                         src={getMediaUrl(opt.imageUrl)}
                         alt={`Picture ${opt.id.toUpperCase()}`}
@@ -487,6 +498,7 @@ export function ExamRunner({ grade, exam, unitTitles }: ExamRunnerProps) {
               fallbackText={q.transcript}
             />
             <div className="max-w-sm mx-auto aspect-[4/3] rounded-2xl overflow-hidden bg-[#F8FAFC] border-2 border-[#E6ECF5] p-2">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={getMediaUrl(q.imageUrl)}
                 alt="Listening prompt"
@@ -584,6 +596,7 @@ export function ExamRunner({ grade, exam, unitTitles }: ExamRunnerProps) {
                     )}
                   >
                     <div className="aspect-[4/3] w-full rounded-xl overflow-hidden bg-[#F8FAFC]">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img
                         src={getMediaUrl(item.imageUrl)}
                         alt="Numbering picture"
@@ -831,12 +844,13 @@ export function ExamRunner({ grade, exam, unitTitles }: ExamRunnerProps) {
 
             {(['listening', 'reading', 'writing'] as const).map((secId) => {
               const items = flatQuestions.filter((f) => f.sectionId === secId);
+              const pts = exam.sections.find((sec) => sec.id === secId)?.points ?? 0;
               const label =
                 secId === 'listening'
-                  ? '🎧 Part 1: Listening (3.0đ)'
+                  ? `🎧 Part 1: Listening (${pts.toFixed(1)}đ)`
                   : secId === 'reading'
-                    ? '📖 Part 2: Reading (3.5đ)'
-                    : '✍️ Part 3: Writing (3.5đ)';
+                    ? `📖 Part 2: Reading (${pts.toFixed(1)}đ)`
+                    : `✍️ Part 3: Writing (${pts.toFixed(1)}đ)`;
               return (
                 <div key={secId} className="space-y-2">
                   <p className="font-display font-bold text-sm text-[#475569]">{label}</p>

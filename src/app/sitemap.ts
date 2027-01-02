@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next';
 import { getActiveGradeIds, getAllExams, getAllReadyUnits } from '@/lib/content/loader';
+import { getGradeProfile } from '@/config/gradeProfiles';
 
 const BASE_URL = 'https://fun-english-app.vercel.app';
 
@@ -12,12 +13,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
 
   for (const grade of activeGrades) {
-    routes.push(
-      { url: `${BASE_URL}/${grade}`, lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
-      { url: `${BASE_URL}/${grade}/semester/hk1`, lastModified: now, changeFrequency: 'weekly', priority: 0.85 },
-      { url: `${BASE_URL}/${grade}/semester/hk2`, lastModified: now, changeFrequency: 'weekly', priority: 0.85 },
-      { url: `${BASE_URL}/${grade}/exams`, lastModified: now, changeFrequency: 'weekly', priority: 0.9 }
-    );
+    const profile = getGradeProfile(grade);
+    routes.push({
+      url: `${BASE_URL}/${grade}`,
+      lastModified: now,
+      changeFrequency: 'weekly',
+      priority: 0.95,
+    });
+
+    if (profile.student.showSemesterReview) {
+      routes.push(
+        { url: `${BASE_URL}/${grade}/semester/hk1`, lastModified: now, changeFrequency: 'weekly', priority: 0.85 },
+        { url: `${BASE_URL}/${grade}/semester/hk2`, lastModified: now, changeFrequency: 'weekly', priority: 0.85 }
+      );
+    }
 
     for (const u of getAllReadyUnits(grade)) {
       routes.push({
@@ -28,13 +37,24 @@ export default function sitemap(): MetadataRoute.Sitemap {
       });
     }
 
-    for (const ex of getAllExams(grade)) {
-      routes.push({
-        url: `${BASE_URL}/${grade}/exams/${ex.id}`,
-        lastModified: now,
-        changeFrequency: 'monthly',
-        priority: 0.8,
-      });
+    if (profile.student.showMockExams) {
+      const exams = getAllExams(grade);
+      if (exams.length > 0) {
+        routes.push({
+          url: `${BASE_URL}/${grade}/exams`,
+          lastModified: now,
+          changeFrequency: 'weekly',
+          priority: 0.9,
+        });
+        for (const ex of exams) {
+          routes.push({
+            url: `${BASE_URL}/${grade}/exams/${ex.id}`,
+            lastModified: now,
+            changeFrequency: 'monthly',
+            priority: 0.8,
+          });
+        }
+      }
     }
   }
 

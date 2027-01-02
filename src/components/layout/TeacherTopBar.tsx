@@ -25,6 +25,10 @@ export function TeacherTopBar() {
     }
   };
 
+  // Suy ra khối hiện tại từ đường dẫn /teacher/<grade> để nút "Xem trang Học sinh" mở đúng khối
+  const gradeMatch = pathname.match(/^\/teacher\/(e[1-5])(?:\/|$)/i);
+  const studentPreviewHref = gradeMatch ? `/${gradeMatch[1].toLowerCase()}` : '/';
+
   return (
     <header className="sticky top-0 z-40 bg-[#1E1B4B] text-white border-b-2 border-[#312E81] shadow-sm">
       <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-3">
@@ -44,7 +48,7 @@ export function TeacherTopBar() {
 
         <div className="flex items-center gap-2">
           <a
-            href="/e5"
+            href={studentPreviewHref}
             target="_blank"
             rel="noopener noreferrer"
             className="min-h-[40px] px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/15 font-display font-bold text-xs sm:text-sm text-white inline-flex items-center gap-1.5 transition-colors"

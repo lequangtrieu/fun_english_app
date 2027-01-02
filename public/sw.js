@@ -1,5 +1,35 @@
-const CACHE_VERSION = 'funenglish-v1';
-const MEDIA_CACHE = 'funenglish-media-v1';
+const CACHE_VERSION = 'funenglish-v2';
+const MEDIA_CACHE = 'funenglish-media-v2';
+const MAX_MEDIA_ENTRIES = 160;
+
+async function trimCache(cacheName, maxEntries) {
+  try {
+    const cache = await caches.open(cacheName);
+    const keys = await cache.keys();
+    if (keys.length > maxEntries) {
+      const overflow = keys.length - maxEntries;
+      await Promise.all(keys.slice(0, overflow).map((req) => cache.delete(req)));
+    }
+  } catch {
+    // Ignore storage quota / trim errors
+  }
+}
+
+function isCacheableMedia(url) {
+  const isSameOrigin = url.origin === self.location.origin;
+  if (isSameOrigin) {
+    return (
+      url.pathname.startsWith('/media/') ||
+      url.pathname.startsWith('/icon-') ||
+      url.pathname === '/apple-touch-icon.png'
+    );
+  }
+  // Ready for Cloudflare R2 CDN media URLs (/media/... ending in .webp or .mp3)
+  return (
+    url.pathname.includes('/media/') &&
+    (url.pathname.endsWith('.webp') || url.pathname.endsWith('.mp3'))
+  );
+}
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -26,17 +56,27 @@ self.addEventListener('fetch', (event) => {
   if (request.method !== 'GET') return;
 
   const url = new URL(request.url);
-  if (url.origin !== self.location.origin) return;
 
-  // Cache-first for studio audio clips, flashcards & app icons
-  if (url.pathname.startsWith('/media/') || url.pathname.startsWith('/icon-') || url.pathname === '/apple-touch-icon.png') {
+  // Never cache teacher routes or API endpoints (security & Role Isolation)
+  if (
+    url.origin === self.location.origin &&
+    (url.pathname.startsWith('/teacher') || url.pathname.startsWith('/api/'))
+  ) {
+    return;
+  }
+
+  // Bounded cache-first for studio audio clips, flashcards & app icons (local + R2 CDN)
+  if (isCacheableMedia(url)) {
     event.respondWith(
       caches.open(MEDIA_CACHE).then(async (cache) => {
         const cached = await cache.match(request);
         if (cached) return cached;
         const fresh = await fetch(request);
         if (fresh && fresh.ok && fresh.status === 200) {
-          cache.put(request, fresh.clone()).catch(() => {});
+          cache
+            .put(request, fresh.clone())
+            .then(() => trimCache(MEDIA_CACHE, MAX_MEDIA_ENTRIES))
+            .catch(() => {});
         }
         return fresh;
       })
@@ -44,7 +84,9 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Network-first for HTML page navigations with cached offline fallback
+  if (url.origin !== self.location.origin) return;
+
+  // Network-first for student HTML page navigations with cached offline fallback
   if (request.mode === 'navigate') {
     event.respondWith(
       fetch(request)

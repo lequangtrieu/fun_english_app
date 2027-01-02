@@ -2,20 +2,56 @@
 
 import React, { useEffect, useState } from 'react';
 import { BookMarked, CheckCircle2, Eye, EyeOff, Shuffle, Sparkles, X } from 'lucide-react';
-import {
-  GRADE5_CORE_TENSES,
-  GRADE5_IRREGULAR_VERBS,
-  type IrregularVerb,
-} from '@/lib/content/grammarReference';
+import type { CoreGrammarPoint, GradeGrammar, IrregularVerb } from '@/types/schema';
 import { audioManager } from '@/lib/audio/AudioManager';
 import { lockPageScroll } from '@/lib/ui/scrollLock';
 import { cn } from '@/lib/cn';
 
-export function GrammarProjectorModal({ onClose }: { onClose: () => void }) {
+const CARD_THEMES: Record<
+  CoreGrammarPoint['color'],
+  { border: string; badge: string; formulaBg: string }
+> = {
+  sky: {
+    border: 'border-[#93C5FD]',
+    badge: 'bg-[#EFF6FF] text-[#1D4ED8]',
+    formulaBg: 'bg-[#F0F9FF] text-[#0369A1]',
+  },
+  amber: {
+    border: 'border-[#FDE047]',
+    badge: 'bg-[#FEFCE8] text-[#A16207]',
+    formulaBg: 'bg-[#FFFBEB] text-[#92400E]',
+  },
+  meadow: {
+    border: 'border-[#86EFAC]',
+    badge: 'bg-[#ECFDDF] text-[#15803D]',
+    formulaBg: 'bg-[#F0FDF4] text-[#166534]',
+  },
+  violet: {
+    border: 'border-[#DDD6FE]',
+    badge: 'bg-[#F5F3FF] text-[#6D28D9]',
+    formulaBg: 'bg-[#FAF5FF] text-[#5B21B6]',
+  },
+};
+
+export function GrammarProjectorModal({
+  grammar,
+  onClose,
+}: {
+  grammar: GradeGrammar;
+  onClose: () => void;
+}) {
+  const hasVerbs = grammar.irregularVerbs.length > 0;
   const [tab, setTab] = useState<'tenses' | 'verbs'>('tenses');
   const [quizMode, setQuizMode] = useState(false);
   const [revealed, setRevealed] = useState<Record<string, boolean>>({});
-  const [verbs, setVerbs] = useState<IrregularVerb[]>(GRADE5_IRREGULAR_VERBS);
+  const [verbs, setVerbs] = useState<IrregularVerb[]>(grammar.irregularVerbs);
+
+  useEffect(() => {
+    setVerbs(grammar.irregularVerbs);
+    setTab('tenses');
+    setQuizMode(false);
+    setRevealed({});
+  }, [grammar]);
 
   useEffect(() => {
     const unlock = lockPageScroll();
@@ -49,7 +85,7 @@ export function GrammarProjectorModal({ onClose }: { onClose: () => void }) {
     <div
       role="dialog"
       aria-modal="true"
-      aria-label="Chiếu bảng Ngữ pháp cuối kỳ Lớp 5"
+      aria-label={grammar.titleVi}
       className="fixed inset-0 z-50 bg-[#FFFDF7] flex flex-col overflow-hidden"
     >
       <header className="shrink-0 bg-white border-b-2 border-[#E6ECF5] px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-2">
@@ -59,7 +95,7 @@ export function GrammarProjectorModal({ onClose }: { onClose: () => void }) {
           </span>
           <div>
             <h2 className="font-display font-extrabold text-lg sm:text-xl text-[#1E293B]">
-              Ngữ pháp Trọng tâm Ôn Cuối kỳ (Lớp 5)
+              {grammar.titleVi}
             </h2>
             <p className="text-xs font-bold text-[#64748B] hidden sm:block">
               Chế độ Chiếu bảng cỡ lớn — nhấn ESC để đóng
@@ -67,28 +103,30 @@ export function GrammarProjectorModal({ onClose }: { onClose: () => void }) {
           </div>
         </div>
 
-        <div className="inline-flex bg-[#F1F5F9] p-1 rounded-2xl border border-[#E2E8F0]">
-          <button
-            type="button"
-            onClick={() => setTab('tenses')}
-            className={cn(
-              'min-h-[38px] px-4 rounded-xl font-display font-extrabold text-sm cursor-pointer transition-all',
-              tab === 'tenses' ? 'bg-[#0284C7] text-white shadow-xs' : 'text-[#475569]'
-            )}
-          >
-            📘 3 Thì cốt lõi
-          </button>
-          <button
-            type="button"
-            onClick={() => setTab('verbs')}
-            className={cn(
-              'min-h-[38px] px-4 rounded-xl font-display font-extrabold text-sm cursor-pointer transition-all',
-              tab === 'verbs' ? 'bg-[#FF8A3D] text-white shadow-xs' : 'text-[#475569]'
-            )}
-          >
-            ⚡ 24 Động từ V1 → V2
-          </button>
-        </div>
+        {hasVerbs && (
+          <div className="inline-flex bg-[#F1F5F9] p-1 rounded-2xl border border-[#E2E8F0]">
+            <button
+              type="button"
+              onClick={() => setTab('tenses')}
+              className={cn(
+                'min-h-[38px] px-4 rounded-xl font-display font-extrabold text-sm cursor-pointer transition-all',
+                tab === 'tenses' ? 'bg-[#0284C7] text-white shadow-xs' : 'text-[#475569]'
+              )}
+            >
+              {grammar.pointsTabLabelVi}
+            </button>
+            <button
+              type="button"
+              onClick={() => setTab('verbs')}
+              className={cn(
+                'min-h-[38px] px-4 rounded-xl font-display font-extrabold text-sm cursor-pointer transition-all',
+                tab === 'verbs' ? 'bg-[#FF8A3D] text-white shadow-xs' : 'text-[#475569]'
+              )}
+            >
+              {grammar.verbsTabLabelVi ?? `⚡ ${grammar.irregularVerbs.length} Động từ V1 → V2`}
+            </button>
+          </div>
+        )}
 
         <button
           type="button"
@@ -100,27 +138,10 @@ export function GrammarProjectorModal({ onClose }: { onClose: () => void }) {
       </header>
 
       <main className="flex-1 min-h-0 overflow-y-auto px-4 sm:px-8 py-5 sm:py-6">
-        {tab === 'tenses' ? (
+        {tab === 'tenses' || !hasVerbs ? (
           <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-3 gap-4 sm:gap-5">
-            {GRADE5_CORE_TENSES.map((t) => {
-              const cardTheme =
-                t.id === 'present'
-                  ? {
-                      border: 'border-[#93C5FD]',
-                      badge: 'bg-[#EFF6FF] text-[#1D4ED8]',
-                      formulaBg: 'bg-[#F0F9FF] text-[#0369A1]',
-                    }
-                  : t.id === 'past'
-                    ? {
-                        border: 'border-[#FDE047]',
-                        badge: 'bg-[#FEFCE8] text-[#A16207]',
-                        formulaBg: 'bg-[#FFFBEB] text-[#92400E]',
-                      }
-                    : {
-                        border: 'border-[#86EFAC]',
-                        badge: 'bg-[#ECFDDF] text-[#15803D]',
-                        formulaBg: 'bg-[#F0FDF4] text-[#166534]',
-                      };
+            {grammar.points.map((t) => {
+              const cardTheme = CARD_THEMES[t.color] ?? CARD_THEMES.sky;
               return (
                 <section
                   key={t.id}
@@ -185,7 +206,7 @@ export function GrammarProjectorModal({ onClose }: { onClose: () => void }) {
             <div className="flex flex-wrap items-center justify-between gap-2">
               <p className="font-display font-extrabold text-lg sm:text-xl text-[#1E293B] flex items-center gap-2">
                 <Sparkles className="w-5 h-5 text-[#FF8A3D]" />
-                24 Động từ Bất quy tắc hay thi nhất (V1 → V2)
+                {grammar.verbsTitleVi ?? `${verbs.length} Động từ Bất quy tắc (V1 → V2)`}
               </p>
               <div className="flex flex-wrap items-center gap-2">
                 <button
@@ -225,7 +246,9 @@ export function GrammarProjectorModal({ onClose }: { onClose: () => void }) {
                     onClick={() => (quizMode ? toggleReveal(item.v1) : undefined)}
                     className={cn(
                       'rounded-2xl border-2 p-4 text-left transition-all',
-                      quizMode ? 'cursor-pointer hover:border-[#FF8A3D] active:scale-[0.98]' : 'cursor-default',
+                      quizMode
+                        ? 'cursor-pointer hover:border-[#FF8A3D] active:scale-[0.98]'
+                        : 'cursor-default',
                       quizMode && revealed[item.v1]
                         ? 'bg-[#ECFDDF] border-[#58CC02]'
                         : 'bg-white border-[#E6ECF5]'

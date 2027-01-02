@@ -1,11 +1,12 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowLeft, BookOpen, Check, ChevronDown, Eye, MessageCircle, RefreshCw, Volume2 } from 'lucide-react';
 import type { GuidedUnit, GuidedVerb, UnitData } from '@/types/schema';
 import { audioManager } from '@/lib/audio/AudioManager';
 import { getMediaUrl } from '@/lib/media/mediaUrl';
 import { useProgressStore } from '@/lib/storage/useProgressStore';
+import { getUnitProgress } from '@/lib/storage/progressKeys';
 import { cn } from '@/lib/cn';
 import { LessonDialogue } from './LessonDialogue';
 import { VerbList } from './VerbList';
@@ -98,26 +99,26 @@ export function GuidedPatterns({
     }
   }, [unit.id, unit.patterns, initialLesson]);
 
-  const pattern = unit.patterns[lesson];
-  const info = guide.lessons[pattern.id];
-  const speakRole = info.speakRole ?? 'answer';
-  const options = pattern.slots[0].options;
-  const index = attempt?.index ?? selected;
+  const pattern = unit.patterns[lesson] ?? unit.patterns[0];
+  const info = pattern ? guide.lessons[pattern.id] : undefined;
+  const speakRole = info?.speakRole ?? 'answer';
+  const options = useMemo(() => pattern?.slots[0]?.options ?? [], [pattern]);
+  const index = Math.min(attempt?.index ?? selected, Math.max(0, options.length - 1));
   const item = options[index];
-  const detail = info.choices[item.id];
+  const detail = item && info ? info.choices[item.id] : undefined;
   const hidden = Boolean(attempt && !attempt.shown);
-  const image = (i: number) => getMediaUrl(options[i].imageUrl!);
+  const image = (i: number) => getMediaUrl(options[i]?.imageUrl ?? '');
 
   const lessonVerbs: GuidedVerb[] = [];
-  if (detail.verb) lessonVerbs.push(detail.verb);
+  if (detail?.verb) lessonVerbs.push(detail.verb);
   for (const opt of options) {
-    if (opt.id === item.id) continue;
-    const v = info.choices[opt.id]?.verb;
+    if (item && opt.id === item.id) continue;
+    const v = info?.choices[opt.id]?.verb;
     if (v) lessonVerbs.push(v);
   }
   const hasVerbs = lessonVerbs.length > 0;
 
-  // Tải trước audio 4 tranh của Lesson hiện tại để phản hồi tức thì trên 4G
+  // Tải trước audio các tranh của Lesson hiện tại để phản hồi tức thì trên 4G
   useEffect(() => {
     for (const opt of options) {
       audioManager.preload(opt.questionAudioUrl);
@@ -127,9 +128,13 @@ export function GuidedPatterns({
 
   useEffect(() => () => audioManager.stop(), []);
 
+  if (!pattern || !info || !item || !detail) {
+    return null;
+  }
+
   function markPatternsDoneOnce() {
-    if (!useProgressStore.getState().progress.unitProgress[unit.id]?.patternsDone) {
-      record(unit.id, 'patternsDone');
+    if (!getUnitProgress(useProgressStore.getState().progress, unit.grade, unit.id)?.patternsDone) {
+      record(unit.grade, unit.id, 'patternsDone');
     }
   }
 
@@ -177,25 +182,27 @@ export function GuidedPatterns({
 
   return (
     <div className="space-y-4" data-speaking={attempt ? 'true' : undefined}>
-      <div className="grid grid-cols-2 gap-2 rounded-2xl bg-orange-50 p-1.5 border border-orange-200">
-        {unit.patterns.map((p, i) => (
-          <button
-            type="button"
-            key={p.id}
-            aria-pressed={lesson === i}
-            onClick={() => chooseLesson(i)}
-            className={cn(
-              button,
-              'text-lg',
-              lesson === i
-                ? 'bg-orange-500 text-white border-b-4 border-orange-600'
-                : 'text-orange-900 hover:bg-white'
-            )}
-          >
-            Lesson {p.lesson}
-          </button>
-        ))}
-      </div>
+      {unit.patterns.length > 1 && (
+        <div className="grid grid-cols-2 gap-2 rounded-2xl bg-orange-50 p-1.5 border border-orange-200">
+          {unit.patterns.map((p, i) => (
+            <button
+              type="button"
+              key={p.id}
+              aria-pressed={lesson === i}
+              onClick={() => chooseLesson(i)}
+              className={cn(
+                button,
+                'text-lg',
+                lesson === i
+                  ? 'bg-orange-500 text-white border-b-4 border-orange-600'
+                  : 'text-orange-900 hover:bg-white'
+              )}
+            >
+              Lesson {p.lesson}
+            </button>
+          ))}
+        </div>
+      )}
 
       <section
         ref={stage}

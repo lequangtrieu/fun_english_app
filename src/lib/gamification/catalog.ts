@@ -125,8 +125,8 @@ export const BADGE_CATALOG: BadgeDef[] = [
   {
     id: 'vocab-120',
     icon: '🏅',
-    titleVi: 'Vua Từ Vựng Lớp 5',
-    descVi: 'Thuộc từ 120 từ vựng lớp 5 trở lên.',
+    titleVi: 'Vua Từ Vựng Tiểu học',
+    descVi: 'Thuộc từ 120 từ vựng Global Success trở lên.',
     check: (p) =>
       Object.values(p.vocabMastery).filter((v) => v.status === 'mastered').length >= 120,
   },
@@ -148,23 +148,37 @@ export const BADGE_CATALOG: BadgeDef[] = [
     id: 'hk1-explorer',
     icon: '📘',
     titleVi: 'Nhà Thám Hiểm HK1',
-    descVi: 'Đạt ít nhất 15 sao trong Học kỳ 1 (Unit 1–10).',
-    check: (p) =>
-      [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].reduce(
-        (sum, n) => sum + (p.unitProgress[`unit-${String(n).padStart(2, '0')}`]?.starsEarned ?? 0),
-        0
-      ) >= 15,
+    descVi: 'Đạt ít nhất 15 sao trong các Unit Học kỳ 1.',
+    check: (p) => {
+      let stars = 0;
+      for (const [key, val] of Object.entries(p.unitProgress)) {
+        const m = key.match(/(?:^(e[1-5]):)?unit-(\d+)$/);
+        if (!m) continue;
+        const g = m[1] ?? 'e5';
+        const num = Number(m[2]);
+        const hk1Max = g === 'e1' || g === 'e2' ? 8 : 10;
+        if (num >= 1 && num <= hk1Max) stars += val.starsEarned;
+      }
+      return stars >= 15;
+    },
   },
   {
     id: 'hk2-explorer',
     icon: '📙',
     titleVi: 'Nhà Thám Hiểm HK2',
-    descVi: 'Đạt ít nhất 15 sao trong Học kỳ 2 (Unit 11–20).',
-    check: (p) =>
-      [11, 12, 13, 14, 15, 16, 17, 18, 19, 20].reduce(
-        (sum, n) => sum + (p.unitProgress[`unit-${String(n).padStart(2, '0')}`]?.starsEarned ?? 0),
-        0
-      ) >= 15,
+    descVi: 'Đạt ít nhất 15 sao trong các Unit Học kỳ 2.',
+    check: (p) => {
+      let stars = 0;
+      for (const [key, val] of Object.entries(p.unitProgress)) {
+        const m = key.match(/(?:^(e[1-5]):)?unit-(\d+)$/);
+        if (!m) continue;
+        const g = m[1] ?? 'e5';
+        const num = Number(m[2]);
+        const hk1Max = g === 'e1' || g === 'e2' ? 8 : 10;
+        if (num > hk1Max) stars += val.starsEarned;
+      }
+      return stars >= 15;
+    },
   },
   {
     id: 'exam-finisher',
@@ -186,27 +200,6 @@ export const BADGE_CATALOG: BadgeDef[] = [
     titleVi: 'Thợ Săn Lỗi Sai',
     descVi: 'Sửa đúng lại ít nhất 5 câu từng làm nhầm.',
     check: (p) => p.mistakesBank.filter((m) => m.resolved).length >= 5,
-  },
-  {
-    id: 'memory-master',
-    icon: '🃏',
-    titleVi: 'Trí Nhớ Siêu Phàm',
-    descVi: 'Chiến thắng trò chơi Lật thẻ Memory Match.',
-    check: (p) => p.gamification.memoryWins >= 1,
-  },
-  {
-    id: 'word-pop-pro',
-    icon: '🫧',
-    titleVi: 'Xạ Thủ Bong Bóng',
-    descVi: 'Hoàn thành trò chơi Bong bóng Từ vựng Word Pop.',
-    check: (p) => p.gamification.wordPopWins >= 1,
-  },
-  {
-    id: 'confident-speaker',
-    icon: '🎙️',
-    titleVi: 'Giọng Đọc Tự Tin',
-    descVi: 'Luyện đọc & ghi âm ít nhất 3 câu ở Góc Luyện Nói.',
-    check: (p) => p.gamification.speakingPracticed >= 3,
   },
 ];
 

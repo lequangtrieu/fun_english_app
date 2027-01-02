@@ -3,6 +3,8 @@
 import React, { useEffect, useState } from 'react';
 import confetti from 'canvas-confetti';
 import { Edit3, Plus, RotateCcw, Sparkles, Trash2, Users } from 'lucide-react';
+import type { GradeId } from '@/types/schema';
+import { getGradeNumber } from '@/config/gradeProfiles';
 import { audioManager } from '@/lib/audio/AudioManager';
 import { SurfaceCard } from '@/components/ui/SurfaceCard';
 import { KidButton } from '@/components/ui/KidButton';
@@ -36,8 +38,23 @@ const DEFAULT_ROSTERS: ClassRoster[] = [
   },
 ];
 
-export function RandomNamePicker() {
-  const { session, recordCalledName, clearCalledNames } = useTeacherSession();
+const TEAM_QUICK_BTNS = [
+  { id: 0, name: 'Tổ 1', emoji: '🔵', cls: 'border-[#BAE6FD] bg-[#EFF6FF] text-[#0369A1] hover:bg-[#DBEAFE]' },
+  { id: 1, name: 'Tổ 2', emoji: '🟠', cls: 'border-[#FED7AA] bg-[#FFF7ED] text-[#C2410C] hover:bg-[#FFEDD5]' },
+  { id: 2, name: 'Tổ 3', emoji: '🟢', cls: 'border-[#BBF7D0] bg-[#ECFDDF] text-[#15803D] hover:bg-[#DCFCE7]' },
+  { id: 3, name: 'Tổ 4', emoji: '🟣', cls: 'border-[#DDD6FE] bg-[#F5F3FF] text-[#6D28D9] hover:bg-[#EDE9FE]' },
+];
+
+export function RandomNamePicker({ grade }: { grade?: GradeId } = {}) {
+  const gradeNum = grade ? getGradeNumber(grade) : 5;
+  const {
+    session,
+    hydrated,
+    recordCalledName,
+    clearCalledNames,
+    setActiveRosterId,
+    adjustTeamScore,
+  } = useTeacherSession();
   const [rosters, setRosters] = useState<ClassRoster[]>(DEFAULT_ROSTERS);
   const [activeId, setActiveId] = useState<string>('5a');
   const [editing, setEditing] = useState(false);
@@ -46,6 +63,7 @@ export function RandomNamePicker() {
   const [noRepeat, setNoRepeat] = useState(true);
   const [picking, setPicking] = useState(false);
   const [displayName, setDisplayName] = useState<string | null>(null);
+  const [awardedTeamIdx, setAwardedTeamIdx] = useState<number | null>(null);
 
   useEffect(() => {
     try {
@@ -54,13 +72,21 @@ export function RandomNamePicker() {
         const parsed = JSON.parse(raw) as ClassRoster[];
         if (Array.isArray(parsed) && parsed.length > 0) {
           setRosters(parsed);
-          setActiveId(parsed[0].id);
+          setActiveId((prev) => (parsed.some((r) => r.id === prev) ? prev : parsed[0].id));
         }
       }
     } catch {
       // ignore storage errors
     }
   }, []);
+
+  // Khôi phục đúng lớp đang dạy trong phiên (không bị nhảy về lớp đầu tiên khi đóng/mở modal R)
+  useEffect(() => {
+    if (!hydrated || !session.activeRosterId) return;
+    if (rosters.some((r) => r.id === session.activeRosterId)) {
+      setActiveId(session.activeRosterId);
+    }
+  }, [hydrated, session.activeRosterId, rosters]);
 
   const persistRosters = (next: ClassRoster[]) => {
     setRosters(next);
@@ -87,12 +113,13 @@ export function RandomNamePicker() {
     const newId = `cls-${Date.now()}`;
     const created: ClassRoster = {
       id: newId,
-      name: `Lớp 5${String.fromCharCode(65 + rosters.length)}`,
+      name: `Lớp ${gradeNum}${String.fromCharCode(65 + (rosters.length % 26))}`,
       students: ['Học sinh 1', 'Học sinh 2', 'Học sinh 3', 'Học sinh 4'],
     };
     const next = [...rosters, created];
     persistRosters(next);
     setActiveId(newId);
+    setActiveRosterId(newId);
     clearCalledNames(newId);
     setDisplayName(null);
     setDraftName(created.name);
@@ -123,6 +150,7 @@ export function RandomNamePicker() {
     const next = rosters.filter((r) => r.id !== activeRoster.id);
     persistRosters(next);
     setActiveId(next[0].id);
+    setActiveRosterId(next[0].id);
     setDisplayName(null);
     setEditing(false);
   };
@@ -136,6 +164,7 @@ export function RandomNamePicker() {
     }
 
     setPicking(true);
+    setAwardedTeamIdx(null);
     let ticks = 0;
     const totalTicks = 18;
     const winner = pool[Math.floor(Math.random() * pool.length)];
@@ -174,7 +203,9 @@ export function RandomNamePicker() {
                 type="button"
                 onClick={() => {
                   setActiveId(r.id);
+                  setActiveRosterId(r.id);
                   setDisplayName(null);
+                  setAwardedTeamIdx(null);
                   setEditing(false);
                 }}
                 className={cn(
@@ -212,7 +243,7 @@ export function RandomNamePicker() {
                 type="text"
                 value={draftName}
                 onChange={(e) => setDraftName(e.target.value)}
-                placeholder="Tên lớp (vd: Lớp 5A)"
+                placeholder={`Tên lớp (vd: Lớp ${gradeNum}A)`}
                 className="px-3 py-2 rounded-xl border-2 border-[#CBD5E1] bg-white font-display font-bold text-base focus:border-[#1CB0F6] focus:outline-none"
               />
               {rosters.length > 1 && (
@@ -292,6 +323,39 @@ export function RandomNamePicker() {
             </p>
           )}
         </div>
+
+        {/* Cộng nhanh +1 điểm Tổ ngay sau khi gọi tên HS */}
+        {displayName && !picking && (
+          <div className="flex flex-wrap items-center justify-center gap-2">
+            <span className="text-xs font-extrabold text-[#64748B]">Cộng nhanh +1 điểm:</span>
+            {TEAM_QUICK_BTNS.slice(0, session.teamCount).map((team) => (
+              <button
+                key={team.id}
+                type="button"
+                onClick={() => {
+                  adjustTeamScore(team.id, 1);
+                  audioManager.playSfx('correct');
+                  setAwardedTeamIdx(team.id);
+                }}
+                className={cn(
+                  'min-h-[38px] px-3 py-1.5 rounded-xl border-2 font-display font-extrabold text-xs sm:text-sm inline-flex items-center gap-1.5 cursor-pointer transition-all active:scale-95',
+                  team.cls
+                )}
+              >
+                <span>{team.emoji}</span>
+                <span>+1 {team.name}</span>
+                <span className="px-1.5 py-0.5 rounded-md bg-white/80 text-xs">
+                  {session.teamScores[team.id]}đ
+                </span>
+              </button>
+            ))}
+            {awardedTeamIdx !== null && (
+              <span className="text-xs font-extrabold text-[#16A34A]">
+                ✓ Đã cộng cho {TEAM_QUICK_BTNS[awardedTeamIdx].name}!
+              </span>
+            )}
+          </div>
+        )}
 
         <div className="flex flex-wrap items-center justify-center gap-3">
           <KidButton variant="primary" size="lg" disabled={picking} onClick={handlePick}>

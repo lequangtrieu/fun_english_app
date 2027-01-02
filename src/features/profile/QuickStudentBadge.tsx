@@ -62,7 +62,7 @@ export function QuickStudentBadge() {
             type="text"
             value={cls}
             onChange={(e) => setCls(e.target.value)}
-            placeholder="Lớp (vd: 5A)"
+            placeholder="Lớp (vd: 5A, 4B...)"
             className="w-full px-3.5 py-2.5 rounded-xl border-2 border-[#CBD5E1] text-base font-bold focus:outline-none focus:border-[#1CB0F6]"
           />
           <KidButton type="submit" variant="success" size="sm" className="w-full">

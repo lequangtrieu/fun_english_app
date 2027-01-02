@@ -1,11 +1,13 @@
 import fs from 'fs';
 import path from 'path';
 import {
+  GradeGrammarSchema,
   GradeIdSchema,
   GradeIndexSchema,
   GradeMetaSchema,
   MockExamDataSchema,
   UnitDataSchema,
+  type GradeGrammar,
   type GradeId,
   type GradeIndex,
   type GradeMeta,
@@ -118,4 +120,10 @@ export function getExamData(grade: GradeId, examId: string): MockExamData | null
   const filePath = path.join(CONTENT_ROOT, grade, 'exams', `${examId}.json`);
   if (!fs.existsSync(filePath)) return null;
   return MockExamDataSchema.parse(readJsonFile(filePath));
+}
+
+export function getGradeGrammar(grade: GradeId): GradeGrammar | null {
+  const filePath = path.join(CONTENT_ROOT, grade, 'grammar.json');
+  if (!fs.existsSync(filePath)) return null;
+  return GradeGrammarSchema.parse(readJsonFile(filePath));
 }

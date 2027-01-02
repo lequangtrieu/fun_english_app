@@ -1,8 +1,9 @@
 'use client';
 
 import { create } from 'zustand';
-import { createDefaultProgress, type StudentProgress } from '@/types/schema';
+import { createDefaultProgress, type GradeId, type StudentProgress } from '@/types/schema';
 import { progressRepository } from './LocalProgressRepository';
+import { inferGradeFromId, makeUnitProgressKey } from './progressKeys';
 import { audioManager } from '@/lib/audio/AudioManager';
 import { evaluateUnlockedBadges } from '@/lib/gamification/catalog';
 
@@ -11,13 +12,24 @@ interface ProgressState {
   hydrated: boolean;
   hydrate: () => Promise<void>;
   updateProfile: (displayName: string, className: string) => void;
+  setActiveGrade: (grade: GradeId) => void;
   toggleSfx: () => void;
   markVocabStatus: (vocabId: string, status: 'learning' | 'mastered') => void;
-  recordUnitStation: (unitId: string, station: 'vocabDone' | 'patternsDone' | 'phonicsDone') => void;
-  recordPracticeResult: (unitId: string, tier: 'standard' | 'advance', scorePercent: number) => 1 | 2 | 3;
-  recordMistake: (questionId: string, unitId: string) => void;
+  recordUnitStation: (
+    grade: GradeId,
+    unitId: string,
+    station: 'vocabDone' | 'patternsDone' | 'phonicsDone'
+  ) => void;
+  recordPracticeResult: (
+    grade: GradeId,
+    unitId: string,
+    tier: 'standard' | 'advance',
+    scorePercent: number
+  ) => 1 | 2 | 3;
+  recordMistake: (questionId: string, unitId: string, grade?: GradeId) => void;
   resolveMistake: (questionId: string) => void;
   recordExamAttempt: (attempt: {
+    grade: GradeId;
     examId: string;
     score: number;
     durationSeconds: number;
@@ -93,7 +105,7 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
     if (get().hydrated) return;
     const loaded = await progressRepository.load();
     audioManager.setSfxEnabled(loaded.preferences.sfxEnabled);
-    // Re-evaluate badges cleanly on load for existing Phase 1-2 students
+    // Re-evaluate badges cleanly on load for existing students
     const badges = evaluateUnlockedBadges(loaded);
     const hydratedProgress: StudentProgress = {
       ...loaded,
@@ -112,6 +124,19 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
         ...get().progress.profile,
         displayName: displayName.trim(),
         className: className.trim(),
+      },
+    };
+    finalizeAndSave(next, set);
+  },
+
+  setActiveGrade: (grade) => {
+    const current = get().progress;
+    if (current.profile.grade === grade) return;
+    const next: StudentProgress = {
+      ...current,
+      profile: {
+        ...current.profile,
+        grade,
       },
     };
     finalizeAndSave(next, set);
@@ -153,9 +178,10 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
     finalizeAndSave(next, set);
   },
 
-  recordUnitStation: (unitId, station) => {
+  recordUnitStation: (grade, unitId, station) => {
     const current = get().progress;
-    const prevUnit = current.unitProgress[unitId] ?? {
+    const unitKey = makeUnitProgressKey(grade, unitId);
+    const prevUnit = current.unitProgress[unitKey] ?? {
       vocabDone: false,
       patternsDone: false,
       phonicsDone: false,
@@ -177,6 +203,10 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
 
     const next: StudentProgress = {
       ...current,
+      profile: {
+        ...current.profile,
+        grade,
+      },
       gamification: {
         ...withUpdatedStreak(current),
         totalStars: current.gamification.totalStars + starDiff,
@@ -185,7 +215,7 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
       },
       unitProgress: {
         ...current.unitProgress,
-        [unitId]: {
+        [unitKey]: {
           ...updatedUnit,
           starsEarned: nextStars,
         },
@@ -194,9 +224,10 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
     finalizeAndSave(next, set);
   },
 
-  recordPracticeResult: (unitId, tier, scorePercent) => {
+  recordPracticeResult: (grade, unitId, tier, scorePercent) => {
     const current = get().progress;
-    const prevUnit = current.unitProgress[unitId] ?? {
+    const unitKey = makeUnitProgressKey(grade, unitId);
+    const prevUnit = current.unitProgress[unitKey] ?? {
       vocabDone: false,
       patternsDone: false,
       phonicsDone: false,
@@ -218,6 +249,10 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
 
     const next: StudentProgress = {
       ...current,
+      profile: {
+        ...current.profile,
+        grade,
+      },
       gamification: {
         ...withUpdatedStreak(current),
         totalStars: current.gamification.totalStars + starDiff,
@@ -226,7 +261,7 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
       },
       unitProgress: {
         ...current.unitProgress,
-        [unitId]: {
+        [unitKey]: {
           ...prevUnit,
           practiceBestScore: bestScore,
           starsEarned: nextStars,
@@ -238,19 +273,20 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
     return sessionStars;
   },
 
-  recordMistake: (questionId, unitId) => {
+  recordMistake: (questionId, unitId, grade) => {
     const current = get().progress;
+    const resolvedGrade = grade ?? inferGradeFromId(questionId, current.profile.grade);
     const now = new Date().toISOString();
     const existing = current.mistakesBank.find((m) => m.questionId === questionId);
     const nextBank = existing
       ? current.mistakesBank.map((m) =>
           m.questionId === questionId
-            ? { ...m, wrongCount: m.wrongCount + 1, lastWrongAt: now, resolved: false }
+            ? { ...m, grade: resolvedGrade, wrongCount: m.wrongCount + 1, lastWrongAt: now, resolved: false }
             : m
         )
       : [
           ...current.mistakesBank,
-          { questionId, unitId, wrongCount: 1, lastWrongAt: now, resolved: false },
+          { grade: resolvedGrade, questionId, unitId, wrongCount: 1, lastWrongAt: now, resolved: false },
         ];
     finalizeAndSave({ ...current, mistakesBank: nextBank }, set);
   },
@@ -283,6 +319,7 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
     const starDiff = Math.max(0, bonusStars - prevStars);
 
     const newEntry = {
+      grade: attempt.grade,
       attemptId: `att-${Date.now()}`,
       examId: attempt.examId,
       takenAt: new Date().toISOString(),
@@ -299,13 +336,17 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
 
     const next: StudentProgress = {
       ...current,
+      profile: {
+        ...current.profile,
+        grade: attempt.grade,
+      },
       gamification: {
         ...withUpdatedStreak(current),
         totalStars: current.gamification.totalStars + starDiff,
         xp: current.gamification.xp + Math.round(40 + attempt.score * 6),
         rewardCoins: current.gamification.rewardCoins + Math.round(15 + attempt.score * 2),
       },
-      examHistory: [newEntry, ...current.examHistory].slice(0, 30),
+      examHistory: [newEntry, ...current.examHistory].slice(0, 50),
     };
     finalizeAndSave(next, set);
   },

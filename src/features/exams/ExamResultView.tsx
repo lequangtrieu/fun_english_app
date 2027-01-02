@@ -364,6 +364,7 @@ export function ExamResultView({
 
       {showPraise && (
         <PraiseCardModal
+          grade={grade}
           activityTitle={exam.title}
           modeLabel={`Thi thử Chuẩn TT27 • L:${result.scoreBySkill.listening} | R:${result.scoreBySkill.reading} | W:${result.scoreBySkill.writing}`}
           scoreText={`${result.totalScore.toFixed(2).replace(/\.00$/, '.0')} / 10 điểm`}

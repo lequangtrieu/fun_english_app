@@ -24,6 +24,7 @@ const MAX_AUDIO_CACHE = 48;
  */
 class FunEnglishAudioManager {
   private currentAudio: HTMLAudioElement | null = null;
+  private currentOnEnd: (() => void) | null = null;
   private audioCtx: AudioContext | null = null;
   private sfxEnabled = true;
   private audioCache = new Map<string, HTMLAudioElement>();
@@ -67,6 +68,8 @@ class FunEnglishAudioManager {
   }
 
   public stop() {
+    const prevOnEnd = this.currentOnEnd;
+    this.currentOnEnd = null;
     if (this.currentAudio) {
       this.currentAudio.pause();
       try {
@@ -81,6 +84,14 @@ class FunEnglishAudioManager {
     }
     if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
       window.speechSynthesis.cancel();
+    }
+    // Notify the previous caller so any playing button UI resets cleanly (no stuck pulse)
+    if (prevOnEnd) {
+      try {
+        prevOnEnd();
+      } catch {
+        // Ignore callback errors on stop
+      }
     }
   }
 
@@ -106,17 +117,20 @@ class FunEnglishAudioManager {
     }
     audio.playbackRate = rate;
     this.currentAudio = audio;
+    this.currentOnEnd = options.onEnd ?? null;
 
     audio.onplay = () => options.onStart?.();
     audio.onended = () => {
       if (this.currentAudio === audio) {
         this.currentAudio = null;
+        this.currentOnEnd = null;
       }
       options.onEnd?.();
     };
     audio.onerror = () => {
       if (this.currentAudio === audio) {
         this.currentAudio = null;
+        this.currentOnEnd = null;
       }
       this.audioCache.delete(resolved);
       if (options.fallbackText) {
@@ -129,6 +143,10 @@ class FunEnglishAudioManager {
     try {
       await audio.play();
     } catch {
+      if (this.currentAudio === audio) {
+        this.currentAudio = null;
+        this.currentOnEnd = null;
+      }
       if (options.fallbackText) {
         this.speakFallback(options.fallbackText, rate, options);
       } else {
@@ -145,9 +163,16 @@ class FunEnglishAudioManager {
     const utterance = new SpeechSynthesisUtterance(text);
     utterance.lang = 'en-GB'; // Global Success uses British English
     utterance.rate = rate;
+    this.currentOnEnd = options.onEnd ?? null;
     utterance.onstart = () => options.onStart?.();
-    utterance.onend = () => options.onEnd?.();
-    utterance.onerror = () => options.onError?.();
+    utterance.onend = () => {
+      this.currentOnEnd = null;
+      options.onEnd?.();
+    };
+    utterance.onerror = () => {
+      this.currentOnEnd = null;
+      options.onError?.();
+    };
     window.speechSynthesis.speak(utterance);
   }
 

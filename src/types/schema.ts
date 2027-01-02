@@ -9,23 +9,7 @@ export type SemesterId = z.infer<typeof SemesterIdSchema>;
 export const CognitiveLevelSchema = z.enum(['M1', 'M2', 'M3']);
 export type CognitiveLevel = z.infer<typeof CognitiveLevelSchema>;
 
-export const GlobalSuccessCharacterSchema = z.enum([
-  'Nam',
-  'Mai',
-  'Minh',
-  'Linh',
-  'Lan',
-  'Ben',
-  'Lucy',
-  'Bill',
-  'Mary',
-  'Ms Hoa',
-  'Mr Loc',
-  'Boy',
-  'Girl',
-  'Woman',
-  'Man',
-]);
+export const GlobalSuccessCharacterSchema = z.string().min(1);
 
 // ============================================================================
 // 1. VOCABULARY & SENTENCE PATTERNS & PHONICS
@@ -336,6 +320,48 @@ export const GradeMetaSchema = z.object({
 export type GradeMeta = z.infer<typeof GradeMetaSchema>;
 
 // ============================================================================
+// 3B. GRADE-SPECIFIC GRAMMAR REFERENCE (OPTIONAL PER GRADE, E.G. E3–E5)
+// ============================================================================
+
+export const CoreGrammarPointSchema = z.object({
+  id: z.string().min(1),
+  color: z.enum(['sky', 'amber', 'meadow', 'violet']).default('sky'),
+  badgeVi: z.string().min(1),
+  formulaEn: z.string().min(1),
+  signalsEn: z.string().min(1),
+  exampleHtml: z.object({
+    prefix: z.string(),
+    bold1: z.string(),
+    mid: z.string().optional(),
+    bold2: z.string().optional(),
+    suffix: z.string(),
+  }),
+  tipVi: z.string().min(1),
+});
+export type CoreGrammarPoint = z.infer<typeof CoreGrammarPointSchema>;
+
+export const IrregularVerbSchema = z.object({
+  v1: z.string().min(1),
+  v2: z.string().min(1),
+  vi: z.string().min(1),
+  unit: z.string().min(1),
+});
+export type IrregularVerb = z.infer<typeof IrregularVerbSchema>;
+
+export const GradeGrammarSchema = z.object({
+  grade: GradeIdSchema,
+  titleVi: z.string().min(1),
+  pointsTitleVi: z.string().min(1),
+  pointsTabLabelVi: z.string().min(1),
+  verbsTitleVi: z.string().optional(),
+  verbsTabLabelVi: z.string().optional(),
+  verbsSubtitleVi: z.string().optional(),
+  points: z.array(CoreGrammarPointSchema).min(1),
+  irregularVerbs: z.array(IrregularVerbSchema).default([]),
+});
+export type GradeGrammar = z.infer<typeof GradeGrammarSchema>;
+
+// ============================================================================
 // 4. MOCK EXAM (THÔNG TƯ 27 — THANG 10.0 ĐIỂM)
 // ============================================================================
 
@@ -457,6 +483,7 @@ export const StudentProgressSchema = z.object({
   mistakesBank: z
     .array(
       z.object({
+        grade: GradeIdSchema.optional(),
         questionId: z.string(),
         unitId: z.string(),
         wrongCount: z.number().int().min(1),
@@ -468,6 +495,7 @@ export const StudentProgressSchema = z.object({
   examHistory: z
     .array(
       z.object({
+        grade: GradeIdSchema.optional(),
         attemptId: z.string(),
         examId: z.string(),
         takenAt: z.string(),

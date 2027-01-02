@@ -8,16 +8,19 @@ import {
   ClipboardCheck,
   Layers,
   MessageSquareText,
+  RotateCcw,
   Search,
   Shuffle,
   Sparkles,
   Check,
   Volume2,
 } from 'lucide-react';
-import type { ExerciseItem, GradeId, SemesterId, UnitData } from '@/types/schema';
+import type { ExerciseItem, GradeGrammar, GradeId, SemesterId, UnitData } from '@/types/schema';
+import { inferGradeFromId } from '@/lib/storage/progressKeys';
 import { VerbList, type VerbListEntry } from '@/features/patterns/VerbList';
 import { audioManager } from '@/lib/audio/AudioManager';
 import { getMediaUrl } from '@/lib/media/mediaUrl';
+import { useProgressStore } from '@/lib/storage/useProgressStore';
 import { SurfaceCard } from '@/components/ui/SurfaceCard';
 import { KidButton } from '@/components/ui/KidButton';
 import { ExerciseRunner } from '@/features/exercises/ExerciseRunner';
@@ -29,12 +32,23 @@ interface SemesterReviewHubProps {
   semester: SemesterId;
   units: UnitData[];
   verbs: VerbListEntry[];
+  grammar?: GradeGrammar | null;
+  hasExams?: boolean;
 }
 
 type HubTab = 'practice' | 'custom' | 'reference' | 'grammar';
 
+function shuffleCopy<T>(items: T[]): T[] {
+  const copy = [...items];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
 function pickBalancedExercises(units: UnitData[], count: number): ExerciseItem[] {
-  const buckets = units.map((u) => [...u.exercises]);
+  const buckets = shuffleCopy(units).map((u) => shuffleCopy(u.exercises));
   const picked: ExerciseItem[] = [];
   let round = 0;
   while (picked.length < count && round < 20) {
@@ -48,10 +62,18 @@ function pickBalancedExercises(units: UnitData[], count: number): ExerciseItem[]
     if (!added) break;
     round++;
   }
-  return picked;
+  return shuffleCopy(picked);
 }
 
-export function SemesterReviewHub({ grade, semester, units, verbs }: SemesterReviewHubProps) {
+export function SemesterReviewHub({
+  grade,
+  semester,
+  units,
+  verbs,
+  grammar = null,
+  hasExams = false,
+}: SemesterReviewHubProps) {
+  const { progress } = useProgressStore();
   const [activeTab, setActiveTab] = useState<HubTab>('practice');
   const [selectedSlugs, setSelectedSlugs] = useState<string[]>(() =>
     units.slice(0, 3).map((u) => u.id)
@@ -66,8 +88,33 @@ export function SemesterReviewHub({ grade, semester, units, verbs }: SemesterRev
   } | null>(null);
 
   const isHk1 = semester === 'hk1';
-  const firstHalfUnits = useMemo(() => units.slice(0, 5), [units]);
-  const secondHalfUnits = useMemo(() => units.slice(5, 10), [units]);
+  const splitIdx = Math.ceil(units.length / 2);
+  const firstHalfUnits = useMemo(() => units.slice(0, splitIdx), [units, splitIdx]);
+  const secondHalfUnits = useMemo(() => units.slice(splitIdx), [units, splitIdx]);
+  const rangeStr = (list: UnitData[]) =>
+    list.length > 0 ? `U${list[0].number}–U${list[list.length - 1].number}` : '';
+  const firstRange = rangeStr(firstHalfUnits);
+  const secondRange = rangeStr(secondHalfUnits);
+  const fullRange = rangeStr(units);
+
+  // Gom các câu học sinh từng làm sai (chưa sửa đúng) thuộc đúng khối & học kỳ này
+  const mistakeExercises = useMemo(() => {
+    const unresolvedIds = new Set(
+      progress.mistakesBank
+        .filter((m) => !m.resolved && (m.grade ?? inferGradeFromId(m.questionId, 'e5')) === grade)
+        .map((m) => m.questionId)
+    );
+    if (unresolvedIds.size === 0) return [];
+    const matched: ExerciseItem[] = [];
+    for (const u of units) {
+      for (const ex of u.exercises) {
+        if (unresolvedIds.has(ex.id)) {
+          matched.push(ex);
+        }
+      }
+    }
+    return matched;
+  }, [grade, progress.mistakesBank, units]);
 
   const filteredVocab = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
@@ -114,6 +161,7 @@ export function SemesterReviewHub({ grade, semester, units, verbs }: SemesterRev
   if (activeSession) {
     return (
       <ExerciseRunner
+        grade={grade}
         unitId={`${semester}-review`}
         unitNumber={0}
         unitTitleEn={activeSession.label}
@@ -167,17 +215,25 @@ export function SemesterReviewHub({ grade, semester, units, verbs }: SemesterRev
           </Link>
         </div>
 
-        <div className="flex items-center gap-2">
-          <Link href={`/${grade}/exams`}>
-            <KidButton variant="gold" size="sm" className="min-h-[42px] px-3 text-sm">
-              <ClipboardCheck className="w-4 h-4" /> Phòng Thi 10đ
-            </KidButton>
-          </Link>
-        </div>
+        {hasExams && (
+          <div className="flex items-center gap-2">
+            <Link href={`/${grade}/exams`}>
+              <KidButton variant="gold" size="sm" className="min-h-[42px] px-3 text-sm">
+                <ClipboardCheck className="w-4 h-4" /> Phòng Thi 10đ
+              </KidButton>
+            </Link>
+          </div>
+        )}
       </div>
 
       {/* Mode Tabs */}
-      <div className={cn("grid grid-cols-2 sm:grid-cols-4 gap-2 bg-white p-1.5 rounded-2xl border-2 border-[#E6ECF5]", verbs.length > 0 && "[&>button]:min-h-12")}>
+      <div
+        className={cn(
+          'grid grid-cols-2 gap-2 bg-white p-1.5 rounded-2xl border-2 border-[#E6ECF5]',
+          grammar ? 'sm:grid-cols-4' : 'sm:grid-cols-3',
+          verbs.length > 0 && '[&>button]:min-h-12'
+        )}
+      >
         <button
           type="button"
           onClick={() => {
@@ -226,26 +282,60 @@ export function SemesterReviewHub({ grade, semester, units, verbs }: SemesterRev
           <Search className="w-4 h-4 shrink-0" />
           <span>Tra cứu</span>
         </button>
-        <button
-          type="button"
-          onClick={() => {
-            audioManager.playSfx('pop');
-            setActiveTab('grammar');
-          }}
-          className={cn(
-            'min-h-[46px] px-2.5 py-2 rounded-xl font-display font-extrabold text-xs sm:text-base inline-flex items-center justify-center gap-1.5 cursor-pointer transition-all',
-            activeTab === 'grammar'
-              ? 'bg-[#FF8A3D] text-white shadow-sm'
-              : 'text-[#64748B] hover:text-[#1E293B]'
-          )}
-        >
-          <BookMarked className="w-4 h-4 shrink-0" />
-          <span>Ôn tủ V1→V2</span>
-        </button>
+        {grammar && (
+          <button
+            type="button"
+            onClick={() => {
+              audioManager.playSfx('pop');
+              setActiveTab('grammar');
+            }}
+            className={cn(
+              'min-h-[46px] px-2.5 py-2 rounded-xl font-display font-extrabold text-xs sm:text-base inline-flex items-center justify-center gap-1.5 cursor-pointer transition-all',
+              activeTab === 'grammar'
+                ? 'bg-[#FF8A3D] text-white shadow-sm'
+                : 'text-[#64748B] hover:text-[#1E293B]'
+            )}
+          >
+            <BookMarked className="w-4 h-4 shrink-0" />
+            <span>{grammar.irregularVerbs.length > 0 ? 'Ôn tủ V1→V2' : 'Ôn Ngữ pháp'}</span>
+          </button>
+        )}
       </div>
 
       {/* TAB 1: REVIEW PACKS (Review 1/2 or Review 3/4 + Full Semester) */}
       {activeTab === 'practice' && (
+        <div className="space-y-4">
+          {/* Thẻ gọn ôn lại câu hay sai (chỉ hiện khi bé có >= 1 câu sai chưa sửa thuộc học kỳ này) */}
+          {mistakeExercises.length > 0 && (
+            <SurfaceCard className="border-[#FCA5A5] bg-gradient-to-r from-[#FFF1F2] via-white to-[#FFF7ED] p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div className="space-y-0.5">
+                <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-[#FFE4E6] text-[#BE123C] font-display font-extrabold text-xs">
+                  <RotateCcw className="w-3.5 h-3.5" /> Ôn chắc lỗi sai
+                </span>
+                <h3 className="font-display font-extrabold text-lg sm:text-xl text-[#1E293B]">
+                  Ôn lại {mistakeExercises.length} câu con từng làm sai
+                </h3>
+                <p className="text-xs sm:text-sm font-semibold text-[#64748B]">
+                  Làm đúng câu nào, hệ thống sẽ tự động xóa khỏi danh sách câu cần ôn!
+                </p>
+              </div>
+              <KidButton
+                variant="coral"
+                size="md"
+                className="w-full sm:w-auto shrink-0"
+                onClick={() => {
+                  audioManager.playSfx('pop');
+                  setActiveSession({
+                    label: `Ôn câu từng làm sai (${isHk1 ? 'HK1' : 'HK2'})`,
+                    exercises: shuffleCopy(mistakeExercises).slice(0, 15),
+                  });
+                }}
+              >
+                <RotateCcw className="w-4 h-4" /> Ôn ngay ({Math.min(15, mistakeExercises.length)} câu)
+              </KidButton>
+            </SurfaceCard>
+          )}
+
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
           <SurfaceCard className="border-[#1CB0F6]/50 bg-gradient-to-b from-white to-[#EFF6FF] flex flex-col justify-between gap-4">
             <div className="space-y-2">
@@ -253,10 +343,10 @@ export function SemesterReviewHub({ grade, semester, units, verbs }: SemesterRev
                 {isHk1 ? 'Review 1 • Nửa đầu HK1' : 'Review 3 • Nửa đầu HK2'}
               </span>
               <h3 className="font-display font-extrabold text-2xl text-[#1E293B]">
-                {isHk1 ? '📘 Review 1 (U1–U5)' : '📙 Review 3 (U11–U15)'}
+                {isHk1 ? `📘 Review 1 (${firstRange})` : `📙 Review 3 (${firstRange})`}
               </h3>
               <p className="text-sm font-semibold text-[#475569]">
-                Trộn đều 15 câu nghe – đọc – ghép từ – ngữ pháp xuyên suốt 5 Unit đầu học kỳ.
+                Trộn đều 15 câu nghe – đọc – ghép từ – ngữ pháp xuyên suốt {firstHalfUnits.length} Unit đầu học kỳ.
               </p>
               <div className="flex flex-wrap gap-1.5 pt-1">
                 {firstHalfUnits.map((u) => (
@@ -275,7 +365,7 @@ export function SemesterReviewHub({ grade, semester, units, verbs }: SemesterRev
               className="w-full"
               onClick={() =>
                 startPack(
-                  isHk1 ? 'Review 1 (Unit 1–5)' : 'Review 3 (Unit 11–15)',
+                  isHk1 ? `Review 1 (${firstRange})` : `Review 3 (${firstRange})`,
                   firstHalfUnits,
                   15
                 )
@@ -291,10 +381,10 @@ export function SemesterReviewHub({ grade, semester, units, verbs }: SemesterRev
                 {isHk1 ? 'Review 2 • Trọng tâm thi CK1' : 'Review 4 • Trọng tâm thi CK2'}
               </span>
               <h3 className="font-display font-extrabold text-2xl text-[#1E293B]">
-                {isHk1 ? '📗 Review 2 (U6–U10)' : '📗 Review 4 (U16–U20)'}
+                {isHk1 ? `📗 Review 2 (${secondRange})` : `📗 Review 4 (${secondRange})`}
               </h3>
               <p className="text-sm font-semibold text-[#475569]">
-                Chiếm 60–70% nội dung đề thi cuối kỳ! Ôn thật chắc 5 Unit nửa sau học kỳ.
+                Chiếm 60–70% nội dung đề thi cuối kỳ! Ôn thật chắc {secondHalfUnits.length} Unit nửa sau học kỳ.
               </p>
               <div className="flex flex-wrap gap-1.5 pt-1">
                 {secondHalfUnits.map((u) => (
@@ -313,7 +403,7 @@ export function SemesterReviewHub({ grade, semester, units, verbs }: SemesterRev
               className="w-full"
               onClick={() =>
                 startPack(
-                  isHk1 ? 'Review 2 (Unit 6–10)' : 'Review 4 (Unit 16–20)',
+                  isHk1 ? `Review 2 (${secondRange})` : `Review 4 (${secondRange})`,
                   secondHalfUnits,
                   15
                 )
@@ -326,16 +416,16 @@ export function SemesterReviewHub({ grade, semester, units, verbs }: SemesterRev
           <SurfaceCard className="border-[#FF8A3D]/60 bg-gradient-to-b from-white to-[#FFF7ED] flex flex-col justify-between gap-4">
             <div className="space-y-2">
               <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-[#FFEDD5] text-[#C2410C] font-display font-bold text-xs">
-                <Sparkles className="w-3.5 h-3.5" /> Tổng ôn 10 Unit
+                <Sparkles className="w-3.5 h-3.5" /> Tổng ôn {units.length} Unit
               </span>
               <h3 className="font-display font-extrabold text-2xl text-[#1E293B]">
-                {isHk1 ? '🏆 Tổng ôn HK1 (U1–10)' : '🏆 Tổng ôn HK2 (U11–20)'}
+                {isHk1 ? `🏆 Tổng ôn HK1 (${fullRange})` : `🏆 Tổng ôn HK2 (${fullRange})`}
               </h3>
               <p className="text-sm font-semibold text-[#475569]">
-                20 câu tổng hợp toàn bộ 10 Unit — bước chạy đà hoàn hảo trước khi vào Phòng Thi thử 10đ!
+                20 câu tổng hợp toàn bộ {units.length} Unit — bước chạy đà hoàn hảo trước kỳ kiểm tra!
               </p>
               <p className="text-xs font-extrabold text-[#EA580C]">
-                ⏱️ ~8 phút • 2 câu/Unit • Đầy đủ 7 dạng bài
+                ⏱️ ~8 phút • 2 câu/Unit • Đầy đủ các dạng bài
               </p>
             </div>
             <KidButton
@@ -344,7 +434,7 @@ export function SemesterReviewHub({ grade, semester, units, verbs }: SemesterRev
               className="w-full"
               onClick={() =>
                 startPack(
-                  isHk1 ? 'Tổng ôn Học kỳ 1 (U1–10)' : 'Tổng ôn Học kỳ 2 (U11–20)',
+                  isHk1 ? `Tổng ôn Học kỳ 1 (${fullRange})` : `Tổng ôn Học kỳ 2 (${fullRange})`,
                   units,
                   20
                 )
@@ -353,6 +443,7 @@ export function SemesterReviewHub({ grade, semester, units, verbs }: SemesterRev
               Chinh phục 20 câu
             </KidButton>
           </SurfaceCard>
+        </div>
         </div>
       )}
 
@@ -510,7 +601,7 @@ export function SemesterReviewHub({ grade, semester, units, verbs }: SemesterRev
                     : 'bg-white text-[#475569] border-[#E6ECF5]'
                 )}
               >
-                Tất cả 10 Unit
+                Tất cả {units.length} Unit
               </button>
               {units.map((u) => (
                 <button
@@ -547,6 +638,7 @@ export function SemesterReviewHub({ grade, semester, units, verbs }: SemesterRev
                   onClick={() => void audioManager.playClip(v.audioUrl, { fallbackText: v.word })}
                   className="text-left rounded-2xl bg-white border-2 border-[#E6ECF5] hover:border-[#1CB0F6] p-3 flex items-center gap-3 transition-all cursor-pointer active:scale-[0.99]"
                 >
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={getMediaUrl(v.imageUrl)}
                     alt={v.word}
@@ -607,8 +699,8 @@ export function SemesterReviewHub({ grade, semester, units, verbs }: SemesterRev
         </div>
       )}
 
-      {/* TAB 4: QUICK GRAMMAR & IRREGULAR VERBS CHEAT SHEET (D7) */}
-      {activeTab === 'grammar' && <GrammarCheatSheetCard />}
+      {/* TAB 4: QUICK GRAMMAR & IRREGULAR VERBS CHEAT SHEET */}
+      {activeTab === 'grammar' && grammar && <GrammarCheatSheetCard grammar={grammar} />}
     </div>
   );
 }

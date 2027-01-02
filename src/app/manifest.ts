@@ -6,7 +6,7 @@ export default function manifest(): MetadataRoute.Manifest {
     short_name: 'FunEnglish',
     description:
       'Webapp tự học từ vựng, mẫu câu và luyện tập Tiếng Anh Tiểu học bám sát SGK Global Success.',
-    start_url: '/e5',
+    start_url: '/',
     display: 'standalone',
     background_color: '#FFFDF7',
     theme_color: '#1CB0F6',

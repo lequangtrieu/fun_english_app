@@ -14,6 +14,7 @@ import {
 } from 'lucide-react';
 import type { GradeId, MockExamData } from '@/types/schema';
 import { useProgressStore } from '@/lib/storage/useProgressStore';
+import { inferGradeFromId } from '@/lib/storage/progressKeys';
 import { SurfaceCard } from '@/components/ui/SurfaceCard';
 import { KidButton } from '@/components/ui/KidButton';
 import { cn } from '@/lib/cn';
@@ -31,8 +32,12 @@ export function ExamHubClient({ grade, exams }: ExamHubClientProps) {
   const ck2Exams = exams.filter((e) => e.semester === 'hk2');
   const displayedExams = tab === 'ck1' ? ck1Exams : ck2Exams;
 
+  const gradeExamHistory = progress.examHistory.filter(
+    (h) => (h.grade ?? inferGradeFromId(h.examId, 'e5')) === grade
+  );
+
   const getBestScore = (examId: string): number | null => {
-    const attempts = progress.examHistory.filter((h) => h.examId === examId);
+    const attempts = gradeExamHistory.filter((h) => h.examId === examId);
     if (attempts.length === 0) return null;
     return Math.max(...attempts.map((a) => a.score));
   };
@@ -151,14 +156,14 @@ export function ExamHubClient({ grade, exams }: ExamHubClientProps) {
           })}
         </div>
 
-      {/* Recent Exam History */}
-      {progress.examHistory.length > 0 && (
+      {/* Recent Exam History (scoped to current grade) */}
+      {gradeExamHistory.length > 0 && (
         <SurfaceCard className="space-y-3">
           <h3 className="font-display font-extrabold text-lg text-[#1E293B] inline-flex items-center gap-2">
             <History className="w-5 h-5 text-[#1CB0F6]" /> Lịch sử thi thử gần đây
           </h3>
           <div className="space-y-2">
-            {progress.examHistory.slice(0, 5).map((h) => {
+            {gradeExamHistory.slice(0, 5).map((h) => {
               const examObj = exams.find((e) => e.id === h.examId);
               return (
                 <div

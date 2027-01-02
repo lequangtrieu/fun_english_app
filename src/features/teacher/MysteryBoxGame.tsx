@@ -57,8 +57,29 @@ const BOX_COLORS = [
   'from-[#FBBF24] to-[#D97706] border-[#B45309]',
 ];
 
+function mulberry32(seed: number) {
+  let a = seed >>> 0;
+  return () => {
+    a |= 0;
+    a = (a + 0x6d2b79f5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+function seededShuffle<T>(arr: T[], rng: () => number): T[] {
+  const copy = [...arr];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(rng() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
 function build12Boxes(unit: UnitData, lessonScope: LessonScope, seed: number): MysteryTile[] {
-  const pool: Array<Omit<MysteryTile, 'boxNum'>> = [];
+  const rng = mulberry32(seed * 9973 + unit.number * 313 + (lessonScope === 'all' ? 7 : lessonScope * 41));
+  const candidates: Array<Omit<MysteryTile, 'boxNum'>> = [];
 
   const filteredVocab =
     lessonScope === 'all'
@@ -72,9 +93,9 @@ function build12Boxes(unit: UnitData, lessonScope: LessonScope, seed: number): M
       : unit.patterns.filter((p) => p.lesson === lessonScope);
   const patternList = filteredPatterns.length > 0 ? filteredPatterns : unit.patterns;
 
-  // Lấy tối đa 6 câu từ vựng (nếu lọc 1 lesson thì lấy hết từ vựng của lesson đó)
-  for (const v of vocabList.slice(0, 6)) {
-    pool.push({
+  // 1. Kho câu hỏi Từ vựng (nhìn tranh nói từ)
+  for (const v of vocabList) {
+    candidates.push({
       kind: 'question',
       points: 15,
       titleVi: '🖼️ Nhìn tranh nói từ tiếng Anh',
@@ -85,12 +106,10 @@ function build12Boxes(unit: UnitData, lessonScope: LessonScope, seed: number): M
     });
   }
 
-  // Lấy các câu mẫu câu của Lesson đang chọn
-  const maxOptsPerPattern = lessonScope === 'all' ? 2 : 4;
+  // 2. Kho câu hỏi Mẫu câu SGK
   for (const p of patternList) {
-    for (const opt of (p.slots[0]?.options ?? []).slice(0, maxOptsPerPattern)) {
-      if (pool.length >= 10) break;
-      pool.push({
+    for (const opt of p.slots[0]?.options ?? []) {
+      candidates.push({
         kind: 'question',
         points: 20,
         titleVi: '💬 Trả lời mẫu câu chuẩn SGK',
@@ -102,6 +121,48 @@ function build12Boxes(unit: UnitData, lessonScope: LessonScope, seed: number): M
       });
     }
   }
+
+  // 3. Bổ sung câu hỏi từ kho Bài tập của Unit (khi chơi Cả Unit hoặc cần thêm đa dạng cho ván mới)
+  if (lessonScope === 'all') {
+    for (const ex of unit.exercises) {
+      if (ex.kind === 'multiple_choice') {
+        const correct = ex.options.find((o) => o.id === ex.answerId);
+        if (correct) {
+          candidates.push({
+            kind: 'question',
+            points: 20,
+            titleVi: '⚡ Trắc nghiệm nhanh',
+            imageUrl: ex.imageUrl,
+            questionText: ex.questionText,
+            answerText: correct.text,
+            extraVi: ex.explanationVi,
+          });
+        }
+      } else if (ex.kind === 'fill_in_blank') {
+        candidates.push({
+          kind: 'question',
+          points: 20,
+          titleVi: '✍️ Điền từ còn thiếu',
+          imageUrl: ex.imageUrl,
+          questionText: ex.sentenceWithBlank,
+          answerText: ex.acceptedAnswers[0],
+          extraVi: ex.explanationVi,
+        });
+      } else if (ex.kind === 'reorder_words') {
+        candidates.push({
+          kind: 'question',
+          points: 25,
+          titleVi: '🧩 Sắp xếp thành câu đúng',
+          questionText: ex.chunks.join('  /  '),
+          answerText: ex.acceptedSentences[0],
+          extraVi: ex.explanationVi,
+        });
+      }
+    }
+  }
+
+  // Xáo trộn toàn bộ kho ứng viên rồi chọn 10 câu đa dạng cho mỗi ván mới
+  const pool = seededShuffle(candidates, rng).slice(0, 10);
 
   // Nếu 1 lesson vẫn chưa đủ 10 câu hỏi, bổ sung thêm thẻ nghe-đọc từ vựng trong cùng lesson
   let extraIdx = 0;
@@ -131,14 +192,8 @@ function build12Boxes(unit: UnitData, lessonScope: LessonScope, seed: number): M
     titleVi: '⭐ THƯỞNG KÉP! Tặng +20 điểm & được chọn thêm 1 ô nữa!',
   });
 
-  // Deterministic-yet-reshuffleable order
-  const trimmed = pool.slice(0, 12);
-  for (let i = trimmed.length - 1; i > 0; i--) {
-    const j = Math.floor(((i + 1) * (seed * 17 + 13) * 31) % (i + 1));
-    [trimmed[i], trimmed[j]] = [trimmed[j], trimmed[i]];
-  }
-
-  return trimmed.map((item, idx) => ({ ...item, boxNum: idx + 1 }));
+  const shuffled12 = seededShuffle(pool.slice(0, 12), rng);
+  return shuffled12.map((item, idx) => ({ ...item, boxNum: idx + 1 }));
 }
 
 export function MysteryBoxGame({

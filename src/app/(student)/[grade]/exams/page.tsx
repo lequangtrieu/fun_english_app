@@ -3,10 +3,13 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ArrowLeft } from 'lucide-react';
 import { getActiveGradeIds, getAllExams, getGradeMeta, isGradeActive } from '@/lib/content/loader';
+import { getGradeProfile } from '@/config/gradeProfiles';
 import { ExamHubClient } from '@/features/exams/ExamHubClient';
 
 export function generateStaticParams() {
-  return getActiveGradeIds().map((grade) => ({ grade }));
+  return getActiveGradeIds()
+    .filter((grade) => getGradeProfile(grade).student.showMockExams && getAllExams(grade).length > 0)
+    .map((grade) => ({ grade }));
 }
 
 export default async function ExamsHubPage({
@@ -19,8 +22,13 @@ export default async function ExamsHubPage({
     notFound();
   }
 
-  const meta = getGradeMeta(grade);
+  const profile = getGradeProfile(grade);
   const exams = getAllExams(grade);
+  if (!profile.student.showMockExams || exams.length === 0) {
+    notFound();
+  }
+
+  const meta = getGradeMeta(grade);
 
   return (
     <div className="space-y-4 sm:space-y-6">
@@ -37,7 +45,7 @@ export default async function ExamsHubPage({
             🏆 Phòng Thi thử Học kỳ — {meta.nameVi}
           </h1>
           <p className="text-sm font-semibold text-[#64748B]">
-            6 Đề thi thử Cuối kỳ 1 &amp; Cuối kỳ 2 chuẩn Thông tư 27
+            {exams.length} Đề thi thử Cuối kỳ 1 &amp; Cuối kỳ 2 chuẩn Thông tư 27
           </p>
         </div>
       </div>
@@ -46,4 +54,3 @@ export default async function ExamsHubPage({
     </div>
   );
 }
-

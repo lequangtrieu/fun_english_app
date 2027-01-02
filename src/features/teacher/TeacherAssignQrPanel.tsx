@@ -12,6 +12,11 @@ import {
   Sparkles,
 } from 'lucide-react';
 import type { UnitData } from '@/types/schema';
+import {
+  formatSemesterUnitRange,
+  getGradeNumber,
+  getGradeProfile,
+} from '@/config/gradeProfiles';
 import type { StageMode } from '@/features/classroom/ClassroomModeStage';
 import type { TeacherExamSummary } from './TeacherDashboardClient';
 import { SurfaceCard } from '@/components/ui/SurfaceCard';
@@ -71,6 +76,15 @@ export function TeacherAssignQrPanel({
   unit: UnitData;
   exams?: TeacherExamSummary[];
 }) {
+  const profile = getGradeProfile(unit.grade);
+  const gradeNum = getGradeNumber(unit.grade);
+  const hk1Range = formatSemesterUnitRange(unit.grade, 'hk1');
+  const hk2Range = formatSemesterUnitRange(unit.grade, 'hk2');
+  const hasSpecialScope = profile.student.showSemesterReview || exams.length > 0;
+  const availablePresentModes = PRESENT_MODE_OPTIONS.filter((m) =>
+    profile.teacher.presentModes.includes(m.id)
+  );
+
   const [scope, setScope] = useState<AssignScope>('unit');
   const [target, setTarget] = useState<AssignTarget>('vocab');
   const [lessonScope, setLessonScope] = useState<LessonScope>('all');
@@ -82,8 +96,15 @@ export function TeacherAssignQrPanel({
   const [qrDataUrl, setQrDataUrl] = useState('');
   const [copiedType, setCopiedType] = useState<'none' | 'link' | 'zalo' | 'present'>('none');
 
-  const supportsLessonFilter = target === 'vocab' || target === 'patterns';
+  const supportsLessonFilter =
+    profile.student.hasLessonFilter && (target === 'vocab' || target === 'patterns');
   const activeLesson = supportsLessonFilter && lessonScope !== 'all' ? lessonScope : null;
+
+  useEffect(() => {
+    if (!hasSpecialScope && scope === 'semester_exam') {
+      setScope('unit');
+    }
+  }, [hasSpecialScope, scope]);
 
   useEffect(() => {
     if (typeof window !== 'undefined' && window.location.origin) {
@@ -93,7 +114,7 @@ export function TeacherAssignQrPanel({
 
   const baseUrl = useProdUrl ? PRODUCTION_BASE_URL : origin;
 
-  // Xây dựng danh sách lựa chọn Ôn Học kỳ & Đề thi thử TT27
+  // Xây dựng danh sách lựa chọn Ôn Học kỳ & Đề thi thử TT27 theo từng khối
   const specialTargets = useMemo(() => {
     const items: Array<{
       key: string;
@@ -103,37 +124,44 @@ export function TeacherAssignQrPanel({
       fileTag: string;
       zaloHeader: string;
       zaloTask: string;
-    }> = [
-      {
-        key: 'sem:hk1',
-        badge: 'Ôn HK1',
-        label: 'Ôn tập Học kỳ 1 (Unit 1–10)',
-        path: `/${unit.grade}/semester/hk1`,
-        fileTag: 'semester_hk1',
-        zaloHeader: '📌 ÔN TẬP HỌC KỲ 1 TIẾNG ANH 5 (Unit 1–10)',
-        zaloTask: 'ôn tổng hợp từ vựng, 3 thì ngữ pháp & 24 động từ bất quy tắc Học kỳ 1',
-      },
-      {
-        key: 'sem:hk2',
-        badge: 'Ôn HK2',
-        label: 'Ôn tập Học kỳ 2 (Unit 11–20)',
-        path: `/${unit.grade}/semester/hk2`,
-        fileTag: 'semester_hk2',
-        zaloHeader: '📌 ÔN TẬP HỌC KỲ 2 TIẾNG ANH 5 (Unit 11–20)',
-        zaloTask: 'ôn tổng hợp từ vựng, 3 thì ngữ pháp & 24 động từ bất quy tắc Học kỳ 2',
-      },
-      ...exams.map((ex) => ({
+    }> = [];
+
+    if (profile.student.showSemesterReview) {
+      items.push(
+        {
+          key: 'sem:hk1',
+          badge: 'Ôn HK1',
+          label: `Ôn tập Học kỳ 1 (${hk1Range})`,
+          path: `/${unit.grade}/semester/hk1`,
+          fileTag: 'semester_hk1',
+          zaloHeader: `📌 ÔN TẬP HỌC KỲ 1 TIẾNG ANH ${gradeNum} (${hk1Range})`,
+          zaloTask: 'ôn tổng hợp từ vựng, mẫu câu và kiến thức trọng tâm Học kỳ 1',
+        },
+        {
+          key: 'sem:hk2',
+          badge: 'Ôn HK2',
+          label: `Ôn tập Học kỳ 2 (${hk2Range})`,
+          path: `/${unit.grade}/semester/hk2`,
+          fileTag: 'semester_hk2',
+          zaloHeader: `📌 ÔN TẬP HỌC KỲ 2 TIẾNG ANH ${gradeNum} (${hk2Range})`,
+          zaloTask: 'ôn tổng hợp từ vựng, mẫu câu và kiến thức trọng tâm Học kỳ 2',
+        }
+      );
+    }
+
+    for (const ex of exams) {
+      items.push({
         key: `exam:${ex.id}`,
         badge: ex.semester === 'hk1' ? 'Đề CK1' : 'Đề CK2',
         label: `${ex.titleVi} (${ex.durationMinutes} phút)`,
         path: `/${unit.grade}/exams/${ex.id}`,
         fileTag: ex.id,
-        zaloHeader: `📝 ĐỀ THI THỬ TIẾNG ANH 5 (Chuẩn TT27 — 10 điểm) — ${ex.titleVi}`,
+        zaloHeader: `📝 ĐỀ THI THỬ TIẾNG ANH ${gradeNum} (Chuẩn TT27 — 10 điểm) — ${ex.titleVi}`,
         zaloTask: `làm ${ex.titleVi} có chấm điểm tự động và nghe audio chuẩn SGK (${ex.durationMinutes} phút)`,
-      })),
-    ];
+      });
+    }
     return items;
-  }, [unit.grade, exams]);
+  }, [unit.grade, gradeNum, hk1Range, hk2Range, profile.student.showSemesterReview, exams]);
 
   const activeSpecial =
     specialTargets.find((s) => s.key === selectedSpecial) ?? specialTargets[0];
@@ -172,7 +200,7 @@ export function TeacherAssignQrPanel({
     }
     const lessonLabel = activeLesson ? ` — Lesson ${activeLesson}` : '';
     return [
-      `📌 BÀI ÔN TẬP TIẾNG ANH 5 — Unit ${unit.number}: ${unit.titleEn} (${unit.titleVi})${lessonLabel}`,
+      `📌 BÀI ÔN TẬP TIẾNG ANH ${gradeNum} — Unit ${unit.number}: ${unit.titleEn} (${unit.titleVi})${lessonLabel}`,
       `👉 Phụ huynh cho con bấm link dưới đây để ${selectedOption.zaloTask}${activeLesson ? ` (Lesson ${activeLesson})` : ''} (mở học ngay, không cần mật khẩu):`,
       studentUrl,
       `⭐ Học khoảng 5–10 phút để nhớ bài vững hơn nhé các con!`,
@@ -180,6 +208,7 @@ export function TeacherAssignQrPanel({
   }, [
     scope,
     activeSpecial,
+    gradeNum,
     unit.number,
     unit.titleEn,
     unit.titleVi,
@@ -256,33 +285,37 @@ export function TeacherAssignQrPanel({
           </span>
         </div>
 
-        {/* Bộ chuyển phạm vi giao bài: Theo Unit | Ôn Học kỳ & Đề thi thử TT27 */}
-        <div className="grid grid-cols-2 gap-2 bg-[#F8FAFC] p-1 rounded-2xl border-2 border-[#E2E8F0]">
-          <button
-            type="button"
-            onClick={() => setScope('unit')}
-            className={cn(
-              'min-h-[40px] px-3 rounded-xl font-display font-extrabold text-xs sm:text-sm cursor-pointer transition-all',
-              scope === 'unit'
-                ? 'bg-[#1CB0F6] text-white shadow-xs'
-                : 'text-[#64748B] hover:text-[#1E293B]'
-            )}
-          >
-            📘 Giao theo Unit (U{unit.number})
-          </button>
-          <button
-            type="button"
-            onClick={() => setScope('semester_exam')}
-            className={cn(
-              'min-h-[40px] px-3 rounded-xl font-display font-extrabold text-xs sm:text-sm cursor-pointer transition-all',
-              scope === 'semester_exam'
-                ? 'bg-[#FF8A3D] text-white shadow-xs'
-                : 'text-[#64748B] hover:text-[#1E293B]'
-            )}
-          >
-            📝 Ôn Học kỳ &amp; 6 Đề thi thử TT27
-          </button>
-        </div>
+        {/* Bộ chuyển phạm vi giao bài: chỉ hiện khi khối có Ôn Học kỳ hoặc Đề thi thử */}
+        {hasSpecialScope && (
+          <div className="grid grid-cols-2 gap-2 bg-[#F8FAFC] p-1 rounded-2xl border-2 border-[#E2E8F0]">
+            <button
+              type="button"
+              onClick={() => setScope('unit')}
+              className={cn(
+                'min-h-[40px] px-3 rounded-xl font-display font-extrabold text-xs sm:text-sm cursor-pointer transition-all',
+                scope === 'unit'
+                  ? 'bg-[#1CB0F6] text-white shadow-xs'
+                  : 'text-[#64748B] hover:text-[#1E293B]'
+              )}
+            >
+              📘 Giao theo Unit (U{unit.number})
+            </button>
+            <button
+              type="button"
+              onClick={() => setScope('semester_exam')}
+              className={cn(
+                'min-h-[40px] px-3 rounded-xl font-display font-extrabold text-xs sm:text-sm cursor-pointer transition-all',
+                scope === 'semester_exam'
+                  ? 'bg-[#FF8A3D] text-white shadow-xs'
+                  : 'text-[#64748B] hover:text-[#1E293B]'
+              )}
+            >
+              {exams.length > 0
+                ? `📝 Ôn Học kỳ & ${exams.length} Đề thi thử TT27`
+                : '📝 Ôn tập Học kỳ 1 & 2'}
+            </button>
+          </div>
+        )}
 
         {scope === 'unit' ? (
           <>
@@ -461,7 +494,7 @@ export function TeacherAssignQrPanel({
                 🔗 Link Chiếu bảng dành riêng cho Giáo án CV 2345 (Chỉ Giáo viên mở được):
               </p>
               <div className="inline-flex flex-wrap gap-1">
-                {PRESENT_MODE_OPTIONS.map((m) => (
+                {availablePresentModes.map((m) => (
                   <button
                     key={m.id}
                     type="button"

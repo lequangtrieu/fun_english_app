@@ -2,7 +2,9 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ArrowLeft } from 'lucide-react';
-import { getActiveGradeIds, getAllReadyUnits, getGradeMeta, getUnitData, isGradeActive } from '@/lib/content/loader';
+import { getActiveGradeIds, getAllExams, getAllReadyUnits, getGradeMeta, getUnitData, isGradeActive } from '@/lib/content/loader';
+import { getMediaUrl } from '@/lib/media/mediaUrl';
+import { getGradeProfile } from '@/config/gradeProfiles';
 import { UnitShowcaseClient } from '@/features/unit/UnitShowcaseClient';
 import { UnitNavFooter } from '@/features/unit/UnitNavFooter';
 
@@ -24,7 +26,9 @@ export async function generateMetadata({
 
   const title = `Unit ${unit.number}: ${unit.titleEn} (${unit.titleVi})`;
   const description = `${unit.summaryVi} Gồm ${unit.vocab.length} thẻ từ giọng SGK, ${unit.patterns.length} mẫu câu & ${unit.exercises.length} bài tập tương tác.`;
-  const previewImage = unit.vocab[0]?.imageUrl || '/icon-512.png';
+  const previewImage = unit.vocab[0]?.imageUrl
+    ? getMediaUrl(unit.vocab[0].imageUrl)
+    : '/icon-512.png';
 
   return {
     title,
@@ -49,6 +53,8 @@ export default async function UnitPage({
   if (!unit) notFound();
 
   const meta = getGradeMeta(grade);
+  const profile = getGradeProfile(grade);
+  const hasExams = profile.student.showMockExams && getAllExams(grade).length > 0;
   const allUnits = getAllReadyUnits(grade);
   const currentIdx = allUnits.findIndex((u) => u.id === unit.id);
   const prevUnit = currentIdx > 0 ? allUnits[currentIdx - 1] : null;
@@ -89,6 +95,7 @@ export default async function UnitPage({
       {/* Tự ẩn khi đang ở Focus Mode (?focus=1) */}
       <UnitNavFooter
         grade={grade}
+        hasExams={hasExams}
         prevUnit={prevUnit ? { id: prevUnit.id, number: prevUnit.number, titleEn: prevUnit.titleEn, icon: prevUnit.icon } : null}
         nextUnit={nextUnit ? { id: nextUnit.id, number: nextUnit.number, titleEn: nextUnit.titleEn, icon: nextUnit.icon } : null}
       />

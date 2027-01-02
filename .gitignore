@@ -25,6 +25,9 @@ Thumbs.db
 *.tsbuildinfo
 next-env.d.ts
 
+# Media binaries offloaded to Cloudflare R2 CDN (verified via content/grades/*/media-manifest.json)
+public/media/
+
 # Local AI agent configs, planning/history docs & offline ETL scripts (source-only Git push)
 .agents/
 AGENTS.md

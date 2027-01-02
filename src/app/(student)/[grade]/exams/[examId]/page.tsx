@@ -2,12 +2,13 @@ import type { Metadata } from 'next';
 import React from 'react';
 import { notFound } from 'next/navigation';
 import { getActiveGradeIds, getAllExams, getExamData, getGradeMeta, isGradeActive } from '@/lib/content/loader';
+import { getGradeProfile } from '@/config/gradeProfiles';
 import { ExamRunner } from '@/features/exams/ExamRunner';
 
 export function generateStaticParams() {
-  return getActiveGradeIds().flatMap((grade) =>
-    getAllExams(grade).map((e) => ({ grade, examId: e.id }))
-  );
+  return getActiveGradeIds()
+    .filter((grade) => getGradeProfile(grade).student.showMockExams)
+    .flatMap((grade) => getAllExams(grade).map((e) => ({ grade, examId: e.id })));
 }
 
 export async function generateMetadata({
@@ -20,7 +21,7 @@ export async function generateMetadata({
   const exam = getExamData(grade, examId);
   if (!exam) return {};
 
-  const description = `${exam.subtitleVi ?? 'Đề thi thử Tiếng Anh 5 chuẩn Thông tư 27'} • Chấm tự động thang 10.0 điểm kèm bài chữa & audio phòng thu SGK.`;
+  const description = `${exam.subtitleVi ?? 'Đề thi thử Tiếng Anh Tiểu học chuẩn Thông tư 27'} • Chấm tự động thang 10.0 điểm kèm bài chữa & audio phòng thu SGK.`;
   return {
     title: exam.title,
     description,
@@ -38,7 +39,7 @@ export default async function TakeExamPage({
   params: Promise<{ grade: string; examId: string }>;
 }) {
   const { grade, examId } = await params;
-  if (!isGradeActive(grade)) {
+  if (!isGradeActive(grade) || !getGradeProfile(grade).student.showMockExams) {
     notFound();
   }
 

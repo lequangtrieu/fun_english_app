@@ -30,7 +30,13 @@ export default function HomePage() {
         </div>
 
         {/* 1 Nút hành động chính to rõ (hoặc Học tiếp bài đang dở) */}
-        <HomePrimaryCta />
+        <HomePrimaryCta
+          activeGrades={activeGrades.map((g) => ({
+            id: g.id,
+            nameVi: g.nameVi,
+            totalUnits: g.totalUnits,
+          }))}
+        />
       </SurfaceCard>
 
       {/* Chọn khối lớp (nếu sau này mở nhiều khối sẽ tự hiện gọn gàng) */}

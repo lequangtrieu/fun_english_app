@@ -3,19 +3,34 @@
 import React from 'react';
 import Link from 'next/link';
 import { ArrowRight, Play } from 'lucide-react';
+import type { GradeId } from '@/types/schema';
+import { getGradeNumber } from '@/config/gradeProfiles';
 import { useProgressStore } from '@/lib/storage/useProgressStore';
+import { getUnitProgress } from '@/lib/storage/progressKeys';
 import { KidButton } from '@/components/ui/KidButton';
 
-export function HomePrimaryCta() {
+export interface ActiveGradeSummary {
+  id: GradeId;
+  nameVi: string;
+  totalUnits: number;
+}
+
+export function HomePrimaryCta({ activeGrades }: { activeGrades: ActiveGradeSummary[] }) {
   const { progress } = useProgressStore();
 
-  // Tìm Unit đầu tiên trong 20 Unit chưa đạt >= 2 sao để gợi ý học tiếp
+  const preferredGrade =
+    activeGrades.find((g) => g.id === progress.profile.grade) ?? activeGrades[0];
+  if (!preferredGrade) return null;
+
+  const gradeNum = getGradeNumber(preferredGrade.id);
+
+  // Tìm Unit đầu tiên trong khối chưa đạt >= 2 sao để gợi ý học tiếp
   let resumeNum = 1;
   let completedCount = 0;
   let foundIncomplete = false;
-  for (let i = 1; i <= 20; i++) {
+  for (let i = 1; i <= preferredGrade.totalUnits; i++) {
     const slug = `unit-${String(i).padStart(2, '0')}`;
-    const u = progress.unitProgress[slug];
+    const u = getUnitProgress(progress, preferredGrade.id, slug);
     if (u && u.starsEarned >= 2) {
       completedCount++;
     } else if (!foundIncomplete) {
@@ -27,14 +42,14 @@ export function HomePrimaryCta() {
 
   return (
     <div className="flex flex-col sm:flex-row gap-3 pt-1">
-      <Link href="/e5" className="w-full sm:flex-1">
+      <Link href={`/${preferredGrade.id}`} className="w-full sm:flex-1">
         <KidButton variant="primary" size="lg" className="w-full">
-          🚀 Vào học Lớp 5 ngay <ArrowRight className="w-5 h-5" />
+          🚀 Vào học Lớp {gradeNum} ngay <ArrowRight className="w-5 h-5" />
         </KidButton>
       </Link>
 
       {completedCount > 0 && (
-        <Link href={`/e5/unit/${resumeSlug}`} className="w-full sm:w-auto">
+        <Link href={`/${preferredGrade.id}/unit/${resumeSlug}`} className="w-full sm:w-auto">
           <KidButton variant="success" size="lg" className="w-full sm:w-auto">
             <Play className="w-5 h-5 fill-white" />
             Tiếp tục Unit {resumeNum}
