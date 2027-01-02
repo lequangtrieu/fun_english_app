@@ -63,7 +63,7 @@ export const CLASSROOM_GAMES: readonly ClassroomGameDefinition[] = [
     id: 'pass-the-ball',
     titleVi: 'Chuyền Bóng Âm Nhạc',
     shortLabelVi: 'Chuyền Bóng Âm Nhạc',
-    subtitleVi: 'Phát nhạc xổ số ngẫu nhiên 10–30s, nhạc tắt hiện câu hỏi nhiều dạng cộng điểm tổ',
+    subtitleVi: 'Phát nhạc ngẫu nhiên 10–30s, nhạc tắt hiện câu hỏi nhiều dạng ôn tập cá nhân',
     emoji: '⚽',
     Component: PassTheBallGameDynamic,
   },

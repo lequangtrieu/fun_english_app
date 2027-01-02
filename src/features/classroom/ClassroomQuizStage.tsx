@@ -312,7 +312,18 @@ export function ClassroomExerciseCard({
                 lang="en-GB"
               >
                 {revealed
-                  ? current.sentenceWithBlank.replace(/_{2,}/g, `[ ${current.acceptedAnswers[0]} ]`)
+                  ? current.sentenceWithBlank.split(/(_{2,})/).map((part, idx) =>
+                      /^_{2,}$/.test(part) ? (
+                        <span
+                          key={idx}
+                          className="inline-block mx-1 px-3 py-0.5 rounded-xl bg-[#ECFDDF] border-2 border-[#58CC02] text-[#166534] align-baseline"
+                        >
+                          {current.acceptedAnswers[0]}
+                        </span>
+                      ) : (
+                        <React.Fragment key={idx}>{part}</React.Fragment>
+                      )
+                    )
                   : current.sentenceWithBlank}
               </p>
             </div>

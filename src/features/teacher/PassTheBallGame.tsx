@@ -1,9 +1,7 @@
 'use client';
 
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import confetti from 'canvas-confetti';
 import {
-  Check,
   Eye,
   EyeOff,
   Maximize2,
@@ -12,12 +10,10 @@ import {
   Play,
   RotateCcw,
   SkipForward,
+  SlidersHorizontal,
   Square,
   Timer,
-  Users,
-  Volume2,
   VolumeX,
-  X,
 } from 'lucide-react';
 import type { MockExamData, UnitData } from '@/types/schema';
 import { getMediaUrl } from '@/lib/media/mediaUrl';
@@ -26,9 +22,10 @@ import { AudioPlayButton } from '@/components/audio/AudioPlayButton';
 import { SurfaceCard } from '@/components/ui/SurfaceCard';
 import { KidButton } from '@/components/ui/KidButton';
 import { ClassroomTimerBar } from '@/features/classroom/ClassroomTimerBar';
-import { ClassroomExerciseCard } from '@/features/classroom/ClassroomQuizStage';
-import { useTeacherSession } from './useTeacherSession';
-import { TEAM_CONFIGS, TeamScoreboardBar } from './shared/TeamScoreboardBar';
+import {
+  ClassroomExerciseCard,
+  getExerciseAudioUrl,
+} from '@/features/classroom/ClassroomQuizStage';
 import { TeacherFullscreenShell } from './shared/TeacherFullscreenShell';
 import { TeacherScopeSelector } from './shared/TeacherScopeSelector';
 import {
@@ -74,15 +71,12 @@ export function PassTheBallGame({
   allUnits,
   examPapers = [],
   keyboardDisabled = false,
-  onOpenNamePicker,
 }: {
   unit: UnitData;
   allUnits: readonly UnitData[];
   examPapers?: readonly MockExamData[];
   keyboardDisabled?: boolean;
-  onOpenNamePicker?: () => void;
 }) {
-  const { session, setTeamCount, adjustTeamScore, resetTeamScores } = useTeacherSession();
   const [scope, setScope] = useState<GameScopeConfig>(() => createDefaultGameScope(unit));
   const [sourceFilter, setSourceFilter] = useState<SourceFilter>('all');
   const [durationPreset, setDurationPreset] = useState<DurationPreset>('10-30');
@@ -99,7 +93,9 @@ export function PassTheBallGame({
   const musicAudioRef = useRef<HTMLAudioElement | null>(null);
   const audioCtxRef = useRef<AudioContext | null>(null);
   const fallbackBeatRef = useRef<number | null>(null);
+  const fallbackStepRef = useRef(0);
   const stopTimerRef = useRef<number | null>(null);
+  const isPassingRef = useRef(false);
 
   const examsEligible = sourceFilter === 'all' || sourceFilter === 'exercise';
   const resolvedUnits = useMemo(
@@ -161,13 +157,12 @@ export function PassTheBallGame({
     stopFallbackBeat();
     const ctx = ensureAudioContext();
     if (!ctx) return;
-    let step = 0;
-    playTone(ctx, FALLBACK_NOTES[0], 0, 0.16, 0.16);
+    playTone(ctx, FALLBACK_NOTES[fallbackStepRef.current], 0, 0.16, 0.16);
     fallbackBeatRef.current = window.setInterval(() => {
-      step = (step + 1) % FALLBACK_NOTES.length;
+      fallbackStepRef.current = (fallbackStepRef.current + 1) % FALLBACK_NOTES.length;
       const activeCtx = audioCtxRef.current;
       if (activeCtx && activeCtx.state === 'running') {
-        playTone(activeCtx, FALLBACK_NOTES[step], 0, 0.16, 0.16);
+        playTone(activeCtx, FALLBACK_NOTES[fallbackStepRef.current], 0, 0.16, 0.16);
       }
     }, 240);
   }, [ensureAudioContext, stopFallbackBeat]);
@@ -186,25 +181,34 @@ export function PassTheBallGame({
     audioManager.playSfx('pop');
   }, [ensureAudioContext]);
 
-  const stopMusicAndTimer = useCallback(() => {
-    if (stopTimerRef.current !== null) {
-      window.clearTimeout(stopTimerRef.current);
-      stopTimerRef.current = null;
-    }
-    stopFallbackBeat();
-    if (musicAudioRef.current) {
-      musicAudioRef.current.pause();
-      try {
-        musicAudioRef.current.currentTime = 0;
-      } catch {
-        // Ignore seek errors
+  const stopMusicAndTimer = useCallback(
+    (resetPosition = false) => {
+      isPassingRef.current = false;
+      if (stopTimerRef.current !== null) {
+        window.clearTimeout(stopTimerRef.current);
+        stopTimerRef.current = null;
       }
-    }
-  }, [stopFallbackBeat]);
+      stopFallbackBeat();
+      if (resetPosition) {
+        fallbackStepRef.current = 0;
+      }
+      if (musicAudioRef.current) {
+        musicAudioRef.current.pause();
+        if (resetPosition) {
+          try {
+            musicAudioRef.current.currentTime = 0;
+          } catch {
+            // Ignore seek errors
+          }
+        }
+      }
+    },
+    [stopFallbackBeat]
+  );
 
   useEffect(() => {
     return () => {
-      stopMusicAndTimer();
+      stopMusicAndTimer(true);
       audioManager.stop();
       if (audioCtxRef.current && audioCtxRef.current.state !== 'closed') {
         void audioCtxRef.current.close().catch(() => {});
@@ -236,35 +240,45 @@ export function PassTheBallGame({
     setPhase('question');
   }, [stopMusicAndTimer, playStopBell, drawNextQuestion]);
 
+  const resumeOrStartMusic = useCallback(() => {
+    if (typeof window === 'undefined') return;
+    if (!musicAudioRef.current) {
+      const audio = new Audio(PASS_MUSIC_URL);
+      audio.loop = true;
+      audio.preload = 'auto';
+      musicAudioRef.current = audio;
+    }
+    const audio = musicAudioRef.current;
+    audio.loop = true;
+    audio.muted = false;
+    if (audio.ended) {
+      try {
+        audio.currentTime = 0;
+      } catch {
+        // Ignore seek errors
+      }
+    }
+    void audio.play().catch((err: unknown) => {
+      const isAbort = err instanceof Error && err.name === 'AbortError';
+      if (isAbort || !isPassingRef.current) return;
+      // Nếu MP3 lỗi tải hoặc bị chặn, tự chuyển sang giai điệu Web Audio dự phòng
+      startFallbackBeat();
+    });
+  }, [startFallbackBeat]);
+
   const startPassing = useCallback(() => {
     if (pool.length === 0) return;
     audioManager.stop();
-    stopMusicAndTimer();
+    stopMusicAndTimer(false);
+    isPassingRef.current = true;
     // Mở khóa AudioContext ngay trong thao tác click/Space (chuẩn Safari/iPad)
     ensureAudioContext();
     setCurrentQuestion(null);
     setRevealed(false);
     setPhase('passing');
 
-    if (!musicMuted && typeof window !== 'undefined') {
-      if (!musicAudioRef.current) {
-        const audio = new Audio(PASS_MUSIC_URL);
-        audio.loop = true;
-        audio.preload = 'auto';
-        musicAudioRef.current = audio;
-      }
-      const audio = musicAudioRef.current;
-      audio.loop = true;
-      audio.muted = false;
-      try {
-        audio.currentTime = 0;
-      } catch {
-        // Ignore seek errors
-      }
-      void audio.play().catch(() => {
-        // Nếu MP3 lỗi tải hoặc bị chặn, tự chuyển sang giai điệu Web Audio dự phòng
-        startFallbackBeat();
-      });
+    if (!musicMuted) {
+      resumeOrStartMusic();
     }
 
     const { minMs, maxMs } = DURATION_RANGES[durationPreset];
@@ -277,41 +291,38 @@ export function PassTheBallGame({
     stopMusicAndTimer,
     ensureAudioContext,
     musicMuted,
-    startFallbackBeat,
+    resumeOrStartMusic,
     durationPreset,
     triggerStopAndShowQuestion,
   ]);
 
+  const handleToggleReveal = useCallback(() => {
+    const next = !revealed;
+    setRevealed(next);
+    if (next) {
+      audioManager.playSfx('correct');
+    }
+  }, [revealed]);
+
+  const handleReturnToSetup = useCallback(() => {
+    stopMusicAndTimer();
+    audioManager.stop();
+    setPhase('idle');
+    setCurrentQuestion(null);
+    setRevealed(false);
+  }, [stopMusicAndTimer]);
+
   const handleToggleMute = () => {
-    setMusicMuted((prev) => {
-      const next = !prev;
-      if (musicAudioRef.current) {
-        musicAudioRef.current.muted = next;
-      }
-      if (next) {
-        stopFallbackBeat();
-      }
-      return next;
-    });
-  };
-
-  const handleAwardTeam = (teamIdx: number) => {
-    if (!currentQuestion) return;
-    audioManager.stop();
-    audioManager.playSfx('celebrate');
-    void confetti({ particleCount: 70, spread: 65, origin: { y: 0.65 } });
-    adjustTeamScore(teamIdx, currentQuestion.points);
-    setPhase('idle');
-    setCurrentQuestion(null);
-    setRevealed(false);
-  };
-
-  const handleNoPoint = () => {
-    audioManager.stop();
-    audioManager.playSfx('wrong');
-    setPhase('idle');
-    setCurrentQuestion(null);
-    setRevealed(false);
+    const next = !musicMuted;
+    setMusicMuted(next);
+    if (musicAudioRef.current) {
+      musicAudioRef.current.muted = next;
+    }
+    if (next) {
+      stopFallbackBeat();
+    } else if (phase === 'passing') {
+      resumeOrStartMusic();
+    }
   };
 
   const handleSkipQuestion = () => {
@@ -351,7 +362,7 @@ export function PassTheBallGame({
   };
 
   const handleResetGame = () => {
-    stopMusicAndTimer();
+    stopMusicAndTimer(true);
     audioManager.stop();
     setPhase('idle');
     setCurrentQuestion(null);
@@ -361,27 +372,58 @@ export function PassTheBallGame({
     setSeed((s) => s + 1);
   };
 
-  // Phím tắt Space hỗ trợ remote trình chiếu (tự tắt khi modal Gọi tên HS đang mở)
+  // Phím tắt Space (Bắt đầu -> Dừng -> Hiện đáp án -> Chuyền tiếp) & A (Nghe audio câu hỏi)
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
-      if (keyboardDisabled) return;
+      if (keyboardDisabled || e.repeat) return;
       const tag = (e.target as HTMLElement | null)?.tagName;
       if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
-      if (e.code !== 'Space') return;
 
-      e.preventDefault();
-      if (phase === 'idle') {
-        startPassing();
-      } else if (phase === 'passing') {
-        triggerStopAndShowQuestion();
-      } else if (phase === 'question' && !revealed) {
-        setRevealed(true);
+      if (e.code === 'Space') {
+        e.preventDefault();
+        if (phase === 'idle') {
+          startPassing();
+        } else if (phase === 'passing') {
+          triggerStopAndShowQuestion();
+        } else if (phase === 'question' && !revealed) {
+          handleToggleReveal();
+        } else if (phase === 'question' && revealed) {
+          startPassing();
+        }
+        return;
+      }
+
+      if (e.key.toLowerCase() === 'a' && phase === 'question' && currentQuestion) {
+        if (currentQuestion.exerciseItem) {
+          const audioUrl = getExerciseAudioUrl(currentQuestion.exerciseItem);
+          if (audioUrl) {
+            e.preventDefault();
+            void audioManager.playClip(audioUrl);
+          }
+          return;
+        }
+        const isHiddenVocabAnswerAudio =
+          currentQuestion.source === 'vocab' && !currentQuestion.questionText && !revealed;
+        if (currentQuestion.audioUrl && !isHiddenVocabAnswerAudio) {
+          e.preventDefault();
+          void audioManager.playClip(currentQuestion.audioUrl, {
+            fallbackText: currentQuestion.questionText ?? currentQuestion.answerText,
+          });
+        }
       }
     };
 
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [keyboardDisabled, phase, revealed, startPassing, triggerStopAndShowQuestion]);
+  }, [
+    keyboardDisabled,
+    phase,
+    revealed,
+    currentQuestion,
+    startPassing,
+    triggerStopAndShowQuestion,
+    handleToggleReveal,
+  ]);
 
   const handleEscape = useCallback(() => {
     if (isFullscreen) {
@@ -390,6 +432,7 @@ export function PassTheBallGame({
   }, [isFullscreen]);
 
   const isCompactPlayingHeader = phase !== 'idle';
+  const shownInCycle = pool.length > 0 ? (cursor === 0 ? pool.length : cursor) : 0;
 
   return (
     <TeacherFullscreenShell
@@ -452,23 +495,6 @@ export function PassTheBallGame({
                       </button>
                     ))}
                   </div>
-
-                  {/* Chọn 2 Tổ / 4 Tổ */}
-                  <div className="inline-flex bg-[#F1F5F9] p-0.5 rounded-xl border border-[#E2E8F0]">
-                    {([2, 4] as const).map((cnt) => (
-                      <button
-                        key={cnt}
-                        type="button"
-                        onClick={() => setTeamCount(cnt)}
-                        className={cn(
-                          'px-2.5 py-1 rounded-lg font-display font-extrabold text-xs cursor-pointer',
-                          session.teamCount === cnt ? 'bg-[#FF8A3D] text-white' : 'text-[#64748B]'
-                        )}
-                      >
-                        {cnt} Tổ
-                      </button>
-                    ))}
-                  </div>
                 </>
               )}
             </div>
@@ -489,16 +515,6 @@ export function PassTheBallGame({
                 {musicMuted ? 'Đang tắt nhạc' : 'Nhạc xổ số'}
               </button>
 
-              {onOpenNamePicker && (
-                <button
-                  type="button"
-                  onClick={onOpenNamePicker}
-                  className="min-h-[34px] px-2.5 rounded-xl bg-[#EFF6FF] border border-[#BAE6FD] text-[#0369A1] font-display font-extrabold text-xs inline-flex items-center gap-1 cursor-pointer hover:bg-[#DBEAFE]"
-                >
-                  <Users className="w-3.5 h-3.5" /> Gọi tên
-                </button>
-              )}
-
               <button
                 type="button"
                 onClick={() => setShowTimer((v) => !v)}
@@ -512,25 +528,24 @@ export function PassTheBallGame({
                 <Timer className="w-3.5 h-3.5" /> Bấm giờ
               </button>
 
-              {!isCompactPlayingHeader && (
-                <>
-                  <button
-                    type="button"
-                    onClick={handleResetGame}
-                    className="min-h-[34px] px-2.5 rounded-xl bg-white border border-[#E2E8F0] hover:border-[#94A3B8] text-xs font-extrabold text-[#475569] inline-flex items-center gap-1 cursor-pointer"
-                    title="Trộn lại toàn bộ bộ câu hỏi"
-                  >
-                    <RotateCcw className="w-3.5 h-3.5" /> Trộn lại
-                  </button>
-
-                  <button
-                    type="button"
-                    onClick={resetTeamScores}
-                    className="min-h-[34px] px-2.5 rounded-xl bg-white border border-[#E2E8F0] hover:border-[#FECDD3] text-xs font-extrabold text-[#64748B] hover:text-[#BE123C] cursor-pointer"
-                  >
-                    0 điểm
-                  </button>
-                </>
+              {isCompactPlayingHeader ? (
+                <button
+                  type="button"
+                  onClick={handleReturnToSetup}
+                  className="min-h-[34px] px-2.5 rounded-xl bg-white border border-[#E2E8F0] hover:border-[#94A3B8] text-xs font-extrabold text-[#475569] inline-flex items-center gap-1 cursor-pointer"
+                  title="Quay về chọn phạm vi Unit / thời gian / dạng câu hỏi"
+                >
+                  <SlidersHorizontal className="w-3.5 h-3.5" /> Cài đặt
+                </button>
+              ) : (
+                <button
+                  type="button"
+                  onClick={handleResetGame}
+                  className="min-h-[34px] px-2.5 rounded-xl bg-white border border-[#E2E8F0] hover:border-[#94A3B8] text-xs font-extrabold text-[#475569] inline-flex items-center gap-1 cursor-pointer"
+                  title="Trộn lại toàn bộ bộ câu hỏi"
+                >
+                  <RotateCcw className="w-3.5 h-3.5" /> Trộn lại
+                </button>
               )}
 
               <button
@@ -572,15 +587,6 @@ export function PassTheBallGame({
             <div className="rounded-xl overflow-hidden border border-[#BFDBFE]">
               <ClassroomTimerBar />
             </div>
-          )}
-
-          {/* Bảng điểm 2 hoặc 4 Tổ: dạng strip gọn khi đang chơi, dạng cards khi chuẩn bị */}
-          {isCompactPlayingHeader ? (
-            <div className="rounded-2xl overflow-hidden border border-[#FEF08A]">
-              <TeamScoreboardBar variant="strip" step={5} showTeamCountToggle={false} showResetButton={false} />
-            </div>
-          ) : (
-            <TeamScoreboardBar variant="cards" step={5} />
           )}
         </SurfaceCard>
 
@@ -672,35 +678,19 @@ export function PassTheBallGame({
                     {currentQuestion.unitLabel}
                   </span>
                 )}
-                <span className="px-3 py-1 rounded-full bg-[#FEFCE8] border border-[#FDE047] text-[#B45309] font-display font-extrabold text-sm">
-                  +{currentQuestion.points} điểm
+                <span className="px-3 py-1 rounded-full bg-[#F1F5F9] border border-[#E2E8F0] text-[#475569] font-display font-extrabold text-sm">
+                  {shownInCycle}/{pool.length} câu
                 </span>
               </div>
 
-              <div className="flex items-center gap-2">
-                <button
-                  type="button"
-                  onClick={() => setRevealed((v) => !v)}
-                  className={cn(
-                    'min-h-[40px] px-4 rounded-xl border-2 font-display font-extrabold text-sm inline-flex items-center gap-1.5 cursor-pointer',
-                    revealed
-                      ? 'bg-[#58CC02] border-[#46A302] text-white'
-                      : 'bg-[#F5F3FF] border-[#DDD6FE] text-[#6D28D9] hover:bg-[#EDE9FE]'
-                  )}
-                >
-                  {revealed ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
-                  {revealed ? 'Ẩn đáp án' : 'Mở đáp án (Space)'}
-                </button>
-
-                <button
-                  type="button"
-                  onClick={handleSkipQuestion}
-                  className="min-h-[40px] px-3 rounded-xl bg-white border-2 border-[#E2E8F0] hover:border-[#94A3B8] text-[#475569] font-display font-bold text-sm inline-flex items-center gap-1 cursor-pointer"
-                  title="Đổi sang câu hỏi khác"
-                >
-                  <SkipForward className="w-4 h-4" /> Đổi câu
-                </button>
-              </div>
+              <button
+                type="button"
+                onClick={handleSkipQuestion}
+                className="min-h-[40px] px-3.5 rounded-xl bg-white border-2 border-[#E2E8F0] hover:border-[#94A3B8] text-[#475569] font-display font-bold text-sm inline-flex items-center gap-1.5 cursor-pointer"
+                title="Đổi sang câu hỏi khác"
+              >
+                <SkipForward className="w-4 h-4" /> Đổi câu
+              </button>
             </div>
 
             {/* Hiển thị câu hỏi cỡ lớn: tái sử dụng ClassroomExerciseCard nếu là ExerciseItem */}
@@ -708,7 +698,7 @@ export function PassTheBallGame({
               <ClassroomExerciseCard
                 item={currentQuestion.exerciseItem}
                 revealed={revealed}
-                audioLabel="Nghe giọng SGK"
+                audioLabel="Nghe giọng SGK (A)"
               />
             ) : (
               <SurfaceCard className="p-5 sm:p-7 border-4 border-[#E6ECF5] space-y-4">
@@ -743,18 +733,25 @@ export function PassTheBallGame({
                       </p>
                     )}
 
-                    {currentQuestion.audioUrl && (
-                      <AudioPlayButton
-                        audioUrl={currentQuestion.audioUrl}
-                        fallbackText={currentQuestion.questionText ?? currentQuestion.answerText}
-                        size="md"
-                        showSlow={true}
-                        label="Nghe giọng SGK"
-                      />
-                    )}
+                    {currentQuestion.audioUrl &&
+                      (currentQuestion.source !== 'vocab' ||
+                        Boolean(currentQuestion.questionText) ||
+                        revealed) && (
+                        <AudioPlayButton
+                          audioUrl={currentQuestion.audioUrl}
+                          fallbackText={currentQuestion.questionText ?? currentQuestion.answerText}
+                          size="md"
+                          showSlow={true}
+                          label={
+                            currentQuestion.source === 'vocab' && !currentQuestion.questionText
+                              ? 'Nghe phát âm (A)'
+                              : 'Nghe giọng SGK (A)'
+                          }
+                        />
+                      )}
 
-                    {revealed ? (
-                      <div className="rounded-2xl bg-[#ECFDDF] border-2 border-[#86EFAC] p-4 space-y-1">
+                    {revealed && (
+                      <div className="rounded-2xl bg-[#ECFDDF] border-2 border-[#58CC02] p-4 space-y-1">
                         <p
                           className="font-display font-extrabold text-2xl sm:text-4xl text-[#166534]"
                           lang="en-GB"
@@ -767,48 +764,38 @@ export function PassTheBallGame({
                           </p>
                         )}
                       </div>
-                    ) : (
-                      <button
-                        type="button"
-                        onClick={() => setRevealed(true)}
-                        className="min-h-[50px] px-5 rounded-2xl bg-[#F5F3FF] border-2 border-[#DDD6FE] text-[#6D28D9] font-display font-extrabold text-base inline-flex items-center gap-2 cursor-pointer"
-                      >
-                        <Volume2 className="w-5 h-5" /> Bấm mở đáp án chốt
-                      </button>
                     )}
                   </div>
                 </div>
               </SurfaceCard>
             )}
 
-            {/* Thanh cộng điểm nhanh cho đúng Tổ vừa trả lời */}
-            <SurfaceCard className="p-3.5 sm:p-4 bg-[#FFFDF7] border-[#FDE68A] space-y-2.5">
-              <p className="font-display font-extrabold text-sm text-[#92400E]">
-                🏆 Bóng dừng ở Tổ nào? Bấm cộng +{currentQuestion.points}đ nếu trả lời đúng:
-              </p>
-              <div className="flex flex-wrap items-center gap-2">
-                {TEAM_CONFIGS.slice(0, session.teamCount).map((t) => (
-                  <button
-                    key={t.id}
-                    type="button"
-                    onClick={() => handleAwardTeam(t.id)}
-                    className={cn(
-                      'min-h-[46px] px-4 rounded-2xl text-white font-display font-extrabold text-sm sm:text-base inline-flex items-center gap-1.5 cursor-pointer shadow-xs hover:brightness-105 active:scale-95 transition-all',
-                      t.btn
-                    )}
-                  >
-                    <Check className="w-4 h-4 stroke-[3]" />
-                    {t.emoji} {t.name} (+{currentQuestion.points}đ)
-                  </button>
-                ))}
-
+            {/* Thanh thao tác tối giản 1 bước ngay dưới câu hỏi: Hiện đáp án & Chuyền tiếp */}
+            <SurfaceCard className="p-3.5 sm:p-4 bg-[#F8FAFC] border-[#E2E8F0]">
+              <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
                 <button
                   type="button"
-                  onClick={handleNoPoint}
-                  className="min-h-[46px] px-4 rounded-2xl bg-white border-2 border-[#E2E8F0] hover:border-[#FECDD3] text-[#64748B] hover:text-[#BE123C] font-display font-extrabold text-sm sm:text-base inline-flex items-center gap-1.5 cursor-pointer ml-auto"
+                  onClick={handleToggleReveal}
+                  className={cn(
+                    'min-h-[54px] px-6 rounded-2xl border-2 border-b-4 font-display font-extrabold text-base sm:text-lg inline-flex items-center justify-center gap-2 cursor-pointer transition-all active:scale-[0.98]',
+                    revealed
+                      ? 'bg-[#ECFDDF] border-[#58CC02] text-[#166534] hover:bg-[#DCFCE7]'
+                      : 'bg-[#7C3AED] border-[#5B21B6] text-white hover:bg-[#6D28D9]'
+                  )}
                 >
-                  <X className="w-4 h-4" /> Chưa đúng (0đ)
+                  {revealed ? <EyeOff className="w-5 h-5" /> : <Eye className="w-5 h-5" />}
+                  {revealed ? 'Ẩn đáp án' : 'Hiện đáp án (Space)'}
                 </button>
+
+                <KidButton
+                  variant={revealed ? 'success' : 'primary'}
+                  size="lg"
+                  onClick={startPassing}
+                  className="min-h-[54px] px-7 text-base sm:text-lg"
+                >
+                  <Play className="w-5 h-5 fill-current" />
+                  {revealed ? 'Chuyền tiếp (Space)' : 'Chuyền tiếp'}
+                </KidButton>
               </div>
             </SurfaceCard>
           </div>
