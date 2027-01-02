@@ -205,6 +205,45 @@ export function ClassroomExerciseCard({
         </div>
       )}
 
+      {current.kind === 'listen_to_word' && (
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          {current.options.map((word, i) => {
+            const isCorrect = word === current.answer;
+            return (
+              <div
+                key={word}
+                className={cn(
+                  'rounded-2xl border-2 px-4 py-4 flex items-center gap-3 transition-all',
+                  revealed && isCorrect
+                    ? 'bg-[#ECFDDF] border-[#58CC02] ring-2 ring-[#58CC02]/30'
+                    : 'bg-white border-[#E2E8F0]'
+                )}
+              >
+                <span
+                  className={cn(
+                    'w-9 h-9 rounded-xl font-display font-extrabold text-base flex items-center justify-center shrink-0',
+                    revealed && isCorrect
+                      ? 'bg-[#58CC02] text-white'
+                      : 'bg-[#F1F5F9] text-[#475569]'
+                  )}
+                >
+                  {LETTERS[i]}
+                </span>
+                <span
+                  className={cn(
+                    'font-display font-extrabold text-xl sm:text-2xl',
+                    revealed && isCorrect ? 'text-[#166534]' : 'text-[#1E293B]'
+                  )}
+                  lang="en-GB"
+                >
+                  {word}
+                </span>
+              </div>
+            );
+          })}
+        </div>
+      )}
+
       {current.kind === 'picture_to_word' && (
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-center">
           <div className="lg:col-span-5 aspect-[4/3] max-h-[38vh] w-full rounded-2xl bg-[#F8FAFC] border-2 border-[#E6ECF5] p-3 flex items-center justify-center">

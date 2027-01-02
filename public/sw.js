@@ -20,6 +20,7 @@ function isCacheableMedia(url) {
   if (isSameOrigin) {
     return (
       url.pathname.startsWith('/media/') ||
+      url.pathname.startsWith('/audio/') ||
       url.pathname.startsWith('/icon-') ||
       url.pathname === '/apple-touch-icon.png'
     );

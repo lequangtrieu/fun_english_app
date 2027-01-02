@@ -23,7 +23,8 @@ import { SurfaceCard } from '@/components/ui/SurfaceCard';
 import { KidButton } from '@/components/ui/KidButton';
 import { ClassroomModeStage, type StageMode } from '@/features/classroom/ClassroomModeStage';
 import { ClassroomTimerBar } from '@/features/classroom/ClassroomTimerBar';
-import { MysteryBoxGame } from './MysteryBoxGame';
+import { CLASSROOM_GAMES } from './games/registry';
+import { TeacherGamesHub } from './games/TeacherGamesHub';
 import { RandomNamePicker } from './RandomNamePicker';
 import { TeacherAssignQrPanel } from './TeacherAssignQrPanel';
 import { GrammarProjectorModal } from './GrammarProjectorModal';
@@ -32,7 +33,7 @@ import { getCalendarDefaultSemester, useTeacherSession } from './useTeacherSessi
 import { lockPageScroll } from '@/lib/ui/scrollLock';
 import { cn } from '@/lib/cn';
 
-type TeacherTab = 'present' | 'mystery' | 'assign';
+type TeacherTab = 'present' | 'games' | 'assign';
 
 export interface TeacherExamSummary {
   id: string;
@@ -309,15 +310,16 @@ export function TeacherDashboardClient({
         {FEATURE_FLAGS.teacher.mysteryBoxGame && (
           <button
             type="button"
-            onClick={() => setTab('mystery')}
+            onClick={() => setTab('games')}
             className={cn(
               'min-h-[48px] px-4 py-2 rounded-xl font-display font-extrabold text-sm sm:text-base inline-flex items-center justify-center gap-2 cursor-pointer transition-all',
-              tab === 'mystery'
+              tab === 'games'
                 ? 'bg-[#FF8A3D] text-white shadow-xs'
                 : 'text-[#64748B] hover:text-[#1E293B]'
             )}
           >
-            <Gift className="w-5 h-5" /> 2. 12 Ô số Bí mật
+            <Gift className="w-5 h-5" />{' '}
+            {CLASSROOM_GAMES.length > 1 ? '2. Trò chơi lớp học' : '2. 12 Ô số Bí mật'}
           </button>
         )}
 
@@ -461,10 +463,12 @@ export function TeacherDashboardClient({
         </div>
       )}
 
-      {tab === 'mystery' && FEATURE_FLAGS.teacher.mysteryBoxGame && (
-        <MysteryBoxGame
-          key={`mystery-${activeUnit.id}`}
+      {tab === 'games' && FEATURE_FLAGS.teacher.mysteryBoxGame && (
+        <TeacherGamesHub
           unit={activeUnit}
+          allUnits={units}
+          examPapers={gradeBundle.examPapers}
+          keyboardDisabled={showNamePickerModal}
           onOpenNamePicker={
             FEATURE_FLAGS.teacher.randomNamePicker
               ? () => setShowNamePickerModal(true)
